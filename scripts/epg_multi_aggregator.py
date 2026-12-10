@@ -30,11 +30,21 @@ verified on 2026-12-07 as replacements for the dead SA1 (HTTP 404):
     AE1 - Arab / MBC / OSN / Rotana / Abu Dhabi & Dubai Sports
     SA2 - Saudi / Asharq / MBC Masr / MBC Action
 (EG1, AE2 and all other region codes tested the same day returned 404.)
+
+Movie-channel expansion verified 2026-12-10: 27 additional country feeds
+(ES, PT, NL, GR, HR, BG, HU, SE, DK, SK, RO, AL, BA, MX, BR, AR, AU, NZ,
+IN, ZA, IL, MY, SG, TH, PH, KR, HK), each checked live as valid gz XMLTV
+with named movie channels (e.g. Sky Cinema, HBO/Cinemax, FilmBox, AMC,
+Foxtel Movies, Telecine, Zee Cinema). Oversized or heavily duplicative
+feeds (BE2, PL1, CH1, CZ1, RS1, CA2, UA1) were deliberately left out of
+the combined file; the app can still use some of them as direct fallbacks.
+No working EG/MA/DZ/TN/LB/JO/IQ/KW/QA/OM/BH/PK ripper feed was found.
 """
 
 import gzip
 import json
 import os
+import re
 import sys
 import tempfile
 import time
@@ -62,9 +72,73 @@ SOURCES = [
      "url": "https://epgshare01.online/epgshare01/epg_ripper_AE1.xml.gz", "category": "arab_ae"},
     {"name": "Saudi, Asharq, MBC Masr & Action (epgshare01)", "code": "SA2",
      "url": "https://epgshare01.online/epgshare01/epg_ripper_SA2.xml.gz", "category": "arab_sa"},
+    # Global movie-channel expansion (verified live 2026-12-10).
+    {"name": "Spain Movies & General (epgshare01)", "code": "ES1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz", "movie_only": True, "category": "movies_es1"},
+    {"name": "Portugal Movies & General (epgshare01)", "code": "PT1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz", "movie_only": True, "category": "movies_pt1"},
+    {"name": "Netherlands Movies & General (epgshare01)", "code": "NL1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz", "movie_only": True, "category": "movies_nl1"},
+    {"name": "Greece Movies & General (epgshare01)", "code": "GR1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz", "movie_only": True, "category": "movies_gr1"},
+    {"name": "Croatia Movies & General (epgshare01)", "code": "HR1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz", "movie_only": True, "category": "movies_hr1"},
+    {"name": "Bulgaria Movies & General (epgshare01)", "code": "BG1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_BG1.xml.gz", "movie_only": True, "category": "movies_bg1"},
+    {"name": "Hungary Movies & General (epgshare01)", "code": "HU1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz", "movie_only": True, "category": "movies_hu1"},
+    {"name": "Sweden Movies & General (epgshare01)", "code": "SE1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz", "movie_only": True, "category": "movies_se1"},
+    {"name": "Denmark Movies & General (epgshare01)", "code": "DK1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz", "movie_only": True, "category": "movies_dk1"},
+    {"name": "Slovakia Movies & General (epgshare01)", "code": "SK1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_SK1.xml.gz", "movie_only": True, "category": "movies_sk1"},
+    {"name": "Romania Movies & General (epgshare01)", "code": "RO1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz", "movie_only": True, "category": "movies_ro1"},
+    {"name": "Albania Movies & General (epgshare01)", "code": "AL1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz", "movie_only": True, "category": "movies_al1"},
+    {"name": "Bosnia Movies & General (epgshare01)", "code": "BA1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_BA1.xml.gz", "movie_only": True, "category": "movies_ba1"},
+    {"name": "Mexico Movies & General (epgshare01)", "code": "MX1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz", "movie_only": True, "category": "movies_mx1"},
+    {"name": "Brazil Movies & General (epgshare01)", "code": "BR2",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz", "movie_only": True, "category": "movies_br2"},
+    {"name": "Argentina Movies & General (epgshare01)", "code": "AR1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz", "movie_only": True, "category": "movies_ar1"},
+    {"name": "Australia Movies & General (epgshare01)", "code": "AU1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz", "movie_only": True, "category": "movies_au1"},
+    {"name": "New Zealand Movies & General (epgshare01)", "code": "NZ1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz", "movie_only": True, "category": "movies_nz1"},
+    {"name": "India Movies & General (epgshare01)", "code": "IN1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz", "movie_only": True, "category": "movies_in1"},
+    {"name": "South Africa Movies & General (epgshare01)", "code": "ZA1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz", "movie_only": True, "category": "movies_za1"},
+    {"name": "Israel Movies & General (epgshare01)", "code": "IL1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz", "movie_only": True, "category": "movies_il1"},
+    {"name": "Malaysia Movies & General (epgshare01)", "code": "MY1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz", "movie_only": True, "category": "movies_my1"},
+    {"name": "Singapore Movies & General (epgshare01)", "code": "SG1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz", "movie_only": True, "category": "movies_sg1"},
+    {"name": "Thailand Movies & General (epgshare01)", "code": "TH1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_TH1.xml.gz", "movie_only": True, "category": "movies_th1"},
+    {"name": "Philippines Movies & General (epgshare01)", "code": "PH2",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz", "movie_only": True, "category": "movies_ph2"},
+    {"name": "South Korea Movies & General (epgshare01)", "code": "KR1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz", "movie_only": True, "category": "movies_kr1"},
+    {"name": "Hong Kong Movies & General (epgshare01)", "code": "HK1",
+     "url": "https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz", "movie_only": True, "category": "movies_hk1"},
 ]
 
 ARAB_CATEGORIES = {"arab_ae", "arab_sa", "sports"}  # sports = beIN (Arabic-language sports network)
+
+# Expansion sources are country-wide feeds; only their movie channels are
+# merged, otherwise the combined file balloons past what phones should
+# download/parse (measured 50 MB gz unfiltered vs ~1.4 MB for the old file).
+MOVIE_CHANNEL_RE = re.compile(
+    r"movie|cinema|cinemax|film|hbo|canal\+|ciné|cine|amc|tcm|paramount|"
+    r"warner|universal|sony|zee|b4u|telecine|filmbox|star movies|fox movies",
+    re.IGNORECASE,
+)
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUTPUT_DIR = os.path.join(REPO_ROOT, "docs", "epg")
@@ -165,14 +239,21 @@ def main():
 
             src_channels = 0
             src_programmes = 0
+            movie_only = src.get("movie_only", False)
+            allowed_ids = set()
             try:
                 # Pass 1: channels
                 for _event, elem in ET.iterparse(feed_path, events=("end",)):
                     if elem.tag == "channel":
                         ch_id = elem.get("id")
-                        if ch_id and ch_id not in channels:
+                        if ch_id:
                             name_el = elem.find("display-name")
                             name = (name_el.text or ch_id) if name_el is not None else ch_id
+                            if movie_only and not MOVIE_CHANNEL_RE.search(name):
+                                elem.clear()
+                                continue
+                            allowed_ids.add(ch_id)
+                        if ch_id and ch_id not in channels:
                             has_ar = any("\u0600" <= c <= "\u06ff" for c in name)
                             channels[ch_id] = (ET.tostring(elem, encoding="utf-8"),
                                                name, src["category"], has_ar)
@@ -186,6 +267,9 @@ def main():
                         elem.clear()
                         continue
                     if elem.tag != "programme":
+                        continue
+                    if movie_only and elem.get("channel") not in allowed_ids:
+                        elem.clear()
                         continue
                     start = parse_xmltv_time(elem.get("start"))
                     stop = parse_xmltv_time(elem.get("stop"))

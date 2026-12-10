@@ -43,7 +43,145 @@ TARGET_SOURCES = [
         "name": "France & Canal+ (FR1)",
         "url": "https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz",
         "keywords": ["france.24", "canal", "rmc"]
-    }
+    },
+    # Global movie-channel expansion (verified live 2026-12-10); same
+    # sources as epg_multi_aggregator.py, keyword-filtered to movie channels
+    # so this daily file stays small enough for phones.
+    {
+        "name": "Spain Movies (ES1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Portugal Movies (PT1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_PT1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Netherlands Movies (NL1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Greece Movies (GR1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Croatia Movies (HR1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_HR1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Bulgaria Movies (BG1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_BG1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Hungary Movies (HU1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_HU1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Sweden Movies (SE1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_SE1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Denmark Movies (DK1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_DK1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Slovakia Movies (SK1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_SK1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Romania Movies (RO1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_RO1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Albania Movies (AL1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Bosnia Movies (BA1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_BA1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Mexico Movies (MX1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_MX1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Brazil Movies (BR2)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_BR2.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Argentina Movies (AR1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_AR1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Australia Movies (AU1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_AU1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "New Zealand Movies (NZ1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_NZ1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "India Movies (IN1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "South Africa Movies (ZA1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Israel Movies (IL1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Malaysia Movies (MY1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_MY1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Singapore Movies (SG1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_SG1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Thailand Movies (TH1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_TH1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Philippines Movies (PH2)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_PH2.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "South Korea Movies (KR1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_KR1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
+    {
+        "name": "Hong Kong Movies (HK1)",
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_HK1.xml.gz",
+        "keywords": ["movie", "cinema", "cinemax", "film", "hbo", "canal", "cine", "amc", "tcm", "paramount", "warner", "universal", "sony", "zee", "b4u", "telecine"]
+    },
 ]
 
 out_dir = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs", "epg")
