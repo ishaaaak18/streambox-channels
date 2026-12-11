@@ -32,6 +32,7 @@ jobs:
         run: |
           python scripts/epg_multi_aggregator.py
           python scripts/web_export.py
+          python scripts/web_matches.py
 
       - name: Commit and Push Updated EPG
         run: |
