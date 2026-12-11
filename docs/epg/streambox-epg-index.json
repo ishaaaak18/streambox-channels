@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-11T08:47:49.121313+00:00",
+ "generated_at": "2026-12-11T17:37:47.843058+00:00",
  "total_channels": 3968,
- "total_programmes": 358563,
+ "total_programmes": 354773,
  "channels": {
   "Busted.TV.us2": {
    "name": "Busted TV",
@@ -15823,40 +15823,20 @@
    "name": "Sony SAB",
    "category": "movies_hk1"
   },
-  "HBO.hk": {
-   "name": "HBO",
-   "category": "movies_hk1"
-  },
   "HBO.Hits.hk": {
    "name": "HBO Hits",
+   "category": "movies_hk1"
+  },
+  "HITS.MOVIES.hk": {
+   "name": "HITS MOVIES",
    "category": "movies_hk1"
   },
   "CINEMAX.hk": {
    "name": "CINEMAX",
    "category": "movies_hk1"
   },
-  "MOVIE.MOVIE.hk": {
-   "name": "MOVIE MOVIE",
-   "category": "movies_hk1"
-  },
-  "Now.Baogu.Movies.hk": {
-   "name": "Now Baogu Movies",
-   "category": "movies_hk1"
-  },
-  "Zee.Cinema.International.hk": {
-   "name": "Zee Cinema International",
-   "category": "movies_hk1"
-  },
-  "HBO.Family.hk": {
-   "name": "HBO Family",
-   "category": "movies_hk1"
-  },
   "Zee.TV.hk": {
    "name": "Zee TV",
-   "category": "movies_hk1"
-  },
-  "Sony.MAX.hk": {
-   "name": "Sony MAX",
    "category": "movies_hk1"
   },
   "HBO.Signature.hk": {
@@ -15871,8 +15851,28 @@
    "name": "Zee News",
    "category": "movies_hk1"
   },
-  "HITS.MOVIES.hk": {
-   "name": "HITS MOVIES",
+  "MOVIE.MOVIE.hk": {
+   "name": "MOVIE MOVIE",
+   "category": "movies_hk1"
+  },
+  "HBO.hk": {
+   "name": "HBO",
+   "category": "movies_hk1"
+  },
+  "Sony.MAX.hk": {
+   "name": "Sony MAX",
+   "category": "movies_hk1"
+  },
+  "HBO.Family.hk": {
+   "name": "HBO Family",
+   "category": "movies_hk1"
+  },
+  "Zee.Cinema.International.hk": {
+   "name": "Zee Cinema International",
+   "category": "movies_hk1"
+  },
+  "Now.Baogu.Movies.hk": {
+   "name": "Now Baogu Movies",
    "category": "movies_hk1"
   }
  },
@@ -15881,6 +15881,6 @@
   "sources_failed": [],
   "arab_region_channels": 1023,
   "arabic_named_channels": 115,
-  "arab_region_programmes": 98601
+  "arab_region_programmes": 94822
  }
 }
