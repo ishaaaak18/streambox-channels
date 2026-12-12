@@ -1,0 +1,56 @@
+name: Update Today's Matches (web)
+
+on:
+  schedule:
+    # Every 10 minutes — live scores/minutes for the matches web page.
+    # The script writes only when match data actually changed, so quiet
+    # hours produce no commits.
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/update_matches.yml'
+      - 'scripts/web_matches.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-matches
+  cancel-in-progress: false
+
+jobs:
+  build_matches:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Generate matches JSON
+        # Fails loud on empty output and keeps the previous good file.
+        run: python scripts/web_matches.py
+
+      - name: Commit and push if changed
+        run: |
+          git config --local user.email "kadripro.app@gmail.com"
+          git config --local user.name "StreamBox EPG Bot"
+          git add docs/web/web_matches.json
+          if git diff --staged --quiet; then
+            echo "No match changes; nothing to commit."
+            exit 0
+          fi
+          git commit -m "chore(web): live matches update [skip ci]"
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push; then
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep 10
+          done
+          exit 1

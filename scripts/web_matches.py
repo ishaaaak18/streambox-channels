@@ -82,9 +82,20 @@ def main():
             "broadcasters": channels,
         })
     matches.sort(key=lambda x: x["kickoff_utc"])
+    if not matches:
+        raise SystemExit("web_matches: no matches with broadcasters; keeping previous file")
+    out_path = os.path.join(OUT, "web_matches.json")
+    try:
+        with open(out_path, encoding="utf-8") as f:
+            previous = json.load(f)
+    except Exception:
+        previous = {}
+    if previous.get("matches") == matches:
+        print(f"web_matches.json unchanged: {len(matches)} matches")
+        return
     payload = {"generated_at": datetime.now(timezone.utc).isoformat(),
                "total": len(matches), "matches": matches}
-    with open(os.path.join(OUT, "web_matches.json"), "w", encoding="utf-8") as f:
+    with open(out_path, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False)
     print(f"web_matches.json: {len(matches)} matches with broadcasters")
     if matches:
