@@ -29,10 +29,13 @@ jobs:
       - name: Run EPG Aggregator
         # Fails loud (non-zero) on empty/thin output and never overwrites
         # the previous good files in that case.
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: |
           python scripts/epg_multi_aggregator.py
           python scripts/web_export.py
           python scripts/web_cinema_days.py docs/web/web_epg.json docs/web/cinema
+          python scripts/web_cinema_posters.py docs/web/cinema || echo "posters step failed, keeping previous posters.json"
           python scripts/web_matches.py
 
       - name: Commit and Push Updated EPG
