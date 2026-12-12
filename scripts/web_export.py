@@ -33,7 +33,7 @@ def parse_time(v):
 
 def main():
     now = datetime.now(timezone.utc)
-    horizon = now + timedelta(hours=36)
+    horizon = now + timedelta(days=4)  # aggregator prunes to today0+4d; goal: full week
     channels, programmes = {}, {}
     with gzip.open(EPG, "rb") as f:
         for _, elem in ET.iterparse(f, events=("end",)):
@@ -57,7 +57,7 @@ def main():
     web_channels = {}
     for c in channels.values():
         web_channels.setdefault(c["sbx_id"], {"sbx_id": c["sbx_id"], "name": c["name"],
-                                              "programmes": sorted(programmes.get(c["sbx_id"], []), key=lambda p: p["start"])[:40]})
+                                              "programmes": sorted(programmes.get(c["sbx_id"], []), key=lambda p: p["start"])[:200]})
     payload = {"generated_at": now.isoformat(), "total_channels": len(web_channels),
                "channels": [c for c in web_channels.values() if c["programmes"]]}
     with open(os.path.join(OUT, "web_epg.json"), "w", encoding="utf-8") as f:
