@@ -355,6 +355,158 @@ def update_details(out_days):
               f"({finals} final cached, {len(fetched)} fetched this pulse)")
     return changed, patched
 
+
+# ---------- league standings (big competitions) ----------
+# A Kooora match page also carries its competition table. Extract it
+# defensively (key aliases, longest plausible table) and publish
+# docs/web/web_standings.json keyed by competition name. Facts only:
+# position/played/won/drawn/lost/goals/points/form. Refresh at most
+# every 30 minutes per competition; any failure keeps the previous table.
+def _num(v):
+    try:
+        f = float(v)
+        return int(f) if f == int(f) else f
+    except Exception:
+        return None
+
+def _first(d, keys):
+    for k in keys:
+        if isinstance(d, dict) and d.get(k) is not None:
+            return d.get(k)
+    return None
+
+def _standing_row(r):
+    if not isinstance(r, dict):
+        return None
+    team = _first(r, ("team", "club", "participant", "side"))
+    if isinstance(team, dict):
+        name = team.get("name") or ""
+        logo = ((team.get("image") or {}).get("url")
+                or (team.get("logo") or {}).get("url") or team.get("logo") or "")
+        if not isinstance(logo, str):
+            logo = ""
+    else:
+        name = team or r.get("name") or r.get("teamName") or ""
+        logo = r.get("logo") or ""
+        if isinstance(logo, dict):
+            logo = logo.get("url") or ""
+    points = _num(_first(r, ("points", "pts", "totalPoints", "point")))
+    played = _num(_first(r, ("played", "matchesPlayed", "gamesPlayed",
+                             "appearances", "playedMatches", "matches")))
+    if not name or points is None or played is None:
+        return None
+    form = []
+    for x in _first(r, ("form", "recentForm", "lastMatches", "results")) or []:
+        w = x.get("wdl") or x.get("result") if isinstance(x, dict) else x
+        if isinstance(w, str) and w:
+            form.append(w.upper()[:1] if len(w) == 1 else w.upper())
+    gf = _num(_first(r, ("goalsFor", "gf", "scored", "goalsScored", "for")))
+    ga = _num(_first(r, ("goalsAgainst", "ga", "conceded", "goalsConceded", "against")))
+    gd = _num(_first(r, ("goalDifference", "gd", "diff", "difference")))
+    if gd is None and gf is not None and ga is not None:
+        gd = gf - ga
+    return {
+        "position": _num(_first(r, ("position", "rank", "place", "pos"))),
+        "team": name, "logo": logo, "played": played,
+        "won": _num(_first(r, ("won", "wins", "win"))),
+        "drawn": _num(_first(r, ("drawn", "draws", "draw", "tied"))),
+        "lost": _num(_first(r, ("lost", "losses", "lose", "defeats"))),
+        "goals_for": gf, "goals_against": ga, "goal_diff": gd,
+        "points": points, "form": form[-5:],
+    }
+
+def find_standings(obj):
+    """Longest list in the payload that parses as a league table."""
+    best = []
+    def walk(o):
+        nonlocal best
+        if isinstance(o, list):
+            if len(o) >= 4 and all(isinstance(x, dict) for x in o):
+                rows = [_standing_row(x) for x in o]
+                good = [r for r in rows if r]
+                if len(good) >= 4 and len(good) >= 0.8 * len(o) \
+                        and len(good) > len(best):
+                    # A table has distinct teams and mostly distinct positions.
+                    if len({r["team"] for r in good}) == len(good):
+                        best = good
+            for v in o:
+                walk(v)
+        elif isinstance(o, dict):
+            for v in o.values():
+                walk(v)
+    walk(obj)
+    for i, r in enumerate(best):
+        if r["position"] is None:
+            r["position"] = i + 1
+    best.sort(key=lambda r: (r["position"] or 999, -(r["points"] or 0)))
+    return best
+
+def fetch_standings(m):
+    slug = urllib.parse.quote((m["home"]["name"]) + "-v-" + (m["away"]["name"]))
+    url = ("https://www.kooora.com/" + urllib.parse.quote("كرة-القدم/مباراة")
+           + f"/{slug}/{m['id']}")
+    return find_standings(fetch_next_data(url))
+
+def update_standings(out_days):
+    """Refresh big-competition tables at most every 30 minutes."""
+    from concurrent.futures import ThreadPoolExecutor
+    path = os.path.join(OUT, "web_standings.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            leagues = (json.load(f) or {}).get("leagues") or {}
+    except Exception:
+        leagues = {}
+    # One representative live/finished match per big competition.
+    reps = {}
+    for lst in out_days.values():
+        for m in lst:
+            comp = m.get("competition") or ""
+            if not comp or match_weight(m) < BIG_WEIGHT:
+                continue
+            if m.get("status") not in ("LIVE", "FINISHED", "RESULT"):
+                continue
+            if comp not in reps or (m.get("kickoff_utc") or "") > (reps[comp].get("kickoff_utc") or ""):
+                reps[comp] = m
+    now = datetime.now(timezone.utc)
+    todo = []
+    for comp, m in reps.items():
+        updated = (leagues.get(comp) or {}).get("updated_at")
+        try:
+            age = now - datetime.fromisoformat(updated)
+        except Exception:
+            age = timedelta(days=1)
+        if age >= timedelta(minutes=30):
+            todo.append((comp, m))
+    fetched = {}
+    if todo:
+        def one(cm):
+            comp, m = cm
+            try:
+                rows = fetch_standings(m)
+                return comp, rows if len(rows) >= 4 else None
+            except Exception as e:
+                print(f"standings {comp} failed, keeping previous: {e}")
+                return comp, None
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            for comp, rows in pool.map(one, todo):
+                if rows:
+                    fetched[comp] = {
+                        "competition": comp,
+                        "logo": reps[comp].get("competition_logo") or "",
+                        "updated_at": now.isoformat(),
+                        "rows": rows,
+                    }
+    if not fetched:
+        return False
+    leagues.update(fetched)
+    payload = {"generated_at": now.isoformat(), "total": len(leagues),
+               "leagues": leagues}
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False)
+    print(f"web_standings.json: {len(leagues)} leagues "
+          f"({len(fetched)} refreshed this pulse: {', '.join(sorted(fetched))})")
+    return True
+
 def main():
     kooora_url = "https://www.kooora.com/" + urllib.parse.quote("كرة-القدم/مباريات-اليوم")
     found = []
@@ -413,6 +565,11 @@ def main():
     except Exception as e:
         print(f"match details skipped this pulse: {e}")
         details_changed, patched = False, False
+    try:
+        standings_changed = update_standings(out_days)
+    except Exception as e:
+        print(f"standings skipped this pulse: {e}")
+        standings_changed = False
     if patched:
         # Final details repaired scores in the day window; rewrite it.
         payload_days = {"generated_at": datetime.now(timezone.utc).isoformat(),
@@ -420,7 +577,7 @@ def main():
         with open(os.path.join(OUT, "web_matches_days.json"), "w", encoding="utf-8") as f:
             json.dump(payload_days, f, ensure_ascii=False)
         days_changed = True
-    if previous.get("matches") == matches and not days_changed and not details_changed:
+    if previous.get("matches") == matches and not days_changed and not details_changed and not standings_changed:
         # Heartbeat: refresh generated_at at least every 25 minutes so the
         # page never claims data is hours old when it was just re-checked.
         try:
