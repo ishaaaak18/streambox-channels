@@ -22,8 +22,16 @@ def sbx_id(name):
     return "sbx_" + (n or "unknown")
 
 def fetch_next_data(url):
-    req = urllib.request.Request(url, headers=UA)
-    html = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
+    last = None
+    for _ in range(2):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            html = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
+            break
+        except Exception as e:
+            last = e
+    else:
+        raise last
     m = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', html, re.S)
     return json.loads(m.group(1)) if m else {}
 
@@ -84,14 +92,268 @@ def update_days(matches):
                 m["minute"] = None
         out_days[date] = lst
     if out_days == {d: days.get(d, []) for d in sorted(keep)} and os.path.exists(path):
-        return False
+        return False, out_days
     payload = {"generated_at": now.isoformat(), "timezone": "Africa/Algiers",
                "days": out_days}
     with open(path, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False)
     print("web_matches_days.json:", {d: len(v) for d, v in out_days.items()})
-    return True
+    return True, out_days
 
+
+# ---------- match details: goals, events, stats, lineups (big matches) ----------
+# Kooora detail page carries everything in Arabic; Goal is the fallback.
+# Finished details are cached forever (they never change); live ones are
+# refreshed every pulse. Any failure keeps the previous entry and never
+# breaks the pulse. Output: docs/web/web_match_details.json keyed by id.
+PRIORITY = [
+    ("دوري أبطال أوروبا", 100), ("الدوري الإنجليزي الممتاز", 95),
+    ("الدوري الإسباني", 90), ("الدوري الإيطالي", 86),
+    ("الدوري الألماني", 84), ("الدوري الفرنسي", 82),
+    ("دوري روشن", 80), ("كأس الكونفيدرالية", 78), ("دوري أبطال إفريقيا", 78),
+    ("الرابطة الجزائرية", 76), ("الدوري المغربي الممتاز", 72),
+    ("الدوري الهولندي", 68), ("الدوري البرتغالي الممتاز", 66),
+    ("الدوري التركي الممتاز", 62), ("دوري أدنوك", 60), ("الدوري الأمريكي", 50),
+]
+ALGERIAN = ["بلوزداد", "مولودية", "اتحاد العاصمة", "شبيبة القبائل",
+            "وفاق سطيف", "شباب قسنطينة"]
+BIG_WEIGHT = 60
+MAX_DETAIL_FETCHES = 48
+
+def match_weight(m):
+    c = m.get("competition") or ""
+    w = 10
+    for name, v in PRIORITY:
+        if c == name or c.startswith(name + " "):
+            w = v
+            break
+    if re.search(r"درجة (الأولى|الثانية|الثالثة|الرابعة)", c):
+        w = min(w, 30)
+    home = (m.get("home") or {}).get("name") or ""
+    away = (m.get("away") or {}).get("name") or ""
+    if any(t in home or t in away for t in ALGERIAN):
+        w += 25
+    return w
+
+def _person(p):
+    return (p or {}).get("name") or ""
+
+def _event(e):
+    period = e.get("period") or {}
+    out = {"type": e.get("type") or "", "side": e.get("side") or "",
+           "minute": period.get("minute"), "extra": period.get("extra") or 0}
+    if e.get("scorer"):
+        out["player"] = _person(e["scorer"])
+        if e.get("assist"):
+            out["assist"] = _person(e["assist"])
+        sc = e.get("score") or {}
+        if sc.get("teamA") is not None:
+            out["score"] = {"home": sc.get("teamA"), "away": sc.get("teamB")}
+    elif e.get("player"):
+        out["player"] = _person(e["player"])
+    if e.get("in") or e.get("out"):
+        out["player_in"] = _person(e.get("in"))
+        out["player_out"] = _person(e.get("out"))
+    return out
+
+def _lineup_side(t):
+    t = t or {}
+    def player(p, with_pos):
+        d = {"name": _person(p.get("person")), "number": p.get("shirtNumber")}
+        if with_pos:
+            d["position"] = p.get("position") or ""
+            if p.get("isCaptain"):
+                d["captain"] = True
+        return d
+    return {
+        "formation": t.get("formation") or "",
+        "manager": _person(t.get("manager")),
+        "starting": [player(p, True) for p in t.get("lineup") or []],
+        "substitutes": [player(p, False) for p in t.get("substitutes") or []],
+        "injuries": [_person(p.get("person")) for p in t.get("injuries") or []],
+        "suspensions": [_person(p.get("person")) for p in t.get("suspensions") or []],
+    }
+
+def parse_detail(mm, source):
+    """Normalise a Kooora/Goal match object into the published detail."""
+    # Events: keyEvents (goals/cards) + lineup player events (substitutions
+    # and any card the key list missed), deduplicated.
+    raw, seen = [], set()
+    def add(e):
+        if not isinstance(e, dict) or not e.get("type"):
+            return
+        who = (_person(e.get("scorer")) or _person(e.get("player"))
+               or _person(e.get("in")) + ">" + _person(e.get("out")))
+        key = (e.get("type"), (e.get("period") or {}).get("minute"), who)
+        if key not in seen:
+            seen.add(key)
+            raw.append(e)
+    for e in mm.get("keyEvents") or []:
+        add(e)
+    lineups = mm.get("lineups") or {}
+    for side in ("teamA", "teamB"):
+        t = lineups.get(side) or {}
+        for p in (t.get("lineup") or []) + (t.get("substitutes") or []):
+            for e in p.get("events") or []:
+                add(e)
+    events = [_event(e) for e in raw]
+    events.sort(key=lambda e: ((e["minute"] or 0), e["extra"]))
+    stats = {}
+    for group, rows in (mm.get("stats") or {}).items():
+        clean = [{"type": r.get("type"), "home": r.get("teamA"), "away": r.get("teamB")}
+                 for r in rows or [] if isinstance(r, dict) and r.get("type")]
+        if clean:
+            stats[group] = clean
+    # Commentary highlights only: VAR checks and period milestones.
+    # The full minute-by-minute text is the source's editorial copy.
+    highlights = []
+    for c in mm.get("commentary") or []:
+        text = (c.get("text") or "").strip()
+        if not text:
+            continue
+        if ("VAR" in text or "الڤار" in text or "الفار" in text
+                or "بداية الشوط" in text or "نهاية الشوط" in text
+                or "صفارة بداية" in text or "نهاية المباراة" in text):
+            period = c.get("period") or {}
+            highlights.append({"minute": period.get("minute"),
+                               "extra": period.get("extra") or 0, "text": text})
+    highlights.sort(key=lambda h: ((h["minute"] or 0), h["extra"]))
+    def score_pair(d):
+        d = d or {}
+        return {"home": d.get("teamA"), "away": d.get("teamB")} \
+            if d.get("teamA") is not None else None
+    form = {}
+    for key, side in (("totalTeamA", "home"), ("totalTeamB", "away")):
+        f = (mm.get("form") or {}).get(key) or {}
+        if f:
+            st = f.get("stats") or {}
+            form[side] = {"wdl": [x.get("wdl") for x in f.get("matches") or []],
+                          "scored": st.get("goalsScored"),
+                          "conceded": st.get("goalsConceded")}
+    status = mm.get("status") or ""
+    period = mm.get("period") or {}
+    return {
+        "source": source,
+        "status": status,
+        "final": status in ("RESULT", "FINISHED"),
+        "score": score_pair(mm.get("score")),
+        "half_time": score_pair(mm.get("halfTime")),
+        "full_time": score_pair(mm.get("fullTime")),
+        "agg": score_pair(mm.get("agg")),
+        "penalty": score_pair(mm.get("penalty")),
+        "minute": period.get("minute"),
+        "venue": (mm.get("venue") or {}).get("name") or "",
+        "round": (mm.get("gameset") or {}).get("name") or "",
+        "events": events,
+        "stats": stats,
+        "highlights": highlights,
+        "lineups": {"confirmed": bool(lineups.get("confirmed")),
+                    "home": _lineup_side(lineups.get("teamA")),
+                    "away": _lineup_side(lineups.get("teamB"))}
+                   if lineups else None,
+        "form": form or None,
+    }
+
+def find_match_obj(obj):
+    """First dict that looks like a match detail (has keyEvents list)."""
+    if isinstance(obj, dict):
+        if isinstance(obj.get("keyEvents"), list) and "teamA" in obj:
+            return obj
+        for v in obj.values():
+            hit = find_match_obj(v)
+            if hit:
+                return hit
+    elif isinstance(obj, list):
+        for v in obj:
+            hit = find_match_obj(v)
+            if hit:
+                return hit
+    return None
+
+def fetch_detail(m):
+    slug = urllib.parse.quote((m["home"]["name"]) + "-v-" + (m["away"]["name"]))
+    url = ("https://www.kooora.com/" + urllib.parse.quote("كرة-القدم/مباراة")
+           + f"/{slug}/{m['id']}")
+    mm = find_match_obj(fetch_next_data(url))
+    if mm and (mm.get("keyEvents") or mm.get("stats")):
+        return parse_detail(mm, "kooora")
+    # Goal fallback (English names, same match id)
+    en = ((m.get("home_en") or m["home"]["name"]) + "-vs-"
+          + (m.get("away_en") or m["away"]["name"])).lower()
+    en = re.sub(r"[^a-z0-9]+", "-", en).strip("-")
+    mm = find_match_obj(fetch_next_data(f"https://www.goal.com/en/match/{en}/{m['id']}"))
+    if mm:
+        return parse_detail(mm, "goal")
+    raise ValueError("no detail object from either source")
+
+def update_details(out_days):
+    """Fetch/cache details for big live/finished matches in the day window.
+
+    Returns (changed, patched_days): patched_days is True when a final
+    detail repaired a score/status in out_days (caller rewrites the file).
+    """
+    from concurrent.futures import ThreadPoolExecutor
+    path = os.path.join(OUT, "web_match_details.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            cached = (json.load(f) or {}).get("details") or {}
+    except Exception:
+        cached = {}
+    window = {}
+    for lst in out_days.values():
+        for m in lst:
+            window[m["id"]] = m
+    # Keep only the current window; finished entries inside it are final.
+    details = {mid: d for mid, d in cached.items() if mid in window}
+    todo = []
+    for mid, m in window.items():
+        if m.get("status") not in ("LIVE", "FINISHED", "RESULT"):
+            continue
+        if match_weight(m) < BIG_WEIGHT:
+            continue
+        old = details.get(mid)
+        if old and old.get("final"):
+            continue
+        todo.append(m)
+    todo.sort(key=lambda m: (m.get("status") != "LIVE", -match_weight(m),
+                             m.get("kickoff_utc") or ""))
+    todo = todo[:MAX_DETAIL_FETCHES]
+    fetched = {}
+    if todo:
+        def one(m):
+            try:
+                return m["id"], fetch_detail(m)
+            except Exception as e:
+                print(f"detail {m['id']} failed, keeping previous: {e}")
+                return m["id"], None
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            for mid, d in pool.map(one, todo):
+                if d:
+                    d["fetched_at"] = datetime.now(timezone.utc).isoformat()
+                    fetched[mid] = d
+    details.update(fetched)
+    # A final detail also repairs the day entry (score the source dropped
+    # before accumulation captured it).
+    patched = False
+    for mid, d in details.items():
+        m = window.get(mid)
+        if not m or not d.get("final") or not d.get("score"):
+            continue
+        if m.get("score") != d["score"] or m.get("status") != "FINISHED":
+            m["score"] = d["score"]
+            m["status"] = "FINISHED"
+            m["minute"] = None
+            patched = True
+    changed = details != cached
+    if changed:
+        payload = {"generated_at": datetime.now(timezone.utc).isoformat(),
+                   "total": len(details), "details": details}
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(payload, f, ensure_ascii=False)
+        finals = sum(1 for d in details.values() if d.get("final"))
+        print(f"web_match_details.json: {len(details)} details "
+              f"({finals} final cached, {len(fetched)} fetched this pulse)")
+    return changed, patched
 
 def main():
     kooora_url = "https://www.kooora.com/" + urllib.parse.quote("كرة-القدم/مباريات-اليوم")
@@ -145,8 +407,20 @@ def main():
             previous = json.load(f)
     except Exception:
         previous = {}
-    days_changed = update_days(matches)
-    if previous.get("matches") == matches and not days_changed:
+    days_changed, out_days = update_days(matches)
+    try:
+        details_changed, patched = update_details(out_days)
+    except Exception as e:
+        print(f"match details skipped this pulse: {e}")
+        details_changed, patched = False, False
+    if patched:
+        # Final details repaired scores in the day window; rewrite it.
+        payload_days = {"generated_at": datetime.now(timezone.utc).isoformat(),
+                        "timezone": "Africa/Algiers", "days": out_days}
+        with open(os.path.join(OUT, "web_matches_days.json"), "w", encoding="utf-8") as f:
+            json.dump(payload_days, f, ensure_ascii=False)
+        days_changed = True
+    if previous.get("matches") == matches and not days_changed and not details_changed:
         # Heartbeat: refresh generated_at at least every 25 minutes so the
         # page never claims data is hours old when it was just re-checked.
         try:

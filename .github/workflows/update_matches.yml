@@ -45,7 +45,7 @@ jobs:
             echo "=== pulse $i $(date -u +%FT%TZ) ==="
             git pull --rebase origin main || git rebase --abort || true
             python scripts/web_matches.py || echo "generation failed; keeping previous file"
-            git add docs/web/web_matches.json docs/web/web_matches_days.json
+            git add docs/web/web_matches.json docs/web/web_matches_days.json docs/web/web_match_details.json
             if ! git diff --staged --quiet; then
               git commit -m "chore(web): live matches update [skip ci]"
               for t in 1 2 3; do
