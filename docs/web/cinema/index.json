@@ -1,54 +1,54 @@
 {
- "generated_at": "2026-12-12T22:20:17.586840+00:00",
- "source_generated_at": "2026-12-12T22:20:06.127784+00:00",
+ "generated_at": "2026-12-13T21:41:57.066307+00:00",
+ "source_generated_at": "2026-12-13T21:41:37.985188+00:00",
  "timezone": "Africa/Algiers",
  "goal_days": 7,
  "available_days": 5,
  "days": [
   {
-   "date": "2026-12-12",
-   "file": "cinema-2026-12-12.json",
-   "channels": 344,
-   "first_start": "2026-12-12T19:21:00+00:00",
-   "last_stop": "2026-12-13T02:25:00+00:00",
-   "arabic_channels": 33,
-   "programmes": 869
-  },
-  {
    "date": "2026-12-13",
    "file": "cinema-2026-12-13.json",
-   "channels": 351,
-   "first_start": "2026-12-12T23:00:00+00:00",
+   "channels": 347,
+   "first_start": "2026-12-13T18:43:00+00:00",
    "last_stop": "2026-12-14T06:00:00+00:00",
    "arabic_channels": 33,
-   "programmes": 6345
+   "programmes": 1073
   },
   {
    "date": "2026-12-14",
    "file": "cinema-2026-12-14.json",
-   "channels": 349,
+   "channels": 352,
    "first_start": "2026-12-13T23:00:00+00:00",
    "last_stop": "2026-12-15T06:00:00+00:00",
    "arabic_channels": 33,
-   "programmes": 6021
+   "programmes": 6572
   },
   {
    "date": "2026-12-15",
    "file": "cinema-2026-12-15.json",
-   "channels": 308,
+   "channels": 348,
    "first_start": "2026-12-14T23:00:00+00:00",
-   "last_stop": "2026-12-16T05:00:00+00:00",
-   "arabic_channels": 29,
-   "programmes": 3060
+   "last_stop": "2026-12-16T06:00:00+00:00",
+   "arabic_channels": 33,
+   "programmes": 6056
   },
   {
    "date": "2026-12-16",
    "file": "cinema-2026-12-16.json",
-   "channels": 59,
+   "channels": 319,
    "first_start": "2026-12-15T23:00:00+00:00",
-   "last_stop": "2026-12-16T02:15:00+00:00",
-   "arabic_channels": 22,
-   "programmes": 65
+   "last_stop": "2026-12-17T05:00:00+00:00",
+   "arabic_channels": 29,
+   "programmes": 3358
+  },
+  {
+   "date": "2026-12-17",
+   "file": "cinema-2026-12-17.json",
+   "channels": 67,
+   "first_start": "2026-12-16T23:00:00+00:00",
+   "last_stop": "2026-12-17T02:15:00+00:00",
+   "arabic_channels": 23,
+   "programmes": 72
   }
  ]
 }
