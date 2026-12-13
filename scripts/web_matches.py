@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Today's matches -> docs/web/web_matches.json (sbx_ channel ids).
+Also accumulates docs/web/web_matches_days.json (yesterday/today/tomorrow,
+Algiers calendar) from every pulse: the source only lists its current day
+and drops finished matches, so yesterday survives only by accumulation and
+tomorrow appears as soon as the source announces it.
 Kooora primary (Arabic names + broadcasters), Goal.com for English names.
 Matches with zero broadcasters are hidden.
 """
@@ -37,6 +41,57 @@ def team(t):
     t = t or {}
     img = (t.get("image") or {}).get("url") or ""
     return {"name": t.get("name") or "", "logo": img}
+
+ALGIERS = timezone(timedelta(hours=1))
+
+def algiers_date(iso):
+    try:
+        return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(ALGIERS).date().isoformat()
+    except Exception:
+        return None
+
+def update_days(matches):
+    """Merge this pulse into web_matches_days.json; return True if changed."""
+    path = os.path.join(OUT, "web_matches_days.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            days = (json.load(f) or {}).get("days") or {}
+    except Exception:
+        days = {}
+    today = datetime.now(ALGIERS).date()
+    keep = {(today + timedelta(days=d)).isoformat() for d in (-1, 0, 1)}
+    merged = {}
+    for date, lst in days.items():
+        if date in keep and isinstance(lst, list):
+            merged[date] = {m.get("id"): m for m in lst if isinstance(m, dict) and m.get("id")}
+    for m in matches:
+        date = algiers_date(m.get("kickoff_utc") or "")
+        if date in keep:
+            merged.setdefault(date, {})[m["id"]] = m
+    now = datetime.now(timezone.utc)
+    out_days = {}
+    for date in sorted(keep):
+        lst = sorted(merged.get(date, {}).values(), key=lambda x: x.get("kickoff_utc") or "")
+        for m in lst:
+            # A match the source dropped hours after kickoff is finished,
+            # whatever its last-seen status said.
+            try:
+                kickoff = datetime.fromisoformat((m.get("kickoff_utc") or "").replace("Z", "+00:00"))
+            except Exception:
+                continue
+            if m.get("status") in ("LIVE", "FIXTURE") and now - kickoff > timedelta(hours=3):
+                m["status"] = "FINISHED"
+                m["minute"] = None
+        out_days[date] = lst
+    if out_days == {d: days.get(d, []) for d in sorted(keep)} and os.path.exists(path):
+        return False
+    payload = {"generated_at": now.isoformat(), "timezone": "Africa/Algiers",
+               "days": out_days}
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False)
+    print("web_matches_days.json:", {d: len(v) for d, v in out_days.items()})
+    return True
+
 
 def main():
     kooora_url = "https://www.kooora.com/" + urllib.parse.quote("كرة-القدم/مباريات-اليوم")
@@ -90,7 +145,8 @@ def main():
             previous = json.load(f)
     except Exception:
         previous = {}
-    if previous.get("matches") == matches:
+    days_changed = update_days(matches)
+    if previous.get("matches") == matches and not days_changed:
         # Heartbeat: refresh generated_at at least every 25 minutes so the
         # page never claims data is hours old when it was just re-checked.
         try:
