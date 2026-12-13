@@ -4,7 +4,7 @@ Kooora primary (Arabic names + broadcasters), Goal.com for English names.
 Matches with zero broadcasters are hidden.
 """
 import json, os, re, unicodedata, urllib.parse, urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "docs/web")
@@ -91,8 +91,16 @@ def main():
     except Exception:
         previous = {}
     if previous.get("matches") == matches:
-        print(f"web_matches.json unchanged: {len(matches)} matches")
-        return
+        # Heartbeat: refresh generated_at at least every 25 minutes so the
+        # page never claims data is hours old when it was just re-checked.
+        try:
+            age = datetime.now(timezone.utc) - datetime.fromisoformat(previous.get("generated_at"))
+        except Exception:
+            age = timedelta(days=1)
+        if age < timedelta(minutes=25):
+            print(f"web_matches.json unchanged: {len(matches)} matches")
+            return
+        print(f"web_matches.json heartbeat: data unchanged, refreshing generated_at (age {age})")
     payload = {"generated_at": datetime.now(timezone.utc).isoformat(),
                "total": len(matches), "matches": matches}
     with open(out_path, "w", encoding="utf-8") as f:
