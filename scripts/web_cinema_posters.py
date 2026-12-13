@@ -3,14 +3,24 @@
 
 يعمل في مستودع القنوات بعد توليد ملفات أيام السينما، بمفتاح TMDB_API_KEY
 من البيئة فقط (سرّ GitHub)؛ الموقع يقرأ posters.json ولا يرى المفتاح أبداً.
-لكل عنوان: ملصق، سنة، تقييم، مدة، نوع، قصة (عربية إن توفرت)، طاقم.
-يُبقي النتائج السابقة مخزّنة فلا يعيد بحث عنوان معروف.
-الاستعمال: TMDB_API_KEY=... python3 web_cinema_posters.py [مجلد cinema]
+لكل عنوان: ملصق وخلفية، عنوان أصلي، سنة، تقييم، مدة، نوع، قصة (عربية إن
+توفرت)، طاقم تمثيل كائنات {id,name,character,profile} حتى 12، مخرج كائن
+{id,name,profile} أو {}، وكتّاب/منشئون مختصرون في crew.
+يُبقي النتائج السابقة مخزّنة فلا يعيد بحث عنوان معروف؛ والسجلات القديمة
+الناقصة (cast أسماء نصية أو بلا backdrop/original_title/crew) تُعاد جلبها
+مرة واحدة بمعرفها المخزّن ثم تصبح حديثة فلا تُلمس بعدها.
+فشل عنوان واحد لا يكسر التشغيل، و429 يُحترم بتراجع (Retry-After أو أُسّي).
+حدّ اختياري لعدد الجلب في التشغيل: TMDB_POSTERS_MAX_FETCH (0 أو غائب = بلا حدّ).
+الاستعمال: TMDB_API_KEY=... python3 web_cinema_posters.py [مجلد بيانات السينما]
 """
-import concurrent.futures, datetime, json, os, pathlib, re, sys, unicodedata
-import urllib.parse, urllib.request
+import concurrent.futures, datetime, json, os, pathlib, random, re, sys
+import time, unicodedata, urllib.error, urllib.parse, urllib.request
 
 GENERIC = {"movie", "film", "series", "programme", "program", "show", "cinema", "the movie"}
+IMG = "https://image.tmdb.org/t/p/"
+WRITER_JOBS = ("Writer", "Screenplay", "Story", "Creator", "Novel", "Characters")
+SOURCE = ("Data from TMDB (The Movie Database, themoviedb.org), matched by title "
+          "at build time; API key never shipped. TMDB does not endorse this site.")
 
 
 def norm_title(t):
@@ -28,6 +38,26 @@ def clean_query(t):
     return " ".join(t.split()).strip(" -–—:")
 
 
+def person_obj(p, extra=None):
+    obj = {"id": p.get("id"), "name": p.get("name") or "",
+           "profile": IMG + "w185" + p["profile_path"] if p.get("profile_path") else ""}
+    if extra:
+        obj.update(extra)
+    return obj
+
+
+def needs_refresh(rec):
+    """سجل قديم ناقص: cast أسماء، أو director نص، أو مفاتيح جديدة غائبة."""
+    if not isinstance(rec, dict):
+        return True
+    if any(k not in rec for k in ("backdrop", "original_title", "crew")):
+        return True
+    if isinstance(rec.get("director"), str):
+        return True
+    return any(not isinstance(c, dict) or not c.get("id")
+               for c in (rec.get("cast") or []))
+
+
 class TMDB:
     def __init__(self, key):
         self.key = key
@@ -35,9 +65,33 @@ class TMDB:
     def get(self, path, **params):
         params["api_key"] = self.key
         url = "https://api.themoviedb.org/3/" + path + "?" + urllib.parse.urlencode(params)
-        req = urllib.request.Request(url, headers={"User-Agent": "StreamBoxWeb/1.0"})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return json.loads(r.read())
+        delay = 2.0
+        for attempt in range(6):
+            req = urllib.request.Request(url, headers={"User-Agent": "StreamBoxWeb/1.0"})
+            try:
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    return json.loads(r.read())
+            except urllib.error.HTTPError as e:
+                if e.code == 429 and attempt < 5:
+                    wait = e.headers.get("Retry-After") if e.headers else None
+                    try:
+                        wait = float(wait)
+                    except (TypeError, ValueError):
+                        wait = delay
+                    time.sleep(min(max(wait, 1.0), 60.0) + random.uniform(0, 1))
+                    delay = min(delay * 2, 32.0)
+                    continue
+                if e.code >= 500 and attempt < 2:
+                    time.sleep(delay + random.uniform(0, 1))
+                    delay = min(delay * 2, 32.0)
+                    continue
+                raise
+            except (urllib.error.URLError, TimeoutError):
+                if attempt < 2:
+                    time.sleep(delay + random.uniform(0, 1))
+                    delay = min(delay * 2, 32.0)
+                    continue
+                raise
 
     def search(self, title):
         arabic = bool(re.search(r"[\u0600-\u06FF]", title))
@@ -86,20 +140,44 @@ class TMDB:
         if cands:
             trailer = cands[0]["key"]
         credits = ar.get("credits") or {}
-        cast = [c["name"] for c in (credits.get("cast") or [])[:5] if c.get("name")]
-        director = next((c["name"] for c in (credits.get("crew") or [])
-                         if c.get("job") == "Director"), "")
+        cast_raw = sorted((c for c in (credits.get("cast") or []) if c.get("id")),
+                          key=lambda c: c.get("order", 999))
+        cast = [person_obj(c, {"character": c.get("character") or ""})
+                for c in cast_raw[:12]]
+        crew_raw = credits.get("crew") or []
+        creators = ar.get("created_by") or []
+        if kind == "tv" and creators:
+            director = person_obj(creators[0])
+        else:
+            d = next((c for c in crew_raw if c.get("job") == "Director" and c.get("id")), None)
+            if d is None and creators:
+                d = creators[0]
+            director = person_obj(d) if d else {}
+        crew, seen = [], set()
+        if director.get("id"):
+            seen.add(director["id"])
+        for job in WRITER_JOBS:
+            for c in crew_raw:
+                if c.get("job") == job and c.get("id") and c["id"] not in seen:
+                    seen.add(c["id"])
+                    crew.append(person_obj(c, {"job": job}))
+        for c in creators:  # منشئو المسلسلات لا يظهرون دائماً في crew
+            if c.get("id") and c["id"] not in seen:
+                seen.add(c["id"])
+                crew.append(person_obj(c, {"job": "Creator"}))
         date = ar.get("release_date") or ar.get("first_air_date") or ""
         runtime = ar.get("runtime") or ((ar.get("episode_run_time") or [None])[0])
         return {
-            "poster": "https://image.tmdb.org/t/p/w500" + ar["poster_path"]
-                      if ar.get("poster_path") else "",
+            "poster": IMG + "w500" + ar["poster_path"] if ar.get("poster_path") else "",
+            "backdrop": IMG + "w780" + ar["backdrop_path"] if ar.get("backdrop_path") else "",
             "tmdb_id": tmdb_id, "type": kind,
             "title": ar.get("title") or ar.get("name") or "",
+            "original_title": ar.get("original_title") or ar.get("original_name") or "",
             "year": date[:4], "rating": round(ar.get("vote_average") or 0, 1),
             "runtime": runtime,
             "genres": [g["name"] for g in (ar.get("genres") or [])][:3],
             "overview": overview, "cast": cast, "director": director,
+            "crew": crew[:6],
             "trailer": trailer,
         }
 
@@ -110,7 +188,11 @@ def main():
     out_path = base / "posters.json"
     titles = {}
     for f in sorted(base.glob("cinema-*.json")):
-        d = json.loads(f.read_text(encoding="utf-8"))
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+        except Exception as e:
+            print("skip unreadable day file", f.name, e)
+            continue
         for c in d.get("channels", []):
             for p in c.get("programmes", []):
                 q = clean_query(p.get("title"))
@@ -118,41 +200,83 @@ def main():
                     titles.setdefault(norm_title(q), q)
     posters = {}
     if out_path.exists():
-        posters = json.loads(out_path.read_text(encoding="utf-8")).get("posters", {})
+        try:
+            posters = json.loads(out_path.read_text(encoding="utf-8")).get("posters", {})
+        except Exception as e:
+            print("posters.json unreadable, starting empty:", e)
+    new_todo = {k: v for k, v in titles.items() if k not in posters}
+    stale = {k: titles[k] for k in titles
+             if k in posters and needs_refresh(posters[k])}
     key = os.environ.get("TMDB_API_KEY", "").strip()
-    todo = {k: v for k, v in titles.items() if k not in posters}
     if not key:
-        print(f"TMDB_API_KEY غير مضبوط: {len(todo)} عنواناً بانتظار المطابقة، "
-              f"و{len(posters)} مخزّناً. لم يُكتب شيء جديد.")
+        print(f"TMDB_API_KEY غير مضبوط: {len(new_todo)} عنواناً جديداً بانتظار المطابقة، "
+              f"و{len(stale)} سجلاً قديماً بانتظار التحديث، و{len(posters)} مخزّناً. "
+              f"لم يُكتب شيء جديد.")
         return
+    try:
+        cap = int(os.environ.get("TMDB_POSTERS_MAX_FETCH", "0") or 0)
+    except ValueError:
+        cap = 0
+    # الجديد أولاً (بلا ملصق أصلاً) ثم تحديث القديم؛ الحدّ إن ضُبط يشمل الكل
+    queue = [("new", k, q) for k, q in new_todo.items()] + \
+            [("refresh", k, q) for k, q in stale.items()]
+    deferred = 0
+    if cap > 0 and len(queue) > cap:
+        deferred = len(queue) - cap
+        queue = queue[:cap]
     tmdb = TMDB(key)
+    fetched = refreshed = failed = 0
 
     def work(item):
-        k, q = item
+        mode, k, q = item
         try:
+            if mode == "refresh":
+                old = posters.get(k) or {}
+                if old.get("tmdb_id") and old.get("type") in ("movie", "tv"):
+                    return mode, k, tmdb.detail(old["type"], old["tmdb_id"])
             found = tmdb.search(q)
             if not found:
-                return k, None
+                return mode, k, None
             _, kind, r = found
-            return k, tmdb.detail(kind, r["id"])
+            return mode, k, tmdb.detail(kind, r["id"])
         except Exception as e:
             print("fail", q, e)
-            return k, None
+            return mode, k, None
 
     with concurrent.futures.ThreadPoolExecutor(8) as ex:
-        for k, v in ex.map(work, todo.items()):
+        for mode, k, v in ex.map(work, queue):
             if v and v.get("poster"):
                 posters[k] = v
+                if mode == "refresh":
+                    refreshed += 1
+                else:
+                    fetched += 1
+            else:
+                failed += 1  # القديم يبقى كما هو عند فشل تحديثه
     # أبقِ عناوين الأيام الحالية فقط حتى لا يتضخم الملف
     posters = {k: v for k, v in posters.items() if k in titles}
     payload = {"generated_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-               "source": "TMDB (matched by title at build time; key never shipped)",
+               "source": SOURCE,
                "stats": {"titles": len(titles), "matched": len(posters),
-                         "coverage": round(len(posters) / max(1, len(titles)), 3)},
+                         "coverage": round(len(posters) / max(1, len(titles)), 3),
+                         "fetched_new": fetched, "refreshed": refreshed,
+                         "failed_or_unmatched": failed, "deferred_by_cap": deferred},
                "posters": posters}
-    out_path.write_text(json.dumps(payload, ensure_ascii=False,
-                                   separators=(",", ":")), encoding="utf-8")
+    tmp = out_path.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(payload, ensure_ascii=False,
+                              separators=(",", ":")), encoding="utf-8")
+    tmp.replace(out_path)
     print(payload["stats"], "->", out_path)
+    # الأشخاص بعده مباشرة: سير العمل اليومي يستدعي هذا الملف وحده،
+    # فربط people هنا يغني عن تعديل ملف سير العمل. فشله لا يكسر الملصقات.
+    try:
+        import subprocess
+        people = pathlib.Path(__file__).resolve().parent / "web_cinema_people.py"
+        if people.exists():
+            subprocess.run([sys.executable, str(people), str(base)],
+                           check=False, timeout=3600)
+    except Exception as e:
+        print("people step failed, keeping previous people.json:", e)
 
 
 if __name__ == "__main__":
