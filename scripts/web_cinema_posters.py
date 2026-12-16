@@ -52,13 +52,92 @@ def fold_translit(t):
     return t
 
 
-# أسماء بديلة موثقة: عنوان الدليل المنقول صوتياً -> بحث TMDB بالأصل العربي.
-# تُضاف فقط بعد التحقق أن العمل موجود في TMDB بهذا الاسم (لا تخمين).
+# أسماء بديلة موثقة: عنوان الدليل المنقول صوتياً/المترجم إنجليزياً ->
+# بحث TMDB بالأصل العربي. كل مدخل تحققنا 2026-12-16 أن بحث TMDB
+# بالعربية يعيد العمل نفسه بملصق (لا تخمين). المفتاح = norm_title.
 ALIASES = {
     "zilzal": "زلزال",          # TMDB tv/88929 Zelzal (2019)، الدليل يكتب Zilzal
     "sahar el layali": "سهر الليالي",
     "el le ba": "اللعبة",
+    "wanis s diaries": "يوميات ونيس",
+    "qat wareed": "قطع وريد",
+    "vein tear": "قطع وريد",
+    "i m shahira i m the traitor": "أنا شهيرة أنا الخائن",
+    "darb al thahab": "درب الذهب",
+    "al masyadah": "المصيدة",
+    "shabab emra ah": "شباب امرأة",
+    "al nos again": "النص التاني",
+    "al rifaei s house": "بيت الرفاعي",
+    "the distant city": "المدينة البعيدة",
+    "children of imbaba": "ولاد إمبابة",
+    "halet a shq": "حالة عشق",
+    "the children of karim s ladies": "أولاد حريم كريم",
+    "zawj taht al talab": "زوج تحت الطلب",
+    "al rayyes omar harb": "الريس عمر حرب",
+    "al toot wa al naboot": "التوت والنبوت",
+    "bergwan alley": "حارة برجوان",
+    "ebn alosoul": "ابن الأصول",
+    "khafaya alqoloub": "خفايا القلوب",
+    "makanak fel qalb hwa alqalb kolo": "مكانك في القلب هو القلب كله",
+    "asmaytouha guddan": "أسميتها جودان",
+    "qadari bela lawn": "قدري بلا لون",
+    "matahah": "متاهة",
+    "khotowaat sagheerah": "خطوات صغيرة",
+    "o omoor a a eleyyah": "أمور عائلية",
+    "qabel wa ba ed": "قبل وبعد",
+    "complex 75": "مجمع 75",
 }
+
+# حشو دليل لا عمل له: يُستبعد من العناوين أصلاً (لا بوستر له بطبيعته)
+FILLER = re.compile(
+    r"^(unknown( show)?|tv guide is not available|channel no longer available|"
+    r"teleshopping.*|.*\bpreview\b.*|.*\bhighlights?\b.*|salat al.*|"
+    r"haflat (rotana|umm kulthum)|recital.*|islamic library|"
+    r"in the (host of god|light of holy quran)|arabic movie|"
+    r"la (chaîne|deuxième chaîne).*|le (plus grand|meilleur du).*|"
+    r"les chaînes rotana|dmc drama|aaryaa cinema|film1 pakket|"
+    r"magenta cinema christmas|good news on great.*|"
+    r"todavía es un misterio|director.s premiere|arabwood|"
+    r"rotana sport.*|films and stars|royal documentaries|"
+    r"world of freesports|the outdoor sports show|gearing up|"
+    r"motorshow.*|wdsc highlights.*)$", re.I)
+
+
+def title_variants(t):
+    """متغيرات بحث من عنوان الدليل: الدليل يكتب عناوين محلية مترجمة
+    مع ذيول (نوع/بلد/سنة، - thriller، موسم، عنوان حلقة بعد :) وبحث
+    TMDB يفشل مع الذيل وينجح بدونه (تحقق 2026-12-16 على عينة 100)."""
+    vs = []
+
+    def add(x):
+        x = " ".join(str(x or "").split()).strip(" -–—:„“”\"'")
+        if len(x) >= 3 and x.lower() not in [v.lower() for v in vs]:
+            vs.append(x)
+
+    add(t)
+    m = re.search(r"[„\"«]([^„\"»]{3,})[\"»]", t)
+    if m:
+        add(m.group(1))
+    x = re.sub(r"\bS\d{1,2}(E\d{1,3})?\b.*$", "", t, flags=re.I)
+    x = re.sub(r"\b(Stag\.?|Season|Episode|Part)\s*\d+\b.*$", "", x, flags=re.I)
+    x = re.sub(r",\s*[^,]*,\s*[^,]*,\s*\d{4}\s*$", "", x)  # نوع، بلد، سنة
+    x = re.sub(r"\s*[-–—]\s*(thriller|drama|comedy|horror|action|romance|"
+               r"romantikus film|film|movie|extended.*|director.*)$", "",
+               x, flags=re.I)
+    x = re.sub(r"\s*\(\d{4}\)\s*$", "", x)
+    add(x)
+    if ":" in x:
+        add(x.rsplit(":", 1)[0])       # حذف عنوان الحلقة الأخير
+        add(x.split(":")[0])
+    if " - " in x:
+        add(x.split(" - ")[0])
+        add(x.rsplit(" - ", 1)[0])
+    add(x.replace("'", ""))
+    add(re.sub(r"^(the|a|an|el|al)\s+", "", x, flags=re.I))
+    alias = ALIASES.get(norm_title(t))
+    if alias:
+        add(alias)
+    return vs[:7]
 
 
 def clean_query(t):
@@ -122,30 +201,45 @@ class TMDB:
                     continue
                 raise
 
-    def search(self, title, year=""):
-        """بحث بلغتين ونوعين، تسجيل غامض مع طيّ النقل الصوتي وعتبة قبول.
-        قبل r20: لغة واحدة وأول 5 وقبول أي نتيجة بملصق مهما بَعُدت،
-        فتضيع الأعمال العربية المنقولة صوتياً (Zilzal مقابل Zelzal)
-        وقد يُقبل ملصق عمل آخر شعبي. يعيد (score,kind,result,reason)."""
-        queries = [title]
-        alias = ALIASES.get(norm_title(title))
-        if alias and alias not in queries:
-            queries.append(alias)
-        stripped = re.sub(r"^(the|a|an)\s+", "", title, flags=re.I)
-        if stripped != title:
-            queries.append(stripped)
-        best = None
+    def _sim(self, a, b):
+        return max(
+            difflib.SequenceMatcher(None, norm_title(a), norm_title(b)).ratio(),
+            difflib.SequenceMatcher(None, fold_translit(a), fold_translit(b)).ratio())
+
+    def _alt_names(self, kind, tmdb_id):
+        """أسماء العمل البديلة والمترجمة: بحث TMDB يطابق العنوان المحلي
+        (Боен клуб -> Fight Club) لكن نتيجة البحث لا تحمل إلا الاسم
+        الإنجليزي/الأصلي، فالتسجيل ضدهما يرفض الصحيح. التحقق هنا."""
+        names = []
+        for ep in ("alternative_titles", "translations"):
+            try:
+                d = self.get(f"{kind}/{tmdb_id}/{ep}")
+            except Exception:
+                continue
+            for it in d.get("results", d.get("titles", d.get("translations", []))):
+                n = it.get("title") or (it.get("data") or {}).get("title") \
+                    or (it.get("data") or {}).get("name") or ""
+                if n:
+                    names.append(n)
+        return names
+
+    def search(self, title, year="", hint=""):
+        """بحث بمتغيرات منظفة + تحقق بالأسماء البديلة/المترجمة.
+        hint: تلميح قناة ('tv'/'movie'/'ar') لترجيح النوع/اللغة فقط.
+        يعيد (score,kind,result,sim,reason)."""
+        if not year:
+            m = re.search(r",\s*[^,]*,\s*[^,]*,\s*(\d{4})\s*$", title)
+            year = m.group(1) if m else ""
+        cands = {}   # (kind,id) -> [sim, kind, result, query]
         saw_results = saw_poster = False
-        for q in queries:
-            langs = ("ar", "en-US") if re.search(r"[\u0600-\u06FF]", q) else ("en-US", "ar")
-            for kind in ("tv", "movie"):
+        for q in title_variants(title):
+            langs = ("ar", "en-US") if re.search(r"[\u0600-\u06FF]", q) else ("en-US",)
+            kinds = ("tv", "movie") if hint == "tv" else ("movie", "tv")
+            for kind in kinds:
                 for lang in langs:
-                    params = dict(query=q, language=lang, include_adult="false")
-                    if year:
-                        params["first_air_date_year" if kind == "tv"
-                               else "primary_release_year"] = year
                     try:
-                        data = self.get(f"search/{kind}", **params)
+                        data = self.get(f"search/{kind}", query=q, language=lang,
+                                        include_adult="false")
                     except Exception:
                         continue
                     for r in data.get("results", [])[:10]:
@@ -155,30 +249,49 @@ class TMDB:
                         saw_poster = True
                         names = [r.get("title") or r.get("name") or "",
                                  r.get("original_title") or r.get("original_name") or ""]
-                        sim = 0.0
-                        for n in names:
-                            if not n:
-                                continue
-                            sim = max(sim,
-                                difflib.SequenceMatcher(None, norm_title(q), norm_title(n)).ratio(),
-                                difflib.SequenceMatcher(None, fold_translit(q), fold_translit(n)).ratio(),
-                                difflib.SequenceMatcher(None, fold_translit(title), fold_translit(n)).ratio())
-                        date = r.get("release_date") or r.get("first_air_date") or ""
-                        score = sim + (0.05 if year and date[:4] == year else 0) \
-                            + (0.03 if r.get("original_language") == "ar"
-                               and fold_translit(title) != norm_title(title) else 0) \
-                            + min(r.get("popularity") or 0, 50) / 5000
-                        if best is None or score > best[0]:
-                            best = (score, kind, r, sim)
-                    if best and best[3] >= 0.98:
-                        return best + ("exact",)
-            if best and best[3] >= 0.9:
+                        sim = max([self._sim(q, n) for n in names if n] +
+                                  [self._sim(title, n) for n in names if n] + [0])
+                        key = (kind, r["id"])
+                        if key not in cands or sim > cands[key][0]:
+                            cands[key] = [sim, kind, r, q]
+            if cands and max(c[0] for c in cands.values()) >= 0.98:
                 break
-        if best and best[3] >= 0.82:
-            return best + ("fuzzy",)
-        reason = ("below_threshold" if saw_poster else
-                  "no_poster_in_results" if saw_results else "no_results")
-        return (best + (reason,)) if best else (0, None, None, 0, reason)
+        if not cands:
+            return (0, None, None, 0,
+                    "no_poster_in_results" if saw_results else "no_results")
+
+        def rank(c):
+            sim, kind, r, q = c
+            date = r.get("release_date") or r.get("first_air_date") or ""
+            return sim + (0.1 if year and date[:4] == year else
+                          -0.25 if year and date[:4] else 0) \
+                + (0.03 if hint == "ar" and r.get("original_language") == "ar" else 0) \
+                + (0.05 if hint in ("tv", "movie") and kind == hint else 0) \
+                + min(r.get("popularity") or 0, 50) / 5000
+
+        ordered = sorted(cands.values(), key=rank, reverse=True)
+        best = ordered[0]
+        bdate = best[2].get("release_date") or best[2].get("first_air_date") or ""
+        if best[0] >= 0.82 and (not year or not bdate[:4] or bdate[:4] == year):
+            return (rank(best), best[1], best[2], best[0], "fuzzy")
+        # تحقق بالأسماء البديلة/المترجمة لأفضل المرشحين: قبول صارم،
+        # ونختار الأفضل ترتيباً بين الموثّقين لا أولهم (Behálózva:
+        # Dragnet فيلم بترجمة مجرية دقيقة مقابل مسلسل باسم بديل دقيق)
+        verified = []
+        for c in ordered[:8]:
+            for n in self._alt_names(c[1], c[2]["id"]):
+                s = max(self._sim(title, n), self._sim(c[3], n))
+                if s > c[0]:
+                    c[0] = s
+            if c[0] >= 0.85:
+                verified.append(c)
+        if verified:
+            c = max(verified, key=rank)
+            date = c[2].get("release_date") or c[2].get("first_air_date") or ""
+            if not year or not date[:4] or date[:4] == year:
+                return (rank(c), c[1], c[2], c[0], "alt_title")
+        reason = "below_threshold" if saw_poster else "no_results"
+        return (rank(best), best[1], best[2], best[0], reason)
 
     def detail(self, kind, tmdb_id):
         ar = self.get(f"{kind}/{tmdb_id}", language="ar",
@@ -251,6 +364,8 @@ def main():
         pathlib.Path(__file__).resolve().parent.parent / "data"
     out_path = base / "posters.json"
     titles = {}
+    hints = {}
+    excluded_filler = set()
     for f in sorted(base.glob("cinema-*.json")):
         try:
             d = json.loads(f.read_text(encoding="utf-8"))
@@ -261,7 +376,18 @@ def main():
             for p in c.get("programmes", []):
                 q = clean_query(p.get("title"))
                 if q and q.lower() not in GENERIC and len(q) >= 3:
-                    titles.setdefault(norm_title(q), q)
+                    if FILLER.match(q):
+                        excluded_filler.add(norm_title(q))
+                        continue
+                    k = norm_title(q)
+                    titles.setdefault(k, q)
+                    name = (c.get("name") or "").lower()
+                    hint = ("tv" if "drama" in name else
+                            "movie" if any(w in name for w in
+                                           ("cinema", "aflam", "movies", "film"))
+                            else "ar" if c.get("arabic") else "")
+                    if hint and k not in hints:
+                        hints[k] = hint
     posters = {}
     if out_path.exists():
         try:
@@ -300,8 +426,8 @@ def main():
                 if old.get("tmdb_id") and old.get("type") in ("movie", "tv"):
                     return mode, k, tmdb.detail(old["type"], old["tmdb_id"])
             year_m = re.search(r"\((\d{4})\)", q)
-            found = tmdb.search(q, year_m.group(1) if year_m else "")
-            if not found or not found[2] or found[4] not in ("exact", "fuzzy"):
+            found = tmdb.search(q, year_m.group(1) if year_m else "", hints.get(k, ""))
+            if not found or not found[2] or found[4] not in ("exact", "fuzzy", "alt_title"):
                 return mode, k, ("unmatched", found[4] if found else "no_results")
             _, kind, r = found[0], found[1], found[2]
             return mode, k, tmdb.detail(kind, r["id"])
@@ -330,7 +456,8 @@ def main():
                          "coverage": round(len(posters) / max(1, len(titles)), 3),
                          "fetched_new": fetched, "refreshed": refreshed,
                          "failed_or_unmatched": failed, "deferred_by_cap": deferred,
-                         "unmatched_reasons": unmatched_reasons},
+                         "unmatched_reasons": unmatched_reasons,
+                         "excluded_filler": len(excluded_filler)},
                "posters": posters}
     tmp = out_path.with_suffix(".json.tmp")
     tmp.write_text(json.dumps(payload, ensure_ascii=False,
