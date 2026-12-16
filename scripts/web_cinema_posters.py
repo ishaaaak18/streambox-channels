@@ -13,7 +13,7 @@
 حدّ اختياري لعدد الجلب في التشغيل: TMDB_POSTERS_MAX_FETCH (0 أو غائب = بلا حدّ).
 الاستعمال: TMDB_API_KEY=... python3 web_cinema_posters.py [مجلد بيانات السينما]
 """
-import concurrent.futures, datetime, json, os, pathlib, random, re, sys
+import concurrent.futures, datetime, difflib, json, os, pathlib, random, re, sys
 import time, unicodedata, urllib.error, urllib.parse, urllib.request
 
 GENERIC = {"movie", "film", "series", "programme", "program", "show", "cinema", "the movie"}
@@ -24,12 +24,41 @@ SOURCE = ("Data from TMDB (The Movie Database, themoviedb.org), matched by title
 
 
 def norm_title(t):
+    """تطبيع موحّد مع normTitle في cinema/app.js وentity.js حرفياً:
+    تشكيل/همزات/تاء مربوطة/ألف مقصورة، وحذف ذيل الموسم/الحلقة كاملاً
+    (كان بايثون يحذف الرمز فقط وجافاسكربت تحذف ما بعده فتختلف المفاتيح)."""
     t = unicodedata.normalize("NFKD", str(t or ""))
     t = "".join(c for c in t if not unicodedata.combining(c)).lower()
-    t = re.sub(r"\bS\d{1,2}E\d{1,3}\b", " ", t, flags=re.I)
+    t = re.sub(r"[\u064b-\u0652\u0640]", "", t)
+    t = t.translate(str.maketrans("إأآةىؤئ", "اااهيوي"))
+    t = re.sub(r"\bS\d{1,2}E\d{1,3}\b.*$", " ", t, flags=re.I)
+    t = re.sub(r"\b(season|episode|part)\s*\d+\b.*$", " ", t, flags=re.I)
+    t = re.sub(r"(الموسم|الحلقه|الجزء)\s*\d+.*$", " ", t)
     t = re.sub(r"\(\d{4}\)|\[\d{4}\]", " ", t)
     t = re.sub(r"[^a-z0-9\u0600-\u06FF]+", " ", t)
     return " ".join(t.split())
+
+
+def fold_translit(t):
+    """طيّ اختلافات النقل الصوتي العربي: Zilzal=Zelzal، El/Al، ou/u،
+    الحروف المشددة، ونهايات ة/ه المنقولة ah/a. للمقارنة فقط لا للعرض."""
+    t = norm_title(t)
+    t = re.sub(r"\b(el|al|il|ul)\b", "al", t)
+    t = t.replace("kh", "x").replace("sh", "c").replace("gh", "g")
+    t = t.replace("ou", "u").replace("oo", "u").replace("ee", "i")
+    t = re.sub(r"[ei]", "i", t)
+    t = re.sub(r"(.)\1+", r"\1", t)
+    t = re.sub(r"ah\b", "a", t)
+    return t
+
+
+# أسماء بديلة موثقة: عنوان الدليل المنقول صوتياً -> بحث TMDB بالأصل العربي.
+# تُضاف فقط بعد التحقق أن العمل موجود في TMDB بهذا الاسم (لا تخمين).
+ALIASES = {
+    "zilzal": "زلزال",          # TMDB tv/88929 Zelzal (2019)، الدليل يكتب Zilzal
+    "sahar el layali": "سهر الليالي",
+    "el le ba": "اللعبة",
+}
 
 
 def clean_query(t):
@@ -93,28 +122,63 @@ class TMDB:
                     continue
                 raise
 
-    def search(self, title):
-        arabic = bool(re.search(r"[\u0600-\u06FF]", title))
-        lang = "ar" if arabic else "en-US"
+    def search(self, title, year=""):
+        """بحث بلغتين ونوعين، تسجيل غامض مع طيّ النقل الصوتي وعتبة قبول.
+        قبل r20: لغة واحدة وأول 5 وقبول أي نتيجة بملصق مهما بَعُدت،
+        فتضيع الأعمال العربية المنقولة صوتياً (Zilzal مقابل Zelzal)
+        وقد يُقبل ملصق عمل آخر شعبي. يعيد (score,kind,result,reason)."""
+        queries = [title]
+        alias = ALIASES.get(norm_title(title))
+        if alias and alias not in queries:
+            queries.append(alias)
+        stripped = re.sub(r"^(the|a|an)\s+", "", title, flags=re.I)
+        if stripped != title:
+            queries.append(stripped)
         best = None
-        for kind in ("movie", "tv"):
-            try:
-                data = self.get(f"search/{kind}", query=title, language=lang,
-                                include_adult="false")
-            except Exception:
-                continue
-            for r in data.get("results", [])[:5]:
-                if not r.get("poster_path"):
-                    continue
-                name = r.get("title") or r.get("name") or ""
-                exact = norm_title(name) == norm_title(title) or \
-                    norm_title(r.get("original_title") or r.get("original_name")) == norm_title(title)
-                score = (exact, r.get("popularity") or 0)
-                if best is None or score > best[0]:
-                    best = (score, kind, r)
-            if best and best[0][0]:
+        saw_results = saw_poster = False
+        for q in queries:
+            langs = ("ar", "en-US") if re.search(r"[\u0600-\u06FF]", q) else ("en-US", "ar")
+            for kind in ("tv", "movie"):
+                for lang in langs:
+                    params = dict(query=q, language=lang, include_adult="false")
+                    if year:
+                        params["first_air_date_year" if kind == "tv"
+                               else "primary_release_year"] = year
+                    try:
+                        data = self.get(f"search/{kind}", **params)
+                    except Exception:
+                        continue
+                    for r in data.get("results", [])[:10]:
+                        saw_results = True
+                        if not r.get("poster_path"):
+                            continue
+                        saw_poster = True
+                        names = [r.get("title") or r.get("name") or "",
+                                 r.get("original_title") or r.get("original_name") or ""]
+                        sim = 0.0
+                        for n in names:
+                            if not n:
+                                continue
+                            sim = max(sim,
+                                difflib.SequenceMatcher(None, norm_title(q), norm_title(n)).ratio(),
+                                difflib.SequenceMatcher(None, fold_translit(q), fold_translit(n)).ratio(),
+                                difflib.SequenceMatcher(None, fold_translit(title), fold_translit(n)).ratio())
+                        date = r.get("release_date") or r.get("first_air_date") or ""
+                        score = sim + (0.05 if year and date[:4] == year else 0) \
+                            + (0.03 if r.get("original_language") == "ar"
+                               and fold_translit(title) != norm_title(title) else 0) \
+                            + min(r.get("popularity") or 0, 50) / 5000
+                        if best is None or score > best[0]:
+                            best = (score, kind, r, sim)
+                    if best and best[3] >= 0.98:
+                        return best + ("exact",)
+            if best and best[3] >= 0.9:
                 break
-        return best
+        if best and best[3] >= 0.82:
+            return best + ("fuzzy",)
+        reason = ("below_threshold" if saw_poster else
+                  "no_poster_in_results" if saw_results else "no_results")
+        return (best + (reason,)) if best else (0, None, None, 0, reason)
 
     def detail(self, kind, tmdb_id):
         ar = self.get(f"{kind}/{tmdb_id}", language="ar",
@@ -226,6 +290,7 @@ def main():
         queue = queue[:cap]
     tmdb = TMDB(key)
     fetched = refreshed = failed = 0
+    unmatched_reasons = {}
 
     def work(item):
         mode, k, q = item
@@ -234,10 +299,11 @@ def main():
                 old = posters.get(k) or {}
                 if old.get("tmdb_id") and old.get("type") in ("movie", "tv"):
                     return mode, k, tmdb.detail(old["type"], old["tmdb_id"])
-            found = tmdb.search(q)
-            if not found:
-                return mode, k, None
-            _, kind, r = found
+            year_m = re.search(r"\((\d{4})\)", q)
+            found = tmdb.search(q, year_m.group(1) if year_m else "")
+            if not found or not found[2] or found[4] not in ("exact", "fuzzy"):
+                return mode, k, ("unmatched", found[4] if found else "no_results")
+            _, kind, r = found[0], found[1], found[2]
             return mode, k, tmdb.detail(kind, r["id"])
         except Exception as e:
             print("fail", q, e)
@@ -245,7 +311,10 @@ def main():
 
     with concurrent.futures.ThreadPoolExecutor(8) as ex:
         for mode, k, v in ex.map(work, queue):
-            if v and v.get("poster"):
+            if isinstance(v, tuple) and v and v[0] == "unmatched":
+                unmatched_reasons[v[1]] = unmatched_reasons.get(v[1], 0) + 1
+                failed += 1
+            elif v and v.get("poster"):
                 posters[k] = v
                 if mode == "refresh":
                     refreshed += 1
@@ -260,7 +329,8 @@ def main():
                "stats": {"titles": len(titles), "matched": len(posters),
                          "coverage": round(len(posters) / max(1, len(titles)), 3),
                          "fetched_new": fetched, "refreshed": refreshed,
-                         "failed_or_unmatched": failed, "deferred_by_cap": deferred},
+                         "failed_or_unmatched": failed, "deferred_by_cap": deferred,
+                         "unmatched_reasons": unmatched_reasons},
                "posters": posters}
     tmp = out_path.with_suffix(".json.tmp")
     tmp.write_text(json.dumps(payload, ensure_ascii=False,
