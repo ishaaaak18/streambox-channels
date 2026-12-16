@@ -86,6 +86,48 @@ ALIASES = {
     "o omoor a a eleyyah": "أمور عائلية",
     "qabel wa ba ed": "قبل وبعد",
     "complex 75": "مجمع 75",
+    # جولة 2026-12-16 الثانية: أفلام عربية منقولة صوتياً/مترجمة في الدليل
+    "anakeed": "عناقيد", "45 youm": "45 يوم",
+    "alashan rabbena yehebbak": "علشان ربنا يحبك",
+    "ded al hokomah": "ضد الحكومة", "did al hokuma": "ضد الحكومة",
+    "rehlat yusuf": "رحلة يوسف", "barra el manhag": "برا المنهج",
+    "el ameel sefr": "العميل صفر", "badal faqed": "بدل فاقد",
+    "mohema mosh mohema": "مهمة مش مهمة", "shaaban al fares": "شعبان الفارس",
+    "bihabk": "بحبك", "maqlab haramiah": "مقلب حرامية",
+    "a prank of thieves": "مقلب حرامية", "tabakh el rayes": "طباخ الريس",
+    "asef a la al ez aj": "آسف على الإزعاج", "okdet el khawaga": "عقدة الخواجة",
+    "mohema fi tal abeb": "مهمة في تل أبيب", "akher el donia": "آخر الدنيا",
+    "al ba dh yathhab le al ma thoon marratayn": "البعض يذهب للمأذون مرتين",
+    "some go to the marriage registrar twice": "البعض يذهب للمأذون مرتين",
+    "a sheq": "عاشق", "el awwelah fi el gharam": "الأولى في الغرام",
+    "awlad harim karim": "أولاد حريم كريم", "ahlam omrena": "أحلام عمرنا",
+    "dreams of our life": "أحلام عمرنا", "men ghayr wada": "من غير وداع",
+    "loqmat al a ysh": "لقمة العيش", "ayza atjawwez": "عايزة أتجوز",
+    "batal le al nehayah": "بطل للنهاية", "a hero to the end": "بطل للنهاية",
+    "al qalb lah ahkam": "القلب له أحكام",
+    "the heart has it s own rules": "القلب له أحكام",
+    "al safera aziza": "السفيرة عزيزة", "el limbi 8 giga": "اللمبي 8 جيجا",
+    "ellembi 8 gega": "اللمبي 8 جيجا",
+    "al aghbeya al thalathah": "الأغبياء الثلاثة", "sa at redha": "ساعة رضا",
+    "el beh el bawwab": "البيه البواب", "mr doorman": "البيه البواب",
+    "al rajol al akhtar": "الرجل الأخطر", "bi 100 ragel": "ب100 رجل",
+    "lil ma arees faqat": "للمعاريس فقط", "bayt al ahlam": "بيت الأحلام",
+    "haflet montasaf el layl": "حفلة منتصف الليل",
+    "manteqa mahdhoura": "منطقة محظورة", "balad al banat": "بلد البنات",
+    "gawaz be qarar gumhuri": "جواز بقرار جمهوري", "qalb ommoh": "قلب أمه",
+    "bolteyya": "بلطية العايمة", "balteyyah al a aymah": "بلطية العايمة",
+    "aqetleny men fedlek": "اقتلني من فضلك",
+    "aa elah moshaghebah jeddan": "عائلة مشاغبة جدا",
+    "a very troublesome family": "عائلة مشاغبة جدا",
+    "a ala bab el wazeer": "على باب الوزير",
+    "esmail yassin fe al ostool": "إسماعيل يس في الأسطول",
+    "al wad sayed al shaghal": "الواد سيد الشغال",
+    "rajol faqad a qlah": "رجل فقد عقله", "omar we salma 2": "عمر وسلمى 2",
+    "short wa fanela wa cap": "شورت وفانلة وكاب",
+    "al wesadah al khaleyah": "الوسادة الخالية", "qalb al asad": "قلب الأسد",
+    "jari al wohoosh": "جري الوحوش", "tamaseeh al neel": "تماسيح النيل",
+    "othkoreeni": "اذكريني", "al layali al dafe ah": "الليالي الدافئة",
+    "the boss omar harb": "الريس عمر حرب", "qoloub ananiah": "قلوب أنانية",
 }
 
 # حشو دليل لا عمل له: يُستبعد من العناوين أصلاً (لا بوستر له بطبيعته)
@@ -129,14 +171,19 @@ def title_variants(t):
     if ":" in x:
         add(x.rsplit(":", 1)[0])       # حذف عنوان الحلقة الأخير
         add(x.split(":")[0])
+    if " / " in x:
+        for part in x.split(" / "):
+            add(part)
     if " - " in x:
         add(x.split(" - ")[0])
         add(x.rsplit(" - ", 1)[0])
     add(x.replace("'", ""))
     add(re.sub(r"^(the|a|an|el|al)\s+", "", x, flags=re.I))
-    alias = ALIASES.get(norm_title(t))
-    if alias:
-        add(alias)
+    for cand in [t, x] + vs:
+        alias = ALIASES.get(norm_title(cand))
+        if alias:
+            add(alias)
+            break
     return vs[:7]
 
 
