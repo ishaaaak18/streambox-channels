@@ -91,7 +91,7 @@ ALIASES = {
     "alashan rabbena yehebbak": "علشان ربنا يحبك",
     "ded al hokomah": "ضد الحكومة", "did al hokuma": "ضد الحكومة",
     "rehlat yusuf": "رحلة يوسف", "barra el manhag": "برا المنهج",
-    "el ameel sefr": "العميل صفر", "badal faqed": "بدل فاقد",
+    "el ameel sefr": "Agent Zero", "badal faqed": "بدل فاقد",
     "mohema mosh mohema": "مهمة مش مهمة", "shaaban al fares": "شعبان الفارس",
     "bihabk": "بحبك", "maqlab haramiah": "مقلب حرامية",
     "a prank of thieves": "مقلب حرامية", "tabakh el rayes": "طباخ الريس",
