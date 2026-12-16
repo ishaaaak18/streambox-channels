@@ -92,6 +92,13 @@ def update_days(matches):
                 m["minute"] = None
         out_days[date] = lst
     if out_days == {d: days.get(d, []) for d in sorted(keep)} and os.path.exists(path):
+        # Content unchanged, but this pulse just re-checked it: refresh
+        # generated_at every pulse so the homepage never claims the data
+        # is hours old (2026-12-16: label said 9h while pulse was live).
+        payload = {"generated_at": now.isoformat(), "timezone": "Africa/Algiers",
+                   "days": out_days}
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(payload, f, ensure_ascii=False)
         return False, out_days
     payload = {"generated_at": now.isoformat(), "timezone": "Africa/Algiers",
                "days": out_days}
@@ -345,6 +352,12 @@ def update_details(out_days):
             m["minute"] = None
             patched = True
     changed = details != cached
+    if not changed and os.path.exists(path):
+        # Fresh generated_at every pulse (see update_days).
+        payload = {"generated_at": datetime.now(timezone.utc).isoformat(),
+                   "total": len(details), "details": details}
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(payload, f, ensure_ascii=False)
     if changed:
         payload = {"generated_at": datetime.now(timezone.utc).isoformat(),
                    "total": len(details), "details": details}
@@ -497,6 +510,12 @@ def update_standings(out_days):
                         "rows": rows,
                     }
     if not fetched:
+        if leagues and os.path.exists(path):
+            # Fresh generated_at every pulse (see update_days).
+            payload = {"generated_at": now.isoformat(), "total": len(leagues),
+                       "leagues": leagues}
+            with open(path, "w", encoding="utf-8") as f:
+                json.dump(payload, f, ensure_ascii=False)
         return False
     leagues.update(fetched)
     payload = {"generated_at": now.isoformat(), "total": len(leagues),
@@ -578,16 +597,10 @@ def main():
             json.dump(payload_days, f, ensure_ascii=False)
         days_changed = True
     if previous.get("matches") == matches and not days_changed and not details_changed and not standings_changed:
-        # Heartbeat: refresh generated_at at least every 25 minutes so the
-        # page never claims data is hours old when it was just re-checked.
-        try:
-            age = datetime.now(timezone.utc) - datetime.fromisoformat(previous.get("generated_at"))
-        except Exception:
-            age = timedelta(days=1)
-        if age < timedelta(minutes=25):
-            print(f"web_matches.json unchanged: {len(matches)} matches")
-            return
-        print(f"web_matches.json heartbeat: data unchanged, refreshing generated_at (age {age})")
+        # Heartbeat: refresh generated_at every pulse (30s) so the page
+        # never claims data is old when it was just re-checked. The pulse
+        # script does not commit timestamp-only diffs to git.
+        print(f"web_matches.json heartbeat: {len(matches)} matches unchanged, refreshing generated_at")
     payload = {"generated_at": datetime.now(timezone.utc).isoformat(),
                "total": len(matches), "matches": matches}
     with open(out_path, "w", encoding="utf-8") as f:
