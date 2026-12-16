@@ -35,7 +35,7 @@ def norm_title(t):
     t = re.sub(r"\b(season|episode|part)\s*\d+\b.*$", " ", t, flags=re.I)
     t = re.sub(r"(الموسم|الحلقه|الجزء)\s*\d+.*$", " ", t)
     t = re.sub(r"\(\d{4}\)|\[\d{4}\]", " ", t)
-    t = re.sub(r"[^a-z0-9\u0600-\u06FF]+", " ", t)
+    t = re.sub(r"[^\w]+|_", " ", t)  # كل الحروف: السيريلية/اليونانية كانت تُحذف فتتصادم المفاتيح
     return " ".join(t.split())
 
 
