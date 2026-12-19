@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""يبني people.json بجانب posters.json: صفحات أشخاص من TMDB.
+"""يبني people-index.json + أجزاء people-NN.json (~4MB) بجانب posters.json.
 
 يقرأ posters.json (بعد web_cinema_posters.py)، يجمع معرفات الأشخاص من
 cast/director/crew، ويجلب لكل شخص: الاسم والصورة والقسم وتاريخي الولادة
@@ -147,6 +147,75 @@ def collect_people(posters):
     return counts
 
 
+PART_TARGET_BYTES = 4_000_000
+
+def load_existing(base):
+    """يقرأ الأجزاء إن وجد الفهرس، وإلا people.json القديم (ترحيل)."""
+    index_path = base / "people-index.json"
+    if index_path.exists():
+        try:
+            idx = json.loads(index_path.read_text(encoding="utf-8"))
+            people = {}
+            for part in idx.get("parts", []):
+                d = json.loads((base / part["file"]).read_text(encoding="utf-8"))
+                people.update(d.get("people", {}))
+            if people:
+                return people
+        except Exception as e:
+            print("people-index/parts غير قابلة للقراءة، نجرب people.json:", e)
+    legacy = base / "people.json"
+    if legacy.exists():
+        try:
+            return json.loads(legacy.read_text(encoding="utf-8")).get("people", {})
+        except Exception as e:
+            print("people.json غير قابل للقراءة، نبدأ من الصفر:", e)
+    return {}
+
+def write_parts(base, people, payload_meta):
+    """يكتب أجزاء ~4MB مرتبة بالمعرف + فهرس بأسماء، ويبقي people.json
+    محلياً فقط (مستثنى من git) لقراء الموقع القدامى عبر Oracle."""
+    ordered = sorted(people.items(), key=lambda kv: int(kv[0]))
+    parts, cur, cur_bytes = [], {}, 64
+    for pid, rec in ordered:
+        size = len(json.dumps({pid: rec}, ensure_ascii=False,
+                              separators=(",", ":")).encode("utf-8"))
+        if cur and cur_bytes + size > PART_TARGET_BYTES:
+            parts.append(cur); cur, cur_bytes = {}, 64
+        cur[pid] = rec; cur_bytes += size
+    if cur or not parts:
+        parts.append(cur)
+    meta = []
+    for i, part in enumerate(parts):
+        name = f"people-{i:02d}.json"
+        text = json.dumps({"people": part}, ensure_ascii=False,
+                          separators=(",", ":"))
+        tmp = base / (name + ".tmp")
+        tmp.write_text(text, encoding="utf-8")
+        tmp.replace(base / name)
+        ids = [int(k) for k in part]
+        meta.append({"file": name, "min": min(ids) if ids else 0,
+                     "max": max(ids) if ids else 0, "count": len(part),
+                     "bytes": len(text.encode("utf-8"))})
+    # حذف أجزاء قديمة زائدة عن العدد الحالي
+    for old in base.glob("people-*.json"):
+        if old.name not in {m["file"] for m in meta} and old.name != "people-index.json":
+            old.unlink()
+    index = dict(payload_meta)
+    index["parts"] = meta
+    index["names"] = {pid: rec.get("name", "") for pid, rec in ordered}
+    tmp = base / "people-index.json.tmp"
+    tmp.write_text(json.dumps(index, ensure_ascii=False,
+                              separators=(",", ":")), encoding="utf-8")
+    tmp.replace(base / "people-index.json")
+    # نسخة محلية كاملة لقراء قدامى (Oracle فقط، لا تُرفع إلى git)
+    legacy = dict(payload_meta); legacy["people"] = people
+    tmp = base / "people.json.tmp"
+    tmp.write_text(json.dumps(legacy, ensure_ascii=False,
+                              separators=(",", ":")), encoding="utf-8")
+    tmp.replace(base / "people.json")
+    return meta
+
+
 def main():
     base = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else \
         pathlib.Path(__file__).resolve().parent.parent / "data"
@@ -161,12 +230,7 @@ def main():
         print("posters.json غير قابل للقراءة:", e, "— لم يُكتب شيء.")
         return
     counts = collect_people(posters)
-    people = {}
-    if out_path.exists():
-        try:
-            people = json.loads(out_path.read_text(encoding="utf-8")).get("people", {})
-        except Exception as e:
-            print("people.json غير قابل للقراءة، نبدأ من الصفر:", e)
+    people = load_existing(base)
     now = datetime.datetime.now(datetime.timezone.utc)
     # الأولوية: الأكثر ظهوراً في الدليل أولاً
     ordered = sorted(counts, key=lambda pid: (-counts[pid], pid))
@@ -210,12 +274,10 @@ def main():
                          "fetched_this_run": fetched, "fresh_cached": fresh,
                          "failed": failed, "deferred_by_cap": deferred,
                          "max_fetch_per_run": cap if cap > 0 else None},
-               "people": people}
-    tmp = out_path.with_suffix(".json.tmp")
-    tmp.write_text(json.dumps(payload, ensure_ascii=False,
-                              separators=(",", ":")), encoding="utf-8")
-    tmp.replace(out_path)
-    print(payload["stats"], "->", out_path)
+               }
+    meta = write_parts(base, people, payload)
+    print(payload["stats"], "->", len(meta), "parts, max",
+          max(m["bytes"] for m in meta), "bytes")
 
 
 if __name__ == "__main__":
