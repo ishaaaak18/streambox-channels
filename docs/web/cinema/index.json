@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T07:32:12.836065+00:00",
- "source_generated_at": "2026-12-20T07:31:52.888065+00:00",
+ "generated_at": "2026-12-20T10:31:31.460679+00:00",
+ "source_generated_at": "2026-12-20T10:31:11.856322+00:00",
  "timezone": "Africa/Algiers",
  "goal_days": 7,
  "available_days": 5,
@@ -8,11 +8,11 @@
   {
    "date": "2026-12-20",
    "file": "cinema-2026-12-20.json",
-   "channels": 353,
-   "first_start": "2026-12-20T04:34:00+00:00",
+   "channels": 348,
+   "first_start": "2026-12-20T07:34:00+00:00",
    "last_stop": "2026-12-21T06:00:00+00:00",
    "arabic_channels": 32,
-   "programmes": 4992
+   "programmes": 4150
   },
   {
    "date": "2026-12-21",
@@ -21,7 +21,7 @@
    "first_start": "2026-12-20T23:00:00+00:00",
    "last_stop": "2026-12-22T06:00:00+00:00",
    "arabic_channels": 32,
-   "programmes": 6429
+   "programmes": 6464
   },
   {
    "date": "2026-12-22",
@@ -30,16 +30,16 @@
    "first_start": "2026-12-21T23:00:00+00:00",
    "last_stop": "2026-12-23T05:00:00+00:00",
    "arabic_channels": 32,
-   "programmes": 5789
+   "programmes": 5825
   },
   {
    "date": "2026-12-23",
    "file": "cinema-2026-12-23.json",
-   "channels": 268,
+   "channels": 269,
    "first_start": "2026-12-22T23:00:00+00:00",
    "last_stop": "2026-12-24T05:00:00+00:00",
    "arabic_channels": 27,
-   "programmes": 1859
+   "programmes": 1867
   },
   {
    "date": "2026-12-24",
