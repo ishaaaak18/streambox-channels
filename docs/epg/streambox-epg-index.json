@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-22T07:57:40.364389+00:00",
- "total_channels": 4105,
- "total_programmes": 390084,
+ "generated_at": "2026-12-22T08:08:16.959220+00:00",
+ "total_channels": 3974,
+ "total_programmes": 358612,
  "channels": {
   "NASCAR.Channel.us2": {
    "name": "NASCAR Channel",
@@ -17638,18 +17638,8 @@
    "category": "movies_es1",
    "source": ""
   },
-  "Disney.Channel.es": {
-   "name": "Disney Channel",
-   "category": "movies_es1",
-   "source": ""
-  },
   "HBO.Max.Avances.es": {
    "name": "HBO Max Avances",
-   "category": "movies_es1",
-   "source": ""
-  },
-  "Nickelodeon.es": {
-   "name": "Nickelodeon",
    "category": "movies_es1",
    "source": ""
   },
@@ -17670,11 +17660,6 @@
   },
   "TVCine.EDITION.HD.pt": {
    "name": "TVCine EDITION HD",
-   "category": "movies_pt1",
-   "source": ""
-  },
-  "Nickelodeon.pt": {
-   "name": "Nickelodeon",
    "category": "movies_pt1",
    "source": ""
   },
@@ -17708,11 +17693,6 @@
    "category": "movies_pt1",
    "source": ""
   },
-  "Cartoon.Network.HD.pt": {
-   "name": "Cartoon Network HD",
-   "category": "movies_pt1",
-   "source": ""
-  },
   "AMC.HD.pt": {
    "name": "AMC HD",
    "category": "movies_pt1",
@@ -17725,26 +17705,6 @@
   },
   "AMC.Crime.HD.pt": {
    "name": "AMC Crime HD",
-   "category": "movies_pt1",
-   "source": ""
-  },
-  "Disney.Channel.HD.pt": {
-   "name": "Disney Channel HD",
-   "category": "movies_pt1",
-   "source": ""
-  },
-  "Panda.KIDS.pt": {
-   "name": "Panda KIDS",
-   "category": "movies_pt1",
-   "source": ""
-  },
-  "Disney.Junior.HD.pt": {
-   "name": "Disney Junior HD",
-   "category": "movies_pt1",
-   "source": ""
-  },
-  "Cartoonito.pt": {
-   "name": "Cartoonito",
    "category": "movies_pt1",
    "source": ""
   },
@@ -17765,21 +17725,6 @@
   },
   "Canal+.Action.nl": {
    "name": "Canal+ Action",
-   "category": "movies_nl1",
-   "source": ""
-  },
-  "Cartoon.Network.nl": {
-   "name": "Cartoon Network",
-   "category": "movies_nl1",
-   "source": ""
-  },
-  "Cartoonito.nl": {
-   "name": "Cartoonito",
-   "category": "movies_nl1",
-   "source": ""
-  },
-  "Disney.Channel.nl": {
-   "name": "Disney Channel",
    "category": "movies_nl1",
    "source": ""
   },
@@ -17813,16 +17758,6 @@
    "category": "movies_nl1",
    "source": ""
   },
-  "Nickelodeon.Ukraine.nl": {
-   "name": "Nickelodeon Ukraine",
-   "category": "movies_nl1",
-   "source": ""
-  },
-  "Nickelodeon.nl": {
-   "name": "Nickelodeon",
-   "category": "movies_nl1",
-   "source": ""
-  },
   "Omroep.Zeeland.nl": {
    "name": "Omroep Zeeland",
    "category": "movies_nl1",
@@ -17833,11 +17768,6 @@
    "category": "movies_nl1",
    "source": ""
   },
-  "RTL.Telekids.nl": {
-   "name": "RTL Telekids",
-   "category": "movies_nl1",
-   "source": ""
-  },
   "Sony.Max.nl": {
    "name": "Sony Max",
    "category": "movies_nl1",
@@ -17845,11 +17775,6 @@
   },
   "Sony.TV.Asia.nl": {
    "name": "Sony TV Asia",
-   "category": "movies_nl1",
-   "source": ""
-  },
-  "Veronica./.Disney.Jr..nl": {
-   "name": "Veronica / Disney Jr.",
    "category": "movies_nl1",
    "source": ""
   },
@@ -17880,16 +17805,6 @@
   },
   "Novacinema4.gr": {
    "name": "Novacinema4",
-   "category": "movies_gr1",
-   "source": ""
-  },
-  "Cartoonito.HD.gr": {
-   "name": "Cartoonito HD",
-   "category": "movies_gr1",
-   "source": ""
-  },
-  "IDJKids.HD.gr": {
-   "name": "IDJKids HD",
    "category": "movies_gr1",
    "source": ""
   },
@@ -17933,33 +17848,8 @@
    "category": "movies_gr1",
    "source": ""
   },
-  "Disney.Channel.gr": {
-   "name": "Disney Channel",
-   "category": "movies_gr1",
-   "source": ""
-  },
-  "Disney.Junior.gr": {
-   "name": "Disney Junior",
-   "category": "movies_gr1",
-   "source": ""
-  },
-  "Nickelodeon.HD.gr": {
-   "name": "Nickelodeon HD",
-   "category": "movies_gr1",
-   "source": ""
-  },
   "Al.Jazeera.gr": {
    "name": "Al Jazeera",
-   "category": "movies_gr1",
-   "source": ""
-  },
-  "NICKELODEON+.gr": {
-   "name": "NICKELODEON+",
-   "category": "movies_gr1",
-   "source": ""
-  },
-  "NICKELODEON.gr": {
-   "name": "NICKELODEON",
    "category": "movies_gr1",
    "source": ""
   },
@@ -18058,41 +17948,6 @@
    "category": "movies_hr1",
    "source": ""
   },
-  "Nickelodeon.hr": {
-   "name": "Nickelodeon",
-   "category": "movies_hr1",
-   "source": ""
-  },
-  "bravo!.KIDS.hr": {
-   "name": "bravo! KIDS",
-   "category": "movies_hr1",
-   "source": ""
-  },
-  "Toon.Kids.hr": {
-   "name": "Toon Kids",
-   "category": "movies_hr1",
-   "source": ""
-  },
-  "Disney.Channel.hr": {
-   "name": "Disney Channel",
-   "category": "movies_hr1",
-   "source": ""
-  },
-  "Disney.Junior.hr": {
-   "name": "Disney Junior",
-   "category": "movies_hr1",
-   "source": ""
-  },
-  "Cartoonito.hr": {
-   "name": "Cartoonito",
-   "category": "movies_hr1",
-   "source": ""
-  },
-  "Cartoon.Network.hr": {
-   "name": "Cartoon Network",
-   "category": "movies_hr1",
-   "source": ""
-  },
   "Al.Jazeera.English.hr": {
    "name": "Al Jazeera English",
    "category": "movies_hr1",
@@ -18100,11 +17955,6 @@
   },
   "AMC.bg": {
    "name": "AMC",
-   "category": "movies_bg1",
-   "source": ""
-  },
-  "Cartoon.Network.bg": {
-   "name": "Cartoon Network",
    "category": "movies_bg1",
    "source": ""
   },
@@ -18120,21 +17970,6 @@
   },
   "Cinemax.bg": {
    "name": "Cinemax",
-   "category": "movies_bg1",
-   "source": ""
-  },
-  "Disney.Channel.bg": {
-   "name": "Disney Channel",
-   "category": "movies_bg1",
-   "source": ""
-  },
-  "Disney.Junior.bg": {
-   "name": "Disney Junior",
-   "category": "movies_bg1",
-   "source": ""
-  },
-  "EKids.bg": {
-   "name": "EKids",
    "category": "movies_bg1",
    "source": ""
   },
@@ -18173,11 +18008,6 @@
    "category": "movies_bg1",
    "source": ""
   },
-  "Nickelodeon.bg": {
-   "name": "Nickelodeon",
-   "category": "movies_bg1",
-   "source": ""
-  },
   "bTV.Cinema.bg": {
    "name": "bTV Cinema",
    "category": "movies_bg1",
@@ -18198,16 +18028,6 @@
    "category": "movies_hu1",
    "source": ""
   },
-  "Cartoon.Network.hu": {
-   "name": "Cartoon Network",
-   "category": "movies_hu1",
-   "source": ""
-  },
-  "Cartoonito.hu": {
-   "name": "Cartoonito",
-   "category": "movies_hu1",
-   "source": ""
-  },
   "Cinemax.2.hu": {
    "name": "Cinemax 2",
    "category": "movies_hu1",
@@ -18215,11 +18035,6 @@
   },
   "Cinemax.hu": {
    "name": "Cinemax",
-   "category": "movies_hu1",
-   "source": ""
-  },
-  "Disney.Channel.hu": {
-   "name": "Disney Channel",
    "category": "movies_hu1",
    "source": ""
   },
@@ -18288,18 +18103,8 @@
    "category": "movies_hu1",
    "source": ""
   },
-  "Nickelodeon.hu": {
-   "name": "Nickelodeon",
-   "category": "movies_hu1",
-   "source": ""
-  },
   "Paramount.Network.hu": {
    "name": "Paramount Network",
-   "category": "movies_hu1",
-   "source": ""
-  },
-  "TV2.Kids.hu": {
-   "name": "TV2 Kids",
    "category": "movies_hu1",
    "source": ""
   },
@@ -18313,11 +18118,6 @@
    "category": "movies_se1",
    "source": ""
   },
-  "[CARTNET].Cartoon.Network.se": {
-   "name": "[CARTNET] Cartoon Network",
-   "category": "movies_se1",
-   "source": ""
-  },
   "[ALJZ].Al.Jazeera.(Arabic).se": {
    "name": "[ALJZ] Al Jazeera (Arabic)",
    "category": "movies_se1",
@@ -18325,16 +18125,6 @@
   },
   "[TV4FILM].TV4.Film.se": {
    "name": "[TV4FILM] TV4 Film",
-   "category": "movies_se1",
-   "source": ""
-  },
-  "[CARTOSV].Cartoonito.se": {
-   "name": "[CARTOSV] Cartoonito",
-   "category": "movies_se1",
-   "source": ""
-  },
-  "[NICKEHD].Nickelodeon.HD.se": {
-   "name": "[NICKEHD] Nickelodeon HD",
    "category": "movies_se1",
    "source": ""
   },
@@ -18358,21 +18148,6 @@
    "category": "movies_se1",
    "source": ""
   },
-  "Nickelodeon.dk": {
-   "name": "Nickelodeon",
-   "category": "movies_dk1",
-   "source": ""
-  },
-  "Disney.Channel.dk": {
-   "name": "Disney Channel",
-   "category": "movies_dk1",
-   "source": ""
-  },
-  "Cartoon.Network.dk": {
-   "name": "Cartoon Network",
-   "category": "movies_dk1",
-   "source": ""
-  },
   "HBO.Nordic.Tv.dk": {
    "name": "HBO Nordic Tv",
    "category": "movies_dk1",
@@ -18393,18 +18168,8 @@
    "category": "movies_dk1",
    "source": ""
   },
-  "Cartoonito.dk": {
-   "name": "Cartoonito",
-   "category": "movies_dk1",
-   "source": ""
-  },
   "Nordisk.film.VOD.dk": {
    "name": "Nordisk film VOD",
-   "category": "movies_dk1",
-   "source": ""
-  },
-  "Disney.Junior.dk": {
-   "name": "Disney Junior",
    "category": "movies_dk1",
    "source": ""
   },
@@ -18443,11 +18208,6 @@
    "category": "movies_dk1",
    "source": ""
   },
-  "Disney.Pakken.dk": {
-   "name": "Disney Pakken",
-   "category": "movies_dk1",
-   "source": ""
-  },
   "Nordisk.Film+.dk": {
    "name": "Nordisk Film+",
    "category": "movies_dk1",
@@ -18478,11 +18238,6 @@
    "category": "movies_dk1",
    "source": ""
   },
-  "Disney+.Premium.dk": {
-   "name": "Disney+ Premium",
-   "category": "movies_dk1",
-   "source": ""
-  },
   "HBO.Max.Standard.+.Sport.dk": {
    "name": "HBO Max Standard + Sport",
    "category": "movies_dk1",
@@ -18493,28 +18248,8 @@
    "category": "movies_dk1",
    "source": ""
   },
-  "Disney+.Standard.dk": {
-   "name": "Disney+ Standard",
-   "category": "movies_dk1",
-   "source": ""
-  },
-  "Disney+.Standard.med.reklamer.dk": {
-   "name": "Disney+ Standard med reklamer",
-   "category": "movies_dk1",
-   "source": ""
-  },
-  "Disney+.NKU25.dk": {
-   "name": "Disney+ NKU25",
-   "category": "movies_dk1",
-   "source": ""
-  },
   "HBO.Max.dk": {
    "name": "HBO Max",
-   "category": "movies_dk1",
-   "source": ""
-  },
-  "Disney+.dk": {
-   "name": "Disney+",
    "category": "movies_dk1",
    "source": ""
   },
@@ -18603,11 +18338,6 @@
    "category": "movies_sk1",
    "source": ""
   },
-  "Cartoon.Network.HD.sk": {
-   "name": "Cartoon Network HD",
-   "category": "movies_sk1",
-   "source": ""
-  },
   "Cinemax.2.HD.sk": {
    "name": "Cinemax 2 HD",
    "category": "movies_sk1",
@@ -18615,11 +18345,6 @@
   },
   "Cinemax.HD.sk": {
    "name": "Cinemax HD",
-   "category": "movies_sk1",
-   "source": ""
-  },
-  "Disney.Channel.sk": {
-   "name": "Disney Channel",
    "category": "movies_sk1",
    "source": ""
   },
@@ -18693,16 +18418,6 @@
    "category": "movies_sk1",
    "source": ""
   },
-  "Nickelodeon.sk": {
-   "name": "Nickelodeon",
-   "category": "movies_sk1",
-   "source": ""
-  },
-  "Nickelodeon.HU.sk": {
-   "name": "Nickelodeon HU",
-   "category": "movies_sk1",
-   "source": ""
-  },
   "HBO.ro": {
    "name": "HBO",
    "category": "movies_ro1",
@@ -18748,11 +18463,6 @@
    "category": "movies_ro1",
    "source": ""
   },
-  "Disney.Channel.ro": {
-   "name": "Disney Channel",
-   "category": "movies_ro1",
-   "source": ""
-  },
   "HBO.HD.ro": {
    "name": "HBO HD",
    "category": "movies_ro1",
@@ -18775,11 +18485,6 @@
   },
   "Filmbox.Stars.ro": {
    "name": "Filmbox Stars",
-   "category": "movies_ro1",
-   "source": ""
-  },
-  "Nickelodeon.HD.ro": {
-   "name": "Nickelodeon HD",
    "category": "movies_ro1",
    "source": ""
   },
@@ -18823,16 +18528,6 @@
    "category": "movies_ro1",
    "source": ""
   },
-  "Nickelodeon.ro": {
-   "name": "Nickelodeon",
-   "category": "movies_ro1",
-   "source": ""
-  },
-  "Disney.Junior.ro": {
-   "name": "Disney Junior",
-   "category": "movies_ro1",
-   "source": ""
-  },
   "FILM.CAFE.ro": {
    "name": "FILM CAFE",
    "category": "movies_ro1",
@@ -18845,11 +18540,6 @@
   },
   "FilmBox.Extra.HD.ro": {
    "name": "FilmBox Extra HD",
-   "category": "movies_ro1",
-   "source": ""
-  },
-  "Cartoon.Network.ro": {
-   "name": "Cartoon Network",
    "category": "movies_ro1",
    "source": ""
   },
@@ -18885,11 +18575,6 @@
   },
   "AMC.HD.ro": {
    "name": "AMC HD",
-   "category": "movies_ro1",
-   "source": ""
-  },
-  "Cartoonito.ro": {
-   "name": "Cartoonito",
    "category": "movies_ro1",
    "source": ""
   },
@@ -18933,23 +18618,8 @@
    "category": "movies_al1",
    "source": ""
   },
-  "Kids.al": {
-   "name": "Kids",
-   "category": "movies_al1",
-   "source": ""
-  },
-  "Prince.Kids.al": {
-   "name": "Prince Kids",
-   "category": "movies_al1",
-   "source": ""
-  },
   "Star.Movies.al": {
    "name": "Star Movies",
-   "category": "movies_al1",
-   "source": ""
-  },
-  "Tring.Kids.al": {
-   "name": "Tring Kids",
    "category": "movies_al1",
    "source": ""
   },
@@ -18960,16 +18630,6 @@
   },
   "Al.Jazeera.Arabic.(BIH).ba": {
    "name": "Al Jazeera Arabic (BIH)",
-   "category": "movies_ba1",
-   "source": ""
-  },
-  "Cartoon.Network.(BIH).ba": {
-   "name": "Cartoon Network (BIH)",
-   "category": "movies_ba1",
-   "source": ""
-  },
-  "Cartoonito.(BIH).ba": {
-   "name": "Cartoonito (BIH)",
    "category": "movies_ba1",
    "source": ""
   },
@@ -19028,16 +18688,6 @@
    "category": "movies_ba1",
    "source": ""
   },
-  "Disney.Channel.(BIH).ba": {
-   "name": "Disney Channel (BIH)",
-   "category": "movies_ba1",
-   "source": ""
-  },
-  "Disney.Junior.(BIH).ba": {
-   "name": "Disney Junior (BIH)",
-   "category": "movies_ba1",
-   "source": ""
-  },
   "FilmBox.Extra.HD.(BIH).ba": {
    "name": "FilmBox Extra HD (BIH)",
    "category": "movies_ba1",
@@ -19063,28 +18713,8 @@
    "category": "movies_ba1",
    "source": ""
   },
-  "IDJKids.HD.(BIH).ba": {
-   "name": "IDJKids HD (BIH)",
-   "category": "movies_ba1",
-   "source": ""
-  },
-  "Nickelodeon.(BIH).ba": {
-   "name": "Nickelodeon (BIH)",
-   "category": "movies_ba1",
-   "source": ""
-  },
-  "Nickelodeon.HD.(BIH).ba": {
-   "name": "Nickelodeon HD (BIH)",
-   "category": "movies_ba1",
-   "source": ""
-  },
   "Pink.Film.(BiH).ba": {
    "name": "Pink Film (BiH)",
-   "category": "movies_ba1",
-   "source": ""
-  },
-  "Pink.Kids.(BIH).ba": {
-   "name": "Pink Kids (BIH)",
    "category": "movies_ba1",
    "source": ""
   },
@@ -19095,11 +18725,6 @@
   },
   "Pink.World.Cinema.(BIH).ba": {
    "name": "Pink World Cinema (BIH)",
-   "category": "movies_ba1",
-   "source": ""
-  },
-  "Pink.super.kids.(BIH).ba": {
-   "name": "Pink super kids (BIH)",
    "category": "movies_ba1",
    "source": ""
   },
@@ -19115,36 +18740,6 @@
   },
   "Canal.Warner.TV.(México).mx": {
    "name": "Canal Warner TV (México)",
-   "category": "movies_mx1",
-   "source": ""
-  },
-  "Canal.Discovery.Kids.(México).mx": {
-   "name": "Canal Discovery Kids (México)",
-   "category": "movies_mx1",
-   "source": ""
-  },
-  "Canal.Disney.Junior.(México).mx": {
-   "name": "Canal Disney Junior (México)",
-   "category": "movies_mx1",
-   "source": ""
-  },
-  "Canal.Disney.Channel.(México).mx": {
-   "name": "Canal Disney Channel (México)",
-   "category": "movies_mx1",
-   "source": ""
-  },
-  "Canal.Nickelodeon.(México).mx": {
-   "name": "Canal Nickelodeon (México)",
-   "category": "movies_mx1",
-   "source": ""
-  },
-  "Canal.Cartoon.Network.(México).mx": {
-   "name": "Canal Cartoon Network (México)",
-   "category": "movies_mx1",
-   "source": ""
-  },
-  "Canal.Cartoonito.(México).mx": {
-   "name": "Canal Cartoonito (México)",
    "category": "movies_mx1",
    "source": ""
   },
@@ -19368,48 +18963,8 @@
    "category": "movies_br2",
    "source": ""
   },
-  "Cartoon.Network.br": {
-   "name": "Cartoon Network",
-   "category": "movies_br2",
-   "source": ""
-  },
-  "Discovery.Kids.br": {
-   "name": "Discovery Kids",
-   "category": "movies_br2",
-   "source": ""
-  },
-  "Nickelodeon.br": {
-   "name": "Nickelodeon",
-   "category": "movies_br2",
-   "source": ""
-  },
-  "Canal.Cartoon.Network.(Argentina).ar": {
-   "name": "Canal Cartoon Network (Argentina)",
-   "category": "movies_ar1",
-   "source": ""
-  },
-  "Canal.Cartoonito.(Argentina).ar": {
-   "name": "Canal Cartoonito (Argentina)",
-   "category": "movies_ar1",
-   "source": ""
-  },
   "Canal.Cinecanal.(Argentina).ar": {
    "name": "Canal Cinecanal (Argentina)",
-   "category": "movies_ar1",
-   "source": ""
-  },
-  "Canal.Discovery.Kids.(Argentina).ar": {
-   "name": "Canal Discovery Kids (Argentina)",
-   "category": "movies_ar1",
-   "source": ""
-  },
-  "Canal.Disney.Channel.(Argentina).ar": {
-   "name": "Canal Disney Channel (Argentina)",
-   "category": "movies_ar1",
-   "source": ""
-  },
-  "Canal.Disney.Junior.(Argentina).ar": {
-   "name": "Canal Disney Junior (Argentina)",
    "category": "movies_ar1",
    "source": ""
   },
@@ -19463,23 +19018,8 @@
    "category": "movies_ar1",
    "source": ""
   },
-  "ABCKidsPerth.au": {
-   "name": "ABC Kids Perth",
-   "category": "movies_au1",
-   "source": ""
-  },
   "SBSWorldMoviesPerth.au": {
    "name": "SBS World Movies Perth",
-   "category": "movies_au1",
-   "source": ""
-  },
-  "NickelodeonPerth.au": {
-   "name": "Nickelodeon Perth",
-   "category": "movies_au1",
-   "source": ""
-  },
-  "ABCKidsSydney.au": {
-   "name": "ABC Kids Sydney",
    "category": "movies_au1",
    "source": ""
   },
@@ -19488,28 +19028,8 @@
    "category": "movies_au1",
    "source": ""
   },
-  "NickelodeonSydney.au": {
-   "name": "Nickelodeon Sydney",
-   "category": "movies_au1",
-   "source": ""
-  },
-  "ABCKidsBrisbane.au": {
-   "name": "ABC Kids Brisbane",
-   "category": "movies_au1",
-   "source": ""
-  },
   "SBSWorldMoviesBrisbane.au": {
    "name": "SBS World Movies Brisbane",
-   "category": "movies_au1",
-   "source": ""
-  },
-  "NickelodeonBrisbane.au": {
-   "name": "Nickelodeon Brisbane",
-   "category": "movies_au1",
-   "source": ""
-  },
-  "ABCKidsAdelaide.au": {
-   "name": "ABC Kids Adelaide",
    "category": "movies_au1",
    "source": ""
   },
@@ -19518,38 +19038,13 @@
    "category": "movies_au1",
    "source": ""
   },
-  "NickelodeonAdelaide.au": {
-   "name": "Nickelodeon Adelaide",
-   "category": "movies_au1",
-   "source": ""
-  },
-  "ABCKidsMelbourne.au": {
-   "name": "ABC Kids Melbourne",
-   "category": "movies_au1",
-   "source": ""
-  },
   "SBSWorldMoviesMelbourne.au": {
    "name": "SBS World Movies Melbourne",
    "category": "movies_au1",
    "source": ""
   },
-  "NickelodeonMelbourne.au": {
-   "name": "Nickelodeon Melbourne",
-   "category": "movies_au1",
-   "source": ""
-  },
-  "ABCKidsHobart.au": {
-   "name": "ABC Kids Hobart",
-   "category": "movies_au1",
-   "source": ""
-  },
   "SBSWorldMoviesHobart.au": {
    "name": "SBS World Movies Hobart",
-   "category": "movies_au1",
-   "source": ""
-  },
-  "NickelodeonHobart.au": {
-   "name": "Nickelodeon Hobart",
    "category": "movies_au1",
    "source": ""
   },
@@ -19628,11 +19123,6 @@
    "category": "movies_au1",
    "source": ""
   },
-  "Kids.au": {
-   "name": "Kids",
-   "category": "movies_au1",
-   "source": ""
-  },
   "MovieStoreAVC.au": {
    "name": "Movie Store AVC",
    "category": "movies_au1",
@@ -19648,28 +19138,13 @@
    "category": "movies_au1",
    "source": ""
   },
-  "CartoonNetwork.au": {
-   "name": "Cartoon Network",
-   "category": "movies_au1",
-   "source": ""
-  },
   "Al.Jazeera.nz": {
    "name": "Al Jazeera",
    "category": "movies_nz1",
    "source": ""
   },
-  "Cartoon.Network.nz": {
-   "name": "Cartoon Network",
-   "category": "movies_nz1",
-   "source": ""
-  },
   "HBO.nz": {
    "name": "HBO",
-   "category": "movies_nz1",
-   "source": ""
-  },
-  "Nickelodeon.nz": {
-   "name": "Nickelodeon",
    "category": "movies_nz1",
    "source": ""
   },
@@ -19718,11 +19193,6 @@
    "category": "movies_in1",
    "source": ""
   },
-  "Cartoon.Network.Telugu.in": {
-   "name": "Cartoon Network Telugu",
-   "category": "movies_in1",
-   "source": ""
-  },
   "B4U.Music.in": {
    "name": "B4U Music",
    "category": "movies_in1",
@@ -19765,21 +19235,6 @@
   },
   "Sony.Ten.5.in": {
    "name": "Sony Ten 5",
-   "category": "movies_in1",
-   "source": ""
-  },
-  "Nickelodeon.Jr..in": {
-   "name": "Nickelodeon Jr.",
-   "category": "movies_in1",
-   "source": ""
-  },
-  "Discovery.Kids.Tamil.in": {
-   "name": "Discovery Kids Tamil",
-   "category": "movies_in1",
-   "source": ""
-  },
-  "Discovery.Kids.2.in": {
-   "name": "Discovery Kids 2",
    "category": "movies_in1",
    "source": ""
   },
@@ -19830,16 +19285,6 @@
   },
   "Maha.Movies.in": {
    "name": "Maha Movies",
-   "category": "movies_in1",
-   "source": ""
-  },
-  "Cartoon.Network.Hindi.in": {
-   "name": "Cartoon Network Hindi",
-   "category": "movies_in1",
-   "source": ""
-  },
-  "Cartoon.Network.Tamil.in": {
-   "name": "Cartoon Network Tamil",
    "category": "movies_in1",
    "source": ""
   },
@@ -19963,11 +19408,6 @@
    "category": "movies_in1",
    "source": ""
   },
-  "Power.Kids.TV.in": {
-   "name": "Power Kids TV",
-   "category": "movies_in1",
-   "source": ""
-  },
   "Zee.Telugu.News.in": {
    "name": "Zee Telugu News",
    "category": "movies_in1",
@@ -20053,31 +19493,6 @@
    "category": "movies_za1",
    "source": ""
   },
-  "Cartoon.Network.HD.za": {
-   "name": "Cartoon Network HD",
-   "category": "movies_za1",
-   "source": ""
-  },
-  "Cartoonito.za": {
-   "name": "Cartoonito",
-   "category": "movies_za1",
-   "source": ""
-  },
-  "Disney.Channel.za": {
-   "name": "Disney Channel",
-   "category": "movies_za1",
-   "source": ""
-  },
-  "Nickelodeon.za": {
-   "name": "Nickelodeon",
-   "category": "movies_za1",
-   "source": ""
-  },
-  "Disney.Junior.za": {
-   "name": "Disney Junior",
-   "category": "movies_za1",
-   "source": ""
-  },
   "Al.Jazeera.za": {
    "name": "Al Jazeera",
    "category": "movies_za1",
@@ -20160,16 +19575,6 @@
   },
   "Al.Jazeera.English.HD.my": {
    "name": "Al Jazeera English HD",
-   "category": "movies_my1",
-   "source": ""
-  },
-  "Cartoon.Network.HD.my": {
-   "name": "Cartoon Network HD",
-   "category": "movies_my1",
-   "source": ""
-  },
-  "Nickelodeon.HD.my": {
-   "name": "Nickelodeon HD",
    "category": "movies_my1",
    "source": ""
   },
@@ -20263,38 +19668,8 @@
    "category": "movies_sg1",
    "source": ""
   },
-  "Cartoon.Network.(HD).sg": {
-   "name": "Cartoon Network (HD)",
-   "category": "movies_sg1",
-   "source": ""
-  },
-  "Cartoonito.(HD).sg": {
-   "name": "Cartoonito (HD)",
-   "category": "movies_sg1",
-   "source": ""
-  },
-  "Nickelodeon.Asia.HD.sg": {
-   "name": "Nickelodeon Asia HD",
-   "category": "movies_sg1",
-   "source": ""
-  },
   "Al.Jazeera.English.HD.th": {
    "name": "Al Jazeera English HD",
-   "category": "movies_th1",
-   "source": ""
-  },
-  "Boomerang.(Thai).th": {
-   "name": "Boomerang (Thai)",
-   "category": "movies_th1",
-   "source": ""
-  },
-  "Cartoon.Network.th": {
-   "name": "Cartoon Network",
-   "category": "movies_th1",
-   "source": ""
-  },
-  "Cartoonito.th": {
-   "name": "Cartoonito",
    "category": "movies_th1",
    "source": ""
   },
@@ -20320,11 +19695,6 @@
   },
   "HBO.th": {
    "name": "HBO",
-   "category": "movies_th1",
-   "source": ""
-  },
-  "Nickelodeon.th": {
-   "name": "Nickelodeon",
    "category": "movies_th1",
    "source": ""
   },
@@ -20368,16 +19738,6 @@
    "category": "movies_ph2",
    "source": ""
   },
-  "Moonbug.Kids.ph": {
-   "name": "Moonbug Kids",
-   "category": "movies_ph2",
-   "source": ""
-  },
-  "Nickelodeon.SD.ph": {
-   "name": "Nickelodeon SD",
-   "category": "movies_ph2",
-   "source": ""
-  },
   "STUDIOUNIVERSAL.ph": {
    "name": "STUDIOUNIVERSAL",
    "category": "movies_ph2",
@@ -20413,11 +19773,6 @@
    "category": "movies_ph2",
    "source": ""
   },
-  "KBS.Kids.kr": {
-   "name": "KBS Kids",
-   "category": "movies_kr1",
-   "source": ""
-  },
   "CINEF.kr": {
    "name": "CINEF",
    "category": "movies_kr1",
@@ -20450,11 +19805,6 @@
   },
   "Animax.hk": {
    "name": "Animax",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "Nickelodeon.hk": {
-   "name": "Nickelodeon",
    "category": "movies_hk1",
    "source": ""
   },
@@ -20505,11 +19855,6 @@
   },
   "CINEMAX.hk": {
    "name": "CINEMAX",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "Cartoon.Network.hk": {
-   "name": "Cartoon Network",
    "category": "movies_hk1",
    "source": ""
   },
