@@ -155,7 +155,13 @@ FILLER = re.compile(
     r"motorshow.*|wdsc highlights.*|televenta.*|tv ?shop.*|shopping.*|"
     r"(ctv|breaking|top|hit|best) music.*|music (show|hits|videos).*|"
     r".*\b(news|noticias|nachrichten)\b.*|news(hour|room|desk|line).*|tnt buzz|"
-    r"hollywood one on one.*|cinema news.*)$", re.I)
+    r"hollywood one on one.*|cinema news.*|hollywood on set.*|"
+    r"hbo movies|film aksion|závěr vysílání|courts métrages|"
+    r"filmové minuty|24h/24.*|vivez le meilleur.*|मूवी|"
+    r"imam .* reading|.*\b(quran|fiqh)\b.*|sabah.*|"
+    r"dreamy nights|art, activity.*|magical first discoveries|"
+    r"imagination playground|good-morning stretch|family fun time.*|"
+    r"relax and unwind|topics of interest.*|ask (zad|with).*)$", re.I)
 
 
 def title_variants(t):
@@ -321,8 +327,14 @@ class TMDB:
         saw_results = saw_poster = False
         for q in title_variants(title):
             arabic_hint = hint.startswith("ar")
+            script_lang = next((code for pat, code in (
+                (r"[\uAC00-\uD7A3]", "ko"), (r"[\u0370-\u03FF]", "el"),
+                (r"[\u0590-\u05FF]", "he"), (r"[\u0900-\u097F]", "hi"),
+                (r"[\u0E00-\u0E7F]", "th"), (r"[\u0400-\u04FF]", "ru"),
+                (r"[\u4E00-\u9FFF]", "zh")) if re.search(pat, q)), None)
             langs = ("ar", "en-US") if (arabic_hint or
-                     re.search(r"[\u0600-\u06FF]", q)) else ("en-US",)
+                     re.search(r"[\u0600-\u06FF]", q)) else \
+                    ((script_lang, "en-US") if script_lang else ("en-US",))
             kinds = ("tv", "movie") if hint.endswith("tv") else ("movie", "tv")
             for kind in kinds:
                 for lang in langs:
@@ -331,7 +343,7 @@ class TMDB:
                                         include_adult="false")
                     except Exception:
                         continue
-                    for r in data.get("results", [])[:10]:
+                    for r in data.get("results", [])[:20]:
                         saw_results = True
                         if not r.get("poster_path"):
                             continue
@@ -367,12 +379,12 @@ class TMDB:
         # ونختار الأفضل ترتيباً بين الموثّقين لا أولهم (Behálózva:
         # Dragnet فيلم بترجمة مجرية دقيقة مقابل مسلسل باسم بديل دقيق)
         verified = []
-        for c in ordered[:10]:
+        for c in ordered[:12]:
             for n in self._alt_names(c[1], c[2]["id"]):
                 s = max(self._sim(title, n), self._sim(c[3], n))
                 if s > c[0]:
                     c[0] = s
-            if c[0] >= 0.82:
+            if c[0] >= 0.80:
                 verified.append(c)
         if verified:
             c = max(verified, key=rank)

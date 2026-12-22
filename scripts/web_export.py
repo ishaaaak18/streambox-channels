@@ -79,9 +79,8 @@ def main():
                     while sid in used_sbx and used_sbx[sid] != ch_id:
                         sid = f"{base}_{code}{n}" if code else f"{base}_{n}"
                         n += 1
-                    suffix = code.upper() if code else sid.rsplit("_", 1)[-1]
-                    if not name.rstrip().endswith(f"({suffix})"):
-                        name = f"{name} ({suffix})"
+                    if code and not name.rstrip().endswith(f"({code.upper()})"):
+                        name = f"{name} ({code.upper()})"
                 used_sbx[sid] = ch_id
                 used_names[name.lower()] = ch_id
                 channels[ch_id] = {"sbx_id": sid, "name": name}
