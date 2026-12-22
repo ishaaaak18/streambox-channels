@@ -154,7 +154,7 @@ FILLER = re.compile(
     r"world of freesports|the outdoor sports show|gearing up|"
     r"motorshow.*|wdsc highlights.*|televenta.*|tv ?shop.*|shopping.*|"
     r"(ctv|breaking|top|hit|best) music.*|music (show|hits|videos).*|"
-    r".*\b(news|noticias|nachrichten)\b.*|tnt buzz|"
+    r".*\b(news|noticias|nachrichten)\b.*|news(hour|room|desk|line).*|tnt buzz|"
     r"hollywood one on one.*|cinema news.*)$", re.I)
 
 
@@ -563,7 +563,7 @@ def main():
                    ("poster", "title", "original_title", "year", "rating",
                     "runtime", "genres", "type", "tmdb_id")}
         ov = (v.get("overview") or "").strip()
-        slim[k]["overview"] = ov[:220]
+        slim[k]["overview"] = ov[:140]
     slim_payload = {"generated_at": payload["generated_at"], "source": SOURCE,
                     "stats": payload["stats"], "posters": slim}
     slim_path = base / "posters-slim.json"

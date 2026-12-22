@@ -24,7 +24,7 @@ ARABIC_BRANDS = ["rotana cinema","rotana aflam","rotana drama","rotana comedy",
  "mbc 2","mbc 4","mbc drama","mbc bollywood","mbc action","mbc 3","on drama","cbc drama",
  "dmc drama","bein movies","osn","aflam","spacetoon","space toon","majid","rotana kids",
  "shasha","beirut","nile drama","sada el balad","kanal d","al nahar",
- "mbc masr","rotana","zee","osn","bein","سينما","أفلام","افلام","مسلسل","دراما"]
+ "mbc masr","rotana","osn","bein movies","سينما","أفلام","افلام","مسلسل","دراما"]
 ANIME = ["anime","animax","crunchyroll","spacetoon","space toon"]
 KIDS = ["kids","cartoon","boomerang","nickelodeon","nick jr","nicktoons","disney",
  "junior","majid","mbc 3","rotana kids","baby tv","babyfirst","toon","cartoonito",
@@ -55,7 +55,7 @@ def classify(name):
     """يعيد (arabic, category) أو None. الأنمي/الأطفال قبل الاستبعاد
     حتى لا يحذف 'music' قناة أطفال، لكن Nick Music تبقى خارجاً."""
     n = clean(name).lower()
-    if "music" in n or "news" in n:
+    if "music" in n or "news" in n or "jazeera" in n or "tehzeeb" in n:
         return None
     # نسخ مكررة الجدول: إزاحة ساعة/منطقة زمنية/بث بديل لا تضيف إلا تكراراً
     if re.search(r"\+1\b|\(pacific\)|west stream|\(hd feed\)", n):
@@ -118,8 +118,10 @@ def main(src, outdir):
         chans = []
         for c in sorted(days[date].values(), key=lambda c: c["name"].lower()):
             c["programmes"].sort(key=lambda p: p["start"])
-            sig = (c["name"].lower(),
-                   tuple((p["start"], p["stop"], p["title"]) for p in c["programmes"]))
+            # جدول مطابق تماماً ولو اختلف الاسم = دليل نائب مكرر (Al Shasha ×6)
+            sig = tuple((p["start"], p["stop"], p["title"]) for p in c["programmes"])
+            if len(sig) < 5:
+                sig = (c["name"].lower(), sig)
             if sig in seen_sig:
                 continue
             seen_sig[sig] = c

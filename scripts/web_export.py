@@ -62,6 +62,7 @@ def main():
     horizon = now + timedelta(days=4)  # aggregator prunes to today0+4d; goal: full week
     channels, programmes = {}, {}
     used_sbx = {}
+    used_names = {}
     with gzip.open(EPG, "rb") as f:
         for _, elem in ET.iterparse(f, events=("end",)):
             if elem.tag == "channel":
@@ -70,16 +71,19 @@ def main():
                 ch_id = elem.get("id") or ""
                 base = sbx_id(name)
                 sid = base
-                if sid in used_sbx and used_sbx[sid] != ch_id:
+                if (sid in used_sbx and used_sbx[sid] != ch_id) or \
+                        (name.lower() in used_names and used_names[name.lower()] != ch_id):
                     code = ch_id.rsplit("@", 1)[1].lower() if "@" in ch_id else ""
                     sid = f"{base}_{code}" if code else base
                     n = 2
                     while sid in used_sbx and used_sbx[sid] != ch_id:
                         sid = f"{base}_{code}{n}" if code else f"{base}_{n}"
                         n += 1
-                    if code and not name.rstrip().endswith(f"({code.upper()})"):
-                        name = f"{name} ({code.upper()})"
+                    suffix = code.upper() if code else sid.rsplit("_", 1)[-1]
+                    if not name.rstrip().endswith(f"({suffix})"):
+                        name = f"{name} ({suffix})"
                 used_sbx[sid] = ch_id
+                used_names[name.lower()] = ch_id
                 channels[ch_id] = {"sbx_id": sid, "name": name}
                 programmes.setdefault(sid, [])
                 elem.clear()
