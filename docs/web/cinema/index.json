@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-22T16:31:40.986325+00:00",
- "source_generated_at": "2026-12-22T16:31:21.383386+00:00",
+ "generated_at": "2026-12-22T19:31:46.248492+00:00",
+ "source_generated_at": "2026-12-22T19:31:26.468075+00:00",
  "timezone": "Africa/Algiers",
  "goal_days": 7,
  "available_days": 5,
@@ -8,17 +8,17 @@
   {
    "date": "2026-12-22",
    "file": "cinema-2026-12-22.json",
-   "channels": 434,
-   "first_start": "2026-12-22T13:33:00+00:00",
+   "channels": 463,
+   "first_start": "2026-12-22T16:32:00+00:00",
    "last_stop": "2026-12-23T02:45:00+00:00",
-   "arabic_channels": 64,
+   "arabic_channels": 69,
    "categories": {
-    "movie": 362,
+    "movie": 383,
     "kids": 38,
-    "series": 27,
+    "series": 35,
     "anime": 7
    },
-   "programmes": 3307
+   "programmes": 2371
   },
   {
    "date": "2026-12-23",
@@ -33,7 +33,7 @@
     "series": 27,
     "anime": 6
    },
-   "programmes": 8454
+   "programmes": 8459
   },
   {
    "date": "2026-12-24",
@@ -41,44 +41,44 @@
    "channels": 423,
    "first_start": "2026-12-23T23:00:00+00:00",
    "last_stop": "2026-12-25T02:30:00+00:00",
-   "arabic_channels": 62,
+   "arabic_channels": 61,
    "categories": {
     "movie": 353,
     "kids": 38,
     "series": 26,
     "anime": 6
    },
-   "programmes": 7374
+   "programmes": 7614
   },
   {
    "date": "2026-12-25",
    "file": "cinema-2026-12-25.json",
-   "channels": 348,
+   "channels": 385,
    "first_start": "2026-12-24T23:00:00+00:00",
    "last_stop": "2026-12-26T02:35:00+00:00",
-   "arabic_channels": 55,
+   "arabic_channels": 54,
    "categories": {
-    "movie": 296,
-    "kids": 21,
+    "movie": 331,
+    "kids": 23,
     "series": 25,
     "anime": 6
    },
-   "programmes": 3330
+   "programmes": 3932
   },
   {
    "date": "2026-12-26",
    "file": "cinema-2026-12-26.json",
-   "channels": 73,
+   "channels": 79,
    "first_start": "2026-12-25T23:00:00+00:00",
    "last_stop": "2026-12-26T03:00:00+00:00",
    "arabic_channels": 41,
    "categories": {
-    "movie": 51,
+    "movie": 56,
     "series": 19,
-    "kids": 2,
+    "kids": 3,
     "anime": 1
    },
-   "programmes": 81
+   "programmes": 87
   }
  ]
 }
