@@ -130,6 +130,16 @@ ALIASES = {
     "the boss omar harb": "الريس عمر حرب", "qoloub ananiah": "قلوب أنانية",
 }
 
+# قاموس موسّع خارجي (2026-12-22): مفاتيح norm_title -> بحث موثّق،
+# يُولّد بفحص TMDB فعلي لكل مدخل قبل إدخاله، فيتسع بلا تضخيم الكود.
+try:
+    _extra = json.loads((pathlib.Path(__file__).resolve().parent
+                         / "title_aliases.json").read_text(encoding="utf-8"))
+    if isinstance(_extra, dict):
+        ALIASES.update({norm_title(k): v for k, v in _extra.items() if v})
+except Exception:
+    pass
+
 # حشو دليل لا عمل له: يُستبعد من العناوين أصلاً (لا بوستر له بطبيعته)
 FILLER = re.compile(
     r"^(unknown( show)?|tv guide is not available|channel no longer available|"
@@ -142,7 +152,10 @@ FILLER = re.compile(
     r"todavía es un misterio|director.s premiere|arabwood|"
     r"rotana sport.*|films and stars|royal documentaries|"
     r"world of freesports|the outdoor sports show|gearing up|"
-    r"motorshow.*|wdsc highlights.*)$", re.I)
+    r"motorshow.*|wdsc highlights.*|televenta.*|tv ?shop.*|shopping.*|"
+    r"(ctv|breaking|top|hit|best) music.*|music (show|hits|videos).*|"
+    r".*\b(news|noticias|nachrichten)\b.*|tnt buzz|"
+    r"hollywood one on one.*|cinema news.*)$", re.I)
 
 
 def title_variants(t):
@@ -179,16 +192,38 @@ def title_variants(t):
         add(x.rsplit(" - ", 1)[0])
     add(x.replace("'", ""))
     add(re.sub(r"^(the|a|an|el|al)\s+", "", x, flags=re.I))
+    # ذيول موسم/حلقة/سنة بأشكال الدليل المختلفة
+    y = re.sub(r"\s+(S\d{1,2}|Season \d+|Ep\.?\s*\d+|E\d{1,3}|#\d+|"
+               r"الموسم\s*\d+.*|الحلقة\s*\d+.*|Episode\s*\d+.*)$", "", x, flags=re.I)
+    y = re.sub(r"\s+(19|20)\d{2}$", "", y)
+    y = re.sub(r"\s+(II|III|IV|V|VI|VII|VIII|IX|X)\.?$", "", y)
+    add(y)
+    if " | " in x:
+        for part in x.split(" | "):
+            add(part)
+    m2 = re.search(r"\(([^()]{3,})\)", x)  # العنوان الأصلي بين قوسين
+    if m2:
+        add(m2.group(1))
+        add(re.sub(r"\s*\([^()]*\)", "", x))
+    # طيّ نقل صوتي كاستعلام بحث: el/al، ou/u، ee/i، مضاعفات، ah/a
+    f = re.sub(r"\b(el|il|ul)\b", "al", y, flags=re.I)
+    f = f.replace("ou", "u").replace("oo", "u").replace("ee", "i")
+    f = re.sub(r"(.)\1+", r"\1", f)
+    f = re.sub(r"ah\b", "a", f, flags=re.I)
+    if f.lower() != y.lower():
+        add(f)
     for cand in [t, x] + vs:
         alias = ALIASES.get(norm_title(cand))
         if alias:
             add(alias)
             break
-    return vs[:7]
+    return vs[:9]
 
 
 def clean_query(t):
     t = re.sub(r"\bS\d{1,2}E\d{1,3}\b.*$", "", str(t or ""), flags=re.I)
+    t = re.sub(r"\s+(الموسم|الحلقة)\s*\d+.*$", "", t)
+    t = re.sub(r"\s+Episode\s*\d+.*$", "", t, flags=re.I)
     t = re.sub(r"\(\d{4}\)|\[.*?\]", "", t)
     return " ".join(t.split()).strip(" -–—:")
 
@@ -249,9 +284,14 @@ class TMDB:
                 raise
 
     def _sim(self, a, b):
+        na, nb = norm_title(a), norm_title(b)
+        ta, tb = set(na.split()), set(nb.split())
+        token = 1.0 if ta and ta == tb else (
+            len(ta & tb) / max(1, len(ta | tb)) if ta and tb else 0)
         return max(
-            difflib.SequenceMatcher(None, norm_title(a), norm_title(b)).ratio(),
-            difflib.SequenceMatcher(None, fold_translit(a), fold_translit(b)).ratio())
+            difflib.SequenceMatcher(None, na, nb).ratio(),
+            difflib.SequenceMatcher(None, fold_translit(a), fold_translit(b)).ratio(),
+            token if token >= 0.8 else 0)
 
     def _alt_names(self, kind, tmdb_id):
         """أسماء العمل البديلة والمترجمة: بحث TMDB يطابق العنوان المحلي
@@ -280,8 +320,10 @@ class TMDB:
         cands = {}   # (kind,id) -> [sim, kind, result, query]
         saw_results = saw_poster = False
         for q in title_variants(title):
-            langs = ("ar", "en-US") if re.search(r"[\u0600-\u06FF]", q) else ("en-US",)
-            kinds = ("tv", "movie") if hint == "tv" else ("movie", "tv")
+            arabic_hint = hint.startswith("ar")
+            langs = ("ar", "en-US") if (arabic_hint or
+                     re.search(r"[\u0600-\u06FF]", q)) else ("en-US",)
+            kinds = ("tv", "movie") if hint.endswith("tv") else ("movie", "tv")
             for kind in kinds:
                 for lang in langs:
                     try:
@@ -312,8 +354,8 @@ class TMDB:
             date = r.get("release_date") or r.get("first_air_date") or ""
             return sim + (0.1 if year and date[:4] == year else
                           -0.25 if year and date[:4] else 0) \
-                + (0.03 if hint == "ar" and r.get("original_language") == "ar" else 0) \
-                + (0.05 if hint in ("tv", "movie") and kind == hint else 0) \
+                + (0.03 if hint.startswith("ar") and r.get("original_language") == "ar" else 0) \
+                + (0.05 if hint.endswith(kind) else 0) \
                 + min(r.get("popularity") or 0, 50) / 5000
 
         ordered = sorted(cands.values(), key=rank, reverse=True)
@@ -325,12 +367,12 @@ class TMDB:
         # ونختار الأفضل ترتيباً بين الموثّقين لا أولهم (Behálózva:
         # Dragnet فيلم بترجمة مجرية دقيقة مقابل مسلسل باسم بديل دقيق)
         verified = []
-        for c in ordered[:8]:
+        for c in ordered[:10]:
             for n in self._alt_names(c[1], c[2]["id"]):
                 s = max(self._sim(title, n), self._sim(c[3], n))
                 if s > c[0]:
                     c[0] = s
-            if c[0] >= 0.85:
+            if c[0] >= 0.82:
                 verified.append(c)
         if verified:
             c = max(verified, key=rank)
@@ -429,10 +471,13 @@ def main():
                     k = norm_title(q)
                     titles.setdefault(k, q)
                     name = (c.get("name") or "").lower()
-                    hint = ("tv" if "drama" in name else
-                            "movie" if any(w in name for w in
-                                           ("cinema", "aflam", "movies", "film"))
-                            else "ar" if c.get("arabic") else "")
+                    cat = c.get("category") or ""
+                    kind_hint = ("tv" if cat in ("series", "anime", "kids")
+                                 or "drama" in name else
+                                 "movie" if cat == "movie" or any(
+                                     w in name for w in
+                                     ("cinema", "aflam", "movies", "film")) else "")
+                    hint = ("ar-" + kind_hint) if c.get("arabic") else kind_hint
                     if hint and k not in hints:
                         hints[k] = hint
     posters = {}
@@ -511,6 +556,22 @@ def main():
                               separators=(",", ":")), encoding="utf-8")
     tmp.replace(out_path)
     print(payload["stats"], "->", out_path)
+    # نسخة مخففة للهاتف: بلا طاقم/مقاطع/خلفيات، وصف قصير فقط
+    slim = {}
+    for k, v in posters.items():
+        slim[k] = {f: v.get(f) for f in
+                   ("poster", "title", "original_title", "year", "rating",
+                    "runtime", "genres", "type", "tmdb_id")}
+        ov = (v.get("overview") or "").strip()
+        slim[k]["overview"] = ov[:220]
+    slim_payload = {"generated_at": payload["generated_at"], "source": SOURCE,
+                    "stats": payload["stats"], "posters": slim}
+    slim_path = base / "posters-slim.json"
+    tmp2 = slim_path.with_suffix(".json.tmp")
+    tmp2.write_text(json.dumps(slim_payload, ensure_ascii=False,
+                               separators=(",", ":")), encoding="utf-8")
+    tmp2.replace(slim_path)
+    print("slim ->", slim_path, slim_path.stat().st_size)
     # الأشخاص بعده مباشرة: سير العمل اليومي يستدعي هذا الملف وحده،
     # فربط people هنا يغني عن تعديل ملف سير العمل. فشله لا يكسر الملصقات.
     try:

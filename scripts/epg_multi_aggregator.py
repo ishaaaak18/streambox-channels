@@ -136,7 +136,8 @@ ARAB_CATEGORIES = {"arab_ae", "arab_sa", "sports"}  # sports = beIN (Arabic-lang
 # download/parse (measured 50 MB gz unfiltered vs ~1.4 MB for the old file).
 MOVIE_CHANNEL_RE = re.compile(
     r"movie|cinema|cinemax|film|hbo|canal\+|ciné|cine|amc|tcm|paramount|"
-    r"warner|universal|sony|zee|b4u|telecine|filmbox|star movies|fox movies",
+    r"warner|universal|sony|zee|b4u|telecine|filmbox|star movies|fox movies|"
+    r"anime|animax|crunchyroll|cartoon|boomerang|disney|nickelodeon|spacetoon|kids",
     re.IGNORECASE,
 )
 
@@ -241,6 +242,20 @@ def main():
             src_programmes = 0
             movie_only = src.get("movie_only", False)
             allowed_ids = set()
+            id_map = {}  # معرف المصدر الأصلي -> المعرف النهائي الفريد
+            def final_id(ch_id):
+                # نفس المعرف من مصدر آخر = جدول دولة أخرى: لا دمج بالاسم/المعرف،
+                # بل معرف مستقل بلاحقة المصدر حتى لا تتداخل الأحداث الجارية كذباً.
+                if ch_id not in id_map:
+                    if ch_id in channels:
+                        cand = f"{ch_id}@{src['code']}"
+                        n = 2
+                        while cand in channels:
+                            cand = f"{ch_id}@{src['code']}{n}"; n += 1
+                        id_map[ch_id] = cand
+                    else:
+                        id_map[ch_id] = ch_id
+                return id_map[ch_id]
             try:
                 # Pass 1: channels
                 for _event, elem in ET.iterparse(feed_path, events=("end",)):
@@ -253,11 +268,14 @@ def main():
                                 elem.clear()
                                 continue
                             allowed_ids.add(ch_id)
-                        if ch_id and ch_id not in channels:
-                            has_ar = any("\u0600" <= c <= "\u06ff" for c in name)
-                            channels[ch_id] = (ET.tostring(elem, encoding="utf-8"),
-                                               name, src["category"], has_ar)
-                            src_channels += 1
+                        if ch_id:
+                            fid = final_id(ch_id)
+                            if fid not in channels:
+                                has_ar = any("\u0600" <= c <= "\u06ff" for c in name)
+                                elem.set("id", fid)
+                                channels[fid] = (ET.tostring(elem, encoding="utf-8"),
+                                                   name, src["category"], has_ar)
+                                src_channels += 1
                         elem.clear()
                     elif elem.tag == "programme":
                         elem.clear()
@@ -273,9 +291,10 @@ def main():
                         continue
                     start = parse_xmltv_time(elem.get("start"))
                     stop = parse_xmltv_time(elem.get("stop"))
-                    if start is None or stop is None or stop <= window_start or start >= window_end:
+                    if start is None or stop is None or stop <= start or stop <= window_start or start >= window_end:
                         elem.clear()
                         continue
+                    elem.set("channel", final_id(elem.get("channel")))
                     title_el = elem.find("title")
                     title = (title_el.text or "") if title_el is not None else ""
                     key = (elem.get("channel"), elem.get("start"), elem.get("stop"), title)
@@ -347,7 +366,8 @@ def main():
         "total_channels": len(channels),
         "total_programmes": total_programmes,
         "channels": {
-            ch_id: {"name": name, "category": cat}
+            ch_id: {"name": name, "category": cat,
+                    "source": ch_id.rsplit("@", 1)[1] if "@" in ch_id else ""}
             for ch_id, (_xml, name, cat, _ar) in channels.items()
         },
         "_v2_stats": {
