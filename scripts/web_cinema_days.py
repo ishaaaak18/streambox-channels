@@ -23,7 +23,8 @@ ARABIC_BRANDS = ["rotana cinema","rotana aflam","rotana drama","rotana comedy",
  "rotana classic","rotana khal","art aflam","art cinema","zee aflam","zee alwan",
  "mbc 2","mbc 4","mbc drama","mbc bollywood","mbc action","mbc 3","on drama","cbc drama",
  "dmc drama","bein movies","osn","aflam","spacetoon","space toon","majid","rotana kids",
- "سينما","أفلام","افلام","مسلسل","دراما"]
+ "shasha","beirut","nile drama","sada el balad","kanal d","al nahar",
+ "mbc masr","rotana","zee","osn","bein","سينما","أفلام","افلام","مسلسل","دراما"]
 ANIME = ["anime","animax","crunchyroll","spacetoon","space toon"]
 KIDS = ["kids","cartoon","boomerang","nickelodeon","nick jr","nicktoons","disney",
  "junior","majid","mbc 3","rotana kids","baby tv","babyfirst","toon","cartoonito",
@@ -63,7 +64,13 @@ def classify(name):
     if any(x in n for x in ANIME):
         return arabic, "anime"
     if any(x in n for x in KIDS):
-        return arabic, "kids"
+        # أطفال: العربية والكبرى العالمية فقط، لا كل نسخة دولة مكررة
+        major = any(x in n for x in ("cartoon network","boomerang","nickelodeon",
+                    "nick jr","nicktoons","disney channel","disney junior",
+                    "disney xd","cartoonito","baby tv","spacetoon","space toon"))
+        if arabic or major:
+            return arabic, "kids"
+        return None
     if any(x in n for x in EXCLUDE):
         return None
     series = any(x in n for x in SERIES)

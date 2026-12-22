@@ -137,7 +137,7 @@ ARAB_CATEGORIES = {"arab_ae", "arab_sa", "sports"}  # sports = beIN (Arabic-lang
 MOVIE_CHANNEL_RE = re.compile(
     r"movie|cinema|cinemax|film|hbo|canal\+|ciné|cine|amc|tcm|paramount|"
     r"warner|universal|sony|zee|b4u|telecine|filmbox|star movies|fox movies|"
-    r"anime|animax|crunchyroll|cartoon|boomerang|disney|nickelodeon|spacetoon|kids",
+    r"anime|animax|crunchyroll|spacetoon",
     re.IGNORECASE,
 )
 
