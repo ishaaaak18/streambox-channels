@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-21T22:31:31.262307+00:00",
- "source_generated_at": "2026-12-21T22:31:11.653540+00:00",
+ "generated_at": "2026-12-22T01:31:33.640393+00:00",
+ "source_generated_at": "2026-12-22T01:31:14.217198+00:00",
  "timezone": "Africa/Algiers",
  "goal_days": 7,
- "available_days": 5,
+ "available_days": 6,
  "days": [
   {
    "date": "2026-12-21",
    "file": "cinema-2026-12-21.json",
-   "channels": 344,
-   "first_start": "2026-12-21T19:32:00+00:00",
-   "last_stop": "2026-12-22T06:00:00+00:00",
-   "arabic_channels": 32,
-   "programmes": 884
+   "channels": 64,
+   "first_start": "2026-12-21T22:32:00+00:00",
+   "last_stop": "2026-12-22T02:35:00+00:00",
+   "arabic_channels": 4,
+   "programmes": 77
   },
   {
    "date": "2026-12-22",
@@ -21,34 +21,43 @@
    "first_start": "2026-12-21T23:00:00+00:00",
    "last_stop": "2026-12-23T06:00:00+00:00",
    "arabic_channels": 32,
-   "programmes": 6431
+   "programmes": 6427
   },
   {
    "date": "2026-12-23",
    "file": "cinema-2026-12-23.json",
-   "channels": 347,
+   "channels": 350,
    "first_start": "2026-12-22T23:00:00+00:00",
    "last_stop": "2026-12-24T06:00:00+00:00",
    "arabic_channels": 32,
-   "programmes": 6055
+   "programmes": 6262
   },
   {
    "date": "2026-12-24",
    "file": "cinema-2026-12-24.json",
-   "channels": 320,
+   "channels": 340,
    "first_start": "2026-12-23T23:00:00+00:00",
    "last_stop": "2026-12-25T05:00:00+00:00",
    "arabic_channels": 29,
-   "programmes": 3498
+   "programmes": 5210
   },
   {
    "date": "2026-12-25",
    "file": "cinema-2026-12-25.json",
-   "channels": 61,
+   "channels": 204,
    "first_start": "2026-12-24T23:00:00+00:00",
-   "last_stop": "2026-12-25T02:40:00+00:00",
+   "last_stop": "2026-12-26T02:35:00+00:00",
    "arabic_channels": 23,
-   "programmes": 66
+   "programmes": 976
+  },
+  {
+   "date": "2026-12-26",
+   "file": "cinema-2026-12-26.json",
+   "channels": 12,
+   "first_start": "2026-12-25T23:00:00+00:00",
+   "last_stop": "2026-12-26T02:00:00+00:00",
+   "arabic_channels": 0,
+   "programmes": 12
   }
  ]
 }
