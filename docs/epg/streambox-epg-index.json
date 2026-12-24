@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T10:30:08.002326+00:00",
+ "generated_at": "2026-12-24T13:30:06.820339+00:00",
  "total_channels": 3974,
- "total_programmes": 353657,
+ "total_programmes": 351467,
  "channels": {
   "LifeS.us2": {
    "name": "LifeS",
@@ -19798,53 +19798,8 @@
    "category": "movies_hk1",
    "source": ""
   },
-  "HBO.hk": {
-   "name": "HBO",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "HBO.Hits.hk": {
-   "name": "HBO Hits",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "Sony.MAX.hk": {
-   "name": "Sony MAX",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "Zee.Cinema.International.hk": {
-   "name": "Zee Cinema International",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "MOVIE.MOVIE.hk": {
-   "name": "MOVIE MOVIE",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "Zee.News.hk": {
-   "name": "Zee News",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "Animax.hk": {
-   "name": "Animax",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "Sony.SAB.hk": {
-   "name": "Sony SAB",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "CINEMAX.hk": {
-   "name": "CINEMAX",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "Sony.TV.(India).hk": {
-   "name": "Sony TV (India)",
+  "Zee.TV.hk": {
+   "name": "Zee TV",
    "category": "movies_hk1",
    "source": ""
   },
@@ -19853,8 +19808,43 @@
    "category": "movies_hk1",
    "source": ""
   },
+  "HBO.Hits.hk": {
+   "name": "HBO Hits",
+   "category": "movies_hk1",
+   "source": ""
+  },
+  "Zee.Cinema.International.hk": {
+   "name": "Zee Cinema International",
+   "category": "movies_hk1",
+   "source": ""
+  },
+  "Sony.SAB.hk": {
+   "name": "Sony SAB",
+   "category": "movies_hk1",
+   "source": ""
+  },
+  "Sony.TV.(India).hk": {
+   "name": "Sony TV (India)",
+   "category": "movies_hk1",
+   "source": ""
+  },
+  "Sony.MAX.hk": {
+   "name": "Sony MAX",
+   "category": "movies_hk1",
+   "source": ""
+  },
   "Now.Baogu.Movies.hk": {
    "name": "Now Baogu Movies",
+   "category": "movies_hk1",
+   "source": ""
+  },
+  "Animax.hk": {
+   "name": "Animax",
+   "category": "movies_hk1",
+   "source": ""
+  },
+  "MOVIE.MOVIE.hk": {
+   "name": "MOVIE MOVIE",
    "category": "movies_hk1",
    "source": ""
   },
@@ -19863,8 +19853,18 @@
    "category": "movies_hk1",
    "source": ""
   },
-  "Zee.TV.hk": {
-   "name": "Zee TV",
+  "HBO.hk": {
+   "name": "HBO",
+   "category": "movies_hk1",
+   "source": ""
+  },
+  "Zee.News.hk": {
+   "name": "Zee News",
+   "category": "movies_hk1",
+   "source": ""
+  },
+  "CINEMAX.hk": {
+   "name": "CINEMAX",
    "category": "movies_hk1",
    "source": ""
   },
@@ -19879,6 +19879,6 @@
   "sources_failed": [],
   "arab_region_channels": 1023,
   "arabic_named_channels": 115,
-  "arab_region_programmes": 97079
+  "arab_region_programmes": 94919
  }
 }

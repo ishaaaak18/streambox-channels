@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T10:31:34.999613+00:00",
- "source_generated_at": "2026-12-24T10:31:15.406274+00:00",
+ "generated_at": "2026-12-24T13:31:34.239244+00:00",
+ "source_generated_at": "2026-12-24T13:31:14.794004+00:00",
  "timezone": "Africa/Algiers",
  "goal_days": 7,
  "available_days": 5,
@@ -8,17 +8,17 @@
   {
    "date": "2026-12-24",
    "file": "cinema-2026-12-24.json",
-   "channels": 427,
-   "first_start": "2026-12-24T07:32:00+00:00",
+   "channels": 428,
+   "first_start": "2026-12-24T10:32:00+00:00",
    "last_stop": "2026-12-25T02:30:00+00:00",
-   "arabic_channels": 61,
+   "arabic_channels": 62,
    "categories": {
-    "movie": 356,
+    "movie": 357,
     "kids": 38,
     "series": 26,
     "anime": 7
    },
-   "programmes": 5446
+   "programmes": 4357
   },
   {
    "date": "2026-12-25",
@@ -33,49 +33,52 @@
     "series": 27,
     "anime": 6
    },
-   "programmes": 8255
+   "programmes": 8304
   },
   {
    "date": "2026-12-26",
    "file": "cinema-2026-12-26.json",
-   "channels": 403,
+   "channels": 404,
    "first_start": "2026-12-25T23:00:00+00:00",
    "last_stop": "2026-12-27T02:30:00+00:00",
    "arabic_channels": 60,
    "categories": {
-    "movie": 339,
-    "kids": 32,
+    "movie": 338,
+    "kids": 34,
     "series": 26,
     "anime": 6
    },
-   "programmes": 6616
+   "programmes": 6817
   },
   {
    "date": "2026-12-27",
    "file": "cinema-2026-12-27.json",
-   "channels": 319,
+   "channels": 339,
    "first_start": "2026-12-26T23:00:00+00:00",
    "last_stop": "2026-12-28T04:40:00+00:00",
-   "arabic_channels": 44,
+   "arabic_channels": 50,
    "categories": {
-    "movie": 270,
-    "kids": 21,
-    "series": 23,
-    "anime": 5
+    "movie": 288,
+    "kids": 20,
+    "series": 25,
+    "anime": 6
    },
-   "programmes": 2167
+   "programmes": 3231
   },
   {
    "date": "2026-12-28",
    "file": "cinema-2026-12-28.json",
-   "channels": 25,
+   "channels": 70,
    "first_start": "2026-12-27T23:00:00+00:00",
    "last_stop": "2026-12-28T02:15:00+00:00",
-   "arabic_channels": 1,
+   "arabic_channels": 42,
    "categories": {
-    "movie": 25
+    "movie": 48,
+    "series": 19,
+    "kids": 2,
+    "anime": 1
    },
-   "programmes": 25
+   "programmes": 78
   }
  ]
 }
