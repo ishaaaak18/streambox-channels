@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-25T16:31:18.780492+00:00",
+ "source_generated_at": "2026-12-25T19:31:11.696378+00:00",
  "channels": [
   {
    "sbx_id": "sbx_fmacthd_v_film_action",
@@ -162,6 +162,20 @@
    "logo": "https://www.vertvcable.com/wp-content/uploads/2022/02/hboextreme.jpg"
   },
   {
+   "sbx_id": "sbx_canal_cinema",
+   "name": "Canal+ Cinéma",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "De force",
+     "start": "2026-12-28T23:05:00+00:00",
+     "stop": "2026-12-29T00:40:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/fvPoNEa.jpeg"
+  },
+  {
    "sbx_id": "sbx_cbc_drama",
    "name": "CBC Drama",
    "arabic": true,
@@ -174,6 +188,20 @@
     }
    ],
    "logo": "https://i.imgur.com/I8YdakH.png"
+  },
+  {
+   "sbx_id": "sbx_disney_channel_2",
+   "name": "Disney Channel",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Scrubs – Die Anfänger",
+     "start": "2026-12-28T23:50:00+00:00",
+     "stop": "2026-12-29T00:10:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/330px-2022_Disney_Channel_logo.svg.png"
   },
   {
    "sbx_id": "sbx_dmc_drama_2",
@@ -780,6 +808,47 @@
    "logo": "https://i.imgur.com/9JH6JSc.png"
   },
   {
+   "sbx_id": "sbx_sky_cinema_classics",
+   "name": "Sky Cinema Classics HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Steiner – Das Eiserne Kreuz 2. Teil",
+     "start": "2026-12-28T23:05:00+00:00",
+     "stop": "2026-12-29T00:55:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Sky_Cinema_Classics_DE_Logo_2020.svg/960px-Sky_Cinema_Classics_DE_Logo_2020.svg.png"
+  },
+  {
+   "sbx_id": "sbx_sky_cinema_family_2",
+   "name": "Sky Cinema Family HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Ananas Express",
+     "start": "2026-12-28T23:45:00+00:00",
+     "stop": "2026-12-29T01:45:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Sky_Cinema_Family_-_Logo_2021.svg/960px-Sky_Cinema_Family_-_Logo_2021.svg.png"
+  },
+  {
+   "sbx_id": "sbx_sky_cinema_highlights",
+   "name": "Sky Cinema Highlights HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Inferno",
+     "start": "2026-12-28T23:25:00+00:00",
+     "stop": "2026-12-29T01:25:00+00:00"
+    }
+   ]
+  },
+  {
    "sbx_id": "sbx_sky_movies_family",
    "name": "Sky Movies Family",
    "arabic": false,
@@ -881,6 +950,20 @@
     }
    ],
    "logo": "https://i.imgur.com/ga6EOsb.png"
+  },
+  {
+   "sbx_id": "sbx_warner_tv_film",
+   "name": "Warner TV Film",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Es: Kapitel 2",
+     "start": "2026-12-28T23:50:00+00:00",
+     "stop": "2026-12-29T02:30:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/U3PCFFJ.png"
   },
   {
    "sbx_id": "sbx_zee_aflam",
