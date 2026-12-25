@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-25T10:30:16.814122+00:00",
+ "generated_at": "2026-12-25T13:30:09.811404+00:00",
  "total_channels": 3974,
- "total_programmes": 352751,
+ "total_programmes": 350190,
  "channels": {
   "NTN24.us2": {
    "name": "NTN24",
@@ -19793,18 +19793,18 @@
    "category": "movies_kr1",
    "source": ""
   },
-  "Al.Jazeera.English.hk": {
-   "name": "Al Jazeera English",
+  "MOVIE.MOVIE.hk": {
+   "name": "MOVIE MOVIE",
    "category": "movies_hk1",
    "source": ""
   },
-  "Zee.TV.hk": {
-   "name": "Zee TV",
+  "HBO.Family.hk": {
+   "name": "HBO Family",
    "category": "movies_hk1",
    "source": ""
   },
-  "HBO.Signature.hk": {
-   "name": "HBO Signature",
+  "HBO.hk": {
+   "name": "HBO",
    "category": "movies_hk1",
    "source": ""
   },
@@ -19813,13 +19813,48 @@
    "category": "movies_hk1",
    "source": ""
   },
+  "Sony.SAB.hk": {
+   "name": "Sony SAB",
+   "category": "movies_hk1",
+   "source": ""
+  },
+  "Al.Jazeera.English.hk": {
+   "name": "Al Jazeera English",
+   "category": "movies_hk1",
+   "source": ""
+  },
+  "Now.Baogu.Movies.hk": {
+   "name": "Now Baogu Movies",
+   "category": "movies_hk1",
+   "source": ""
+  },
   "Zee.Cinema.International.hk": {
    "name": "Zee Cinema International",
    "category": "movies_hk1",
    "source": ""
   },
-  "Sony.SAB.hk": {
-   "name": "Sony SAB",
+  "CINEMAX.hk": {
+   "name": "CINEMAX",
+   "category": "movies_hk1",
+   "source": ""
+  },
+  "Zee.TV.hk": {
+   "name": "Zee TV",
+   "category": "movies_hk1",
+   "source": ""
+  },
+  "Zee.News.hk": {
+   "name": "Zee News",
+   "category": "movies_hk1",
+   "source": ""
+  },
+  "Animax.hk": {
+   "name": "Animax",
+   "category": "movies_hk1",
+   "source": ""
+  },
+  "HBO.Signature.hk": {
+   "name": "HBO Signature",
    "category": "movies_hk1",
    "source": ""
   },
@@ -19833,43 +19868,8 @@
    "category": "movies_hk1",
    "source": ""
   },
-  "Now.Baogu.Movies.hk": {
-   "name": "Now Baogu Movies",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "Animax.hk": {
-   "name": "Animax",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "MOVIE.MOVIE.hk": {
-   "name": "MOVIE MOVIE",
-   "category": "movies_hk1",
-   "source": ""
-  },
   "HITS.MOVIES.hk": {
    "name": "HITS MOVIES",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "HBO.hk": {
-   "name": "HBO",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "Zee.News.hk": {
-   "name": "Zee News",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "CINEMAX.hk": {
-   "name": "CINEMAX",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "HBO.Family.hk": {
-   "name": "HBO Family",
    "category": "movies_hk1",
    "source": ""
   }
@@ -19879,6 +19879,6 @@
   "sources_failed": [],
   "arab_region_channels": 1023,
   "arabic_named_channels": 115,
-  "arab_region_programmes": 97621
+  "arab_region_programmes": 95068
  }
 }
