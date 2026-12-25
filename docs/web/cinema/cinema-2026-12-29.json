@@ -1,8 +1,49 @@
 {
  "date": "2026-12-29",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-25T04:31:10.922000+00:00",
+ "source_generated_at": "2026-12-25T07:31:23.678255+00:00",
  "channels": [
+  {
+   "sbx_id": "sbx_fmacthd_v_film_action",
+   "name": "[FMACTHD] V Film Action HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Indiana Jones och de fördömdas tempel",
+     "start": "2026-12-28T23:10:00+00:00",
+     "stop": "2026-12-29T01:10:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/So0mOF8.png"
+  },
+  {
+   "sbx_id": "sbx_viahthd_v_film_hits",
+   "name": "[VIAHTHD] V Film Hits HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Christmas Retreat",
+     "start": "2026-12-28T23:00:00+00:00",
+     "stop": "2026-12-29T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ga6EOsb.png"
+  },
+  {
+   "sbx_id": "sbx_british_cinema",
+   "name": "British Cinema",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Alone in Berlin (?)",
+     "start": "2026-12-28T23:15:00+00:00",
+     "stop": "2026-12-29T01:00:00+00:00"
+    }
+   ]
+  },
   {
    "sbx_id": "sbx_canal_hbo_family_latinoamerica_2",
    "name": "Canal HBO Family Latinoamérica",
@@ -60,6 +101,165 @@
    "logo": "https://www.vertvcable.com/wp-content/uploads/2022/02/hboextreme.jpg"
   },
   {
+   "sbx_id": "sbx_film1_drama",
+   "name": "Film1 Drama",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Parthenope",
+     "start": "2026-12-28T23:45:00+00:00",
+     "stop": "2026-12-29T02:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/oqrnvib.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_action_2",
+   "name": "Foxtel Movies Action +2",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Great Wall (?)",
+     "start": "2026-12-28T23:00:00+00:00",
+     "stop": "2026-12-29T00:45:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/qQiGc63.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_family",
+   "name": "Foxtel Movies Family",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Croods: A New Age (?)",
+     "start": "2026-12-28T23:25:00+00:00",
+     "stop": "2026-12-29T01:05:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/iAs7Ohx.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_family_2",
+   "name": "Foxtel Movies Family +2",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "A Boy Called Christmas (?)",
+     "start": "2026-12-28T23:40:00+00:00",
+     "stop": "2026-12-29T01:25:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/iAs7Ohx.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_hits",
+   "name": "Foxtel Movies Hits",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "A Sweet Christmas Romance (?)",
+     "start": "2026-12-28T23:40:00+00:00",
+     "stop": "2026-12-29T01:15:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/Y7kIL1O.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_premiere_2",
+   "name": "Foxtel Movies Premiere +2",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Bugonia (?)",
+     "start": "2026-12-28T23:55:00+00:00",
+     "stop": "2026-12-29T02:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/AGYvJWi.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_romance",
+   "name": "Foxtel Movies Romance",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "50 First Dates (?)",
+     "start": "2026-12-28T23:55:00+00:00",
+     "stop": "2026-12-29T01:35:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/MPR2R3p.png"
+  },
+  {
+   "sbx_id": "sbx_hits_movies_3",
+   "name": "HITS MOVIES",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Coach Carter",
+     "start": "2026-12-28T23:00:00+00:00",
+     "stop": "2026-12-29T01:30:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/kyE3vXf.png"
+  },
+  {
+   "sbx_id": "sbx_en_mbc_action",
+   "name": "MBC Action",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Pure Outdoor",
+     "start": "2026-12-28T23:00:00+00:00",
+     "stop": "2026-12-28T23:30:00+00:00"
+    },
+    {
+     "title": "The Outdoor Sports Show",
+     "start": "2026-12-28T23:30:00+00:00",
+     "stop": "2026-12-29T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/OWZAghw.png"
+  },
+  {
+   "sbx_id": "sbx_en_mbc_masr_2",
+   "name": "MBC Masr 2",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Saherat Al Janoub",
+     "start": "2026-12-28T23:15:00+00:00",
+     "stop": "2026-12-29T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/KHo7Gtn.png"
+  },
+  {
+   "sbx_id": "sbx_en_movies_action",
+   "name": "Movies Action",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Doorman",
+     "start": "2026-12-28T23:38:08+00:00",
+     "stop": "2026-12-28T23:59:59+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/NIVhISa.png"
+  },
+  {
    "sbx_id": "sbx_sbs_world_movies_adelaide",
    "name": "SBS World Movies Adelaide",
    "arabic": false,
@@ -114,6 +314,104 @@
     }
    ],
    "logo": "https://i.imgur.com/9JH6JSc.png"
+  },
+  {
+   "sbx_id": "sbx_sky_movies_family",
+   "name": "Sky Movies Family",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "PAW Patrol: The Movie",
+     "start": "2026-12-28T23:14:00+00:00",
+     "stop": "2026-12-29T00:37:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/OJET50R.png"
+  },
+  {
+   "sbx_id": "sbx_sky_movies_greats",
+   "name": "Sky Movies Greats",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Stomp the Yard",
+     "start": "2026-12-28T23:00:00+00:00",
+     "stop": "2026-12-29T00:55:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/v8EVEZX.png"
+  },
+  {
+   "sbx_id": "sbx_sky_movies_premiere",
+   "name": "Sky Movies Premiere",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Warfare",
+     "start": "2026-12-28T23:15:00+00:00",
+     "stop": "2026-12-29T00:55:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ia6m44Q.png"
+  },
+  {
+   "sbx_id": "sbx_tap_movies",
+   "name": "TAP Movies HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Smurfs: The Lost Village",
+     "start": "2026-12-28T23:30:00+00:00",
+     "stop": "2026-12-29T01:15:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/0/06/TapMovies-ph.png"
+  },
+  {
+   "sbx_id": "sbx_v_film_action",
+   "name": "V film action",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Indiana Jones og templets forbandelse",
+     "start": "2026-12-28T23:10:00+00:00",
+     "stop": "2026-12-29T01:10:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/So0mOF8.png"
+  },
+  {
+   "sbx_id": "sbx_v_film_hits",
+   "name": "V film hits",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Christmas Retreat",
+     "start": "2026-12-28T23:00:00+00:00",
+     "stop": "2026-12-29T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ga6EOsb.png"
+  },
+  {
+   "sbx_id": "sbx_zee_cinema_2",
+   "name": "Zee Cinema",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "B.A. Pass 2",
+     "start": "2026-12-28T23:40:00+00:00",
+     "stop": "2026-12-29T02:20:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Zee_Cinema_2025.svg/960px-Zee_Cinema_2025.svg.png"
   }
  ]
 }
