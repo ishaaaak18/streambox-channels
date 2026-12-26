@@ -1,8 +1,35 @@
 {
  "date": "2026-12-30",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-26T04:31:24.225162+00:00",
+ "source_generated_at": "2026-12-26T07:31:11.437671+00:00",
  "channels": [
+  {
+   "sbx_id": "sbx_viahthd_v_film_hits",
+   "name": "[VIAHTHD] V Film Hits HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Destination Christmas",
+     "start": "2026-12-29T23:00:00+00:00",
+     "stop": "2026-12-30T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ga6EOsb.png"
+  },
+  {
+   "sbx_id": "sbx_british_cinema",
+   "name": "British Cinema",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Hyde Park on Hudson (?)",
+     "start": "2026-12-29T23:40:00+00:00",
+     "stop": "2026-12-30T01:20:00+00:00"
+    }
+   ]
+  },
   {
    "sbx_id": "sbx_canal_film_arts",
    "name": "Canal Film & Arts",
@@ -74,6 +101,160 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png"
   },
   {
+   "sbx_id": "sbx_foxtel_movies_4k_ultra",
+   "name": "Foxtel Movies 4K Ultra",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Mr. Burton (?)",
+     "start": "2026-12-29T23:45:00+00:00",
+     "stop": "2026-12-30T01:55:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/8Awkohf.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_action",
+   "name": "Foxtel Movies Action",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Inception (?)",
+     "start": "2026-12-29T23:20:00+00:00",
+     "stop": "2026-12-30T01:50:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/qQiGc63.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_action_2",
+   "name": "Foxtel Movies Action +2",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Fate Of The Furious (?)",
+     "start": "2026-12-29T23:00:00+00:00",
+     "stop": "2026-12-30T01:20:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/qQiGc63.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_drama",
+   "name": "Foxtel Movies Drama",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Departed (?)",
+     "start": "2026-12-29T23:10:00+00:00",
+     "stop": "2026-12-30T01:40:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ZGq81ca.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_family",
+   "name": "Foxtel Movies Family",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Despicable Me 3 (?)",
+     "start": "2026-12-29T23:35:00+00:00",
+     "stop": "2026-12-30T01:10:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/iAs7Ohx.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_family_2",
+   "name": "Foxtel Movies Family +2",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Paddington 2 (?)",
+     "start": "2026-12-29T23:50:00+00:00",
+     "stop": "2026-12-30T01:35:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/iAs7Ohx.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_premiere",
+   "name": "Foxtel Movies Premiere",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Mr. Burton (?)",
+     "start": "2026-12-29T23:25:00+00:00",
+     "stop": "2026-12-30T01:35:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/AGYvJWi.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_premiere_2",
+   "name": "Foxtel Movies Premiere +2",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "H Is For Hawk (?)",
+     "start": "2026-12-29T23:25:00+00:00",
+     "stop": "2026-12-30T01:25:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/AGYvJWi.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_romance",
+   "name": "Foxtel Movies Romance",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Closer (?)",
+     "start": "2026-12-29T23:35:00+00:00",
+     "stop": "2026-12-30T01:20:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/MPR2R3p.png"
+  },
+  {
+   "sbx_id": "sbx_en_mbc_action",
+   "name": "MBC Action",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Motorway: Hell On The Highway",
+     "start": "2026-12-29T23:00:00+00:00",
+     "stop": "2026-12-29T23:53:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/OWZAghw.png"
+  },
+  {
+   "sbx_id": "sbx_en_mbc_masr_2",
+   "name": "MBC Masr 2",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Saherat Al Janoub",
+     "start": "2026-12-29T23:15:00+00:00",
+     "stop": "2026-12-30T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/KHo7Gtn.png"
+  },
+  {
    "sbx_id": "sbx_moviesphere",
    "name": "Moviesphere",
    "arabic": false,
@@ -114,6 +295,89 @@
     }
    ],
    "logo": "https://i.imgur.com/9JH6JSc.png"
+  },
+  {
+   "sbx_id": "sbx_sky_movies_action",
+   "name": "Sky Movies Action",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "A Clear Shot",
+     "start": "2026-12-29T23:15:00+00:00",
+     "stop": "2026-12-30T00:45:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/SvL4uca.png"
+  },
+  {
+   "sbx_id": "sbx_sky_movies_classics",
+   "name": "Sky Movies Classics",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Karate Kid Part II",
+     "start": "2026-12-29T23:40:00+00:00",
+     "stop": "2026-12-30T01:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "sbx_id": "sbx_sky_movies_comedy",
+   "name": "Sky Movies Comedy",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Sleeping with Other People",
+     "start": "2026-12-29T23:10:00+00:00",
+     "stop": "2026-12-30T00:50:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/9osPAY0.png"
+  },
+  {
+   "sbx_id": "sbx_sky_movies_family",
+   "name": "Sky Movies Family",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Pokémon Detective Pikachu",
+     "start": "2026-12-29T23:52:00+00:00",
+     "stop": "2026-12-30T01:35:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/OJET50R.png"
+  },
+  {
+   "sbx_id": "sbx_sky_movies_greats",
+   "name": "Sky Movies Greats",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Black Death",
+     "start": "2026-12-29T23:50:00+00:00",
+     "stop": "2026-12-30T01:30:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/v8EVEZX.png"
+  },
+  {
+   "sbx_id": "sbx_v_film_hits",
+   "name": "V film hits",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Destination Christmas",
+     "start": "2026-12-29T23:00:00+00:00",
+     "stop": "2026-12-30T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ga6EOsb.png"
   }
  ]
 }

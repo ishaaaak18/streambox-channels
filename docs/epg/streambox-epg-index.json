@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T04:30:17.038862+00:00",
+ "generated_at": "2026-12-26T07:30:04.274341+00:00",
  "total_channels": 3977,
- "total_programmes": 345482,
+ "total_programmes": 352511,
  "channels": {
   "Cinevault.Classics.us2": {
    "name": "Cinevault Classics",
@@ -9113,1198 +9113,8 @@
    "category": "sports",
    "source": ""
   },
-  "beIN.SPORTS.MAX.7.fr": {
-   "name": "beIN SPORTS MAX 7",
-   "category": "french",
-   "source": ""
-  },
-  "NA.TV.fr": {
-   "name": "NA TV",
-   "category": "french",
-   "source": ""
-  },
-  "Cartoon.Network.fr": {
-   "name": "Cartoon Network",
-   "category": "french",
-   "source": ""
-  },
-  "EuroNews.fr": {
-   "name": "EuroNews",
-   "category": "french",
-   "source": ""
-  },
-  "Syria.TV.fr": {
-   "name": "Syria TV",
-   "category": "french",
-   "source": ""
-  },
-  "Euro.D.fr": {
-   "name": "Euro D",
-   "category": "french",
-   "source": ""
-  },
-  "CMC.fr": {
-   "name": "CMC",
-   "category": "french",
-   "source": ""
-  },
-  "RTL.tvi.fr": {
-   "name": "RTL tvi",
-   "category": "french",
-   "source": ""
-  },
-  "Ciné+.Premier.Belgique.fr": {
-   "name": "Ciné+ Premier Belgique",
-   "category": "french",
-   "source": ""
-  },
-  "France.3.-.Languedoc.fr": {
-   "name": "France 3 - Languedoc",
-   "category": "french",
-   "source": ""
-  },
-  "Lyon.Capitale.TV.fr": {
-   "name": "Lyon Capitale TV",
-   "category": "french",
-   "source": ""
-  },
-  "HANNIBAL.TV.fr": {
-   "name": "HANNIBAL TV",
-   "category": "french",
-   "source": ""
-  },
-  "BFM.Business.fr": {
-   "name": "BFM Business",
-   "category": "french",
-   "source": ""
-  },
-  "TV5.Monde.FBS.fr": {
-   "name": "TV5 Monde FBS",
-   "category": "french",
-   "source": ""
-  },
-  "Paramount.Network.Décalé.fr": {
-   "name": "Paramount Network Décalé",
-   "category": "french",
-   "source": ""
-  },
-  "ProSieben.fr": {
-   "name": "ProSieben",
-   "category": "french",
-   "source": ""
-  },
-  "RMC.Mecanic.fr": {
-   "name": "RMC Mecanic",
-   "category": "french",
-   "source": ""
-  },
-  "M6.Music.fr": {
-   "name": "M6 Music",
-   "category": "french",
-   "source": ""
-  },
-  "Al.Jazeera.fr": {
-   "name": "Al Jazeera",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+BOX.OFFICE.UHD.fr": {
-   "name": "CANAL+BOX OFFICE UHD",
-   "category": "french",
-   "source": ""
-  },
-  "TV.Romania.International.fr": {
-   "name": "TV Romania International",
-   "category": "french",
-   "source": ""
-  },
-  "Top.Santé.TV.fr": {
-   "name": "Top Santé TV",
-   "category": "french",
-   "source": ""
-  },
-  "BFM.TV.fr": {
-   "name": "BFM TV",
-   "category": "french",
-   "source": ""
-  },
-  "France.24.Espanol.fr": {
-   "name": "France 24 Espanol",
-   "category": "french",
-   "source": ""
-  },
-  "VOX.fr": {
-   "name": "VOX",
-   "category": "french",
-   "source": ""
-  },
-  "CGTN-Français.fr": {
-   "name": "CGTN-Français",
-   "category": "french",
-   "source": ""
-  },
-  "Canal.Q.fr": {
-   "name": "Canal Q",
-   "category": "french",
-   "source": ""
-  },
-  "RTL.fr": {
-   "name": "RTL",
-   "category": "french",
-   "source": ""
-  },
-  "TV8.Moselle-Est.fr": {
-   "name": "TV8 Moselle-Est",
-   "category": "french",
-   "source": ""
-  },
-  "Science.et.vie.fr": {
-   "name": "Science et vie",
-   "category": "french",
-   "source": ""
-  },
-  "Ciné+.Classic.fr": {
-   "name": "Ciné+ Classic",
-   "category": "french",
-   "source": ""
-  },
-  "Val.de.Loire.TV.fr": {
-   "name": "Val de Loire TV",
-   "category": "french",
-   "source": ""
-  },
-  "RTS.1.fr": {
-   "name": "RTS 1",
-   "category": "french",
-   "source": ""
-  },
-  "+.d’Afrique.fr": {
-   "name": "+ d’Afrique",
-   "category": "french",
-   "source": ""
-  },
-  "beIN.SPORTS.MAX.10.fr": {
-   "name": "beIN SPORTS MAX 10",
-   "category": "french",
-   "source": ""
-  },
-  "LCP-AN-PS.fr": {
-   "name": "LCP-AN-PS",
-   "category": "french",
-   "source": ""
-  },
-  "Canal+.Grand.Ecran.fr": {
-   "name": "Canal+ Grand Ecran",
-   "category": "french",
-   "source": ""
-  },
-  "Berbère.TV.fr": {
-   "name": "Berbère TV",
-   "category": "french",
-   "source": ""
-  },
-  "WARNER.TV.fr": {
-   "name": "WARNER TV",
-   "category": "french",
-   "source": ""
-  },
-  "Planète+.fr": {
-   "name": "Planète+",
-   "category": "french",
-   "source": ""
-  },
-  "2STV.fr": {
-   "name": "2STV",
-   "category": "french",
-   "source": ""
-  },
-  "France.24.Anglais.fr": {
-   "name": "France 24 Anglais",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+LIVE.3.fr": {
-   "name": "CANAL+LIVE 3",
-   "category": "french",
-   "source": ""
-  },
-  "Demain.TV.fr": {
-   "name": "Demain TV",
-   "category": "french",
-   "source": ""
-  },
-  "Echorouk.News.fr": {
-   "name": "Echorouk News",
-   "category": "french",
-   "source": ""
-  },
-  "Télé.Maroc.fr": {
-   "name": "Télé Maroc",
-   "category": "french",
-   "source": ""
-  },
-  "France.TV.Séries.fr": {
-   "name": "France TV Séries",
-   "category": "french",
-   "source": ""
-  },
-  "Gulli.fr": {
-   "name": "Gulli",
-   "category": "french",
-   "source": ""
-  },
-  "Télé.Paese.fr": {
-   "name": "Télé Paese",
-   "category": "french",
-   "source": ""
-  },
-  "France.3.-.Bretagne.fr": {
-   "name": "France 3 - Bretagne",
-   "category": "french",
-   "source": ""
-  },
-  "Journal.du.Golf.TV.fr": {
-   "name": "Journal du Golf TV",
-   "category": "french",
-   "source": ""
-  },
-  "France.3.-.Lorraine.fr": {
-   "name": "France 3 - Lorraine",
-   "category": "french",
-   "source": ""
-  },
-  "W9.fr": {
-   "name": "W9",
-   "category": "french",
-   "source": ""
-  },
-  "BeCiné.fr": {
-   "name": "BeCiné",
-   "category": "french",
-   "source": ""
-  },
-  "Bloomberg.PAN-European.fr": {
-   "name": "Bloomberg PAN-European",
-   "category": "french",
-   "source": ""
-  },
-  "Arte...fr": {
-   "name": "Arte  ",
-   "category": "french",
-   "source": ""
-  },
-  "Beyblade.24/24.fr": {
-   "name": "Beyblade 24/24",
-   "category": "french",
-   "source": ""
-  },
-  "Nessma.fr": {
-   "name": "Nessma",
-   "category": "french",
-   "source": ""
-  },
-  "Bahia.TV.fr": {
-   "name": "Bahia TV",
-   "category": "french",
-   "source": ""
-  },
-  "BBLACK.Caribbean.fr": {
-   "name": "BBLACK Caribbean",
-   "category": "french",
-   "source": ""
-  },
-  "Guyane.1ère.fr": {
-   "name": "Guyane 1ère",
-   "category": "french",
-   "source": ""
-  },
-  "Téléfilms.de.Noël.24/24.fr": {
-   "name": "Téléfilms de Noël 24/24",
-   "category": "french",
-   "source": ""
-  },
-  "Rotana.Cinéma+.FR.fr": {
-   "name": "Rotana Cinéma+ FR",
-   "category": "french",
-   "source": ""
-  },
-  "Polar+.fr": {
-   "name": "Polar+",
-   "category": "french",
-   "source": ""
-  },
-  "SWR-Fernsehen.fr": {
-   "name": "SWR-Fernsehen",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+LIVE.4.fr": {
-   "name": "CANAL+LIVE 4",
-   "category": "french",
-   "source": ""
-  },
-  "Paris.Première.fr": {
-   "name": "Paris Première",
-   "category": "french",
-   "source": ""
-  },
-  "Téva.fr": {
-   "name": "Téva",
-   "category": "french",
-   "source": ""
-  },
-  "Rotana.Music.fr": {
-   "name": "Rotana Music",
-   "category": "french",
-   "source": ""
-  },
-  "Carthage+.fr": {
-   "name": "Carthage+",
-   "category": "french",
-   "source": ""
-  },
-  "RTS.2.fr": {
-   "name": "RTS 2",
-   "category": "french",
-   "source": ""
-  },
-  "RMC.Alerte.Secours.fr": {
-   "name": "RMC Alerte Secours",
-   "category": "french",
-   "source": ""
-  },
-  "DAZN.1.fr": {
-   "name": "DAZN 1",
-   "category": "french",
-   "source": ""
-  },
-  "ON.TV.fr": {
-   "name": "ON TV",
-   "category": "french",
-   "source": ""
-  },
-  "BEIN.MOVIES.fr": {
-   "name": "BEIN MOVIES",
-   "category": "french",
-   "source": ""
-  },
-  "TL7.fr": {
-   "name": "TL7",
-   "category": "french",
-   "source": ""
-  },
-  "vià66.fr": {
-   "name": "vià66",
-   "category": "french",
-   "source": ""
-  },
-  "Equidia.fr": {
-   "name": "Equidia",
-   "category": "french",
-   "source": ""
-  },
-  "beIN.SPORTS.2.fr": {
-   "name": "beIN SPORTS 2",
-   "category": "french",
-   "source": ""
-  },
-  "France.3.-.Champagne-Ardenne.fr": {
-   "name": "France 3 - Champagne-Ardenne",
-   "category": "french",
-   "source": ""
-  },
-  "OLTV.fr": {
-   "name": "OLTV",
-   "category": "french",
-   "source": ""
-  },
-  "Planète+.Aventure.fr": {
-   "name": "Planète+ Aventure",
-   "category": "french",
-   "source": ""
-  },
-  "MTV.fr": {
-   "name": "MTV",
-   "category": "french",
-   "source": ""
-  },
-  "TF1.Séries.Films.fr": {
-   "name": "TF1 Séries Films",
-   "category": "french",
-   "source": ""
-  },
-  "ART.AFLAM.2.fr": {
-   "name": "ART AFLAM 2",
-   "category": "french",
-   "source": ""
-  },
-  "Angers.télé.fr": {
-   "name": "Angers télé",
-   "category": "french",
-   "source": ""
-  },
-  "ART.AFLAM.1.fr": {
-   "name": "ART AFLAM 1",
-   "category": "french",
-   "source": ""
-  },
-  "France.3.-.Nord.Pas-de-Calais.fr": {
-   "name": "France 3 - Nord Pas-de-Calais",
-   "category": "french",
-   "source": ""
-  },
-  "Toute.L'Histoire.fr": {
-   "name": "Toute L'Histoire",
-   "category": "french",
-   "source": ""
-  },
-  "France.24.Arabe.fr": {
-   "name": "France 24 Arabe",
-   "category": "french",
-   "source": ""
-  },
-  "Action.fr": {
-   "name": "Action",
-   "category": "french",
-   "source": ""
-  },
-  "Sky.News.Arabia.fr": {
-   "name": "Sky News Arabia",
-   "category": "french",
-   "source": ""
-  },
-  "Iqraa.International.fr": {
-   "name": "Iqraa International",
-   "category": "french",
-   "source": ""
-  },
-  "OLPLAY.fr": {
-   "name": "OLPLAY",
-   "category": "french",
-   "source": ""
-  },
-  "Maboke.TV.fr": {
-   "name": "Maboke TV",
-   "category": "french",
-   "source": ""
-  },
-  "BBC1.fr": {
-   "name": "BBC1",
-   "category": "french",
-   "source": ""
-  },
-  "Rai.Italia.fr": {
-   "name": "Rai Italia",
-   "category": "french",
-   "source": ""
-  },
-  "OCS.fr": {
-   "name": "OCS",
-   "category": "french",
-   "source": ""
-  },
-  "Infosport+.fr": {
-   "name": "Infosport+",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+LIVE.13.fr": {
-   "name": "CANAL+LIVE 13",
-   "category": "french",
-   "source": ""
-  },
-  "Eurosport.1.fr": {
-   "name": "Eurosport 1",
-   "category": "french",
-   "source": ""
-  },
-  "SFR.ACTU.fr": {
-   "name": "SFR ACTU",
-   "category": "french",
-   "source": ""
-  },
-  "Eurosport.2.fr": {
-   "name": "Eurosport 2",
-   "category": "french",
-   "source": ""
-  },
-  "MELODY.TV.fr": {
-   "name": "MELODY TV",
-   "category": "french",
-   "source": ""
-  },
-  "Canal.11.fr": {
-   "name": "Canal 11",
-   "category": "french",
-   "source": ""
-  },
-  "NickToons.fr": {
-   "name": "NickToons",
-   "category": "french",
-   "source": ""
-  },
-  "France.3.-.Via.Stella.fr": {
-   "name": "France 3 - Via Stella",
-   "category": "french",
-   "source": ""
-  },
-  "France.3.-.Corse.fr": {
-   "name": "France 3 - Corse",
-   "category": "french",
-   "source": ""
-  },
-  "TinyTeen.fr": {
-   "name": "TinyTeen",
-   "category": "french",
-   "source": ""
-  },
-  "Guadeloupe.1ère.fr": {
-   "name": "Guadeloupe 1ère",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+LIVE.19.fr": {
-   "name": "CANAL+LIVE 19",
-   "category": "french",
-   "source": ""
-  },
-  "Série.Club.fr": {
-   "name": "Série Club",
-   "category": "french",
-   "source": ""
-  },
-  "Paramount.Network.fr": {
-   "name": "Paramount Network",
-   "category": "french",
-   "source": ""
-  },
-  "The.Israeli.Network.fr": {
-   "name": "The Israeli Network",
-   "category": "french",
-   "source": ""
-  },
-  "TREK.fr": {
-   "name": "TREK",
-   "category": "french",
-   "source": ""
-  },
-  "RTL.NITRO.TV.fr": {
-   "name": "RTL NITRO TV",
-   "category": "french",
-   "source": ""
-  },
-  "Martinique.1ère.fr": {
-   "name": "Martinique 1ère",
-   "category": "french",
-   "source": ""
-  },
-  "Men's.Up.TV.fr": {
-   "name": "Men's Up TV",
-   "category": "french",
-   "source": ""
-  },
-  "Arte.Belgique.fr": {
-   "name": "Arte Belgique",
-   "category": "french",
-   "source": ""
-  },
-  "TFM.fr": {
-   "name": "TFM",
-   "category": "french",
-   "source": ""
-  },
-  "Canal+.KIDS.fr": {
-   "name": "Canal+ KIDS",
-   "category": "french",
-   "source": ""
-  },
-  "Euronews.fr": {
-   "name": "Euronews",
-   "category": "french",
-   "source": ""
-  },
-  "T18.fr": {
-   "name": "T18",
-   "category": "french",
-   "source": ""
-  },
-  "A.BOLA.TV.fr": {
-   "name": "A BOLA TV",
-   "category": "french",
-   "source": ""
-  },
-  "TELE.MADRID.fr": {
-   "name": "TELE MADRID",
-   "category": "french",
-   "source": ""
-  },
-  "RMC.Mystère..fr": {
-   "name": "RMC Mystère ",
-   "category": "french",
-   "source": ""
-  },
-  "Das.Erste.fr": {
-   "name": "Das Erste",
-   "category": "french",
-   "source": ""
-  },
-  "Game.One.+1.fr": {
-   "name": "Game One +1",
-   "category": "french",
-   "source": ""
-  },
-  "Canal+.DOCS.fr": {
-   "name": "Canal+ DOCS",
-   "category": "french",
-   "source": ""
-  },
-  "RMC.STORY.fr": {
-   "name": "RMC STORY",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+CINEMA.S.fr": {
-   "name": "CANAL+CINEMA.S",
-   "category": "french",
-   "source": ""
-  },
-  "France.3.-.Alpes.fr": {
-   "name": "France 3 - Alpes",
-   "category": "french",
-   "source": ""
-  },
-  "LCP-AN.24/24.fr": {
-   "name": "LCP-AN 24/24",
-   "category": "french",
-   "source": ""
-  },
-  "Lingo.Toons.fr": {
-   "name": "Lingo Toons",
-   "category": "french",
-   "source": ""
-  },
-  "Rotana.Comedy.fr": {
-   "name": "Rotana Comedy",
-   "category": "french",
-   "source": ""
-  },
-  "Nickelodeon.Junior.fr": {
-   "name": "Nickelodeon Junior",
-   "category": "french",
-   "source": ""
-  },
-  "Dragon.TV.fr": {
-   "name": "Dragon TV",
-   "category": "french",
-   "source": ""
-  },
-  "Canal+.Foot.fr": {
-   "name": "Canal+ Foot",
-   "category": "french",
-   "source": ""
-  },
-  "La.2.fr": {
-   "name": "La 2",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+LIVE.18.fr": {
-   "name": "CANAL+LIVE 18",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+LIVE.11.fr": {
-   "name": "CANAL+LIVE 11",
-   "category": "french",
-   "source": ""
-  },
-  "Planète+.Crime.fr": {
-   "name": "Planète+ Crime",
-   "category": "french",
-   "source": ""
-  },
-  "France.3.-.Pays.de.Loire.fr": {
-   "name": "France 3 - Pays de Loire",
-   "category": "french",
-   "source": ""
-  },
-  "RTG.fr": {
-   "name": "RTG",
-   "category": "french",
-   "source": ""
-  },
-  "France.3.-.Limousin.fr": {
-   "name": "France 3 - Limousin",
-   "category": "french",
-   "source": ""
-  },
-  "National.Geographic.Wild.fr": {
-   "name": "National Geographic Wild",
-   "category": "french",
-   "source": ""
-  },
-  "CCTV-4.fr": {
-   "name": "CCTV-4",
-   "category": "french",
-   "source": ""
-  },
-  "Vosges.tv.fr": {
-   "name": "Vosges tv",
-   "category": "french",
-   "source": ""
-  },
   "RMC.Sport.1.fr": {
    "name": "RMC Sport 1",
-   "category": "french",
-   "source": ""
-  },
-  "Game.One.fr": {
-   "name": "Game One",
-   "category": "french",
-   "source": ""
-  },
-  "LCI.fr": {
-   "name": "LCI",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+LIVE.5.fr": {
-   "name": "CANAL+LIVE 5",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+LIVE.17.fr": {
-   "name": "CANAL+LIVE 17",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+LIVE.2.fr": {
-   "name": "CANAL+LIVE 2",
-   "category": "french",
-   "source": ""
-  },
-  "Télé.Bocal.fr": {
-   "name": "Télé Bocal",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+LIVE.8.fr": {
-   "name": "CANAL+LIVE 8",
-   "category": "french",
-   "source": ""
-  },
-  "TEBEO.fr": {
-   "name": "TEBEO",
-   "category": "french",
-   "source": ""
-  },
-  "Warner.TV.fr": {
-   "name": "Warner TV",
-   "category": "french",
-   "source": ""
-  },
-  "RTI.1.fr": {
-   "name": "RTI 1",
-   "category": "french",
-   "source": ""
-  },
-  "Chasse.et.Pêche.fr": {
-   "name": "Chasse et Pêche",
-   "category": "french",
-   "source": ""
-  },
-  "TECH.and.CO.fr": {
-   "name": "TECH and CO",
-   "category": "french",
-   "source": ""
-  },
-  "SF.24/24.fr": {
-   "name": "SF 24/24",
-   "category": "french",
-   "source": ""
-  },
-  "M6.Music.Hits.fr": {
-   "name": "M6 Music Hits",
-   "category": "french",
-   "source": ""
-  },
-  "France.4..fr": {
-   "name": "France 4 ",
-   "category": "french",
-   "source": ""
-  },
-  "Ushuaïa.TV.fr": {
-   "name": "Ushuaïa TV",
-   "category": "french",
-   "source": ""
-  },
-  "Beur.FM.TV.fr": {
-   "name": "Beur FM TV",
-   "category": "french",
-   "source": ""
-  },
-  "Discovery.Channel.fr": {
-   "name": "Discovery Channel",
-   "category": "french",
-   "source": ""
-  },
-  "AFTER.FOOT.TV.fr": {
-   "name": "AFTER FOOT TV",
-   "category": "french",
-   "source": ""
-  },
-  "Maritima.TV.fr": {
-   "name": "Maritima TV",
-   "category": "french",
-   "source": ""
-  },
-  "N-TV.fr": {
-   "name": "N-TV",
-   "category": "french",
-   "source": ""
-  },
-  "IL.TV.fr": {
-   "name": "IL TV",
-   "category": "french",
-   "source": ""
-  },
-  "NFL.fr": {
-   "name": "NFL",
-   "category": "french",
-   "source": ""
-  },
-  "Reines.du.shopping.24/24.fr": {
-   "name": "Reines du shopping 24/24",
-   "category": "french",
-   "source": ""
-  },
-  "Rotana.Cinema.fr": {
-   "name": "Rotana Cinema",
-   "category": "french",
-   "source": ""
-  },
-  "TV.Congo.fr": {
-   "name": "TV Congo",
-   "category": "french",
-   "source": ""
-  },
-  "Zone.interdite.24/24.fr": {
-   "name": "Zone interdite 24/24",
-   "category": "french",
-   "source": ""
-  },
-  "MCM.fr": {
-   "name": "MCM",
-   "category": "french",
-   "source": ""
-  },
-  "SRF.1.fr": {
-   "name": "SRF 1",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+LIVE.16.fr": {
-   "name": "CANAL+LIVE 16",
-   "category": "french",
-   "source": ""
-  },
-  "Phoenix.CNE.fr": {
-   "name": "Phoenix CNE",
-   "category": "french",
-   "source": ""
-  },
-  "BBLACK.Africa.fr": {
-   "name": "BBLACK Africa",
-   "category": "french",
-   "source": ""
-  },
-  "vià31.fr": {
-   "name": "vià31",
-   "category": "french",
-   "source": ""
-  },
-  "France.3.-.Alsace.fr": {
-   "name": "France 3 - Alsace",
-   "category": "french",
-   "source": ""
-  },
-  "France.2.fr": {
-   "name": "France 2",
-   "category": "french",
-   "source": ""
-  },
-  "France.5..fr": {
-   "name": "France 5 ",
-   "category": "french",
-   "source": ""
-  },
-  "Assadissa.fr": {
-   "name": "Assadissa",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+SERIES.fr": {
-   "name": "CANAL+SERIES",
-   "category": "french",
-   "source": ""
-  },
-  "BFM.ALSACE.fr": {
-   "name": "BFM ALSACE",
-   "category": "french",
-   "source": ""
-  },
-  "ORTB.fr": {
-   "name": "ORTB",
-   "category": "french",
-   "source": ""
-  },
-  "Rotana.Aflam+.fr": {
-   "name": "Rotana Aflam+",
-   "category": "french",
-   "source": ""
-  },
-  "France.3.-.Picardie.fr": {
-   "name": "France 3 - Picardie",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+LIVE.10.fr": {
-   "name": "CANAL+LIVE 10",
-   "category": "french",
-   "source": ""
-  },
-  "RMC.Talk.Info.fr": {
-   "name": "RMC Talk Info",
-   "category": "french",
-   "source": ""
-  },
-  "AL.HEKAYAT.2.fr": {
-   "name": "AL HEKAYAT 2",
-   "category": "french",
-   "source": ""
-  },
-  "RTPI.fr": {
-   "name": "RTPI",
-   "category": "french",
-   "source": ""
-  },
-  "TGCOM24.fr": {
-   "name": "TGCOM24",
-   "category": "french",
-   "source": ""
-  },
-  "BFM.NICE.COTE.D'AZUR.fr": {
-   "name": "BFM NICE COTE D'AZUR",
-   "category": "french",
-   "source": ""
-  },
-  "Ciné+.Frisson.fr": {
-   "name": "Ciné+ Frisson",
-   "category": "french",
-   "source": ""
-  },
-  "TV5.monde.fr": {
-   "name": "TV5 monde",
-   "category": "french",
-   "source": ""
-  },
-  "GINX.eSports.TV.fr": {
-   "name": "GINX eSports TV",
-   "category": "french",
-   "source": ""
-  },
-  "La.1ère.fr": {
-   "name": "La 1ère",
-   "category": "french",
-   "source": ""
-  },
-  "FashionBox.HD.fr": {
-   "name": "FashionBox HD",
-   "category": "french",
-   "source": ""
-  },
-  "RTL2.fr": {
-   "name": "RTL2",
-   "category": "french",
-   "source": ""
-  },
-  "Piwi+.fr": {
-   "name": "Piwi+",
-   "category": "french",
-   "source": ""
-  },
-  "Be1.fr": {
-   "name": "Be1",
-   "category": "french",
-   "source": ""
-  },
-  "Incroyables.Transformations.24/24.fr": {
-   "name": "Incroyables Transformations 24/24",
-   "category": "french",
-   "source": ""
-  },
-  "RMC.Sport.Live.3.fr": {
-   "name": "RMC Sport Live 3",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+FOOT.fr": {
-   "name": "CANAL+FOOT",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+.UHD.HDR.fr": {
-   "name": "CANAL+ UHD HDR",
-   "category": "french",
-   "source": ""
-  },
-  "RAI.1.fr": {
-   "name": "RAI 1",
-   "category": "french",
-   "source": ""
-  },
-  "Jordan.Satellite.Channel.fr": {
-   "name": "Jordan Satellite Channel",
-   "category": "french",
-   "source": ""
-  },
-  "VooSport.World2.fr": {
-   "name": "VooSport World2",
-   "category": "french",
-   "source": ""
-  },
-  "France.info.fr": {
-   "name": "France info",
-   "category": "french",
-   "source": ""
-  },
-  "Nickelodéon.Junior.fr": {
-   "name": "Nickelodéon Junior",
-   "category": "french",
-   "source": ""
-  },
-  "La.Chaîne.Météo.fr": {
-   "name": "La Chaîne Météo",
-   "category": "french",
-   "source": ""
-  },
-  "NRJ.Hits.fr": {
-   "name": "NRJ Hits",
-   "category": "french",
-   "source": ""
-  },
-  "Alaraby.1.fr": {
-   "name": "Alaraby 1",
-   "category": "french",
-   "source": ""
-  },
-  "Al.Jazeera.English.fr": {
-   "name": "Al Jazeera English",
-   "category": "french",
-   "source": ""
-  },
-  "France.3.Corse.Via.Stella.fr": {
-   "name": "France 3 Corse Via Stella",
-   "category": "french",
-   "source": ""
-  },
-  "beIN.SPORTS.MAX.6.fr": {
-   "name": "beIN SPORTS MAX 6",
-   "category": "french",
-   "source": ""
-  },
-  "Puissance.TV.fr": {
-   "name": "Puissance TV",
-   "category": "french",
-   "source": ""
-  },
-  "Automoto.la.chaine.fr": {
-   "name": "Automoto la chaine",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+SPORT360.fr": {
-   "name": "CANAL+SPORT360",
-   "category": "french",
-   "source": ""
-  },
-  "Lana.TV.fr": {
-   "name": "Lana TV",
-   "category": "french",
-   "source": ""
-  },
-  "AB3.Channel.fr": {
-   "name": "AB3 Channel",
-   "category": "french",
-   "source": ""
-  },
-  "Melody.d'Afrique.fr": {
-   "name": "Melody d'Afrique",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+KIDS.fr": {
-   "name": "CANAL+KIDS",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+.fr": {
-   "name": "CANAL+",
-   "category": "french",
-   "source": ""
-  },
-  "Pulaagu.fr": {
-   "name": "Pulaagu",
-   "category": "french",
-   "source": ""
-  },
-  "CStar.fr": {
-   "name": "CStar",
-   "category": "french",
-   "source": ""
-  },
-  "Sport.en.France.fr": {
-   "name": "Sport en France",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+SPORT.fr": {
-   "name": "CANAL+SPORT",
-   "category": "french",
-   "source": ""
-  },
-  "BFM.DICI.HAUTE-PROVENCE.fr": {
-   "name": "BFM DICI HAUTE-PROVENCE",
-   "category": "french",
-   "source": ""
-  },
-  "KANAL.7.AVRUPA.fr": {
-   "name": "KANAL 7 AVRUPA",
-   "category": "french",
-   "source": ""
-  },
-  "France.4.fr": {
-   "name": "France 4",
-   "category": "french",
-   "source": ""
-  },
-  "BFM.DICI.ALPES.DU.SUD.fr": {
-   "name": "BFM DICI ALPES DU SUD",
-   "category": "french",
-   "source": ""
-  },
-  "Canal.J.fr": {
-   "name": "Canal J",
-   "category": "french",
-   "source": ""
-  },
-  "2M.Maroc.fr": {
-   "name": "2M Maroc",
-   "category": "french",
-   "source": ""
-  },
-  "Porto.Canal.fr": {
-   "name": "Porto Canal",
    "category": "french",
    "source": ""
   },
@@ -10313,68 +9123,28 @@
    "category": "french",
    "source": ""
   },
-  "beIN.SPORTS.MAX.4.fr": {
-   "name": "beIN SPORTS MAX 4",
+  "ProSieben.fr": {
+   "name": "ProSieben",
    "category": "french",
    "source": ""
   },
-  "13ème.rue.fr": {
-   "name": "13ème rue",
+  "BBC2.fr": {
+   "name": "BBC2",
    "category": "french",
    "source": ""
   },
-  "Al.Maghribia.fr": {
-   "name": "Al Maghribia",
+  "Fashion.TV.fr": {
+   "name": "Fashion TV",
    "category": "french",
    "source": ""
   },
-  "CGTN-Documentary.fr": {
-   "name": "CGTN-Documentary",
+  "Mezzo.Live.HD.fr": {
+   "name": "Mezzo Live HD",
    "category": "french",
    "source": ""
   },
-  "France.3.-.Côte.d'Azur.fr": {
-   "name": "France 3 - Côte d'Azur",
-   "category": "french",
-   "source": ""
-  },
-  "Disney.Junior.fr": {
-   "name": "Disney Junior",
-   "category": "french",
-   "source": ""
-  },
-  "ASTV.fr": {
-   "name": "ASTV",
-   "category": "french",
-   "source": ""
-  },
-  "Trace.Gospel.fr": {
-   "name": "Trace Gospel",
-   "category": "french",
-   "source": ""
-  },
-  "RAI.STORIA.fr": {
-   "name": "RAI STORIA",
-   "category": "french",
-   "source": ""
-  },
-  "NTD.fr": {
-   "name": "NTD",
-   "category": "french",
-   "source": ""
-  },
-  "SUNU.YEUF.fr": {
-   "name": "SUNU YEUF",
-   "category": "french",
-   "source": ""
-  },
-  "France.2..fr": {
-   "name": "France 2 ",
-   "category": "french",
-   "source": ""
-  },
-  "France.5.fr": {
-   "name": "France 5",
+  "NCI.fr": {
+   "name": "NCI",
    "category": "french",
    "source": ""
   },
@@ -10383,178 +9153,198 @@
    "category": "french",
    "source": ""
   },
-  "Tiji.fr": {
-   "name": "Tiji",
+  "Nashville.24/24.fr": {
+   "name": "Nashville 24/24",
    "category": "french",
    "source": ""
   },
-  "DREAMWORKS.fr": {
-   "name": "DREAMWORKS",
+  "20.Minutes.TV.fr": {
+   "name": "20 Minutes TV",
    "category": "french",
    "source": ""
   },
-  "T18..fr": {
-   "name": "T18 ",
+  "Medi1TV.fr": {
+   "name": "Medi1TV",
    "category": "french",
    "source": ""
   },
-  "ORTC.fr": {
-   "name": "ORTC",
+  "Dizi.fr": {
+   "name": "Dizi",
    "category": "french",
    "source": ""
   },
-  "8.Mont.Blanc.fr": {
-   "name": "8 Mont Blanc",
+  "Rai.Italia.fr": {
+   "name": "Rai Italia",
    "category": "french",
    "source": ""
   },
-  "KITCHEN.MANIA.fr": {
-   "name": "KITCHEN MANIA",
+  "SF.24/24.fr": {
+   "name": "SF 24/24",
    "category": "french",
    "source": ""
   },
-  "TVE.fr": {
-   "name": "TVE",
+  "France.3.-.Haute-Normandie.fr": {
+   "name": "France 3 - Haute-Normandie",
    "category": "french",
    "source": ""
   },
-  "National.Geographic.fr": {
-   "name": "National Geographic",
+  "La.Chaîne.Météo.fr": {
+   "name": "La Chaîne Météo",
    "category": "french",
    "source": ""
   },
-  "Canal.32.fr": {
-   "name": "Canal 32",
+  "CANAL+LIVE.15.fr": {
+   "name": "CANAL+LIVE 15",
    "category": "french",
    "source": ""
   },
-  "Téléfilms.Romance.24/24.fr": {
-   "name": "Téléfilms Romance 24/24",
+  "Science.et.vie.fr": {
+   "name": "Science et vie",
    "category": "french",
    "source": ""
   },
-  "Boomerang.fr": {
-   "name": "Boomerang",
+  "M6.fr": {
+   "name": "M6",
    "category": "french",
    "source": ""
   },
-  "NOVO19.fr": {
-   "name": "NOVO19",
+  "France.3.-.Alpes.fr": {
+   "name": "France 3 - Alpes",
    "category": "french",
    "source": ""
   },
-  "ZDF.fr": {
-   "name": "ZDF",
+  "Science.et.Vie.TV.fr": {
+   "name": "Science et Vie TV",
    "category": "french",
    "source": ""
   },
-  "Arte..fr": {
-   "name": "Arte ",
+  "Arte...fr": {
+   "name": "Arte  ",
    "category": "french",
    "source": ""
   },
-  "Eurochannel.fr": {
-   "name": "Eurochannel",
+  "Canal+.Cinéma.DROM.fr": {
+   "name": "Canal+ Cinéma DROM",
    "category": "french",
    "source": ""
   },
-  "France.3.-.Poitou-Charentes.fr": {
-   "name": "France 3 - Poitou-Charentes",
+  "beIN.SPORTS.1.fr": {
+   "name": "beIN SPORTS 1",
    "category": "french",
    "source": ""
   },
-  "TRACE.CARIBBEAN.fr": {
-   "name": "TRACE CARIBBEAN",
+  "Automoto.la.chaine.fr": {
+   "name": "Automoto la chaine",
    "category": "french",
    "source": ""
   },
-  "Le.Live.by.M6+.fr": {
-   "name": "Le Live by M6+",
+  "CNBC.Europe.fr": {
+   "name": "CNBC Europe",
    "category": "french",
    "source": ""
   },
-  "Local.Visao.fr": {
-   "name": "Local Visao",
+  "CANAL+LIVE.11.fr": {
+   "name": "CANAL+LIVE 11",
    "category": "french",
    "source": ""
   },
-  "E!.Entertainment.fr": {
-   "name": "E! Entertainment",
+  "RTNC.fr": {
+   "name": "RTNC",
    "category": "french",
    "source": ""
   },
-  "RTL.9.fr": {
-   "name": "RTL 9",
+  "TVG.EUROPA.fr": {
+   "name": "TVG EUROPA",
    "category": "french",
    "source": ""
   },
-  "Ciné+.Family.fr": {
-   "name": "Ciné+ Family",
+  "France.3.-.Via.Stella.fr": {
+   "name": "France 3 - Via Stella",
    "category": "french",
    "source": ""
   },
-  "NHK.WORLD-JAPAN.fr": {
-   "name": "NHK WORLD-JAPAN",
+  "DMC.fr": {
+   "name": "DMC",
    "category": "french",
    "source": ""
   },
-  "CHADA.TV.fr": {
-   "name": "CHADA TV",
+  "Seasons.fr": {
+   "name": "Seasons",
    "category": "french",
    "source": ""
   },
-  "Boomerang.+1.fr": {
-   "name": "Boomerang +1",
+  "J-One.fr": {
+   "name": "J-One",
    "category": "french",
    "source": ""
   },
-  "BeSéries.fr": {
-   "name": "BeSéries",
+  "Asharq.News.fr": {
+   "name": "Asharq News",
    "category": "french",
    "source": ""
   },
-  "Wéo.TV,.La.voix.du.nord.fr": {
-   "name": "Wéo TV, La voix du nord",
+  "Trek.fr": {
+   "name": "Trek",
    "category": "french",
    "source": ""
   },
-  "Lucky.Jack.fr": {
-   "name": "Lucky Jack",
+  "TVMonaco.fr": {
+   "name": "TVMonaco",
    "category": "french",
    "source": ""
   },
-  "beIN.SPORTS.3.fr": {
-   "name": "beIN SPORTS 3",
+  "Al.Aoula.fr": {
+   "name": "Al Aoula",
    "category": "french",
    "source": ""
   },
-  "Auto.Plus.TV.fr": {
-   "name": "Auto Plus TV",
+  "Warner.TV.Next.fr": {
+   "name": "Warner TV Next",
    "category": "french",
    "source": ""
   },
-  "ATV.Avrupa.fr": {
-   "name": "ATV Avrupa",
+  "Ciné+.Emotion.fr": {
+   "name": "Ciné+ Emotion",
    "category": "french",
    "source": ""
   },
-  "France.3.-.Auvergne.fr": {
-   "name": "France 3 - Auvergne",
+  "Comédie+.fr": {
+   "name": "Comédie+",
    "category": "french",
    "source": ""
   },
-  "etb.basque.fr": {
-   "name": "etb basque",
+  "BFM.TOULON.VAR.fr": {
+   "name": "BFM TOULON VAR",
    "category": "french",
    "source": ""
   },
-  "EXPLORE.fr": {
-   "name": "EXPLORE",
+  "Game.One.fr": {
+   "name": "Game One",
    "category": "french",
    "source": ""
   },
-  "SHOW.MAX.fr": {
-   "name": "SHOW MAX",
+  "Polar+.fr": {
+   "name": "Polar+",
+   "category": "french",
+   "source": ""
+  },
+  "i24.news.fr": {
+   "name": "i24 news",
+   "category": "french",
+   "source": ""
+  },
+  "TFM.fr": {
+   "name": "TFM",
+   "category": "french",
+   "source": ""
+  },
+  "Eurosport.1.fr": {
+   "name": "Eurosport 1",
+   "category": "french",
+   "source": ""
+  },
+  "Das.Erste.fr": {
+   "name": "Das Erste",
    "category": "french",
    "source": ""
   },
@@ -10563,103 +9353,423 @@
    "category": "french",
    "source": ""
   },
-  "Astrocenter.TV.fr": {
-   "name": "Astrocenter TV",
+  "SUNU.YEUF.fr": {
+   "name": "SUNU YEUF",
    "category": "french",
    "source": ""
   },
-  "My.Zen.TV.fr": {
-   "name": "My Zen TV",
+  "ART.CINEMA.fr": {
+   "name": "ART CINEMA",
    "category": "french",
    "source": ""
   },
-  "Canal2.fr": {
-   "name": "Canal2",
+  "BFM2.fr": {
+   "name": "BFM2",
    "category": "french",
    "source": ""
   },
-  "Nickelodeon+1.fr": {
-   "name": "Nickelodeon+1",
+  "RFM.TV.fr": {
+   "name": "RFM TV",
    "category": "french",
    "source": ""
   },
-  "CNN.International.fr": {
-   "name": "CNN International",
+  "CANAL+GRAND.ECRAN.fr": {
+   "name": "CANAL+GRAND ECRAN",
    "category": "french",
    "source": ""
   },
-  "Bloomberg.Europe.fr": {
-   "name": "Bloomberg Europe",
+  "DREAMWORKS.fr": {
+   "name": "DREAMWORKS",
    "category": "french",
    "source": ""
   },
-  "RMC.WOW.fr": {
-   "name": "RMC WOW",
+  "BFM.NORMANDIE.fr": {
+   "name": "BFM NORMANDIE",
    "category": "french",
    "source": ""
   },
-  "CANAL.J.fr": {
-   "name": "CANAL J",
+  "La.Une.fr": {
+   "name": "La Une",
    "category": "french",
    "source": ""
   },
-  "Figaro.TV.IDF.fr": {
-   "name": "Figaro TV IDF",
+  "CGTN-Français.fr": {
+   "name": "CGTN-Français",
    "category": "french",
    "source": ""
   },
-  "VooSport.World1.fr": {
-   "name": "VooSport World1",
+  "REAL.MADRID.TV.fr": {
+   "name": "REAL MADRID TV",
    "category": "french",
    "source": ""
   },
-  "Fix.and.Foxi.fr": {
-   "name": "Fix and Foxi",
+  "RMC.Sport.Live.3.fr": {
+   "name": "RMC Sport Live 3",
    "category": "french",
    "source": ""
   },
-  "France.3.-.Rhône-Alpes.fr": {
-   "name": "France 3 - Rhône-Alpes",
+  "IL.TV.fr": {
+   "name": "IL TV",
    "category": "french",
    "source": ""
   },
-  "RTL.Television.fr": {
-   "name": "RTL Television",
+  "CSTAR.fr": {
+   "name": "CSTAR",
    "category": "french",
    "source": ""
   },
-  "beIN.SPORTS.MAX.9.fr": {
-   "name": "beIN SPORTS MAX 9",
+  "Lana.TV.fr": {
+   "name": "Lana TV",
    "category": "french",
    "source": ""
   },
-  "TVM.fr": {
-   "name": "TVM",
+  "Record.News.fr": {
+   "name": "Record News",
    "category": "french",
    "source": ""
   },
-  "Canal+.fr": {
-   "name": "Canal+",
+  "NickToons.fr": {
+   "name": "NickToons",
    "category": "french",
    "source": ""
   },
-  "Eurosport.2..fr": {
-   "name": "Eurosport 2 ",
+  "RTL.tvi.fr": {
+   "name": "RTL tvi",
    "category": "french",
    "source": ""
   },
-  "i24news.fr": {
-   "name": "i24news",
+  "Paramount.Network.Décalé.fr": {
+   "name": "Paramount Network Décalé",
    "category": "french",
    "source": ""
   },
-  "vià93.fr": {
-   "name": "vià93",
+  "Nollywood.TV.fr": {
+   "name": "Nollywood TV",
    "category": "french",
    "source": ""
   },
-  "Eurosport.1..fr": {
-   "name": "Eurosport 1 ",
+  "JSBC.International.fr": {
+   "name": "JSBC International",
+   "category": "french",
+   "source": ""
+  },
+  "Ciné+.Classic.Belgique.fr": {
+   "name": "Ciné+ Classic Belgique",
+   "category": "french",
+   "source": ""
+  },
+  "Planète+.fr": {
+   "name": "Planète+",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.-.Languedoc.fr": {
+   "name": "France 3 - Languedoc",
+   "category": "french",
+   "source": ""
+  },
+  "NA.TV.fr": {
+   "name": "NA TV",
+   "category": "french",
+   "source": ""
+  },
+  "TLC.France.fr": {
+   "name": "TLC France",
+   "category": "french",
+   "source": ""
+  },
+  "Alaraby.1.fr": {
+   "name": "Alaraby 1",
+   "category": "french",
+   "source": ""
+  },
+  "Zhejiang.Star.TV.fr": {
+   "name": "Zhejiang Star TV",
+   "category": "french",
+   "source": ""
+  },
+  "Watania.2.fr": {
+   "name": "Watania 2",
+   "category": "french",
+   "source": ""
+  },
+  "Africa.24.fr": {
+   "name": "Africa 24",
+   "category": "french",
+   "source": ""
+  },
+  "Piwi+.fr": {
+   "name": "Piwi+",
+   "category": "french",
+   "source": ""
+  },
+  "VooSport.World2.fr": {
+   "name": "VooSport World2",
+   "category": "french",
+   "source": ""
+  },
+  "Trace.Toca.fr": {
+   "name": "Trace Toca",
+   "category": "french",
+   "source": ""
+  },
+  "CDIRECT.fr": {
+   "name": "CDIRECT",
+   "category": "french",
+   "source": ""
+  },
+  "RMC.Sport.Access.fr": {
+   "name": "RMC Sport Access",
+   "category": "french",
+   "source": ""
+  },
+  "La.1ère.fr": {
+   "name": "La 1ère",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.-.Bourgogne.fr": {
+   "name": "France 3 - Bourgogne",
+   "category": "french",
+   "source": ""
+  },
+  "France.5.fr": {
+   "name": "France 5",
+   "category": "french",
+   "source": ""
+  },
+  "Arte.Allemand.fr": {
+   "name": "Arte Allemand",
+   "category": "french",
+   "source": ""
+  },
+  "TLC.fr": {
+   "name": "TLC",
+   "category": "french",
+   "source": ""
+  },
+  "Martinique.1ère.fr": {
+   "name": "Martinique 1ère",
+   "category": "french",
+   "source": ""
+  },
+  "CCTV-4.fr": {
+   "name": "CCTV-4",
+   "category": "french",
+   "source": ""
+  },
+  "RTL9.fr": {
+   "name": "RTL9",
+   "category": "french",
+   "source": ""
+  },
+  "TV8.Moselle-Est.fr": {
+   "name": "TV8 Moselle-Est",
+   "category": "french",
+   "source": ""
+  },
+  "BBLACK.Africa.fr": {
+   "name": "BBLACK Africa",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.-.Alsace.fr": {
+   "name": "France 3 - Alsace",
+   "category": "french",
+   "source": ""
+  },
+  "E!.fr": {
+   "name": "E!",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.-.Bretagne.fr": {
+   "name": "France 3 - Bretagne",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+LIVE.18.fr": {
+   "name": "CANAL+LIVE 18",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+KIDS.fr": {
+   "name": "CANAL+KIDS",
+   "category": "french",
+   "source": ""
+  },
+  "Ciné+.Frisson.fr": {
+   "name": "Ciné+ Frisson",
+   "category": "french",
+   "source": ""
+  },
+  "Local.Visao.fr": {
+   "name": "Local Visao",
+   "category": "french",
+   "source": ""
+  },
+  "Téva.fr": {
+   "name": "Téva",
+   "category": "french",
+   "source": ""
+  },
+  "France.4.fr": {
+   "name": "France 4",
+   "category": "french",
+   "source": ""
+  },
+  "France.3..fr": {
+   "name": "France 3 ",
+   "category": "french",
+   "source": ""
+  },
+  "SAUDI.CHANNEL.1.fr": {
+   "name": "SAUDI CHANNEL 1",
+   "category": "french",
+   "source": ""
+  },
+  "Arrabiâ.fr": {
+   "name": "Arrabiâ",
+   "category": "french",
+   "source": ""
+  },
+  "RTL.fr": {
+   "name": "RTL",
+   "category": "french",
+   "source": ""
+  },
+  "beIN.SPORTS.MAX.5.fr": {
+   "name": "beIN SPORTS MAX 5",
+   "category": "french",
+   "source": ""
+  },
+  "RAI.3.fr": {
+   "name": "RAI 3",
+   "category": "french",
+   "source": ""
+  },
+  "RTL.club.fr": {
+   "name": "RTL club",
+   "category": "french",
+   "source": ""
+  },
+  "DocuBox.HD.fr": {
+   "name": "DocuBox HD",
+   "category": "french",
+   "source": ""
+  },
+  "Trace.Urban.fr": {
+   "name": "Trace Urban",
+   "category": "french",
+   "source": ""
+  },
+  "RTL.NITRO.TV.fr": {
+   "name": "RTL NITRO TV",
+   "category": "french",
+   "source": ""
+  },
+  "France.info.fr": {
+   "name": "France info",
+   "category": "french",
+   "source": ""
+  },
+  "Lyon.Capitale.TV.fr": {
+   "name": "Lyon Capitale TV",
+   "category": "french",
+   "source": ""
+  },
+  "France.TV.Séries.fr": {
+   "name": "France TV Séries",
+   "category": "french",
+   "source": ""
+  },
+  "Arte.Belgique.fr": {
+   "name": "Arte Belgique",
+   "category": "french",
+   "source": ""
+  },
+  "Beijing.TV.fr": {
+   "name": "Beijing TV",
+   "category": "french",
+   "source": ""
+  },
+  "Great.Wall.Elite.fr": {
+   "name": "Great Wall Elite",
+   "category": "french",
+   "source": ""
+  },
+  "Super.RTL.fr": {
+   "name": "Super RTL",
+   "category": "french",
+   "source": ""
+  },
+  "france·tv.slash.fr": {
+   "name": "france·tv slash",
+   "category": "french",
+   "source": ""
+  },
+  "Zone.interdite.24/24.fr": {
+   "name": "Zone interdite 24/24",
+   "category": "french",
+   "source": ""
+  },
+  "Val.de.Loire.TV.fr": {
+   "name": "Val de Loire TV",
+   "category": "french",
+   "source": ""
+  },
+  "ETB.2.fr": {
+   "name": "ETB 2",
+   "category": "french",
+   "source": ""
+  },
+  "Warner.TV.fr": {
+   "name": "Warner TV",
+   "category": "french",
+   "source": ""
+  },
+  "EXPLORE.fr": {
+   "name": "EXPLORE",
+   "category": "french",
+   "source": ""
+  },
+  "Planète+.Crime.fr": {
+   "name": "Planète+ Crime",
+   "category": "french",
+   "source": ""
+  },
+  "Arte..fr": {
+   "name": "Arte ",
+   "category": "french",
+   "source": ""
+  },
+  "Maboke.TV.fr": {
+   "name": "Maboke TV",
+   "category": "french",
+   "source": ""
+  },
+  "BeCiné.fr": {
+   "name": "BeCiné",
+   "category": "french",
+   "source": ""
+  },
+  "Trace.Gospel.fr": {
+   "name": "Trace Gospel",
+   "category": "french",
+   "source": ""
+  },
+  "J'irai.dormir.chez.vous.fr": {
+   "name": "J'irai dormir chez vous",
+   "category": "french",
+   "source": ""
+  },
+  "CCTV.YuLe.fr": {
+   "name": "CCTV YuLe",
+   "category": "french",
+   "source": ""
+  },
+  "TinyTeen.fr": {
+   "name": "TinyTeen",
    "category": "french",
    "source": ""
   },
@@ -10668,8 +9778,1303 @@
    "category": "french",
    "source": ""
   },
-  "TV5.Monde.fr": {
-   "name": "TV5 Monde",
+  "Nickelodeon.fr": {
+   "name": "Nickelodeon",
+   "category": "french",
+   "source": ""
+  },
+  "Eurosport.2..fr": {
+   "name": "Eurosport 2 ",
+   "category": "french",
+   "source": ""
+  },
+  "Lucky.Jack.fr": {
+   "name": "Lucky Jack",
+   "category": "french",
+   "source": ""
+  },
+  "BFM.NICE.COTE.D'AZUR.fr": {
+   "name": "BFM NICE COTE D'AZUR",
+   "category": "french",
+   "source": ""
+  },
+  "VOX.fr": {
+   "name": "VOX",
+   "category": "french",
+   "source": ""
+  },
+  "Reines.du.shopping.24/24.fr": {
+   "name": "Reines du shopping 24/24",
+   "category": "french",
+   "source": ""
+  },
+  "Canal+.Polynésie.fr": {
+   "name": "Canal+ Polynésie",
+   "category": "french",
+   "source": ""
+  },
+  "Canal+.Cinéma(s).fr": {
+   "name": "Canal+ Cinéma(s)",
+   "category": "french",
+   "source": ""
+  },
+  "Arryadia.fr": {
+   "name": "Arryadia",
+   "category": "french",
+   "source": ""
+  },
+  "ORTB.fr": {
+   "name": "ORTB",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.-.Picardie.fr": {
+   "name": "France 3 - Picardie",
+   "category": "french",
+   "source": ""
+  },
+  "W9.fr": {
+   "name": "W9",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+LIVE.3.fr": {
+   "name": "CANAL+LIVE 3",
+   "category": "french",
+   "source": ""
+  },
+  "TELE.MADRID.fr": {
+   "name": "TELE MADRID",
+   "category": "french",
+   "source": ""
+  },
+  "CNN.International.fr": {
+   "name": "CNN International",
+   "category": "french",
+   "source": ""
+  },
+  "BFM.Grand.Littoral.fr": {
+   "name": "BFM Grand Littoral",
+   "category": "french",
+   "source": ""
+  },
+  "Eurochannel.fr": {
+   "name": "Eurochannel",
+   "category": "french",
+   "source": ""
+  },
+  "Benfica.TV.fr": {
+   "name": "Benfica TV",
+   "category": "french",
+   "source": ""
+  },
+  "OCS.fr": {
+   "name": "OCS",
+   "category": "french",
+   "source": ""
+  },
+  "2M.Maroc.fr": {
+   "name": "2M Maroc",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+BOX.OFFICE.fr": {
+   "name": "CANAL+BOX OFFICE",
+   "category": "french",
+   "source": ""
+  },
+  "NHK.World.Premium.fr": {
+   "name": "NHK World Premium",
+   "category": "french",
+   "source": ""
+  },
+  "France.24.Anglais.fr": {
+   "name": "France 24 Anglais",
+   "category": "french",
+   "source": ""
+  },
+  "i24news.fr": {
+   "name": "i24news",
+   "category": "french",
+   "source": ""
+  },
+  "EuroNews.fr": {
+   "name": "EuroNews",
+   "category": "french",
+   "source": ""
+  },
+  "ON.TV.fr": {
+   "name": "ON TV",
+   "category": "french",
+   "source": ""
+  },
+  "SRF.zwei.fr": {
+   "name": "SRF zwei",
+   "category": "french",
+   "source": ""
+  },
+  "Nickelodeon.Junior.fr": {
+   "name": "Nickelodeon Junior",
+   "category": "french",
+   "source": ""
+  },
+  "vià31.fr": {
+   "name": "vià31",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+DOCS.fr": {
+   "name": "CANAL+DOCS",
+   "category": "french",
+   "source": ""
+  },
+  "Rotana.Comedy.fr": {
+   "name": "Rotana Comedy",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+LIVE.7.fr": {
+   "name": "CANAL+LIVE 7",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+LIVE.17.fr": {
+   "name": "CANAL+LIVE 17",
+   "category": "french",
+   "source": ""
+  },
+  "GRT.GBA.Satellite.TV.fr": {
+   "name": "GRT GBA Satellite TV",
+   "category": "french",
+   "source": ""
+  },
+  "CRTV.fr": {
+   "name": "CRTV",
+   "category": "french",
+   "source": ""
+  },
+  "CGTN-Documentary.fr": {
+   "name": "CGTN-Documentary",
+   "category": "french",
+   "source": ""
+  },
+  "La.chaine.l’Équipe.fr": {
+   "name": "La chaine l’Équipe",
+   "category": "french",
+   "source": ""
+  },
+  "TVE.fr": {
+   "name": "TVE",
+   "category": "french",
+   "source": ""
+  },
+  "vià34.fr": {
+   "name": "vià34",
+   "category": "french",
+   "source": ""
+  },
+  "TV.Vendée.fr": {
+   "name": "TV Vendée",
+   "category": "french",
+   "source": ""
+  },
+  "BeSéries.fr": {
+   "name": "BeSéries",
+   "category": "french",
+   "source": ""
+  },
+  "TCM.Anglais.fr": {
+   "name": "TCM Anglais",
+   "category": "french",
+   "source": ""
+  },
+  "RMC.Mystère..fr": {
+   "name": "RMC Mystère ",
+   "category": "french",
+   "source": ""
+  },
+  "TVE.Internacional.fr": {
+   "name": "TVE Internacional",
+   "category": "french",
+   "source": ""
+  },
+  "Astrocenter.TV.fr": {
+   "name": "Astrocenter TV",
+   "category": "french",
+   "source": ""
+  },
+  "Gong.Max.fr": {
+   "name": "Gong Max",
+   "category": "french",
+   "source": ""
+  },
+  "Dubaï.TV.fr": {
+   "name": "Dubaï TV",
+   "category": "french",
+   "source": ""
+  },
+  "Boomerang.fr": {
+   "name": "Boomerang",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+SPORT.fr": {
+   "name": "CANAL+SPORT",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.-.Nord.Pas-de-Calais.fr": {
+   "name": "France 3 - Nord Pas-de-Calais",
+   "category": "french",
+   "source": ""
+  },
+  "T18..fr": {
+   "name": "T18 ",
+   "category": "french",
+   "source": ""
+  },
+  "etb.basque.fr": {
+   "name": "etb basque",
+   "category": "french",
+   "source": ""
+  },
+  "Incroyables.Transformations.24/24.fr": {
+   "name": "Incroyables Transformations 24/24",
+   "category": "french",
+   "source": ""
+  },
+  "BFM.Grands.Reportages.fr": {
+   "name": "BFM Grands Reportages",
+   "category": "french",
+   "source": ""
+  },
+  "MCM.fr": {
+   "name": "MCM",
+   "category": "french",
+   "source": ""
+  },
+  "Télé.Maroc.fr": {
+   "name": "Télé Maroc",
+   "category": "french",
+   "source": ""
+  },
+  "Eurosport.2.fr": {
+   "name": "Eurosport 2",
+   "category": "french",
+   "source": ""
+  },
+  "Maritima.TV.fr": {
+   "name": "Maritima TV",
+   "category": "french",
+   "source": ""
+  },
+  "CNN.fr": {
+   "name": "CNN",
+   "category": "french",
+   "source": ""
+  },
+  "SRF.1.fr": {
+   "name": "SRF 1",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.Corse.Via.Stella.fr": {
+   "name": "France 3 Corse Via Stella",
+   "category": "french",
+   "source": ""
+  },
+  "i24.News.Anglais.fr": {
+   "name": "i24 News Anglais",
+   "category": "french",
+   "source": ""
+  },
+  "Ciné+.Family.fr": {
+   "name": "Ciné+ Family",
+   "category": "french",
+   "source": ""
+  },
+  "ZOUK.TV.fr": {
+   "name": "ZOUK TV",
+   "category": "french",
+   "source": ""
+  },
+  "Nickelodeon.Teen.fr": {
+   "name": "Nickelodeon Teen",
+   "category": "french",
+   "source": ""
+  },
+  "TL7.fr": {
+   "name": "TL7",
+   "category": "french",
+   "source": ""
+  },
+  "Ennahar.TV.fr": {
+   "name": "Ennahar TV",
+   "category": "french",
+   "source": ""
+  },
+  "My.Zen.TV.fr": {
+   "name": "My Zen TV",
+   "category": "french",
+   "source": ""
+  },
+  "France.TV.Docs.fr": {
+   "name": "France TV Docs",
+   "category": "french",
+   "source": ""
+  },
+  "RMC.WOW.fr": {
+   "name": "RMC WOW",
+   "category": "french",
+   "source": ""
+  },
+  "Figaro.TV.IDF.fr": {
+   "name": "Figaro TV IDF",
+   "category": "french",
+   "source": ""
+  },
+  "RTS.2.fr": {
+   "name": "RTS 2",
+   "category": "french",
+   "source": ""
+  },
+  "V+.fr": {
+   "name": "V+",
+   "category": "french",
+   "source": ""
+  },
+  "Télé.Grenoble.fr": {
+   "name": "Télé Grenoble",
+   "category": "french",
+   "source": ""
+  },
+  "Euronews.fr": {
+   "name": "Euronews",
+   "category": "french",
+   "source": ""
+  },
+  "Rotana.Classic.fr": {
+   "name": "Rotana Classic",
+   "category": "french",
+   "source": ""
+  },
+  "Echorouk.News.fr": {
+   "name": "Echorouk News",
+   "category": "french",
+   "source": ""
+  },
+  "BFM.MARSEILLE.PROVENCE.fr": {
+   "name": "BFM MARSEILLE PROVENCE",
+   "category": "french",
+   "source": ""
+  },
+  "Murr.TV.fr": {
+   "name": "Murr TV",
+   "category": "french",
+   "source": ""
+  },
+  "Télé.Paese.fr": {
+   "name": "Télé Paese",
+   "category": "french",
+   "source": ""
+  },
+  "TV.MONACO.fr": {
+   "name": "TV MONACO",
+   "category": "french",
+   "source": ""
+  },
+  "24h.fr": {
+   "name": "24h",
+   "category": "french",
+   "source": ""
+  },
+  "Puissance.TV.fr": {
+   "name": "Puissance TV",
+   "category": "french",
+   "source": ""
+  },
+  "ALL.FLAMENCO_.fr": {
+   "name": "ALL FLAMENCO_",
+   "category": "french",
+   "source": ""
+  },
+  "Cartoon.Network.fr": {
+   "name": "Cartoon Network",
+   "category": "french",
+   "source": ""
+  },
+  "RAI.SCUOLA.fr": {
+   "name": "RAI SCUOLA",
+   "category": "french",
+   "source": ""
+  },
+  "AB.Xplore.fr": {
+   "name": "AB Xplore",
+   "category": "french",
+   "source": ""
+  },
+  "Toute.l'Histoire.fr": {
+   "name": "Toute l'Histoire",
+   "category": "french",
+   "source": ""
+  },
+  "Cannes.Lérins.TV.fr": {
+   "name": "Cannes Lérins TV",
+   "category": "french",
+   "source": ""
+  },
+  "Rotana.Aflam+.fr": {
+   "name": "Rotana Aflam+",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+SERIES.fr": {
+   "name": "CANAL+SERIES",
+   "category": "french",
+   "source": ""
+  },
+  "Vià.MATÉLÉ.fr": {
+   "name": "Vià MATÉLÉ",
+   "category": "french",
+   "source": ""
+  },
+  "RMC.Story.fr": {
+   "name": "RMC Story",
+   "category": "french",
+   "source": ""
+  },
+  "National.Geographic.Wild.fr": {
+   "name": "National Geographic Wild",
+   "category": "french",
+   "source": ""
+  },
+  "Chasse.et.Pêche.fr": {
+   "name": "Chasse et Pêche",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.-.Midi-Pyrénées.fr": {
+   "name": "France 3 - Midi-Pyrénées",
+   "category": "french",
+   "source": ""
+  },
+  "Télénantes.fr": {
+   "name": "Télénantes",
+   "category": "french",
+   "source": ""
+  },
+  "NFL.fr": {
+   "name": "NFL",
+   "category": "french",
+   "source": ""
+  },
+  "Public.Sénat.fr": {
+   "name": "Public Sénat",
+   "category": "french",
+   "source": ""
+  },
+  "Game.One.+1.fr": {
+   "name": "Game One +1",
+   "category": "french",
+   "source": ""
+  },
+  "Dragon.TV.fr": {
+   "name": "Dragon TV",
+   "category": "french",
+   "source": ""
+  },
+  "M6.Music.Hits.fr": {
+   "name": "M6 Music Hits",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.fr": {
+   "name": "France 3",
+   "category": "french",
+   "source": ""
+  },
+  "France.4..fr": {
+   "name": "France 4 ",
+   "category": "french",
+   "source": ""
+  },
+  "STAR.TVE.fr": {
+   "name": "STAR TVE",
+   "category": "french",
+   "source": ""
+  },
+  "Phoenix.CNE.fr": {
+   "name": "Phoenix CNE",
+   "category": "french",
+   "source": ""
+  },
+  "FilmBox.Arthouse.fr": {
+   "name": "FilmBox Arthouse",
+   "category": "french",
+   "source": ""
+  },
+  "AFTER.FOOT.TV.fr": {
+   "name": "AFTER FOOT TV",
+   "category": "french",
+   "source": ""
+  },
+  "Paris.Première.fr": {
+   "name": "Paris Première",
+   "category": "french",
+   "source": ""
+  },
+  "Mangas.fr": {
+   "name": "Mangas",
+   "category": "french",
+   "source": ""
+  },
+  "RTL.plug.fr": {
+   "name": "RTL plug",
+   "category": "french",
+   "source": ""
+  },
+  "FashionBox.HD.fr": {
+   "name": "FashionBox HD",
+   "category": "french",
+   "source": ""
+  },
+  "NHK.WORLD-JAPAN.fr": {
+   "name": "NHK WORLD-JAPAN",
+   "category": "french",
+   "source": ""
+  },
+  "France.5..fr": {
+   "name": "France 5 ",
+   "category": "french",
+   "source": ""
+  },
+  "Sky.News.Arabia.fr": {
+   "name": "Sky News Arabia",
+   "category": "french",
+   "source": ""
+  },
+  "Vox.Africa.fr": {
+   "name": "Vox Africa",
+   "category": "french",
+   "source": ""
+  },
+  "Eurosport.1..fr": {
+   "name": "Eurosport 1 ",
+   "category": "french",
+   "source": ""
+  },
+  "Planète+.Aventure.fr": {
+   "name": "Planète+ Aventure",
+   "category": "french",
+   "source": ""
+  },
+  "Al.Jazeera.fr": {
+   "name": "Al Jazeera",
+   "category": "french",
+   "source": ""
+  },
+  "Hunan.TV.fr": {
+   "name": "Hunan TV",
+   "category": "french",
+   "source": ""
+  },
+  "13ème.Rue.fr": {
+   "name": "13ème Rue",
+   "category": "french",
+   "source": ""
+  },
+  "NRJ.Hits.fr": {
+   "name": "NRJ Hits",
+   "category": "french",
+   "source": ""
+  },
+  "Turbo.24/24.fr": {
+   "name": "Turbo 24/24",
+   "category": "french",
+   "source": ""
+  },
+  "DW-TV.fr": {
+   "name": "DW-TV",
+   "category": "french",
+   "source": ""
+  },
+  "SQOOL.fr": {
+   "name": "SQOOL",
+   "category": "french",
+   "source": ""
+  },
+  "Syfy.fr": {
+   "name": "Syfy",
+   "category": "french",
+   "source": ""
+  },
+  "Marmiton.TV.fr": {
+   "name": "Marmiton TV",
+   "category": "french",
+   "source": ""
+  },
+  "Be1.fr": {
+   "name": "Be1",
+   "category": "french",
+   "source": ""
+  },
+  "beIN.SPORTS.MAX.8.fr": {
+   "name": "beIN SPORTS MAX 8",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.-.Aquitaine.fr": {
+   "name": "France 3 - Aquitaine",
+   "category": "french",
+   "source": ""
+  },
+  "OLPLAY.fr": {
+   "name": "OLPLAY",
+   "category": "french",
+   "source": ""
+  },
+  "Cartoonito.fr": {
+   "name": "Cartoonito",
+   "category": "french",
+   "source": ""
+  },
+  "Lang.Lab.fr": {
+   "name": "Lang Lab",
+   "category": "french",
+   "source": ""
+  },
+  "Jordan.Satellite.Channel.fr": {
+   "name": "Jordan Satellite Channel",
+   "category": "french",
+   "source": ""
+  },
+  "Télétoon+1.fr": {
+   "name": "Télétoon+1",
+   "category": "french",
+   "source": ""
+  },
+  "La.1.fr": {
+   "name": "La 1",
+   "category": "french",
+   "source": ""
+  },
+  "ZDF.fr": {
+   "name": "ZDF",
+   "category": "french",
+   "source": ""
+  },
+  "RTPI.fr": {
+   "name": "RTPI",
+   "category": "french",
+   "source": ""
+  },
+  "TF1.Séries.Films.fr": {
+   "name": "TF1 Séries Films",
+   "category": "french",
+   "source": ""
+  },
+  "TV.Romania.International.fr": {
+   "name": "TV Romania International",
+   "category": "french",
+   "source": ""
+  },
+  "Vosges.tv.fr": {
+   "name": "Vosges tv",
+   "category": "french",
+   "source": ""
+  },
+  "Maison.and.Travaux.TV.fr": {
+   "name": "Maison and Travaux TV",
+   "category": "french",
+   "source": ""
+  },
+  "VIA.Mirabelle.fr": {
+   "name": "VIA Mirabelle",
+   "category": "french",
+   "source": ""
+  },
+  "BFM.Lyon.fr": {
+   "name": "BFM Lyon",
+   "category": "french",
+   "source": ""
+  },
+  "Ciné+.Festival.fr": {
+   "name": "Ciné+ Festival",
+   "category": "french",
+   "source": ""
+  },
+  "Gabon.1ère.fr": {
+   "name": "Gabon 1ère",
+   "category": "french",
+   "source": ""
+  },
+  "Euro.D.fr": {
+   "name": "Euro D",
+   "category": "french",
+   "source": ""
+  },
+  "Trace.Latina.fr": {
+   "name": "Trace Latina",
+   "category": "french",
+   "source": ""
+  },
+  "TV5.Monde.FBS.fr": {
+   "name": "TV5 Monde FBS",
+   "category": "french",
+   "source": ""
+  },
+  "Top.Santé.TV.fr": {
+   "name": "Top Santé TV",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+LIVE.9.fr": {
+   "name": "CANAL+LIVE 9",
+   "category": "french",
+   "source": ""
+  },
+  "Infosport+.fr": {
+   "name": "Infosport+",
+   "category": "french",
+   "source": ""
+  },
+  "La.Trois.fr": {
+   "name": "La Trois",
+   "category": "french",
+   "source": ""
+  },
+  "SERIE.CLUB.fr": {
+   "name": "SERIE CLUB",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+.fr": {
+   "name": "CANAL+",
+   "category": "french",
+   "source": ""
+  },
+  "+.d’Afrique.fr": {
+   "name": "+ d’Afrique",
+   "category": "french",
+   "source": ""
+  },
+  "Sky.News.fr": {
+   "name": "Sky News",
+   "category": "french",
+   "source": ""
+  },
+  "BFM.DICI.HAUTE-PROVENCE.fr": {
+   "name": "BFM DICI HAUTE-PROVENCE",
+   "category": "french",
+   "source": ""
+  },
+  "Comedy.Central.fr": {
+   "name": "Comedy Central",
+   "category": "french",
+   "source": ""
+  },
+  "BFM.TV.fr": {
+   "name": "BFM TV",
+   "category": "french",
+   "source": ""
+  },
+  "MTV.fr": {
+   "name": "MTV",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.-.Centre.fr": {
+   "name": "France 3 - Centre",
+   "category": "french",
+   "source": ""
+  },
+  "vià66.fr": {
+   "name": "vià66",
+   "category": "french",
+   "source": ""
+  },
+  "RTP.Internacional.fr": {
+   "name": "RTP Internacional",
+   "category": "french",
+   "source": ""
+  },
+  "LCP-AN-PS.fr": {
+   "name": "LCP-AN-PS",
+   "category": "french",
+   "source": ""
+  },
+  "TV2COM.fr": {
+   "name": "TV2COM",
+   "category": "french",
+   "source": ""
+  },
+  "Télétoon+.fr": {
+   "name": "Télétoon+",
+   "category": "french",
+   "source": ""
+  },
+  "NTD.fr": {
+   "name": "NTD",
+   "category": "french",
+   "source": ""
+  },
+  "Disney.Channel.fr": {
+   "name": "Disney Channel",
+   "category": "french",
+   "source": ""
+  },
+  "KANAL.7.AVRUPA.fr": {
+   "name": "KANAL 7 AVRUPA",
+   "category": "french",
+   "source": ""
+  },
+  "Le.Live.by.M6+.fr": {
+   "name": "Le Live by M6+",
+   "category": "french",
+   "source": ""
+  },
+  "Berbère.TV.fr": {
+   "name": "Berbère TV",
+   "category": "french",
+   "source": ""
+  },
+  "beIN.SPORTS.MAX.10.fr": {
+   "name": "beIN SPORTS MAX 10",
+   "category": "french",
+   "source": ""
+  },
+  "Nouvelle-Calédonie.1ère.fr": {
+   "name": "Nouvelle-Calédonie 1ère",
+   "category": "french",
+   "source": ""
+  },
+  "Toute.L'Histoire.fr": {
+   "name": "Toute L'Histoire",
+   "category": "french",
+   "source": ""
+  },
+  "HANNIBAL.TV.fr": {
+   "name": "HANNIBAL TV",
+   "category": "french",
+   "source": ""
+  },
+  "Syria.TV.fr": {
+   "name": "Syria TV",
+   "category": "french",
+   "source": ""
+  },
+  "Equidia.fr": {
+   "name": "Equidia",
+   "category": "french",
+   "source": ""
+  },
+  "Gulli.fr": {
+   "name": "Gulli",
+   "category": "french",
+   "source": ""
+  },
+  "Canal.21.fr": {
+   "name": "Canal 21",
+   "category": "french",
+   "source": ""
+  },
+  "Cuisine.24/24.fr": {
+   "name": "Cuisine 24/24",
+   "category": "french",
+   "source": ""
+  },
+  "L'Equipe.fr": {
+   "name": "L'Equipe",
+   "category": "french",
+   "source": ""
+  },
+  "Disney.Channel+1.fr": {
+   "name": "Disney Channel+1",
+   "category": "french",
+   "source": ""
+  },
+  "Telenovelas.24/24.fr": {
+   "name": "Telenovelas 24/24",
+   "category": "french",
+   "source": ""
+  },
+  "Luxe.TV.fr": {
+   "name": "Luxe TV",
+   "category": "french",
+   "source": ""
+  },
+  "A.BOLA.TV.fr": {
+   "name": "A BOLA TV",
+   "category": "french",
+   "source": ""
+  },
+  "Fix.and.Foxi.fr": {
+   "name": "Fix and Foxi",
+   "category": "french",
+   "source": ""
+  },
+  "beIN.SPORTS.MAX.7.fr": {
+   "name": "beIN SPORTS MAX 7",
+   "category": "french",
+   "source": ""
+  },
+  "TVPI.fr": {
+   "name": "TVPI",
+   "category": "french",
+   "source": ""
+  },
+  "Assadissa.fr": {
+   "name": "Assadissa",
+   "category": "french",
+   "source": ""
+  },
+  "2STV.fr": {
+   "name": "2STV",
+   "category": "french",
+   "source": ""
+  },
+  "RMC.Sport.Live.2.fr": {
+   "name": "RMC Sport Live 2",
+   "category": "french",
+   "source": ""
+  },
+  "TF1.fr": {
+   "name": "TF1",
+   "category": "french",
+   "source": ""
+  },
+  "TV7.Bordeaux.fr": {
+   "name": "TV7 Bordeaux",
+   "category": "french",
+   "source": ""
+  },
+  "Al.Maghribia.fr": {
+   "name": "Al Maghribia",
+   "category": "french",
+   "source": ""
+  },
+  "NOVO19.fr": {
+   "name": "NOVO19",
+   "category": "french",
+   "source": ""
+  },
+  "AL.HEKAYAT.2.fr": {
+   "name": "AL HEKAYAT 2",
+   "category": "french",
+   "source": ""
+  },
+  "Men's.Up.TV.fr": {
+   "name": "Men's Up TV",
+   "category": "french",
+   "source": ""
+  },
+  "ORTC.fr": {
+   "name": "ORTC",
+   "category": "french",
+   "source": ""
+  },
+  "CNews.fr": {
+   "name": "CNews",
+   "category": "french",
+   "source": ""
+  },
+  "NOVO19..fr": {
+   "name": "NOVO19 ",
+   "category": "french",
+   "source": ""
+  },
+  "Chérie.25.fr": {
+   "name": "Chérie 25",
+   "category": "french",
+   "source": ""
+  },
+  "CStar.fr": {
+   "name": "CStar",
+   "category": "french",
+   "source": ""
+  },
+  "beIN.SPORTS.MAX.4.fr": {
+   "name": "beIN SPORTS MAX 4",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.-.Côte.d'Azur.fr": {
+   "name": "France 3 - Côte d'Azur",
+   "category": "french",
+   "source": ""
+  },
+  "TFX.fr": {
+   "name": "TFX",
+   "category": "french",
+   "source": ""
+  },
+  "TECH.and.CO.fr": {
+   "name": "TECH and CO",
+   "category": "french",
+   "source": ""
+  },
+  "RMC.fr": {
+   "name": "RMC",
+   "category": "french",
+   "source": ""
+  },
+  "ART.AFLAM.2.fr": {
+   "name": "ART AFLAM 2",
+   "category": "french",
+   "source": ""
+  },
+  "RMC.STORY.fr": {
+   "name": "RMC STORY",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+LIVE.8.fr": {
+   "name": "CANAL+LIVE 8",
+   "category": "french",
+   "source": ""
+  },
+  "Journal.du.Golf.TV.fr": {
+   "name": "Journal du Golf TV",
+   "category": "french",
+   "source": ""
+  },
+  "Télé.Bocal.fr": {
+   "name": "Télé Bocal",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+LIVE.14.fr": {
+   "name": "CANAL+LIVE 14",
+   "category": "french",
+   "source": ""
+  },
+  "RAI.STORIA.fr": {
+   "name": "RAI STORIA",
+   "category": "french",
+   "source": ""
+  },
+  "Bloomberg.PAN-European.fr": {
+   "name": "Bloomberg PAN-European",
+   "category": "french",
+   "source": ""
+  },
+  "T18.fr": {
+   "name": "T18",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+LIVE.2.fr": {
+   "name": "CANAL+LIVE 2",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+LIVE.16.fr": {
+   "name": "CANAL+LIVE 16",
+   "category": "french",
+   "source": ""
+  },
+  "CGTN.Français.fr": {
+   "name": "CGTN Français",
+   "category": "french",
+   "source": ""
+  },
+  "Animaux.fr": {
+   "name": "Animaux",
+   "category": "french",
+   "source": ""
+  },
+  "20.minutes.TV.fr": {
+   "name": "20 minutes TV",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+LIVE.13.fr": {
+   "name": "CANAL+LIVE 13",
+   "category": "french",
+   "source": ""
+  },
+  "RMC.Talk.Info.fr": {
+   "name": "RMC Talk Info",
+   "category": "french",
+   "source": ""
+  },
+  "France.24.Arabe.fr": {
+   "name": "France 24 Arabe",
+   "category": "french",
+   "source": ""
+  },
+  "A+.fr": {
+   "name": "A+",
+   "category": "french",
+   "source": ""
+  },
+  "Canal+.fr": {
+   "name": "Canal+",
+   "category": "french",
+   "source": ""
+  },
+  "RMC.Alerte.Secours.fr": {
+   "name": "RMC Alerte Secours",
+   "category": "french",
+   "source": ""
+  },
+  "TV.Breizh.fr": {
+   "name": "TV Breizh",
+   "category": "french",
+   "source": ""
+  },
+  "A+.International.France.fr": {
+   "name": "A+ International France",
+   "category": "french",
+   "source": ""
+  },
+  "beIN.SPORTS.3.fr": {
+   "name": "beIN SPORTS 3",
+   "category": "french",
+   "source": ""
+  },
+  "E!.Entertainment.fr": {
+   "name": "E! Entertainment",
+   "category": "french",
+   "source": ""
+  },
+  "Euro.Star.fr": {
+   "name": "Euro Star",
+   "category": "french",
+   "source": ""
+  },
+  "RMC.Mystère.fr": {
+   "name": "RMC Mystère",
+   "category": "french",
+   "source": ""
+  },
+  "Ushuaïa.TV.fr": {
+   "name": "Ushuaïa TV",
+   "category": "french",
+   "source": ""
+  },
+  "vià30.fr": {
+   "name": "vià30",
+   "category": "french",
+   "source": ""
+  },
+  "TEBEO.fr": {
+   "name": "TEBEO",
+   "category": "french",
+   "source": ""
+  },
+  "MELODY.TV.fr": {
+   "name": "MELODY TV",
+   "category": "french",
+   "source": ""
+  },
+  "Le.Figaro.TV.fr": {
+   "name": "Le Figaro TV",
+   "category": "french",
+   "source": ""
+  },
+  "Lingo.Toons.fr": {
+   "name": "Lingo Toons",
+   "category": "french",
+   "source": ""
+  },
+  "BFM.Business.fr": {
+   "name": "BFM Business",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.Nouvelle.Aquitaine.fr": {
+   "name": "France 3 Nouvelle Aquitaine",
+   "category": "french",
+   "source": ""
+  },
+  "M6.Music.fr": {
+   "name": "M6 Music",
+   "category": "french",
+   "source": ""
+  },
+  "TV5.monde.fr": {
+   "name": "TV5 monde",
+   "category": "french",
+   "source": ""
+  },
+  "ATV.Avrupa.fr": {
+   "name": "ATV Avrupa",
+   "category": "french",
+   "source": ""
+  },
+  "Mezzo.fr": {
+   "name": "Mezzo",
+   "category": "french",
+   "source": ""
+  },
+  "Arte.fr": {
+   "name": "Arte",
+   "category": "french",
+   "source": ""
+  },
+  "RTG.fr": {
+   "name": "RTG",
+   "category": "french",
+   "source": ""
+  },
+  "France.2.fr": {
+   "name": "France 2",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.-.Lorraine.fr": {
+   "name": "France 3 - Lorraine",
+   "category": "french",
+   "source": ""
+  },
+  "Canal.Algérie.fr": {
+   "name": "Canal Algérie",
+   "category": "french",
+   "source": ""
+  },
+  "Rotana.M+.fr": {
+   "name": "Rotana M+",
+   "category": "french",
+   "source": ""
+  },
+  "Bloomberg.Europe.fr": {
+   "name": "Bloomberg Europe",
+   "category": "french",
+   "source": ""
+  },
+  "Action.fr": {
+   "name": "Action",
+   "category": "french",
+   "source": ""
+  },
+  "RTS.1.fr": {
+   "name": "RTS 1",
+   "category": "french",
+   "source": ""
+  },
+  "Réunion.1ère.fr": {
+   "name": "Réunion 1ère",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.-.Franche-Comté.fr": {
+   "name": "France 3 - Franche-Comté",
+   "category": "french",
+   "source": ""
+  },
+  "Canal2.fr": {
+   "name": "Canal2",
+   "category": "french",
+   "source": ""
+  },
+  "RTL.9.fr": {
+   "name": "RTL 9",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+LIVE.19.fr": {
+   "name": "CANAL+LIVE 19",
    "category": "french",
    "source": ""
   },
@@ -10678,8 +11083,78 @@
    "category": "french",
    "source": ""
   },
-  "France.3.-.Provence.Alpes.fr": {
-   "name": "France 3 - Provence Alpes",
+  "La.2.fr": {
+   "name": "La 2",
+   "category": "french",
+   "source": ""
+  },
+  "LCI.fr": {
+   "name": "LCI",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+SPORT360.fr": {
+   "name": "CANAL+SPORT360",
+   "category": "french",
+   "source": ""
+  },
+  "Série.Club.fr": {
+   "name": "Série Club",
+   "category": "french",
+   "source": ""
+  },
+  "Alaraby.2.fr": {
+   "name": "Alaraby 2",
+   "category": "french",
+   "source": ""
+  },
+  "Nickelodeon+1.fr": {
+   "name": "Nickelodeon+1",
+   "category": "french",
+   "source": ""
+  },
+  "BBLACK.Classik.fr": {
+   "name": "BBLACK Classik",
+   "category": "french",
+   "source": ""
+  },
+  "TV78.fr": {
+   "name": "TV78",
+   "category": "french",
+   "source": ""
+  },
+  "Auto.Plus.TV.fr": {
+   "name": "Auto Plus TV",
+   "category": "french",
+   "source": ""
+  },
+  "Wéo.TV,.La.voix.du.nord.fr": {
+   "name": "Wéo TV, La voix du nord",
+   "category": "french",
+   "source": ""
+  },
+  "Guyane.1ère.fr": {
+   "name": "Guyane 1ère",
+   "category": "french",
+   "source": ""
+  },
+  "Disney.Junior.fr": {
+   "name": "Disney Junior",
+   "category": "french",
+   "source": ""
+  },
+  "Trace.Africa.fr": {
+   "name": "Trace Africa",
+   "category": "french",
+   "source": ""
+  },
+  "TV.RENNES.35.fr": {
+   "name": "TV RENNES 35",
+   "category": "french",
+   "source": ""
+  },
+  "7.A.LIMOGES.fr": {
+   "name": "7 A LIMOGES",
    "category": "french",
    "source": ""
   },
@@ -10693,53 +11168,8 @@
    "category": "french",
    "source": ""
   },
-  "Réunion.1ère.fr": {
-   "name": "Réunion 1ère",
-   "category": "french",
-   "source": ""
-  },
-  "Chasse.&.Pêche.fr": {
-   "name": "Chasse & Pêche",
-   "category": "french",
-   "source": ""
-  },
-  "6ter.fr": {
-   "name": "6ter",
-   "category": "french",
-   "source": ""
-  },
-  "TLC.France.fr": {
-   "name": "TLC France",
-   "category": "french",
-   "source": ""
-  },
-  "STAR.TVE.fr": {
-   "name": "STAR TVE",
-   "category": "french",
-   "source": ""
-  },
-  "Warner.TV.Next.fr": {
-   "name": "Warner TV Next",
-   "category": "french",
-   "source": ""
-  },
-  "MUSEUM.TV.fr": {
-   "name": "MUSEUM TV",
-   "category": "french",
-   "source": ""
-  },
-  "Sky.News.fr": {
-   "name": "Sky News",
-   "category": "french",
-   "source": ""
-  },
-  "Al.Majd.Holy.Quran.fr": {
-   "name": "Al Majd Holy Quran",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+LIVE.12.fr": {
-   "name": "CANAL+LIVE 12",
+  "RTI.1.fr": {
+   "name": "RTI 1",
    "category": "french",
    "source": ""
   },
@@ -10748,783 +11178,18 @@
    "category": "french",
    "source": ""
   },
-  "TCM.Anglais.fr": {
-   "name": "TCM Anglais",
-   "category": "french",
-   "source": ""
-  },
-  "Vox.Africa.fr": {
-   "name": "Vox Africa",
-   "category": "french",
-   "source": ""
-  },
-  "Enquêtes.Criminelles.24/24.fr": {
-   "name": "Enquêtes Criminelles 24/24",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+DOCS.fr": {
-   "name": "CANAL+DOCS",
-   "category": "french",
-   "source": ""
-  },
-  "Ushuaia.TV.fr": {
-   "name": "Ushuaia TV",
-   "category": "french",
-   "source": ""
-  },
-  "Canal.Algérie.fr": {
-   "name": "Canal Algérie",
-   "category": "french",
-   "source": ""
-  },
-  "beIN.SPORTS.1.fr": {
-   "name": "beIN SPORTS 1",
-   "category": "french",
-   "source": ""
-  },
-  "J-One.fr": {
-   "name": "J-One",
-   "category": "french",
-   "source": ""
-  },
-  "Ennahar.TV.fr": {
-   "name": "Ennahar TV",
-   "category": "french",
-   "source": ""
-  },
-  "TVMonaco.fr": {
-   "name": "TVMonaco",
-   "category": "french",
-   "source": ""
-  },
-  "E!.fr": {
-   "name": "E!",
-   "category": "french",
-   "source": ""
-  },
-  "Ciné+.Classic.Belgique.fr": {
-   "name": "Ciné+ Classic Belgique",
-   "category": "french",
-   "source": ""
-  },
-  "BFM.MARSEILLE.PROVENCE.fr": {
-   "name": "BFM MARSEILLE PROVENCE",
-   "category": "french",
-   "source": ""
-  },
-  "Tipik.fr": {
-   "name": "Tipik",
-   "category": "french",
-   "source": ""
-  },
-  "Histoire.fr": {
-   "name": "Histoire",
-   "category": "french",
-   "source": ""
-  },
-  "JSBC.International.fr": {
-   "name": "JSBC International",
-   "category": "french",
-   "source": ""
-  },
-  "Trace.Latina.fr": {
-   "name": "Trace Latina",
-   "category": "french",
-   "source": ""
-  },
-  "BFM2.fr": {
-   "name": "BFM2",
-   "category": "french",
-   "source": ""
-  },
-  "TV78.fr": {
-   "name": "TV78",
-   "category": "french",
-   "source": ""
-  },
-  "AB.Xplore.fr": {
-   "name": "AB Xplore",
-   "category": "french",
-   "source": ""
-  },
-  "Disney.Channel+1.fr": {
-   "name": "Disney Channel+1",
-   "category": "french",
-   "source": ""
-  },
-  "Rai.Uno.fr": {
-   "name": "Rai Uno",
-   "category": "french",
-   "source": ""
-  },
-  "CGTN.Français.fr": {
-   "name": "CGTN Français",
-   "category": "french",
-   "source": ""
-  },
-  "TV.Breizh.fr": {
-   "name": "TV Breizh",
-   "category": "french",
-   "source": ""
-  },
-  "Marmiton.TV.fr": {
-   "name": "Marmiton TV",
-   "category": "french",
-   "source": ""
-  },
-  "Crime.District.fr": {
-   "name": "Crime District",
-   "category": "french",
-   "source": ""
-  },
-  "Trace.Africa.fr": {
-   "name": "Trace Africa",
-   "category": "french",
-   "source": ""
-  },
-  "Trace.Urban.fr": {
-   "name": "Trace Urban",
-   "category": "french",
-   "source": ""
-  },
-  "RTL.plug.fr": {
-   "name": "RTL plug",
-   "category": "french",
-   "source": ""
-  },
   "franceinfo:.fr": {
    "name": "franceinfo:",
    "category": "french",
    "source": ""
   },
-  "ART.CINEMA.fr": {
-   "name": "ART CINEMA",
+  "Rotana.Music.fr": {
+   "name": "Rotana Music",
    "category": "french",
    "source": ""
   },
-  "France.3.Nouvelle.Aquitaine.fr": {
-   "name": "France 3 Nouvelle Aquitaine",
-   "category": "french",
-   "source": ""
-  },
-  "Arte.Allemand.fr": {
-   "name": "Arte Allemand",
-   "category": "french",
-   "source": ""
-  },
-  "La.Une.fr": {
-   "name": "La Une",
-   "category": "french",
-   "source": ""
-  },
-  "Franceinfo.fr": {
-   "name": "Franceinfo",
-   "category": "french",
-   "source": ""
-  },
-  "Al.Aoula.fr": {
-   "name": "Al Aoula",
-   "category": "french",
-   "source": ""
-  },
-  "BBC2.fr": {
-   "name": "BBC2",
-   "category": "french",
-   "source": ""
-  },
-  "Hunan.TV.fr": {
-   "name": "Hunan TV",
-   "category": "french",
-   "source": ""
-  },
-  "RMC.Mystère.fr": {
-   "name": "RMC Mystère",
-   "category": "french",
-   "source": ""
-  },
-  "Fashion.TV.fr": {
-   "name": "Fashion TV",
-   "category": "french",
-   "source": ""
-  },
-  "NOVELAS.fr": {
-   "name": "NOVELAS",
-   "category": "french",
-   "source": ""
-  },
-  "Public.Sénat.fr": {
-   "name": "Public Sénat",
-   "category": "french",
-   "source": ""
-  },
-  "M6.fr": {
-   "name": "M6",
-   "category": "french",
-   "source": ""
-  },
-  "TV7.Bordeaux.fr": {
-   "name": "TV7 Bordeaux",
-   "category": "french",
-   "source": ""
-  },
-  "Tunisia.1.fr": {
-   "name": "Tunisia 1",
-   "category": "french",
-   "source": ""
-  },
-  "Cannes.Lérins.TV.fr": {
-   "name": "Cannes Lérins TV",
-   "category": "french",
-   "source": ""
-  },
-  "CNews.fr": {
-   "name": "CNews",
-   "category": "french",
-   "source": ""
-  },
-  "BFM.Alsace.fr": {
-   "name": "BFM Alsace",
-   "category": "french",
-   "source": ""
-  },
-  "RMC.Sport.Live.2.fr": {
-   "name": "RMC Sport Live 2",
-   "category": "french",
-   "source": ""
-  },
-  "VIA.Mirabelle.fr": {
-   "name": "VIA Mirabelle",
-   "category": "french",
-   "source": ""
-  },
-  "RMC.Sport.Live.4.fr": {
-   "name": "RMC Sport Live 4",
-   "category": "french",
-   "source": ""
-  },
-  "LBC.Sat.fr": {
-   "name": "LBC Sat",
-   "category": "french",
-   "source": ""
-  },
-  "TIJI.fr": {
-   "name": "TIJI",
-   "category": "french",
-   "source": ""
-  },
-  "TVP.Polonia.fr": {
-   "name": "TVP Polonia",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+LIVE.9.fr": {
-   "name": "CANAL+LIVE 9",
-   "category": "french",
-   "source": ""
-  },
-  "beIN.SPORTS.MAX.8.fr": {
-   "name": "beIN SPORTS MAX 8",
-   "category": "french",
-   "source": ""
-  },
-  "CSTAR.fr": {
-   "name": "CSTAR",
-   "category": "french",
-   "source": ""
-  },
-  "WELT.fr": {
-   "name": "WELT",
-   "category": "french",
-   "source": ""
-  },
-  "Alaraby.2.fr": {
-   "name": "Alaraby 2",
-   "category": "french",
-   "source": ""
-  },
-  "France.3.-.Bourgogne.fr": {
-   "name": "France 3 - Bourgogne",
-   "category": "french",
-   "source": ""
-  },
-  "Canal.21.fr": {
-   "name": "Canal 21",
-   "category": "french",
-   "source": ""
-  },
-  "RMC.Mecanic..fr": {
-   "name": "RMC Mecanic ",
-   "category": "french",
-   "source": ""
-  },
-  "Super.RTL.fr": {
-   "name": "Super RTL",
-   "category": "french",
-   "source": ""
-  },
-  "Turbo.24/24.fr": {
-   "name": "Turbo 24/24",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+.UHD.fr": {
-   "name": "CANAL+ UHD",
-   "category": "french",
-   "source": ""
-  },
-  "TF1.fr": {
-   "name": "TF1",
-   "category": "french",
-   "source": ""
-  },
-  "Chérie.25.fr": {
-   "name": "Chérie 25",
-   "category": "french",
-   "source": ""
-  },
-  "Armenia.1.fr": {
-   "name": "Armenia 1",
-   "category": "french",
-   "source": ""
-  },
-  "Trace.Toca.fr": {
-   "name": "Trace Toca",
-   "category": "french",
-   "source": ""
-  },
-  "KTO.fr": {
-   "name": "KTO",
-   "category": "french",
-   "source": ""
-  },
-  "Zhejiang.Star.TV.fr": {
-   "name": "Zhejiang Star TV",
-   "category": "french",
-   "source": ""
-  },
-  "Dizi.fr": {
-   "name": "Dizi",
-   "category": "french",
-   "source": ""
-  },
-  "BBC.World.News.fr": {
-   "name": "BBC World News",
-   "category": "french",
-   "source": ""
-  },
-  "France.24.fr": {
-   "name": "France 24",
-   "category": "french",
-   "source": ""
-  },
-  "Canal+.Cinéma(s).fr": {
-   "name": "Canal+ Cinéma(s)",
-   "category": "french",
-   "source": ""
-  },
-  "DMC.fr": {
-   "name": "DMC",
-   "category": "french",
-   "source": ""
-  },
-  "Télénantes.fr": {
-   "name": "Télénantes",
-   "category": "french",
-   "source": ""
-  },
-  "Trek.fr": {
-   "name": "Trek",
-   "category": "french",
-   "source": ""
-  },
-  "Nickelodeon.fr": {
-   "name": "Nickelodeon",
-   "category": "french",
-   "source": ""
-  },
-  "A+.International.France.fr": {
-   "name": "A+ International France",
-   "category": "french",
-   "source": ""
-  },
-  "DW-TV.fr": {
-   "name": "DW-TV",
-   "category": "french",
-   "source": ""
-  },
-  "ORTM.fr": {
-   "name": "ORTM",
-   "category": "french",
-   "source": ""
-  },
-  "Nickelodeon.Teen.fr": {
-   "name": "Nickelodeon Teen",
-   "category": "french",
-   "source": ""
-  },
-  "AB1.fr": {
-   "name": "AB1",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+LIVE.6.fr": {
-   "name": "CANAL+LIVE 6",
-   "category": "french",
-   "source": ""
-  },
-  "Gabon.1ère.fr": {
-   "name": "Gabon 1ère",
-   "category": "french",
-   "source": ""
-  },
-  "MTV.Hits.fr": {
-   "name": "MTV Hits",
-   "category": "french",
-   "source": ""
-  },
-  "La.1.fr": {
-   "name": "La 1",
-   "category": "french",
-   "source": ""
-  },
-  "TV.RENNES.35.fr": {
-   "name": "TV RENNES 35",
-   "category": "french",
-   "source": ""
-  },
-  "CDIRECT.fr": {
-   "name": "CDIRECT",
-   "category": "french",
-   "source": ""
-  },
-  "L'Equipe.fr": {
-   "name": "L'Equipe",
-   "category": "french",
-   "source": ""
-  },
-  "SRF.zwei.fr": {
-   "name": "SRF zwei",
-   "category": "french",
-   "source": ""
-  },
-  "Mezzo.Live.HD.fr": {
-   "name": "Mezzo Live HD",
-   "category": "french",
-   "source": ""
-  },
-  "i24.News.Anglais.fr": {
-   "name": "i24 News Anglais",
-   "category": "french",
-   "source": ""
-  },
-  "El.Bilad.TV.fr": {
-   "name": "El Bilad TV",
-   "category": "french",
-   "source": ""
-  },
-  "BFM.TOULON.VAR.fr": {
-   "name": "BFM TOULON VAR",
-   "category": "french",
-   "source": ""
-  },
-  "RAI.SCUOLA.fr": {
-   "name": "RAI SCUOLA",
-   "category": "french",
-   "source": ""
-  },
-  "BFM.Lyon.fr": {
-   "name": "BFM Lyon",
-   "category": "french",
-   "source": ""
-  },
-  "ViàATV.Martinique.fr": {
-   "name": "ViàATV Martinique",
-   "category": "french",
-   "source": ""
-  },
-  "Ciné+.Festival.fr": {
-   "name": "Ciné+ Festival",
-   "category": "french",
-   "source": ""
-  },
-  "Discovery.Investigation.fr": {
-   "name": "Discovery Investigation",
-   "category": "french",
-   "source": ""
-  },
-  "ZOUK.TV.fr": {
-   "name": "ZOUK TV",
-   "category": "french",
-   "source": ""
-  },
-  "RTNC.fr": {
-   "name": "RTNC",
-   "category": "french",
-   "source": ""
-  },
-  "Benfica.TV.fr": {
-   "name": "Benfica TV",
-   "category": "french",
-   "source": ""
-  },
-  "A+.fr": {
-   "name": "A+",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+LIVE.14.fr": {
-   "name": "CANAL+LIVE 14",
-   "category": "french",
-   "source": ""
-  },
-  "Maison.and.Travaux.TV.fr": {
-   "name": "Maison and Travaux TV",
-   "category": "french",
-   "source": ""
-  },
-  "Télé.Grenoble.fr": {
-   "name": "Télé Grenoble",
-   "category": "french",
-   "source": ""
-  },
-  "TV.Vendée.fr": {
-   "name": "TV Vendée",
-   "category": "french",
-   "source": ""
-  },
-  "Watania.2.fr": {
-   "name": "Watania 2",
-   "category": "french",
-   "source": ""
-  },
-  "MAURIENNE.TV.fr": {
-   "name": "MAURIENNE TV",
-   "category": "french",
-   "source": ""
-  },
-  "vià30.fr": {
-   "name": "vià30",
-   "category": "french",
-   "source": ""
-  },
-  "MGG.TV.fr": {
-   "name": "MGG TV",
-   "category": "french",
-   "source": ""
-  },
-  "TMC.fr": {
-   "name": "TMC",
-   "category": "french",
-   "source": ""
-  },
-  "BFM.Grands.Reportages.fr": {
-   "name": "BFM Grands Reportages",
-   "category": "french",
-   "source": ""
-  },
-  "Ciné+.Emotion.fr": {
-   "name": "Ciné+ Emotion",
-   "category": "french",
-   "source": ""
-  },
-  "TV.MONACO.fr": {
-   "name": "TV MONACO",
-   "category": "french",
-   "source": ""
-  },
-  "Canal+.Sport.fr": {
-   "name": "Canal+ Sport",
-   "category": "french",
-   "source": ""
-  },
-  "Les.Marseillais.24/24.fr": {
-   "name": "Les Marseillais 24/24",
-   "category": "french",
-   "source": ""
-  },
-  "CANAL+LIVE.1.fr": {
-   "name": "CANAL+LIVE 1",
-   "category": "french",
-   "source": ""
-  },
-  "Le.Figaro.TV.fr": {
-   "name": "Le Figaro TV",
-   "category": "french",
-   "source": ""
-  },
-  "Nashville.24/24.fr": {
-   "name": "Nashville 24/24",
-   "category": "french",
-   "source": ""
-  },
-  "J'irai.dormir.chez.vous.fr": {
-   "name": "J'irai dormir chez vous",
-   "category": "french",
-   "source": ""
-  },
-  "CNBC.Europe.fr": {
-   "name": "CNBC Europe",
-   "category": "french",
-   "source": ""
-  },
-  "NCI.fr": {
-   "name": "NCI",
-   "category": "french",
-   "source": ""
-  },
-  "RTL9.fr": {
-   "name": "RTL9",
-   "category": "french",
-   "source": ""
-  },
-  "Comedy.Central.fr": {
-   "name": "Comedy Central",
-   "category": "french",
-   "source": ""
-  },
-  "Cuisine.24/24.fr": {
-   "name": "Cuisine 24/24",
-   "category": "french",
-   "source": ""
-  },
-  "ALL.FLAMENCO_.fr": {
-   "name": "ALL FLAMENCO_",
-   "category": "french",
-   "source": ""
-  },
-  "SAUDI.CHANNEL.1.fr": {
-   "name": "SAUDI CHANNEL 1",
-   "category": "french",
-   "source": ""
-  },
-  "BBC.NEWS.fr": {
-   "name": "BBC NEWS",
-   "category": "french",
-   "source": ""
-  },
-  "RAI.3.fr": {
-   "name": "RAI 3",
-   "category": "french",
-   "source": ""
-  },
-  "Rotana.Classic.fr": {
-   "name": "Rotana Classic",
-   "category": "french",
-   "source": ""
-  },
-  "Vià.MATÉLÉ.fr": {
-   "name": "Vià MATÉLÉ",
-   "category": "french",
-   "source": ""
-  },
-  "7.A.LIMOGES.fr": {
-   "name": "7 A LIMOGES",
-   "category": "french",
-   "source": ""
-  },
-  "beIN.SPORTS.MAX.5.fr": {
-   "name": "beIN SPORTS MAX 5",
-   "category": "french",
-   "source": ""
-  },
-  "Great.Wall.Elite.fr": {
-   "name": "Great Wall Elite",
-   "category": "french",
-   "source": ""
-  },
-  "RMC.fr": {
-   "name": "RMC",
-   "category": "french",
-   "source": ""
-  },
-  "France.3.-.Centre.fr": {
-   "name": "France 3 - Centre",
-   "category": "french",
-   "source": ""
-  },
-  "i24.news.fr": {
-   "name": "i24 news",
-   "category": "french",
-   "source": ""
-  },
-  "Rotana.M+.fr": {
-   "name": "Rotana M+",
-   "category": "french",
-   "source": ""
-  },
-  "TV2COM.fr": {
-   "name": "TV2COM",
-   "category": "french",
-   "source": ""
-  },
-  "Arte.fr": {
-   "name": "Arte",
-   "category": "french",
-   "source": ""
-  },
-  "Disney.Channel.fr": {
-   "name": "Disney Channel",
-   "category": "french",
-   "source": ""
-  },
-  "V+.fr": {
-   "name": "V+",
-   "category": "french",
-   "source": ""
-  },
-  "France.3.-.Aquitaine.fr": {
-   "name": "France 3 - Aquitaine",
-   "category": "french",
-   "source": ""
-  },
-  "Mangas.fr": {
-   "name": "Mangas",
-   "category": "french",
-   "source": ""
-  },
-  "Télétoon+1.fr": {
-   "name": "Télétoon+1",
-   "category": "french",
-   "source": ""
-  },
-  "NOVO19..fr": {
-   "name": "NOVO19 ",
-   "category": "french",
-   "source": ""
-  },
-  "ANDALUCIA.TV.fr": {
-   "name": "ANDALUCIA TV",
-   "category": "french",
-   "source": ""
-  },
-  "TVE.Internacional.fr": {
-   "name": "TVE Internacional",
-   "category": "french",
-   "source": ""
-  },
-  "France.3.-.Haute-Normandie.fr": {
-   "name": "France 3 - Haute-Normandie",
-   "category": "french",
-   "source": ""
-  },
-  "BBLACK.Classik.fr": {
-   "name": "BBLACK Classik",
-   "category": "french",
-   "source": ""
-  },
-  "Mezzo.fr": {
-   "name": "Mezzo",
-   "category": "french",
-   "source": ""
-  },
-  "CNN.fr": {
-   "name": "CNN",
-   "category": "french",
-   "source": ""
-  },
-  "Al.Masriya.fr": {
-   "name": "Al Masriya",
+  "RMC.Mecanic.fr": {
+   "name": "RMC Mecanic",
    "category": "french",
    "source": ""
   },
@@ -11533,258 +11198,8 @@
    "category": "french",
    "source": ""
   },
-  "Animaux.fr": {
-   "name": "Animaux",
-   "category": "french",
-   "source": ""
-  },
-  "i24.News.Arabe.fr": {
-   "name": "i24 News Arabe",
-   "category": "french",
-   "source": ""
-  },
-  "Iqraa.TV.fr": {
-   "name": "Iqraa TV",
-   "category": "french",
-   "source": ""
-  },
-  "Comédie+.fr": {
-   "name": "Comédie+",
-   "category": "french",
-   "source": ""
-  },
-  "Record.News.fr": {
-   "name": "Record News",
-   "category": "french",
-   "source": ""
-  },
-  "FilmBox.Arthouse.fr": {
-   "name": "FilmBox Arthouse",
-   "category": "french",
-   "source": ""
-  },
-  "Luxe.TV.fr": {
-   "name": "Luxe TV",
-   "category": "french",
-   "source": ""
-  },
-  "BFM.NORMANDIE.fr": {
-   "name": "BFM NORMANDIE",
-   "category": "french",
-   "source": ""
-  },
-  "Seasons.fr": {
-   "name": "Seasons",
-   "category": "french",
-   "source": ""
-  },
-  "vià34.fr": {
-   "name": "vià34",
-   "category": "french",
-   "source": ""
-  },
-  "AL.HEKAYAT.1.fr": {
-   "name": "AL HEKAYAT 1",
-   "category": "french",
-   "source": ""
-  },
-  "TCM.Cinéma.fr": {
-   "name": "TCM Cinéma",
-   "category": "french",
-   "source": ""
-  },
-  "Mosaïk.Cristal.fr": {
-   "name": "Mosaïk Cristal",
-   "category": "french",
-   "source": ""
-  },
-  "CRTV.fr": {
-   "name": "CRTV",
-   "category": "french",
-   "source": ""
-  },
-  "Boomerang.Anglais.fr": {
-   "name": "Boomerang Anglais",
-   "category": "french",
-   "source": ""
-  },
-  "Dubaï.TV.fr": {
-   "name": "Dubaï TV",
-   "category": "french",
-   "source": ""
-  },
-  "ETB.1.fr": {
-   "name": "ETB 1",
-   "category": "french",
-   "source": ""
-  },
-  "Asharq.News.fr": {
-   "name": "Asharq News",
-   "category": "french",
-   "source": ""
-  },
-  "GRT.GBA.Satellite.TV.fr": {
-   "name": "GRT GBA Satellite TV",
-   "category": "french",
-   "source": ""
-  },
-  "T18...fr": {
-   "name": "T18  ",
-   "category": "french",
-   "source": ""
-  },
-  "Nouvelle-Calédonie.1ère.fr": {
-   "name": "Nouvelle-Calédonie 1ère",
-   "category": "french",
-   "source": ""
-  },
-  "France.3.fr": {
-   "name": "France 3",
-   "category": "french",
-   "source": ""
-  },
-  "Science.et.Vie.TV.fr": {
-   "name": "Science et Vie TV",
-   "category": "french",
-   "source": ""
-  },
-  "Télésud.fr": {
-   "name": "Télésud",
-   "category": "french",
-   "source": ""
-  },
-  "Polynésie.1ère.fr": {
-   "name": "Polynésie 1ère",
-   "category": "french",
-   "source": ""
-  },
-  "Murr.TV.fr": {
-   "name": "Murr TV",
-   "category": "french",
-   "source": ""
-  },
-  "TFX.fr": {
-   "name": "TFX",
-   "category": "french",
-   "source": ""
-  },
-  "Toute.l'Histoire.fr": {
-   "name": "Toute l'Histoire",
-   "category": "french",
-   "source": ""
-  },
-  "LMtv.Sarthe.fr": {
-   "name": "LMtv Sarthe",
-   "category": "french",
-   "source": ""
-  },
-  "Canal+.Séries.fr": {
-   "name": "Canal+ Séries",
-   "category": "french",
-   "source": ""
-  },
-  "Canal.Schilick.fr": {
-   "name": "Canal Schilick",
-   "category": "french",
-   "source": ""
-  },
-  "20.Minutes.TV.fr": {
-   "name": "20 Minutes TV",
-   "category": "french",
-   "source": ""
-  },
-  "france·tv.slash.fr": {
-   "name": "france·tv slash",
-   "category": "french",
-   "source": ""
-  },
-  "RTL.club.fr": {
-   "name": "RTL club",
-   "category": "french",
-   "source": ""
-  },
-  "24h.fr": {
-   "name": "24h",
-   "category": "french",
-   "source": ""
-  },
-  "Gong.Max.fr": {
-   "name": "Gong Max",
-   "category": "french",
-   "source": ""
-  },
-  "Rotana.Kids.fr": {
-   "name": "Rotana Kids",
-   "category": "french",
-   "source": ""
-  },
-  "RTP.Internacional.fr": {
-   "name": "RTP Internacional",
-   "category": "french",
-   "source": ""
-  },
-  "DocuBox.HD.fr": {
-   "name": "DocuBox HD",
-   "category": "french",
-   "source": ""
-  },
-  "BET.fr": {
-   "name": "BET",
-   "category": "french",
-   "source": ""
-  },
-  "TLC.fr": {
-   "name": "TLC",
-   "category": "french",
-   "source": ""
-  },
-  "TVG.EUROPA.fr": {
-   "name": "TVG EUROPA",
-   "category": "french",
-   "source": ""
-  },
-  "Beijing.TV.fr": {
-   "name": "Beijing TV",
-   "category": "french",
-   "source": ""
-  },
-  "Cartoonito.fr": {
-   "name": "Cartoonito",
-   "category": "french",
-   "source": ""
-  },
-  "REAL.MADRID.TV.fr": {
-   "name": "REAL MADRID TV",
-   "category": "french",
-   "source": ""
-  },
-  "KABEL.EINS.fr": {
-   "name": "KABEL EINS",
-   "category": "french",
-   "source": ""
-  },
-  "Canal+.Sport.360.fr": {
-   "name": "Canal+ Sport 360",
-   "category": "french",
-   "source": ""
-  },
-  "Canal+.Cinéma.DROM.fr": {
-   "name": "Canal+ Cinéma DROM",
-   "category": "french",
-   "source": ""
-  },
-  "France.3.-.Franche-Comté.fr": {
-   "name": "France 3 - Franche-Comté",
-   "category": "french",
-   "source": ""
-  },
-  "CHERIFLA.TV.fr": {
-   "name": "CHERIFLA TV",
-   "category": "french",
-   "source": ""
-  },
-  "RMC.Sport.Access.fr": {
-   "name": "RMC Sport Access",
+  "Angers.télé.fr": {
+   "name": "Angers télé",
    "category": "french",
    "source": ""
   },
@@ -11793,103 +11208,78 @@
    "category": "french",
    "source": ""
   },
-  "TVPI.fr": {
-   "name": "TVPI",
+  "KABEL.EINS.fr": {
+   "name": "KABEL EINS",
    "category": "french",
    "source": ""
   },
-  "20.minutes.TV.fr": {
-   "name": "20 minutes TV",
+  "Ciné+.Premier.Belgique.fr": {
+   "name": "Ciné+ Premier Belgique",
    "category": "french",
    "source": ""
   },
-  "La.Chaîne.Parlementaire.fr": {
-   "name": "La Chaîne Parlementaire",
+  "GINX.eSports.TV.fr": {
+   "name": "GINX eSports TV",
    "category": "french",
    "source": ""
   },
-  "SQOOL.fr": {
-   "name": "SQOOL",
+  "Canal.32.fr": {
+   "name": "Canal 32",
    "category": "french",
    "source": ""
   },
-  "Arrabiâ.fr": {
-   "name": "Arrabiâ",
+  "Canal+.Grand.Ecran.fr": {
+   "name": "Canal+ Grand Ecran",
    "category": "french",
    "source": ""
   },
-  "La.Trois.fr": {
-   "name": "La Trois",
+  "El.Bilad.TV.fr": {
+   "name": "El Bilad TV",
    "category": "french",
    "source": ""
   },
-  "CANAL+LIVE.15.fr": {
-   "name": "CANAL+LIVE 15",
+  "Nickelodéon.Junior.fr": {
+   "name": "Nickelodéon Junior",
    "category": "french",
    "source": ""
   },
-  "France.TV.Docs.fr": {
-   "name": "France TV Docs",
+  "Paramount.Network.fr": {
+   "name": "Paramount Network",
    "category": "french",
    "source": ""
   },
-  "TF1.Séries-Films.fr": {
-   "name": "TF1 Séries-Films",
+  "Tiji.fr": {
+   "name": "Tiji",
    "category": "french",
    "source": ""
   },
-  "Arryadia.fr": {
-   "name": "Arryadia",
+  "TIJI.fr": {
+   "name": "TIJI",
    "category": "french",
    "source": ""
   },
-  "France.3.-.Midi-Pyrénées.fr": {
-   "name": "France 3 - Midi-Pyrénées",
+  "LMtv.Sarthe.fr": {
+   "name": "LMtv Sarthe",
    "category": "french",
    "source": ""
   },
-  "Euro.Star.fr": {
-   "name": "Euro Star",
+  "Rotana.Cinéma+.FR.fr": {
+   "name": "Rotana Cinéma+ FR",
    "category": "french",
    "source": ""
   },
-  "Canal+.Polynésie.fr": {
-   "name": "Canal+ Polynésie",
+  "Canal+.DOCS.fr": {
+   "name": "Canal+ DOCS",
    "category": "french",
    "source": ""
   },
-  "La.chaine.l’Équipe.fr": {
-   "name": "La chaine l’Équipe",
+  "Canal.Schilick.fr": {
+   "name": "Canal Schilick",
    "category": "french",
    "source": ""
   },
-  "ETB.2.fr": {
-   "name": "ETB 2",
-   "category": "french",
-   "source": ""
-  },
-  "RMC.Story.fr": {
-   "name": "RMC Story",
-   "category": "french",
-   "source": ""
-  },
-  "Lang.Lab.fr": {
-   "name": "Lang Lab",
-   "category": "french",
-   "source": ""
-  },
-  "Museum.fr": {
-   "name": "Museum",
-   "category": "french",
-   "source": ""
-  },
-  "BFM.Grand.Lille.fr": {
-   "name": "BFM Grand Lille",
-   "category": "french",
-   "source": ""
-  },
-  "Africa.24.fr": {
-   "name": "Africa 24",
+  "CANAL+LIVE.1.fr": {
+   "name": "CANAL+LIVE 1",
    "category": "french",
    "source": ""
   },
@@ -11898,58 +11288,598 @@
    "category": "french",
    "source": ""
   },
-  "Télétoon+.fr": {
-   "name": "Télétoon+",
+  "ETB.1.fr": {
+   "name": "ETB 1",
    "category": "french",
    "source": ""
   },
-  "Syfy.fr": {
-   "name": "Syfy",
+  "NOVELAS.fr": {
+   "name": "NOVELAS",
    "category": "french",
    "source": ""
   },
-  "RMC.WOW..fr": {
-   "name": "RMC WOW ",
+  "WELT.fr": {
+   "name": "WELT",
    "category": "french",
    "source": ""
   },
-  "NHK.World.Premium.fr": {
-   "name": "NHK World Premium",
+  "France.3.-.Auvergne.fr": {
+   "name": "France 3 - Auvergne",
    "category": "french",
    "source": ""
   },
-  "13ème.Rue.fr": {
-   "name": "13ème Rue",
+  "CANAL.J.fr": {
+   "name": "CANAL J",
    "category": "french",
    "source": ""
   },
-  "Nollywood.TV.fr": {
-   "name": "Nollywood TV",
+  "CANAL+.UHD.fr": {
+   "name": "CANAL+ UHD",
    "category": "french",
    "source": ""
   },
-  "CANAL+GRAND.ECRAN.fr": {
-   "name": "CANAL+GRAND ECRAN",
+  "Discovery.Investigation.fr": {
+   "name": "Discovery Investigation",
    "category": "french",
    "source": ""
   },
-  "Medi1TV.fr": {
-   "name": "Medi1TV",
+  "France.24.Espanol.fr": {
+   "name": "France 24 Espanol",
    "category": "french",
    "source": ""
   },
-  "SERIE.CLUB.fr": {
-   "name": "SERIE CLUB",
+  "TV5.Monde.fr": {
+   "name": "TV5 Monde",
    "category": "french",
    "source": ""
   },
-  "France.3..fr": {
-   "name": "France 3 ",
+  "Sport.en.France.fr": {
+   "name": "Sport en France",
    "category": "french",
    "source": ""
   },
-  "CANAL+BOX.OFFICE.fr": {
-   "name": "CANAL+BOX OFFICE",
+  "TVM.fr": {
+   "name": "TVM",
+   "category": "french",
+   "source": ""
+  },
+  "CMC.fr": {
+   "name": "CMC",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+LIVE.6.fr": {
+   "name": "CANAL+LIVE 6",
+   "category": "french",
+   "source": ""
+  },
+  "T18...fr": {
+   "name": "T18  ",
+   "category": "french",
+   "source": ""
+  },
+  "ANDALUCIA.TV.fr": {
+   "name": "ANDALUCIA TV",
+   "category": "french",
+   "source": ""
+  },
+  "TRACE.CARIBBEAN.fr": {
+   "name": "TRACE CARIBBEAN",
+   "category": "french",
+   "source": ""
+  },
+  "VooSport.World1.fr": {
+   "name": "VooSport World1",
+   "category": "french",
+   "source": ""
+  },
+  "ASTV.fr": {
+   "name": "ASTV",
+   "category": "french",
+   "source": ""
+  },
+  "BET.fr": {
+   "name": "BET",
+   "category": "french",
+   "source": ""
+  },
+  "beIN.SPORTS.2.fr": {
+   "name": "beIN SPORTS 2",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.-.Provence.Alpes.fr": {
+   "name": "France 3 - Provence Alpes",
+   "category": "french",
+   "source": ""
+  },
+  "BFM.DICI.ALPES.DU.SUD.fr": {
+   "name": "BFM DICI ALPES DU SUD",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+LIVE.4.fr": {
+   "name": "CANAL+LIVE 4",
+   "category": "french",
+   "source": ""
+  },
+  "The.Israeli.Network.fr": {
+   "name": "The Israeli Network",
+   "category": "french",
+   "source": ""
+  },
+  "National.Geographic.fr": {
+   "name": "National Geographic",
+   "category": "french",
+   "source": ""
+  },
+  "BBC1.fr": {
+   "name": "BBC1",
+   "category": "french",
+   "source": ""
+  },
+  "Bahia.TV.fr": {
+   "name": "Bahia TV",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+LIVE.12.fr": {
+   "name": "CANAL+LIVE 12",
+   "category": "french",
+   "source": ""
+  },
+  "Ciné+.Classic.fr": {
+   "name": "Ciné+ Classic",
+   "category": "french",
+   "source": ""
+  },
+  "MAURIENNE.TV.fr": {
+   "name": "MAURIENNE TV",
+   "category": "french",
+   "source": ""
+  },
+  "La.Chaîne.Parlementaire.fr": {
+   "name": "La Chaîne Parlementaire",
+   "category": "french",
+   "source": ""
+  },
+  "Museum.fr": {
+   "name": "Museum",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+CINEMA.S.fr": {
+   "name": "CANAL+CINEMA.S",
+   "category": "french",
+   "source": ""
+  },
+  "CHADA.TV.fr": {
+   "name": "CHADA TV",
+   "category": "french",
+   "source": ""
+  },
+  "Enquêtes.Criminelles.24/24.fr": {
+   "name": "Enquêtes Criminelles 24/24",
+   "category": "french",
+   "source": ""
+  },
+  "TGCOM24.fr": {
+   "name": "TGCOM24",
+   "category": "french",
+   "source": ""
+  },
+  "Canal+.KIDS.fr": {
+   "name": "Canal+ KIDS",
+   "category": "french",
+   "source": ""
+  },
+  "ORTM.fr": {
+   "name": "ORTM",
+   "category": "french",
+   "source": ""
+  },
+  "Crime.District.fr": {
+   "name": "Crime District",
+   "category": "french",
+   "source": ""
+  },
+  "Canal.11.fr": {
+   "name": "Canal 11",
+   "category": "french",
+   "source": ""
+  },
+  "SWR-Fernsehen.fr": {
+   "name": "SWR-Fernsehen",
+   "category": "french",
+   "source": ""
+  },
+  "TV.Congo.fr": {
+   "name": "TV Congo",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+BOX.OFFICE.UHD.fr": {
+   "name": "CANAL+BOX OFFICE UHD",
+   "category": "french",
+   "source": ""
+  },
+  "13ème.rue.fr": {
+   "name": "13ème rue",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.-.Pays.de.Loire.fr": {
+   "name": "France 3 - Pays de Loire",
+   "category": "french",
+   "source": ""
+  },
+  "RTL.Television.fr": {
+   "name": "RTL Television",
+   "category": "french",
+   "source": ""
+  },
+  "Al.Masriya.fr": {
+   "name": "Al Masriya",
+   "category": "french",
+   "source": ""
+  },
+  "8.Mont.Blanc.fr": {
+   "name": "8 Mont Blanc",
+   "category": "french",
+   "source": ""
+  },
+  "AB3.Channel.fr": {
+   "name": "AB3 Channel",
+   "category": "french",
+   "source": ""
+  },
+  "Chasse.&.Pêche.fr": {
+   "name": "Chasse & Pêche",
+   "category": "french",
+   "source": ""
+  },
+  "TF1.Séries-Films.fr": {
+   "name": "TF1 Séries-Films",
+   "category": "french",
+   "source": ""
+  },
+  "Télésud.fr": {
+   "name": "Télésud",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.-.Rhône-Alpes.fr": {
+   "name": "France 3 - Rhône-Alpes",
+   "category": "french",
+   "source": ""
+  },
+  "Melody.d'Afrique.fr": {
+   "name": "Melody d'Afrique",
+   "category": "french",
+   "source": ""
+  },
+  "Armenia.1.fr": {
+   "name": "Armenia 1",
+   "category": "french",
+   "source": ""
+  },
+  "KITCHEN.MANIA.fr": {
+   "name": "KITCHEN MANIA",
+   "category": "french",
+   "source": ""
+  },
+  "Rai.Uno.fr": {
+   "name": "Rai Uno",
+   "category": "french",
+   "source": ""
+  },
+  "RMC.Sport.Live.4.fr": {
+   "name": "RMC Sport Live 4",
+   "category": "french",
+   "source": ""
+  },
+  "ART.AFLAM.1.fr": {
+   "name": "ART AFLAM 1",
+   "category": "french",
+   "source": ""
+  },
+  "ViàATV.Martinique.fr": {
+   "name": "ViàATV Martinique",
+   "category": "french",
+   "source": ""
+  },
+  "RMC.Mecanic..fr": {
+   "name": "RMC Mecanic ",
+   "category": "french",
+   "source": ""
+  },
+  "6ter.fr": {
+   "name": "6ter",
+   "category": "french",
+   "source": ""
+  },
+  "i24.News.Arabe.fr": {
+   "name": "i24 News Arabe",
+   "category": "french",
+   "source": ""
+  },
+  "CHERIFLA.TV.fr": {
+   "name": "CHERIFLA TV",
+   "category": "french",
+   "source": ""
+  },
+  "TMC.fr": {
+   "name": "TMC",
+   "category": "french",
+   "source": ""
+  },
+  "MUSEUM.TV.fr": {
+   "name": "MUSEUM TV",
+   "category": "french",
+   "source": ""
+  },
+  "BBC.World.News.fr": {
+   "name": "BBC World News",
+   "category": "french",
+   "source": ""
+  },
+  "DAZN.1.fr": {
+   "name": "DAZN 1",
+   "category": "french",
+   "source": ""
+  },
+  "SHOW.MAX.fr": {
+   "name": "SHOW MAX",
+   "category": "french",
+   "source": ""
+  },
+  "vià93.fr": {
+   "name": "vià93",
+   "category": "french",
+   "source": ""
+  },
+  "Canal+.Sport.fr": {
+   "name": "Canal+ Sport",
+   "category": "french",
+   "source": ""
+  },
+  "BFM.ALSACE.fr": {
+   "name": "BFM ALSACE",
+   "category": "french",
+   "source": ""
+  },
+  "France.2..fr": {
+   "name": "France 2 ",
+   "category": "french",
+   "source": ""
+  },
+  "Discovery.Channel.fr": {
+   "name": "Discovery Channel",
+   "category": "french",
+   "source": ""
+  },
+  "TCM.Cinéma.fr": {
+   "name": "TCM Cinéma",
+   "category": "french",
+   "source": ""
+  },
+  "Polynésie.1ère.fr": {
+   "name": "Polynésie 1ère",
+   "category": "french",
+   "source": ""
+  },
+  "Porto.Canal.fr": {
+   "name": "Porto Canal",
+   "category": "french",
+   "source": ""
+  },
+  "WARNER.TV.fr": {
+   "name": "WARNER TV",
+   "category": "french",
+   "source": ""
+  },
+  "Tunisia.1.fr": {
+   "name": "Tunisia 1",
+   "category": "french",
+   "source": ""
+  },
+  "BFM.Grand.Lille.fr": {
+   "name": "BFM Grand Lille",
+   "category": "french",
+   "source": ""
+  },
+  "Ushuaia.TV.fr": {
+   "name": "Ushuaia TV",
+   "category": "french",
+   "source": ""
+  },
+  "MGG.TV.fr": {
+   "name": "MGG TV",
+   "category": "french",
+   "source": ""
+  },
+  "Téléfilms.Romance.24/24.fr": {
+   "name": "Téléfilms Romance 24/24",
+   "category": "french",
+   "source": ""
+  },
+  "Rotana.Cinema.fr": {
+   "name": "Rotana Cinema",
+   "category": "french",
+   "source": ""
+  },
+  "Canal+.Séries.fr": {
+   "name": "Canal+ Séries",
+   "category": "french",
+   "source": ""
+  },
+  "SFR.ACTU.fr": {
+   "name": "SFR ACTU",
+   "category": "french",
+   "source": ""
+  },
+  "Histoire.fr": {
+   "name": "Histoire",
+   "category": "french",
+   "source": ""
+  },
+  "Canal.J.fr": {
+   "name": "Canal J",
+   "category": "french",
+   "source": ""
+  },
+  "Franceinfo.fr": {
+   "name": "Franceinfo",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.-.Champagne-Ardenne.fr": {
+   "name": "France 3 - Champagne-Ardenne",
+   "category": "french",
+   "source": ""
+  },
+  "Demain.TV.fr": {
+   "name": "Demain TV",
+   "category": "french",
+   "source": ""
+  },
+  "Beyblade.24/24.fr": {
+   "name": "Beyblade 24/24",
+   "category": "french",
+   "source": ""
+  },
+  "Boomerang.Anglais.fr": {
+   "name": "Boomerang Anglais",
+   "category": "french",
+   "source": ""
+  },
+  "BFM.Alsace.fr": {
+   "name": "BFM Alsace",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+.UHD.HDR.fr": {
+   "name": "CANAL+ UHD HDR",
+   "category": "french",
+   "source": ""
+  },
+  "Al.Majd.Holy.Quran.fr": {
+   "name": "Al Majd Holy Quran",
+   "category": "french",
+   "source": ""
+  },
+  "LBC.Sat.fr": {
+   "name": "LBC Sat",
+   "category": "french",
+   "source": ""
+  },
+  "Pulaagu.fr": {
+   "name": "Pulaagu",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.-.Poitou-Charentes.fr": {
+   "name": "France 3 - Poitou-Charentes",
+   "category": "french",
+   "source": ""
+  },
+  "Al.Jazeera.English.fr": {
+   "name": "Al Jazeera English",
+   "category": "french",
+   "source": ""
+  },
+  "Canal.Q.fr": {
+   "name": "Canal Q",
+   "category": "french",
+   "source": ""
+  },
+  "BBLACK.Caribbean.fr": {
+   "name": "BBLACK Caribbean",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+FOOT.fr": {
+   "name": "CANAL+FOOT",
+   "category": "french",
+   "source": ""
+  },
+  "Les.Marseillais.24/24.fr": {
+   "name": "Les Marseillais 24/24",
+   "category": "french",
+   "source": ""
+  },
+  "Iqraa.International.fr": {
+   "name": "Iqraa International",
+   "category": "french",
+   "source": ""
+  },
+  "LCP-AN.24/24.fr": {
+   "name": "LCP-AN 24/24",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+LIVE.5.fr": {
+   "name": "CANAL+LIVE 5",
+   "category": "french",
+   "source": ""
+  },
+  "Carthage+.fr": {
+   "name": "Carthage+",
+   "category": "french",
+   "source": ""
+  },
+  "beIN.SPORTS.MAX.6.fr": {
+   "name": "beIN SPORTS MAX 6",
+   "category": "french",
+   "source": ""
+  },
+  "Rotana.Kids.fr": {
+   "name": "Rotana Kids",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.-.Corse.fr": {
+   "name": "France 3 - Corse",
+   "category": "french",
+   "source": ""
+  },
+  "MTV.Hits.fr": {
+   "name": "MTV Hits",
+   "category": "french",
+   "source": ""
+  },
+  "France.3.-.Limousin.fr": {
+   "name": "France 3 - Limousin",
+   "category": "french",
+   "source": ""
+  },
+  "Canal+.Sport.360.fr": {
+   "name": "Canal+ Sport 360",
+   "category": "french",
+   "source": ""
+  },
+  "BBC.NEWS.fr": {
+   "name": "BBC NEWS",
+   "category": "french",
+   "source": ""
+  },
+  "RAI.1.fr": {
+   "name": "RAI 1",
+   "category": "french",
+   "source": ""
+  },
+  "Canal+.Foot.fr": {
+   "name": "Canal+ Foot",
+   "category": "french",
+   "source": ""
+  },
+  "KTO.fr": {
+   "name": "KTO",
+   "category": "french",
+   "source": ""
+  },
+  "N-TV.fr": {
+   "name": "N-TV",
    "category": "french",
    "source": ""
   },
@@ -11958,28 +11888,98 @@
    "category": "french",
    "source": ""
   },
-  "RFM.TV.fr": {
-   "name": "RFM TV",
+  "Mosaïk.Cristal.fr": {
+   "name": "Mosaïk Cristal",
    "category": "french",
    "source": ""
   },
-  "CANAL+LIVE.7.fr": {
-   "name": "CANAL+LIVE 7",
+  "Guadeloupe.1ère.fr": {
+   "name": "Guadeloupe 1ère",
    "category": "french",
    "source": ""
   },
-  "CCTV.YuLe.fr": {
-   "name": "CCTV YuLe",
+  "beIN.SPORTS.MAX.9.fr": {
+   "name": "beIN SPORTS MAX 9",
    "category": "french",
    "source": ""
   },
-  "BFM.Grand.Littoral.fr": {
-   "name": "BFM Grand Littoral",
+  "France.24.fr": {
+   "name": "France 24",
    "category": "french",
    "source": ""
   },
-  "Telenovelas.24/24.fr": {
-   "name": "Telenovelas 24/24",
+  "OLTV.fr": {
+   "name": "OLTV",
+   "category": "french",
+   "source": ""
+  },
+  "RMC.WOW..fr": {
+   "name": "RMC WOW ",
+   "category": "french",
+   "source": ""
+  },
+  "AB1.fr": {
+   "name": "AB1",
+   "category": "french",
+   "source": ""
+  },
+  "Tipik.fr": {
+   "name": "Tipik",
+   "category": "french",
+   "source": ""
+  },
+  "Nessma.fr": {
+   "name": "Nessma",
+   "category": "french",
+   "source": ""
+  },
+  "TVP.Polonia.fr": {
+   "name": "TVP Polonia",
+   "category": "french",
+   "source": ""
+  },
+  "CANAL+LIVE.10.fr": {
+   "name": "CANAL+LIVE 10",
+   "category": "french",
+   "source": ""
+  },
+  "Téléfilms.de.Noël.24/24.fr": {
+   "name": "Téléfilms de Noël 24/24",
+   "category": "french",
+   "source": ""
+  },
+  "Beur.FM.TV.fr": {
+   "name": "Beur FM TV",
+   "category": "french",
+   "source": ""
+  },
+  "Iqraa.TV.fr": {
+   "name": "Iqraa TV",
+   "category": "french",
+   "source": ""
+  },
+  "AL.HEKAYAT.1.fr": {
+   "name": "AL HEKAYAT 1",
+   "category": "french",
+   "source": ""
+  },
+  "TREK.fr": {
+   "name": "TREK",
+   "category": "french",
+   "source": ""
+  },
+  "RTL2.fr": {
+   "name": "RTL2",
+   "category": "french",
+   "source": ""
+  },
+  "Boomerang.+1.fr": {
+   "name": "Boomerang +1",
+   "category": "french",
+   "source": ""
+  },
+  "BEIN.MOVIES.fr": {
+   "name": "BEIN MOVIES",
    "category": "french",
    "source": ""
   },
@@ -18118,6 +18118,16 @@
    "category": "movies_se1",
    "source": ""
   },
+  "[ALJZ].Al.Jazeera.(Arabic).se": {
+   "name": "[ALJZ] Al Jazeera (Arabic)",
+   "category": "movies_se1",
+   "source": ""
+  },
+  "[VIAFILHD].V.Film.Premiere.HD.se": {
+   "name": "[VIAFILHD] V Film Premiere HD",
+   "category": "movies_se1",
+   "source": ""
+  },
   "[TV4FILM].TV4.Film.se": {
    "name": "[TV4FILM] TV4 Film",
    "category": "movies_se1",
@@ -18128,23 +18138,13 @@
    "category": "movies_se1",
    "source": ""
   },
-  "[ALJAZEN].Al.Jazeera.English.se": {
-   "name": "[ALJAZEN] Al Jazeera English",
-   "category": "movies_se1",
-   "source": ""
-  },
   "[FMACTHD].V.Film.Action.HD.se": {
    "name": "[FMACTHD] V Film Action HD",
    "category": "movies_se1",
    "source": ""
   },
-  "[ALJZ].Al.Jazeera.(Arabic).se": {
-   "name": "[ALJZ] Al Jazeera (Arabic)",
-   "category": "movies_se1",
-   "source": ""
-  },
-  "[VIAFILHD].V.Film.Premiere.HD.se": {
-   "name": "[VIAFILHD] V Film Premiere HD",
+  "[ALJAZEN].Al.Jazeera.English.se": {
+   "name": "[ALJAZEN] Al Jazeera English",
    "category": "movies_se1",
    "source": ""
   },
@@ -19788,8 +19788,8 @@
    "category": "movies_ph2",
    "source": ""
   },
-  "OCN.Movies2.kr": {
-   "name": "OCN Movies2",
+  "OCN.Movies.kr": {
+   "name": "OCN Movies",
    "category": "movies_kr1",
    "source": ""
   },
@@ -19798,8 +19798,8 @@
    "category": "movies_kr1",
    "source": ""
   },
-  "OCN.Movies.kr": {
-   "name": "OCN Movies",
+  "OCN.Movies2.kr": {
+   "name": "OCN Movies2",
    "category": "movies_kr1",
    "source": ""
   },
@@ -19894,6 +19894,6 @@
   "sources_failed": [],
   "arab_region_channels": 1023,
   "arabic_named_channels": 115,
-  "arab_region_programmes": 97349
+  "arab_region_programmes": 97310
  }
 }
