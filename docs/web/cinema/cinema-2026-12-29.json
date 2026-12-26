@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-26T13:31:16.192612+00:00",
+ "source_generated_at": "2026-12-26T16:31:26.124710+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -12710,6 +12710,20 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png"
   },
   {
+   "sbx_id": "sbx_nick_jr_3",
+   "name": "Nick Jr.",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Rubble & Crew",
+     "start": "2026-12-28T23:15:00+00:00",
+     "stop": "2026-12-28T23:40:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png"
+  },
+  {
    "sbx_id": "sbx_nickelodeon_2",
    "name": "Nickelodeon",
    "arabic": false,
@@ -12749,6 +12763,31 @@
      "title": "Monster Loving Maniacs",
      "start": "2026-12-29T00:10:00+00:00",
      "stop": "2026-12-29T00:20:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2026-12-29T00:20:00+00:00",
+     "stop": "2026-12-29T00:30:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2026-12-29T00:30:00+00:00",
+     "stop": "2026-12-29T00:40:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2026-12-29T00:40:00+00:00",
+     "stop": "2026-12-29T00:50:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2026-12-29T00:50:00+00:00",
+     "stop": "2026-12-29T01:05:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2026-12-29T01:05:00+00:00",
+     "stop": "2026-12-29T01:15:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/E84jnP8.png"
@@ -17010,6 +17049,41 @@
      "title": "Strawberry Shortcake: Berry in the Big City",
      "start": "2026-12-29T11:00:00+00:00",
      "stop": "2026-12-29T11:30:00+00:00"
+    },
+    {
+     "title": "The Fixies",
+     "start": "2026-12-29T11:30:00+00:00",
+     "stop": "2026-12-29T11:45:00+00:00"
+    },
+    {
+     "title": "Ael'at Al Mawadah",
+     "start": "2026-12-29T11:45:00+00:00",
+     "stop": "2026-12-29T12:00:00+00:00"
+    },
+    {
+     "title": "Mewkledreamy",
+     "start": "2026-12-29T12:00:00+00:00",
+     "stop": "2026-12-29T12:30:00+00:00"
+    },
+    {
+     "title": "E'yaal Al Halah",
+     "start": "2026-12-29T12:30:00+00:00",
+     "stop": "2026-12-29T13:00:00+00:00"
+    },
+    {
+     "title": "Doraemon The Cosmic Cat",
+     "start": "2026-12-29T13:00:00+00:00",
+     "stop": "2026-12-29T13:30:00+00:00"
+    },
+    {
+     "title": "Al Mohaqqeqq Conan",
+     "start": "2026-12-29T13:30:00+00:00",
+     "stop": "2026-12-29T14:00:00+00:00"
+    },
+    {
+     "title": "Ael'at Al Mawadah",
+     "start": "2026-12-29T14:00:00+00:00",
+     "stop": "2026-12-29T14:15:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/N64TBqj.png"
