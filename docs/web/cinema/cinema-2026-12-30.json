@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-30",
+ "timezone": "Africa/Algiers",
+ "source_generated_at": "2026-12-26T01:31:16.708700+00:00",
+ "channels": [
+  {
+   "sbx_id": "sbx_canal_film_arts",
+   "name": "Canal Film & Arts",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Terminator de máquinas y homb",
+     "start": "2026-12-29T23:20:00+00:00",
+     "stop": "2026-12-30T00:25:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ukdmEKD.png"
+  },
+  {
+   "sbx_id": "sbx_canal_hbo_argentina",
+   "name": "Canal HBO (Argentina)",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Harry Potter and the Philosopher's Stone",
+     "start": "2026-12-29T23:07:00+00:00",
+     "stop": "2026-12-30T00:14:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png"
+  },
+  {
+   "sbx_id": "sbx_canal_hbo_family_latinoamerica_2",
+   "name": "Canal HBO Family Latinoamérica",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Shrek Tercero",
+     "start": "2026-12-29T23:24:00+00:00",
+     "stop": "2026-12-30T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png"
+  },
+  {
+   "sbx_id": "sbx_canal_hbo_pop_2",
+   "name": "Canal HBO Pop",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Click perdiendo el control",
+     "start": "2026-12-29T23:25:00+00:00",
+     "stop": "2026-12-30T01:15:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png"
+  },
+  {
+   "sbx_id": "sbx_canal_hbo_signature_latinoamerica_2",
+   "name": "Canal HBO Signature Latinoamérica",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Game of Thrones",
+     "start": "2026-12-29T23:10:00+00:00",
+     "stop": "2026-12-30T00:10:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png"
+  },
+  {
+   "sbx_id": "sbx_moviesphere",
+   "name": "Moviesphere",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "How to Be a Latin Lover",
+     "start": "2026-12-29T23:32:00+00:00",
+     "stop": "2026-12-30T01:40:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/0sfk3yp.png"
+  },
+  {
+   "sbx_id": "sbx_sbs_world_movies_brisbane",
+   "name": "SBS World Movies Brisbane",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "55 Steps",
+     "start": "2026-12-29T23:25:00+00:00",
+     "stop": "2026-12-30T01:30:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/9JH6JSc.png"
+  },
+  {
+   "sbx_id": "sbx_sbs_world_movies_perth",
+   "name": "SBS World Movies Perth",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Secret World of Arrietty",
+     "start": "2026-12-29T23:40:00+00:00",
+     "stop": "2026-12-30T01:25:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/9JH6JSc.png"
+  }
+ ]
+}
