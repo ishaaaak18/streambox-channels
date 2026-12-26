@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-26T01:31:16.708700+00:00",
+ "source_generated_at": "2026-12-26T04:31:24.225162+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -4429,6 +4429,26 @@
      "title": "Karters",
      "start": "2026-12-27T17:40:00+00:00",
      "stop": "2026-12-27T17:50:00+00:00"
+    },
+    {
+     "title": "Rotola-Bowling",
+     "start": "2026-12-27T17:55:00+00:00",
+     "stop": "2026-12-27T18:05:00+00:00"
+    },
+    {
+     "title": "Baby Lemmings",
+     "start": "2026-12-27T18:05:00+00:00",
+     "stop": "2026-12-27T18:15:00+00:00"
+    },
+    {
+     "title": "Trasporto Formiche",
+     "start": "2026-12-27T18:25:00+00:00",
+     "stop": "2026-12-27T18:40:00+00:00"
+    },
+    {
+     "title": "Tom & Jerry: piccoli aiutanti di Babbo Natale",
+     "start": "2026-12-27T18:40:00+00:00",
+     "stop": "2026-12-27T19:01:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -4633,6 +4653,61 @@
      "title": "Grizzy et les lemmings",
      "start": "2026-12-27T09:10:00+00:00",
      "stop": "2026-12-27T09:20:00+00:00"
+    },
+    {
+     "title": "Grizzy et les lemmings",
+     "start": "2026-12-27T09:20:00+00:00",
+     "stop": "2026-12-27T09:30:00+00:00"
+    },
+    {
+     "title": "Scooby-Doo et le fantôme de l'Opéra *2013",
+     "start": "2026-12-27T09:30:00+00:00",
+     "stop": "2026-12-27T11:00:00+00:00"
+    },
+    {
+     "title": "Mr Magoo *2019",
+     "start": "2026-12-27T11:00:00+00:00",
+     "stop": "2026-12-27T11:10:00+00:00"
+    },
+    {
+     "title": "Grizzy et les lemmings",
+     "start": "2026-12-27T11:30:00+00:00",
+     "stop": "2026-12-27T11:40:00+00:00"
+    },
+    {
+     "title": "Grizzy et les lemmings",
+     "start": "2026-12-27T11:40:00+00:00",
+     "stop": "2026-12-27T11:50:00+00:00"
+    },
+    {
+     "title": "Grizzy et les lemmings",
+     "start": "2026-12-27T11:50:00+00:00",
+     "stop": "2026-12-27T12:00:00+00:00"
+    },
+    {
+     "title": "Mr Bean *2002",
+     "start": "2026-12-27T12:00:00+00:00",
+     "stop": "2026-12-27T12:10:00+00:00"
+    },
+    {
+     "title": "Mr Bean *2002",
+     "start": "2026-12-27T12:10:00+00:00",
+     "stop": "2026-12-27T12:30:00+00:00"
+    },
+    {
+     "title": "Zig & Sharko",
+     "start": "2026-12-27T12:30:00+00:00",
+     "stop": "2026-12-27T12:40:00+00:00"
+    },
+    {
+     "title": "Zig & Sharko",
+     "start": "2026-12-27T12:50:00+00:00",
+     "stop": "2026-12-27T13:00:00+00:00"
+    },
+    {
+     "title": "Oggy et les cafards",
+     "start": "2026-12-27T13:00:00+00:00",
+     "stop": "2026-12-27T13:10:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -7051,6 +7126,76 @@
      "title": "Die wunderbar schräge Welt von Gumball",
      "start": "2026-12-27T14:10:00+00:00",
      "stop": "2026-12-27T14:25:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2026-12-27T14:25:00+00:00",
+     "stop": "2026-12-27T14:35:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2026-12-27T14:35:00+00:00",
+     "stop": "2026-12-27T14:45:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2026-12-27T14:45:00+00:00",
+     "stop": "2026-12-27T15:15:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2026-12-27T15:15:00+00:00",
+     "stop": "2026-12-27T15:25:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2026-12-27T15:25:00+00:00",
+     "stop": "2026-12-27T15:35:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2026-12-27T15:35:00+00:00",
+     "stop": "2026-12-27T15:45:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2026-12-27T15:45:00+00:00",
+     "stop": "2026-12-27T15:55:00+00:00"
+    },
+    {
+     "title": "Craig of the Creek – Im Wald der Abenteuer",
+     "start": "2026-12-27T15:55:00+00:00",
+     "stop": "2026-12-27T16:05:00+00:00"
+    },
+    {
+     "title": "Craig of the Creek – Im Wald der Abenteuer",
+     "start": "2026-12-27T16:05:00+00:00",
+     "stop": "2026-12-27T16:20:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2026-12-27T16:20:00+00:00",
+     "stop": "2026-12-27T16:30:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2026-12-27T16:30:00+00:00",
+     "stop": "2026-12-27T16:45:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2026-12-27T16:45:00+00:00",
+     "stop": "2026-12-27T16:55:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2026-12-27T16:55:00+00:00",
+     "stop": "2026-12-27T17:05:00+00:00"
+    },
+    {
+     "title": "Die wunderbar schräge Welt von Gumball",
+     "start": "2026-12-27T17:05:00+00:00",
+     "stop": "2026-12-27T17:20:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -7415,6 +7560,81 @@
      "title": "Le monde incroyable de Gumball",
      "start": "2026-12-27T13:25:00+00:00",
      "stop": "2026-12-27T13:40:00+00:00"
+    },
+    {
+     "title": "Le monde incroyable de Gumball",
+     "start": "2026-12-27T13:40:00+00:00",
+     "stop": "2026-12-27T13:50:00+00:00"
+    },
+    {
+     "title": "Le monde incroyable de Gumball",
+     "start": "2026-12-27T13:50:00+00:00",
+     "stop": "2026-12-27T14:00:00+00:00"
+    },
+    {
+     "title": "Le monde incroyable de Gumball",
+     "start": "2026-12-27T14:00:00+00:00",
+     "stop": "2026-12-27T14:10:00+00:00"
+    },
+    {
+     "title": "Le monde merveilleusement bizarre de Gumball",
+     "start": "2026-12-27T14:10:00+00:00",
+     "stop": "2026-12-27T14:25:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2026-12-27T14:25:00+00:00",
+     "stop": "2026-12-27T14:40:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2026-12-27T14:40:00+00:00",
+     "stop": "2026-12-27T14:50:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2026-12-27T14:50:00+00:00",
+     "stop": "2026-12-27T15:15:00+00:00"
+    },
+    {
+     "title": "Adventure Time : Les quêtes bonus",
+     "start": "2026-12-27T15:15:00+00:00",
+     "stop": "2026-12-27T15:25:00+00:00"
+    },
+    {
+     "title": "Adventure Time : Les quêtes bonus",
+     "start": "2026-12-27T15:25:00+00:00",
+     "stop": "2026-12-27T15:35:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go !",
+     "start": "2026-12-27T15:35:00+00:00",
+     "stop": "2026-12-27T15:50:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go !",
+     "start": "2026-12-27T15:50:00+00:00",
+     "stop": "2026-12-27T16:00:00+00:00"
+    },
+    {
+     "title": "Lana Longuebarbe",
+     "start": "2026-12-27T16:00:00+00:00",
+     "stop": "2026-12-27T16:10:00+00:00"
+    },
+    {
+     "title": "Lana Longuebarbe",
+     "start": "2026-12-27T16:10:00+00:00",
+     "stop": "2026-12-27T16:20:00+00:00"
+    },
+    {
+     "title": "Le monde incroyable de Gumball",
+     "start": "2026-12-27T16:20:00+00:00",
+     "stop": "2026-12-27T16:35:00+00:00"
+    },
+    {
+     "title": "Le monde incroyable de Gumball",
+     "start": "2026-12-27T16:35:00+00:00",
+     "stop": "2026-12-27T16:45:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -8457,6 +8677,51 @@
      "title": "Blaze E Le Megamacchine",
      "start": "2026-12-27T10:55:00+00:00",
      "stop": "2026-12-27T11:20:00+00:00"
+    },
+    {
+     "title": "Simone",
+     "start": "2026-12-27T11:35:00+00:00",
+     "stop": "2026-12-27T11:45:00+00:00"
+    },
+    {
+     "title": "Simone",
+     "start": "2026-12-27T12:10:00+00:00",
+     "stop": "2026-12-27T12:20:00+00:00"
+    },
+    {
+     "title": "La Casa Delle Bambole Di Gabby",
+     "start": "2026-12-27T12:20:00+00:00",
+     "stop": "2026-12-27T12:45:00+00:00"
+    },
+    {
+     "title": "La Casa Delle Bambole Di Gabby",
+     "start": "2026-12-27T12:45:00+00:00",
+     "stop": "2026-12-27T13:10:00+00:00"
+    },
+    {
+     "title": "Chi Ha Sfidato Ninna E Matti?",
+     "start": "2026-12-27T13:10:00+00:00",
+     "stop": "2026-12-27T13:25:00+00:00"
+    },
+    {
+     "title": "Chi Ha Sfidato Ninna E Matti?",
+     "start": "2026-12-27T13:25:00+00:00",
+     "stop": "2026-12-27T13:45:00+00:00"
+    },
+    {
+     "title": "Chi Ha Sfidato Ninna E Matti?",
+     "start": "2026-12-27T13:45:00+00:00",
+     "stop": "2026-12-27T14:00:00+00:00"
+    },
+    {
+     "title": "Chi Ha Sfidato Ninna E Matti?",
+     "start": "2026-12-27T14:00:00+00:00",
+     "stop": "2026-12-27T14:20:00+00:00"
+    },
+    {
+     "title": "Hey Duggee",
+     "start": "2026-12-27T14:35:00+00:00",
+     "stop": "2026-12-27T14:45:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6vYWCD0.png"
@@ -8816,6 +9081,71 @@
      "title": "Dino Ranch: Die Insel Entdecken",
      "start": "2026-12-27T15:25:00+00:00",
      "stop": "2026-12-27T15:35:00+00:00"
+    },
+    {
+     "title": "Dino Ranch: Die Insel Entdecken",
+     "start": "2026-12-27T15:35:00+00:00",
+     "stop": "2026-12-27T15:55:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2026-12-27T15:55:00+00:00",
+     "stop": "2026-12-27T16:05:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2026-12-27T16:05:00+00:00",
+     "stop": "2026-12-27T16:20:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2026-12-27T16:20:00+00:00",
+     "stop": "2026-12-27T16:30:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2026-12-27T16:30:00+00:00",
+     "stop": "2026-12-27T16:50:00+00:00"
+    },
+    {
+     "title": "Die Baby Lemminge",
+     "start": "2026-12-27T16:55:00+00:00",
+     "stop": "2026-12-27T17:05:00+00:00"
+    },
+    {
+     "title": "Die Baby Lemminge",
+     "start": "2026-12-27T17:05:00+00:00",
+     "stop": "2026-12-27T17:20:00+00:00"
+    },
+    {
+     "title": "Tom und Jerry Gokko",
+     "start": "2026-12-27T17:40:00+00:00",
+     "stop": "2026-12-27T17:50:00+00:00"
+    },
+    {
+     "title": "Bleib cool, Scooby-Doo!",
+     "start": "2026-12-27T17:50:00+00:00",
+     "stop": "2026-12-27T18:15:00+00:00"
+    },
+    {
+     "title": "Bleib cool, Scooby-Doo!",
+     "start": "2026-12-27T18:15:00+00:00",
+     "stop": "2026-12-27T18:45:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2026-12-27T18:45:00+00:00",
+     "stop": "2026-12-27T18:55:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2026-12-27T18:55:00+00:00",
+     "stop": "2026-12-27T19:15:00+00:00"
+    },
+    {
+     "title": "Die Tom und Jerry Show",
+     "start": "2026-12-27T19:20:00+00:00",
+     "stop": "2026-12-27T19:30:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6vYWCD0.png"
@@ -9234,6 +9564,101 @@
      "title": "Baby Looney Tunes",
      "start": "2026-12-27T08:05:00+00:00",
      "stop": "2026-12-27T08:15:00+00:00"
+    },
+    {
+     "title": "Baby Looney Tunes",
+     "start": "2026-12-27T08:15:00+00:00",
+     "stop": "2026-12-27T08:30:00+00:00"
+    },
+    {
+     "title": "Dino Ranch : L'île des explorateurs",
+     "start": "2026-12-27T08:30:00+00:00",
+     "stop": "2026-12-27T08:40:00+00:00"
+    },
+    {
+     "title": "Dino Ranch : L'île des explorateurs",
+     "start": "2026-12-27T08:40:00+00:00",
+     "stop": "2026-12-27T08:55:00+00:00"
+    },
+    {
+     "title": "Bugs Bunny Constructeurs",
+     "start": "2026-12-27T09:00:00+00:00",
+     "stop": "2026-12-27T09:15:00+00:00"
+    },
+    {
+     "title": "Bugs Bunny Constructeurs",
+     "start": "2026-12-27T09:15:00+00:00",
+     "stop": "2026-12-27T09:25:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2026-12-27T09:25:00+00:00",
+     "stop": "2026-12-27T09:35:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2026-12-27T09:35:00+00:00",
+     "stop": "2026-12-27T09:45:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2026-12-27T09:45:00+00:00",
+     "stop": "2026-12-27T09:55:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2026-12-27T09:55:00+00:00",
+     "stop": "2026-12-27T10:10:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2026-12-27T10:10:00+00:00",
+     "stop": "2026-12-27T10:20:00+00:00"
+    },
+    {
+     "title": "Karters",
+     "start": "2026-12-27T10:20:00+00:00",
+     "stop": "2026-12-27T10:30:00+00:00"
+    },
+    {
+     "title": "Karters",
+     "start": "2026-12-27T10:30:00+00:00",
+     "stop": "2026-12-27T10:40:00+00:00"
+    },
+    {
+     "title": "Thomas et ses amis : Tous en avant !",
+     "start": "2026-12-27T10:40:00+00:00",
+     "stop": "2026-12-27T10:50:00+00:00"
+    },
+    {
+     "title": "Thomas et ses amis : Tous en avant !",
+     "start": "2026-12-27T10:50:00+00:00",
+     "stop": "2026-12-27T11:00:00+00:00"
+    },
+    {
+     "title": "Le Monde de Barney",
+     "start": "2026-12-27T11:00:00+00:00",
+     "stop": "2026-12-27T11:10:00+00:00"
+    },
+    {
+     "title": "Le Monde de Barney",
+     "start": "2026-12-27T11:10:00+00:00",
+     "stop": "2026-12-27T11:25:00+00:00"
+    },
+    {
+     "title": "Le Monde de Barney",
+     "start": "2026-12-27T11:25:00+00:00",
+     "stop": "2026-12-27T11:40:00+00:00"
+    },
+    {
+     "title": "Le Monde de Barney",
+     "start": "2026-12-27T11:40:00+00:00",
+     "stop": "2026-12-27T11:50:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2026-12-27T11:50:00+00:00",
+     "stop": "2026-12-27T12:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6vYWCD0.png"
@@ -24489,6 +24914,86 @@
      "title": "The secrets of Honey Hills",
      "start": "2026-12-27T13:50:00+00:00",
      "stop": "2026-12-27T14:00:00+00:00"
+    },
+    {
+     "title": "FATEEN",
+     "start": "2026-12-27T14:15:00+00:00",
+     "stop": "2026-12-27T14:30:00+00:00"
+    },
+    {
+     "title": "MUSTAKSHIF MAJID VLOG-2024",
+     "start": "2026-12-27T14:30:00+00:00",
+     "stop": "2026-12-27T14:40:00+00:00"
+    },
+    {
+     "title": "MUSTAKSHIF MAJID VLOG-2024",
+     "start": "2026-12-27T14:40:00+00:00",
+     "stop": "2026-12-27T14:50:00+00:00"
+    },
+    {
+     "title": "SPACE CADET(Season 2)",
+     "start": "2026-12-27T15:00:00+00:00",
+     "stop": "2026-12-27T15:15:00+00:00"
+    },
+    {
+     "title": "SPACE CADET(Season 2)",
+     "start": "2026-12-27T15:15:00+00:00",
+     "stop": "2026-12-27T15:30:00+00:00"
+    },
+    {
+     "title": "BAY BLADE BRUST",
+     "start": "2026-12-27T15:30:00+00:00",
+     "stop": "2026-12-27T16:00:00+00:00"
+    },
+    {
+     "title": "DETECTIVE FINNICK",
+     "start": "2026-12-27T16:00:00+00:00",
+     "stop": "2026-12-27T16:15:00+00:00"
+    },
+    {
+     "title": "DETECTIVE FINNICK",
+     "start": "2026-12-27T16:15:00+00:00",
+     "stop": "2026-12-27T16:30:00+00:00"
+    },
+    {
+     "title": "AL SAYIDA MELAAKA",
+     "start": "2026-12-27T16:30:00+00:00",
+     "stop": "2026-12-27T16:45:00+00:00"
+    },
+    {
+     "title": "AL SAYIDA MELAAKA",
+     "start": "2026-12-27T16:45:00+00:00",
+     "stop": "2026-12-27T17:00:00+00:00"
+    },
+    {
+     "title": "Ella, Oscar & Hoo",
+     "start": "2026-12-27T17:00:00+00:00",
+     "stop": "2026-12-27T17:15:00+00:00"
+    },
+    {
+     "title": "Ella, Oscar & Hoo",
+     "start": "2026-12-27T17:15:00+00:00",
+     "stop": "2026-12-27T17:30:00+00:00"
+    },
+    {
+     "title": "TAINA AND THE AMAZON'S GAURDIANS",
+     "start": "2026-12-27T18:00:00+00:00",
+     "stop": "2026-12-27T18:15:00+00:00"
+    },
+    {
+     "title": "TAINA AND THE AMAZON'S GAURDIANS",
+     "start": "2026-12-27T18:15:00+00:00",
+     "stop": "2026-12-27T18:30:00+00:00"
+    },
+    {
+     "title": "Amouna Al Mazyouna",
+     "start": "2026-12-27T18:30:00+00:00",
+     "stop": "2026-12-27T18:45:00+00:00"
+    },
+    {
+     "title": "FATEEN",
+     "start": "2026-12-27T18:45:00+00:00",
+     "stop": "2026-12-27T19:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/TzOKMMy.png"
@@ -28603,6 +29108,66 @@
      "title": "Peppa Pig",
      "start": "2026-12-27T16:35:00+00:00",
      "stop": "2026-12-27T16:45:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-27T16:50:00+00:00",
+     "stop": "2026-12-27T17:00:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-27T17:05:00+00:00",
+     "stop": "2026-12-27T17:15:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-27T17:20:00+00:00",
+     "stop": "2026-12-27T17:30:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-27T17:35:00+00:00",
+     "stop": "2026-12-27T17:45:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-27T17:50:00+00:00",
+     "stop": "2026-12-27T18:00:00+00:00"
+    },
+    {
+     "title": "Gabby's Dollhouse",
+     "start": "2026-12-27T18:00:00+00:00",
+     "stop": "2026-12-27T18:30:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-27T18:35:00+00:00",
+     "stop": "2026-12-27T18:45:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-27T18:50:00+00:00",
+     "stop": "2026-12-27T19:00:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-27T19:05:00+00:00",
+     "stop": "2026-12-27T19:15:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-27T19:20:00+00:00",
+     "stop": "2026-12-27T19:30:00+00:00"
+    },
+    {
+     "title": "Ben & Holly's Little Kingdom",
+     "start": "2026-12-27T19:30:00+00:00",
+     "stop": "2026-12-27T19:45:00+00:00"
+    },
+    {
+     "title": "Ben & Holly's Little Kingdom",
+     "start": "2026-12-27T19:45:00+00:00",
+     "stop": "2026-12-27T20:00:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png"
@@ -28847,6 +29412,61 @@
      "title": "Peppa Pig",
      "start": "2026-12-27T13:05:00+00:00",
      "stop": "2026-12-27T13:15:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-27T13:20:00+00:00",
+     "stop": "2026-12-27T13:30:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-27T13:35:00+00:00",
+     "stop": "2026-12-27T13:45:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-27T13:50:00+00:00",
+     "stop": "2026-12-27T14:00:00+00:00"
+    },
+    {
+     "title": "Gabby's Dollhouse",
+     "start": "2026-12-27T14:00:00+00:00",
+     "stop": "2026-12-27T14:29:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2026-12-27T14:29:00+00:00",
+     "stop": "2026-12-27T15:00:00+00:00"
+    },
+    {
+     "title": "Ben & Holly's Little Kingdom",
+     "start": "2026-12-27T15:00:00+00:00",
+     "stop": "2026-12-27T15:15:00+00:00"
+    },
+    {
+     "title": "Ben & Holly's Little Kingdom",
+     "start": "2026-12-27T15:15:00+00:00",
+     "stop": "2026-12-27T15:30:00+00:00"
+    },
+    {
+     "title": "Ben & Holly's Little Kingdom",
+     "start": "2026-12-27T15:30:00+00:00",
+     "stop": "2026-12-27T15:45:00+00:00"
+    },
+    {
+     "title": "Ben & Holly's Little Kingdom",
+     "start": "2026-12-27T15:45:00+00:00",
+     "stop": "2026-12-27T16:00:00+00:00"
+    },
+    {
+     "title": "Gabby's Dollhouse",
+     "start": "2026-12-27T16:00:00+00:00",
+     "stop": "2026-12-27T16:30:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-27T16:35:00+00:00",
+     "stop": "2026-12-27T16:45:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/Fa9Nqt9.png"
@@ -29768,6 +30388,21 @@
      "title": "Dora *2024",
      "start": "2026-12-27T00:28:00+00:00",
      "stop": "2026-12-27T00:46:00+00:00"
+    },
+    {
+     "title": "Ruben & Cie",
+     "start": "2026-12-27T05:58:00+00:00",
+     "stop": "2026-12-27T06:21:00+00:00"
+    },
+    {
+     "title": "Paw Patrol, la Pat'Patrouille",
+     "start": "2026-12-27T06:21:00+00:00",
+     "stop": "2026-12-27T06:43:00+00:00"
+    },
+    {
+     "title": "Paw Patrol, la Pat'Patrouille",
+     "start": "2026-12-27T06:43:00+00:00",
+     "stop": "2026-12-27T07:05:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nickelodeon_Junior.png/960px-Nickelodeon_Junior.png"
