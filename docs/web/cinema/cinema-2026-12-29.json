@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-27T01:43:39.881565+00:00",
+ "source_generated_at": "2026-12-27T04:31:17.162555+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -3283,6 +3283,71 @@
      "title": "Tom & Jerry",
      "start": "2026-12-29T05:40:00+00:00",
      "stop": "2026-12-29T05:50:00+00:00"
+    },
+    {
+     "title": "Tom & Jerry",
+     "start": "2026-12-29T05:50:00+00:00",
+     "stop": "2026-12-29T06:00:00+00:00"
+    },
+    {
+     "title": "The Tom and Jerry Comedy Show",
+     "start": "2026-12-29T06:00:00+00:00",
+     "stop": "2026-12-29T06:10:00+00:00"
+    },
+    {
+     "title": "Tom & Jerry",
+     "start": "2026-12-29T06:10:00+00:00",
+     "stop": "2026-12-29T06:20:00+00:00"
+    },
+    {
+     "title": "Tom & Jerry",
+     "start": "2026-12-29T06:20:00+00:00",
+     "stop": "2026-12-29T06:30:00+00:00"
+    },
+    {
+     "title": "The New Adventures of Captain Planet",
+     "start": "2026-12-29T06:30:00+00:00",
+     "stop": "2026-12-29T07:00:00+00:00"
+    },
+    {
+     "title": "The New Adventures of Captain Planet",
+     "start": "2026-12-29T07:00:00+00:00",
+     "stop": "2026-12-29T07:30:00+00:00"
+    },
+    {
+     "title": "What's New Scooby-Doo?",
+     "start": "2026-12-29T07:30:00+00:00",
+     "stop": "2026-12-29T08:00:00+00:00"
+    },
+    {
+     "title": "The Marvelous Misadventures of Flapjack",
+     "start": "2026-12-29T08:00:00+00:00",
+     "stop": "2026-12-29T08:30:00+00:00"
+    },
+    {
+     "title": "The Marvelous Misadventures of Flapjack",
+     "start": "2026-12-29T08:30:00+00:00",
+     "stop": "2026-12-29T09:00:00+00:00"
+    },
+    {
+     "title": "Ben 10",
+     "start": "2026-12-29T09:00:00+00:00",
+     "stop": "2026-12-29T09:30:00+00:00"
+    },
+    {
+     "title": "Ben 10",
+     "start": "2026-12-29T09:30:00+00:00",
+     "stop": "2026-12-29T10:00:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-29T10:00:00+00:00",
+     "stop": "2026-12-29T10:10:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-29T10:10:00+00:00",
+     "stop": "2026-12-29T10:20:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -4831,6 +4896,51 @@
      "title": "Ben 10: Ultimate Challenge",
      "start": "2026-12-29T01:10:00+00:00",
      "stop": "2026-12-29T01:30:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2026-12-29T01:30:00+00:00",
+     "stop": "2026-12-29T01:50:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2026-12-29T01:50:00+00:00",
+     "stop": "2026-12-29T02:15:00+00:00"
+    },
+    {
+     "title": "Gigi: Vita da capra",
+     "start": "2026-12-29T02:15:00+00:00",
+     "stop": "2026-12-29T02:25:00+00:00"
+    },
+    {
+     "title": "Gigi: Vita da capra",
+     "start": "2026-12-29T02:25:00+00:00",
+     "stop": "2026-12-29T02:45:00+00:00"
+    },
+    {
+     "title": "Gigi: Vita da capra",
+     "start": "2026-12-29T02:45:00+00:00",
+     "stop": "2026-12-29T02:55:00+00:00"
+    },
+    {
+     "title": "Gigi: Vita da capra",
+     "start": "2026-12-29T02:55:00+00:00",
+     "stop": "2026-12-29T03:05:00+00:00"
+    },
+    {
+     "title": "Gigi: Vita da capra",
+     "start": "2026-12-29T03:05:00+00:00",
+     "stop": "2026-12-29T03:20:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2026-12-29T03:20:00+00:00",
+     "stop": "2026-12-29T03:40:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2026-12-29T03:40:00+00:00",
+     "stop": "2026-12-29T04:05:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -5135,6 +5245,36 @@
      "title": "The Amazing World of Gumball",
      "start": "2026-12-29T19:15:00+00:00",
      "stop": "2026-12-29T19:30:00+00:00"
+    },
+    {
+     "title": "The Amazing World of Gumball",
+     "start": "2026-12-29T19:30:00+00:00",
+     "stop": "2026-12-29T19:45:00+00:00"
+    },
+    {
+     "title": "The Amazing World of Gumball",
+     "start": "2026-12-29T19:45:00+00:00",
+     "stop": "2026-12-29T20:00:00+00:00"
+    },
+    {
+     "title": "The Amazing World of Gumball",
+     "start": "2026-12-29T20:00:00+00:00",
+     "stop": "2026-12-29T20:15:00+00:00"
+    },
+    {
+     "title": "The Amazing World of Gumball",
+     "start": "2026-12-29T20:15:00+00:00",
+     "stop": "2026-12-29T20:30:00+00:00"
+    },
+    {
+     "title": "The Amazing World of Gumball",
+     "start": "2026-12-29T20:30:00+00:00",
+     "stop": "2026-12-29T20:45:00+00:00"
+    },
+    {
+     "title": "The Amazing World of Gumball",
+     "start": "2026-12-29T20:45:00+00:00",
+     "stop": "2026-12-29T21:00:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -22153,6 +22293,86 @@
      "title": "Henry Danger",
      "start": "2026-12-29T06:25:00+00:00",
      "stop": "2026-12-29T06:50:00+00:00"
+    },
+    {
+     "title": "Henry Danger",
+     "start": "2026-12-29T06:50:00+00:00",
+     "stop": "2026-12-29T07:15:00+00:00"
+    },
+    {
+     "title": "I Thunderman: in missione",
+     "start": "2026-12-29T07:15:00+00:00",
+     "stop": "2026-12-29T07:35:00+00:00"
+    },
+    {
+     "title": "A casa dei Loud",
+     "start": "2026-12-29T07:35:00+00:00",
+     "stop": "2026-12-29T08:00:00+00:00"
+    },
+    {
+     "title": "A casa dei Loud",
+     "start": "2026-12-29T08:00:00+00:00",
+     "stop": "2026-12-29T08:25:00+00:00"
+    },
+    {
+     "title": "A casa dei Loud",
+     "start": "2026-12-29T08:25:00+00:00",
+     "stop": "2026-12-29T08:50:00+00:00"
+    },
+    {
+     "title": "The Boss Baby",
+     "start": "2026-12-29T08:50:00+00:00",
+     "stop": "2026-12-29T09:15:00+00:00"
+    },
+    {
+     "title": "Spongebob Squarepants",
+     "start": "2026-12-29T09:15:00+00:00",
+     "stop": "2026-12-29T09:40:00+00:00"
+    },
+    {
+     "title": "Spongebob Squarepants",
+     "start": "2026-12-29T09:40:00+00:00",
+     "stop": "2026-12-29T10:00:00+00:00"
+    },
+    {
+     "title": "SpongeBob",
+     "start": "2026-12-29T10:00:00+00:00",
+     "stop": "2026-12-29T10:15:00+00:00"
+    },
+    {
+     "title": "Lo Show di Patrick Stella",
+     "start": "2026-12-29T10:15:00+00:00",
+     "stop": "2026-12-29T10:40:00+00:00"
+    },
+    {
+     "title": "I Marsupilami",
+     "start": "2026-12-29T10:40:00+00:00",
+     "stop": "2026-12-29T11:05:00+00:00"
+    },
+    {
+     "title": "Alvinnn!!! And the Chipmunks",
+     "start": "2026-12-29T11:05:00+00:00",
+     "stop": "2026-12-29T11:30:00+00:00"
+    },
+    {
+     "title": "Alvinnn!!! And the Chipmunks",
+     "start": "2026-12-29T11:30:00+00:00",
+     "stop": "2026-12-29T11:55:00+00:00"
+    },
+    {
+     "title": "SpongeBob",
+     "start": "2026-12-29T11:55:00+00:00",
+     "stop": "2026-12-29T12:20:00+00:00"
+    },
+    {
+     "title": "SpongeBob",
+     "start": "2026-12-29T12:20:00+00:00",
+     "stop": "2026-12-29T12:55:00+00:00"
+    },
+    {
+     "title": "Henry Danger",
+     "start": "2026-12-29T12:55:00+00:00",
+     "stop": "2026-12-29T13:20:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/E84jnP8.png"
@@ -23187,6 +23407,46 @@
      "title": "SpongeBob Schwammkopf",
      "start": "2026-12-29T16:55:00+00:00",
      "stop": "2026-12-29T17:20:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2026-12-29T17:20:00+00:00",
+     "stop": "2026-12-29T17:40:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2026-12-29T17:40:00+00:00",
+     "stop": "2026-12-29T17:55:00+00:00"
+    },
+    {
+     "title": "Pinky Malinky",
+     "start": "2026-12-29T17:55:00+00:00",
+     "stop": "2026-12-29T18:15:00+00:00"
+    },
+    {
+     "title": "Pinky Malinky",
+     "start": "2026-12-29T18:15:00+00:00",
+     "stop": "2026-12-29T18:30:00+00:00"
+    },
+    {
+     "title": "Willkommen bei den Louds",
+     "start": "2026-12-29T18:30:00+00:00",
+     "stop": "2026-12-29T18:50:00+00:00"
+    },
+    {
+     "title": "Willkommen bei den Louds",
+     "start": "2026-12-29T18:50:00+00:00",
+     "stop": "2026-12-29T19:00:00+00:00"
+    },
+    {
+     "title": "Willkommen bei den Louds",
+     "start": "2026-12-29T19:00:00+00:00",
+     "stop": "2026-12-29T19:25:00+00:00"
+    },
+    {
+     "title": "Wylde Pak",
+     "start": "2026-12-29T19:25:00+00:00",
+     "stop": "2026-12-29T19:45:00+00:00"
     }
    ],
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png"
