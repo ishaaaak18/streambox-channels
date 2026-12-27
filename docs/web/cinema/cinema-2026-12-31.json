@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-27T16:31:26.703511+00:00",
+ "source_generated_at": "2026-12-27T19:31:16.145841+00:00",
  "channels": [
   {
    "sbx_id": "sbx_viahthd_v_film_hits",
@@ -148,6 +148,20 @@
    "logo": "https://www.vertvcable.com/wp-content/uploads/2022/02/hboextreme.jpg"
   },
   {
+   "sbx_id": "sbx_canal_cinema",
+   "name": "Canal+ Cinéma",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Terreur en haute mer",
+     "start": "2026-12-30T23:07:00+00:00",
+     "stop": "2026-12-31T00:32:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/fvPoNEa.jpeg"
+  },
+  {
    "sbx_id": "sbx_cbc_drama",
    "name": "CBC Drama",
    "arabic": true,
@@ -160,6 +174,20 @@
     }
    ],
    "logo": "https://i.imgur.com/I8YdakH.png"
+  },
+  {
+   "sbx_id": "sbx_disney_channel_2",
+   "name": "Disney Channel",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Der unglaubliche Dr. Pol",
+     "start": "2026-12-30T23:00:00+00:00",
+     "stop": "2026-12-30T23:55:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/330px-2022_Disney_Channel_logo.svg.png"
   },
   {
    "sbx_id": "sbx_dmc_drama_2",
@@ -772,6 +800,61 @@
    "logo": "https://i.imgur.com/9JH6JSc.png"
   },
   {
+   "sbx_id": "sbx_sky_cinema_action_2",
+   "name": "Sky Cinema Action HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Kandahar",
+     "start": "2026-12-30T23:35:00+00:00",
+     "stop": "2026-12-31T01:40:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sky_Cinema_Action_-_Logo_2021.svg/960px-Sky_Cinema_Action_-_Logo_2021.svg.png"
+  },
+  {
+   "sbx_id": "sbx_sky_cinema_classics",
+   "name": "Sky Cinema Classics HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Big Jake",
+     "start": "2026-12-30T23:05:00+00:00",
+     "stop": "2026-12-31T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Sky_Cinema_Classics_DE_Logo_2020.svg/960px-Sky_Cinema_Classics_DE_Logo_2020.svg.png"
+  },
+  {
+   "sbx_id": "sbx_sky_cinema_highlights",
+   "name": "Sky Cinema Highlights HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Pacific Rim: Uprising",
+     "start": "2026-12-30T23:05:00+00:00",
+     "stop": "2026-12-31T00:55:00+00:00"
+    }
+   ]
+  },
+  {
+   "sbx_id": "sbx_sky_cinema_premiere",
+   "name": "Sky Cinema Premiere HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Savage House",
+     "start": "2026-12-30T23:50:00+00:00",
+     "stop": "2026-12-31T01:40:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/Di39qLn.png"
+  },
+  {
    "sbx_id": "sbx_sky_movies_action",
    "name": "Sky Movies Action",
    "arabic": false,
@@ -839,6 +922,20 @@
     }
    ],
    "logo": "https://i.imgur.com/ga6EOsb.png"
+  },
+  {
+   "sbx_id": "sbx_warner_tv_film",
+   "name": "Warner TV Film",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Königreich der Himmel (Director's Cut)",
+     "start": "2026-12-30T23:35:00+00:00",
+     "stop": "2026-12-31T02:40:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/U3PCFFJ.png"
   },
   {
    "sbx_id": "sbx_zee_aflam",
