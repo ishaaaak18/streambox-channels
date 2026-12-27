@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T10:30:07.884464+00:00",
+ "generated_at": "2026-12-27T13:30:03.422569+00:00",
  "total_channels": 3977,
- "total_programmes": 354020,
+ "total_programmes": 351173,
  "channels": {
   "Shorts.TV.us2": {
    "name": "Shorts TV",
@@ -19808,13 +19808,18 @@
    "category": "movies_kr1",
    "source": ""
   },
-  "Al.Jazeera.English.hk": {
-   "name": "Al Jazeera English",
+  "HBO.Family.hk": {
+   "name": "HBO Family",
    "category": "movies_hk1",
    "source": ""
   },
-  "HITS.MOVIES.hk": {
-   "name": "HITS MOVIES",
+  "HBO.Signature.hk": {
+   "name": "HBO Signature",
+   "category": "movies_hk1",
+   "source": ""
+  },
+  "Sony.TV.(India).hk": {
+   "name": "Sony TV (India)",
    "category": "movies_hk1",
    "source": ""
   },
@@ -19828,8 +19833,18 @@
    "category": "movies_hk1",
    "source": ""
   },
-  "Zee.TV.hk": {
-   "name": "Zee TV",
+  "Now.Baogu.Movies.hk": {
+   "name": "Now Baogu Movies",
+   "category": "movies_hk1",
+   "source": ""
+  },
+  "Sony.SAB.hk": {
+   "name": "Sony SAB",
+   "category": "movies_hk1",
+   "source": ""
+  },
+  "HBO.hk": {
+   "name": "HBO",
    "category": "movies_hk1",
    "source": ""
   },
@@ -19843,38 +19858,13 @@
    "category": "movies_hk1",
    "source": ""
   },
-  "HBO.Family.hk": {
-   "name": "HBO Family",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "HBO.Signature.hk": {
-   "name": "HBO Signature",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "Now.Baogu.Movies.hk": {
-   "name": "Now Baogu Movies",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "HBO.hk": {
-   "name": "HBO",
-   "category": "movies_hk1",
-   "source": ""
-  },
   "Zee.News.hk": {
    "name": "Zee News",
    "category": "movies_hk1",
    "source": ""
   },
-  "Sony.TV.(India).hk": {
-   "name": "Sony TV (India)",
-   "category": "movies_hk1",
-   "source": ""
-  },
-  "Animax.hk": {
-   "name": "Animax",
+  "HITS.MOVIES.hk": {
+   "name": "HITS MOVIES",
    "category": "movies_hk1",
    "source": ""
   },
@@ -19883,8 +19873,18 @@
    "category": "movies_hk1",
    "source": ""
   },
-  "Sony.SAB.hk": {
-   "name": "Sony SAB",
+  "Al.Jazeera.English.hk": {
+   "name": "Al Jazeera English",
+   "category": "movies_hk1",
+   "source": ""
+  },
+  "Animax.hk": {
+   "name": "Animax",
+   "category": "movies_hk1",
+   "source": ""
+  },
+  "Zee.TV.hk": {
+   "name": "Zee TV",
    "category": "movies_hk1",
    "source": ""
   }
@@ -19894,6 +19894,6 @@
   "sources_failed": [],
   "arab_region_channels": 1023,
   "arabic_named_channels": 115,
-  "arab_region_programmes": 98221
+  "arab_region_programmes": 95284
  }
 }

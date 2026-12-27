@@ -1,7 +1,7 @@
 {
  "date": "2026-12-28",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-27T10:31:16.327423+00:00",
+ "source_generated_at": "2026-12-27T13:31:12.226428+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -2730,7 +2730,7 @@
    "programmes": [
     {
      "title": "Vishudhan",
-     "start": "2026-12-27T23:30:00+00:00",
+     "start": "2026-12-27T23:35:00+00:00",
      "stop": "2026-12-28T01:30:00+00:00"
     },
     {
@@ -4449,6 +4449,86 @@
      "title": "Baby Lemmings - Stag. 1 Ep. 2 - Riciclo artistico",
      "start": "2026-12-28T17:55:00+00:00",
      "stop": "2026-12-28T18:05:00+00:00"
+    },
+    {
+     "title": "Trasporto Formiche",
+     "start": "2026-12-28T18:25:00+00:00",
+     "stop": "2026-12-28T18:35:00+00:00"
+    },
+    {
+     "title": "Talking Tom Heroes",
+     "start": "2026-12-28T18:40:00+00:00",
+     "stop": "2026-12-28T19:45:00+00:00"
+    },
+    {
+     "title": "Grizzy e i Lemming",
+     "start": "2026-12-28T19:45:00+00:00",
+     "stop": "2026-12-28T19:55:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2026-12-28T19:55:00+00:00",
+     "stop": "2026-12-28T20:05:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2026-12-28T20:05:00+00:00",
+     "stop": "2026-12-28T20:25:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2026-12-28T20:25:00+00:00",
+     "stop": "2026-12-28T20:35:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2026-12-28T20:35:00+00:00",
+     "stop": "2026-12-28T20:45:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2026-12-28T20:45:00+00:00",
+     "stop": "2026-12-28T20:55:00+00:00"
+    },
+    {
+     "title": "Mr. Bean",
+     "start": "2026-12-28T20:55:00+00:00",
+     "stop": "2026-12-28T21:05:00+00:00"
+    },
+    {
+     "title": "Mr. Bean",
+     "start": "2026-12-28T21:05:00+00:00",
+     "stop": "2026-12-28T21:15:00+00:00"
+    },
+    {
+     "title": "Mr. Bean",
+     "start": "2026-12-28T21:15:00+00:00",
+     "stop": "2026-12-28T21:25:00+00:00"
+    },
+    {
+     "title": "Mr. Bean",
+     "start": "2026-12-28T21:25:00+00:00",
+     "stop": "2026-12-28T21:35:00+00:00"
+    },
+    {
+     "title": "Mr. Bean",
+     "start": "2026-12-28T21:35:00+00:00",
+     "stop": "2026-12-28T21:45:00+00:00"
+    },
+    {
+     "title": "Mr. Bean",
+     "start": "2026-12-28T21:45:00+00:00",
+     "stop": "2026-12-28T21:55:00+00:00"
+    },
+    {
+     "title": "Grizzy e i Lemming",
+     "start": "2026-12-28T22:05:00+00:00",
+     "stop": "2026-12-28T22:15:00+00:00"
+    },
+    {
+     "title": "Grizzy e i Lemming",
+     "start": "2026-12-28T22:35:00+00:00",
+     "stop": "2026-12-28T22:45:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -4838,6 +4918,61 @@
      "title": "Zig & Sharko",
      "start": "2026-12-28T19:40:00+00:00",
      "stop": "2026-12-28T19:50:00+00:00"
+    },
+    {
+     "title": "Oggy et les cafards",
+     "start": "2026-12-28T19:55:00+00:00",
+     "stop": "2026-12-28T20:05:00+00:00"
+    },
+    {
+     "title": "Oggy et les cafards",
+     "start": "2026-12-28T20:10:00+00:00",
+     "stop": "2026-12-28T20:20:00+00:00"
+    },
+    {
+     "title": "Oggy et les cafards",
+     "start": "2026-12-28T20:20:00+00:00",
+     "stop": "2026-12-28T20:30:00+00:00"
+    },
+    {
+     "title": "Tom et Jerry Show",
+     "start": "2026-12-28T20:35:00+00:00",
+     "stop": "2026-12-28T20:45:00+00:00"
+    },
+    {
+     "title": "Tom et Jerry Show",
+     "start": "2026-12-28T20:50:00+00:00",
+     "stop": "2026-12-28T21:00:00+00:00"
+    },
+    {
+     "title": "Tom et Jerry Show",
+     "start": "2026-12-28T21:05:00+00:00",
+     "stop": "2026-12-28T21:20:00+00:00"
+    },
+    {
+     "title": "Tom et Jerry Show",
+     "start": "2026-12-28T21:20:00+00:00",
+     "stop": "2026-12-28T21:35:00+00:00"
+    },
+    {
+     "title": "Scooby-Doo, Mystères Associés",
+     "start": "2026-12-28T21:35:00+00:00",
+     "stop": "2026-12-28T21:55:00+00:00"
+    },
+    {
+     "title": "Scooby-Doo, Mystères Associés",
+     "start": "2026-12-28T21:55:00+00:00",
+     "stop": "2026-12-28T22:15:00+00:00"
+    },
+    {
+     "title": "Scooby-Doo et compagnie",
+     "start": "2026-12-28T22:15:00+00:00",
+     "stop": "2026-12-28T22:40:00+00:00"
+    },
+    {
+     "title": "Scooby-Doo et compagnie",
+     "start": "2026-12-28T22:40:00+00:00",
+     "stop": "2026-12-28T23:00:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -9734,6 +9869,26 @@
      "title": "Bugs Bunnys Baumeister:Bauhelm-Zeit",
      "start": "2026-12-28T22:10:00+00:00",
      "stop": "2026-12-28T22:20:00+00:00"
+    },
+    {
+     "title": "Bugs Bunnys Baumeister:Bauhelm-Zeit",
+     "start": "2026-12-28T22:20:00+00:00",
+     "stop": "2026-12-28T22:30:00+00:00"
+    },
+    {
+     "title": "Bugs Bunnys Baumeister:Bauhelm-Zeit",
+     "start": "2026-12-28T22:30:00+00:00",
+     "stop": "2026-12-28T22:40:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2026-12-28T22:40:00+00:00",
+     "stop": "2026-12-28T22:50:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2026-12-28T22:50:00+00:00",
+     "stop": "2026-12-28T23:05:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6vYWCD0.png"
@@ -10397,6 +10552,81 @@
      "title": "Thomas et ses amis : Tous en avant !",
      "start": "2026-12-28T17:55:00+00:00",
      "stop": "2026-12-28T18:05:00+00:00"
+    },
+    {
+     "title": "Thomas et ses amis : Tous en avant !",
+     "start": "2026-12-28T18:05:00+00:00",
+     "stop": "2026-12-28T18:15:00+00:00"
+    },
+    {
+     "title": "Dino Ranch : L'île des explorateurs",
+     "start": "2026-12-28T18:15:00+00:00",
+     "stop": "2026-12-28T18:30:00+00:00"
+    },
+    {
+     "title": "Lucas l'araignée",
+     "start": "2026-12-28T18:35:00+00:00",
+     "stop": "2026-12-28T18:45:00+00:00"
+    },
+    {
+     "title": "Lucas l'araignée",
+     "start": "2026-12-28T18:55:00+00:00",
+     "stop": "2026-12-28T19:05:00+00:00"
+    },
+    {
+     "title": "Bugs Bunny Constructeurs",
+     "start": "2026-12-28T19:05:00+00:00",
+     "stop": "2026-12-28T19:15:00+00:00"
+    },
+    {
+     "title": "Bugs Bunny Constructeurs",
+     "start": "2026-12-28T19:15:00+00:00",
+     "stop": "2026-12-28T19:30:00+00:00"
+    },
+    {
+     "title": "Bugs Bunny Constructeurs",
+     "start": "2026-12-28T19:30:00+00:00",
+     "stop": "2026-12-28T19:45:00+00:00"
+    },
+    {
+     "title": "Baby Looney Tunes",
+     "start": "2026-12-28T19:45:00+00:00",
+     "stop": "2026-12-28T19:55:00+00:00"
+    },
+    {
+     "title": "Baby Looney Tunes",
+     "start": "2026-12-28T20:00:00+00:00",
+     "stop": "2026-12-28T20:10:00+00:00"
+    },
+    {
+     "title": "Thomas et ses amis : Tous en avant !",
+     "start": "2026-12-28T20:10:00+00:00",
+     "stop": "2026-12-28T20:25:00+00:00"
+    },
+    {
+     "title": "Thomas et ses amis : Tous en avant !",
+     "start": "2026-12-28T20:25:00+00:00",
+     "stop": "2026-12-28T20:35:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2026-12-28T20:35:00+00:00",
+     "stop": "2026-12-28T20:50:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2026-12-28T20:50:00+00:00",
+     "stop": "2026-12-28T21:00:00+00:00"
+    },
+    {
+     "title": "Drôles de dimanches",
+     "start": "2026-12-28T21:00:00+00:00",
+     "stop": "2026-12-28T21:10:00+00:00"
+    },
+    {
+     "title": "Drôles de dimanches",
+     "start": "2026-12-28T21:10:00+00:00",
+     "stop": "2026-12-28T21:20:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6vYWCD0.png"
@@ -26326,11 +26556,6 @@
      "stop": "2026-12-28T02:30:00+00:00"
     },
     {
-     "title": "KOSMIX",
-     "start": "2026-12-28T02:30:00+00:00",
-     "stop": "2026-12-28T02:45:00+00:00"
-    },
-    {
      "title": "TAINA AND THE AMAZON'S GAURDIANS",
      "start": "2026-12-28T03:00:00+00:00",
      "stop": "2026-12-28T03:15:00+00:00"
@@ -26700,11 +26925,6 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "Celebrity Scoop",
-     "start": "2026-12-27T23:35:00+00:00",
-     "stop": "2026-12-28T00:00:00+00:00"
-    },
-    {
      "title": "Making The Movies",
      "start": "2026-12-28T00:00:00+00:00",
      "stop": "2026-12-28T00:30:00+00:00"
@@ -27023,13 +27243,8 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "Sports Gone Wild",
-     "start": "2026-12-27T23:00:00+00:00",
-     "stop": "2026-12-27T23:30:00+00:00"
-    },
-    {
-     "title": "Sports Gone Wild",
-     "start": "2026-12-27T23:30:00+00:00",
+     "title": "Fifth Gear Recharged",
+     "start": "2026-12-27T23:05:00+00:00",
      "stop": "2026-12-28T01:30:00+00:00"
     },
     {
@@ -30922,6 +31137,71 @@
      "title": "Peppa Pig",
      "start": "2026-12-28T19:20:00+00:00",
      "stop": "2026-12-28T19:30:00+00:00"
+    },
+    {
+     "title": "Ben & Holly's Little Kingdom",
+     "start": "2026-12-28T19:30:00+00:00",
+     "stop": "2026-12-28T19:45:00+00:00"
+    },
+    {
+     "title": "Ben & Holly's Little Kingdom",
+     "start": "2026-12-28T19:45:00+00:00",
+     "stop": "2026-12-28T20:00:00+00:00"
+    },
+    {
+     "title": "Thomas & Friends: All Engines Go!",
+     "start": "2026-12-28T20:00:00+00:00",
+     "stop": "2026-12-28T20:15:00+00:00"
+    },
+    {
+     "title": "Thomas & Friends: All Engines Go!",
+     "start": "2026-12-28T20:15:00+00:00",
+     "stop": "2026-12-28T20:30:00+00:00"
+    },
+    {
+     "title": "Stan & Gran",
+     "start": "2026-12-28T20:30:00+00:00",
+     "stop": "2026-12-28T20:45:00+00:00"
+    },
+    {
+     "title": "Stan & Gran",
+     "start": "2026-12-28T20:45:00+00:00",
+     "stop": "2026-12-28T21:00:00+00:00"
+    },
+    {
+     "title": "Tim Rex in Space",
+     "start": "2026-12-28T21:00:00+00:00",
+     "stop": "2026-12-28T21:10:00+00:00"
+    },
+    {
+     "title": "Tim Rex in Space",
+     "start": "2026-12-28T21:10:00+00:00",
+     "stop": "2026-12-28T21:20:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2026-12-28T21:29:00+00:00",
+     "stop": "2026-12-28T22:00:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-28T22:05:00+00:00",
+     "stop": "2026-12-28T22:15:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-28T22:20:00+00:00",
+     "stop": "2026-12-28T22:30:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-28T22:35:00+00:00",
+     "stop": "2026-12-28T22:45:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-28T22:50:00+00:00",
+     "stop": "2026-12-28T23:00:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png"
@@ -31311,6 +31591,16 @@
      "title": "Peppa Pig",
      "start": "2026-12-28T22:20:00+00:00",
      "stop": "2026-12-28T22:30:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-28T22:35:00+00:00",
+     "stop": "2026-12-28T22:45:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-28T22:50:00+00:00",
+     "stop": "2026-12-28T23:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/Fa9Nqt9.png"
@@ -40575,7 +40865,7 @@
      "stop": "2026-12-28T03:45:00+00:00"
     },
     {
-     "title": "Blippi - Educational Videos for Children",
+     "title": "Blippi's Fun Learning Adventures for Kids",
      "start": "2026-12-28T04:45:00+00:00",
      "stop": "2026-12-28T05:00:00+00:00"
     },
