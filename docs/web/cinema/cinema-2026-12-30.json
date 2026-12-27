@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-27T13:31:12.226428+00:00",
+ "source_generated_at": "2026-12-27T16:31:26.703511+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -3384,6 +3384,21 @@
      "title": "Rick and Morty",
      "start": "2026-12-30T04:30:00+00:00",
      "stop": "2026-12-30T05:00:00+00:00"
+    },
+    {
+     "title": "Rick and Morty",
+     "start": "2026-12-30T05:00:00+00:00",
+     "stop": "2026-12-30T05:30:00+00:00"
+    },
+    {
+     "title": "The Terrors of Jordan Mendoza",
+     "start": "2026-12-30T05:30:00+00:00",
+     "stop": "2026-12-30T05:45:00+00:00"
+    },
+    {
+     "title": "The Terrors of Jordan Mendoza",
+     "start": "2026-12-30T05:45:00+00:00",
+     "stop": "2026-12-30T06:00:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -12829,6 +12844,54 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png"
   },
   {
+   "sbx_id": "sbx_nick_jr_3",
+   "name": "Nick Jr.",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Rubble & Crew",
+     "start": "2026-12-29T23:15:00+00:00",
+     "stop": "2026-12-29T23:40:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png"
+  },
+  {
+   "sbx_id": "sbx_nickelodeon_2",
+   "name": "Nickelodeon",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2026-12-29T23:05:00+00:00",
+     "stop": "2026-12-29T23:15:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2026-12-29T23:15:00+00:00",
+     "stop": "2026-12-29T23:25:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2026-12-29T23:25:00+00:00",
+     "stop": "2026-12-29T23:35:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2026-12-29T23:35:00+00:00",
+     "stop": "2026-12-29T23:45:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2026-12-29T23:45:00+00:00",
+     "stop": "2026-12-30T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/E84jnP8.png"
+  },
+  {
    "sbx_id": "sbx_nickelodeon_3",
    "name": "Nickelodeon",
    "arabic": false,
@@ -17258,6 +17321,41 @@
      "title": "Red Cat Ramen",
      "start": "2026-12-30T09:00:00+00:00",
      "stop": "2026-12-30T09:15:00+00:00"
+    },
+    {
+     "title": "Ael'at Al Mawadah",
+     "start": "2026-12-30T09:15:00+00:00",
+     "stop": "2026-12-30T09:30:00+00:00"
+    },
+    {
+     "title": "Best Furry Friends",
+     "start": "2026-12-30T09:30:00+00:00",
+     "stop": "2026-12-30T09:45:00+00:00"
+    },
+    {
+     "title": "Cry Babies Magic Tears",
+     "start": "2026-12-30T09:45:00+00:00",
+     "stop": "2026-12-30T10:00:00+00:00"
+    },
+    {
+     "title": "Before Green Gables",
+     "start": "2026-12-30T10:00:00+00:00",
+     "stop": "2026-12-30T10:30:00+00:00"
+    },
+    {
+     "title": "Doraemon The Cosmic Cat",
+     "start": "2026-12-30T10:30:00+00:00",
+     "stop": "2026-12-30T11:00:00+00:00"
+    },
+    {
+     "title": "The Story of Pollyanna, Girl of Love",
+     "start": "2026-12-30T11:00:00+00:00",
+     "stop": "2026-12-30T11:30:00+00:00"
+    },
+    {
+     "title": "Go Astro Boy Go !",
+     "start": "2026-12-30T11:30:00+00:00",
+     "stop": "2026-12-30T11:45:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/N64TBqj.png"
