@@ -1,7 +1,7 @@
 {
  "date": "2026-12-28",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-27T19:31:16.145841+00:00",
+ "source_generated_at": "2026-12-27T22:31:20.016298+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -3140,6 +3140,19 @@
     }
    ],
    "logo": "https://dtil.tmsimg.com/assets/s140063_ld_h9_aa.png?lock=720x540"
+  },
+  {
+   "sbx_id": "sbx_baby_tv",
+   "name": "BABY TV",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Salyangoz İzi",
+     "start": "2026-12-28T05:47:00+00:00",
+     "stop": "2026-12-28T06:00:00+00:00"
+    }
+   ]
   },
   {
    "sbx_id": "sbx_baby_tv_us",
