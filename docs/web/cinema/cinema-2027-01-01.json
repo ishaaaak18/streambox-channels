@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-28T10:31:25.963341+00:00",
+ "source_generated_at": "2026-12-28T13:31:25.458348+00:00",
  "channels": [
   {
    "sbx_id": "sbx_fmacthd_v_film_action",
@@ -30,6 +30,72 @@
     }
    ],
    "logo": "https://i.imgur.com/ga6EOsb.png"
+  },
+  {
+   "sbx_id": "sbx_al_nahar_drama",
+   "name": "Al Nahar Drama",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "The Black Box",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2026-12-31T23:30:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ieckdoE.png"
+  },
+  {
+   "sbx_id": "sbx_al_nahar_noor",
+   "name": "Al Nahar Noor",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Imam Nafea Reading",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2026-12-31T23:35:00+00:00"
+    },
+    {
+     "title": "Fiqh",
+     "start": "2026-12-31T23:35:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/rTnL8EE.png"
+  },
+  {
+   "sbx_id": "sbx_al_nahar_tv",
+   "name": "Al Nahar TV",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Ask With Doaa",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2026-12-31T23:30:00+00:00"
+    },
+    {
+     "title": "The Observer",
+     "start": "2026-12-31T23:30:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.ibb.co/WN6bh6mq/alnahar.png"
+  },
+  {
+   "sbx_id": "sbx_en_asianet_movies",
+   "name": "Asianet Movies HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Sagar Alias Jacky: Reloaded",
+     "start": "2026-12-31T23:30:00+00:00",
+     "stop": "2027-01-01T01:30:00+00:00"
+    }
+   ],
+   "logo": "https://dtil.tmsimg.com/assets/s142677_ld_h15_aa.png?lock=720x540"
   },
   {
    "sbx_id": "sbx_canal_film_arts",
@@ -72,6 +138,89 @@
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png"
+  },
+  {
+   "sbx_id": "sbx_cbc_drama",
+   "name": "CBC Drama",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "Girls' Tales",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/I8YdakH.png"
+  },
+  {
+   "sbx_id": "sbx_dmc_drama_2",
+   "name": "DMC Drama",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "Sharbat Louz",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/OOXylJI.png"
+  },
+  {
+   "sbx_id": "sbx_el_fadjrdrama_dz",
+   "name": "EL FadjrDrama DZ HD",
+   "arabic": false,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "Kingdom's Voice",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "sbx_id": "sbx_film1_action",
+   "name": "Film1 Action",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Jungelicious",
+     "start": "2026-12-31T23:20:00+00:00",
+     "stop": "2027-01-01T00:50:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Film1_Action_SVG.svg/960px-Film1_Action_SVG.svg.png"
+  },
+  {
+   "sbx_id": "sbx_film1_drama",
+   "name": "Film1 Drama",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "August: Osage County",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/oqrnvib.png"
+  },
+  {
+   "sbx_id": "sbx_film1_premiere",
+   "name": "Film1 Premiere",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Handling the Undead",
+     "start": "2026-12-31T23:30:00+00:00",
+     "stop": "2027-01-01T01:05:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/Kn9LX8i.png"
   },
   {
    "sbx_id": "sbx_foxtel_movies_4k_ultra",
@@ -172,6 +321,100 @@
    "logo": "https://i.imgur.com/MPR2R3p.png"
   },
   {
+   "sbx_id": "sbx_en_kanal_d_drama",
+   "name": "Kanal D Drama",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "Fatemah",
+     "start": "2026-12-31T23:30:00+00:00",
+     "stop": "2027-01-01T00:30:00+00:00"
+    }
+   ],
+   "logo": "https://i.ibb.co/7ykfjhL/unnamed-removebg.png"
+  },
+  {
+   "sbx_id": "sbx_majid_kids_tv",
+   "name": "Majid Kids TV HD",
+   "arabic": true,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Scooby-Doo And Guess Who?",
+     "start": "2026-12-31T23:20:00+00:00",
+     "stop": "2027-01-01T00:05:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/TzOKMMy.png"
+  },
+  {
+   "sbx_id": "sbx_mbc_2",
+   "name": "MBC 2",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Films And Stars",
+     "start": "2026-12-31T23:30:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/n9mSHuP.png"
+  },
+  {
+   "sbx_id": "sbx_mbc_3",
+   "name": "MBC 3",
+   "arabic": true,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Scooby-Doo And Guess Who?",
+     "start": "2026-12-31T23:20:00+00:00",
+     "stop": "2027-01-01T00:05:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/PVt8OPN.png"
+  },
+  {
+   "sbx_id": "sbx_mbc_4",
+   "name": "MBC 4",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "Dirty Laundry",
+     "start": "2026-12-31T23:15:00+00:00",
+     "stop": "2026-12-31T23:45:00+00:00"
+    },
+    {
+     "title": "Wild Heart",
+     "start": "2026-12-31T23:45:00+00:00",
+     "stop": "2027-01-01T00:20:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/BcXASJp.png"
+  },
+  {
+   "sbx_id": "sbx_mbc_action",
+   "name": "MBC Action",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Pure Outdoor",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2026-12-31T23:30:00+00:00"
+    },
+    {
+     "title": "Pure Outdoor",
+     "start": "2026-12-31T23:30:00+00:00",
+     "stop": "2027-01-01T00:01:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/OWZAghw.png"
+  },
+  {
    "sbx_id": "sbx_en_mbc_action",
    "name": "MBC Action",
    "arabic": true,
@@ -191,6 +434,39 @@
    "logo": "https://i.imgur.com/OWZAghw.png"
   },
   {
+   "sbx_id": "sbx_mbc_bollywood",
+   "name": "MBC Bollywood",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Parineetii",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2026-12-31T23:45:00+00:00"
+    },
+    {
+     "title": "Mannat",
+     "start": "2026-12-31T23:45:00+00:00",
+     "stop": "2027-01-01T00:30:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/TTAGFHG.png"
+  },
+  {
+   "sbx_id": "sbx_mbc_drama",
+   "name": "MBC Drama",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "A Completed Moon",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/g5PWnqp.png"
+  },
+  {
    "sbx_id": "sbx_en_mbc_masr_2",
    "name": "MBC Masr 2",
    "arabic": true,
@@ -205,6 +481,34 @@
    "logo": "https://i.imgur.com/KHo7Gtn.png"
   },
   {
+   "sbx_id": "sbx_mbc_masr_2",
+   "name": "MBC Masr 2 HD",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Witch Of The South",
+     "start": "2026-12-31T23:15:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/KHo7Gtn.png"
+  },
+  {
+   "sbx_id": "sbx_mbc_masr",
+   "name": "MBC Masr HD",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "80K",
+     "start": "2026-12-31T23:45:00+00:00",
+     "stop": "2027-01-01T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/o2elx0u.png"
+  },
+  {
    "sbx_id": "sbx_moviesphere",
    "name": "Moviesphere",
    "arabic": false,
@@ -217,6 +521,157 @@
     }
    ],
    "logo": "https://i.imgur.com/0sfk3yp.png"
+  },
+  {
+   "sbx_id": "sbx_nile_cinema",
+   "name": "Nile Cinema",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "A Woman Of Glass",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/SCpizej.png"
+  },
+  {
+   "sbx_id": "sbx_nile_drama",
+   "name": "Nile Drama",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "On A Low Fire",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/FasJFMM.png"
+  },
+  {
+   "sbx_id": "sbx_on_drama",
+   "name": "On Drama",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "Sharaf Fath El Bab",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/qpaKDtL.png"
+  },
+  {
+   "sbx_id": "sbx_en_rotana_cinema_ksa",
+   "name": "Rotana Cinema KSA",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Halaq Hawsh",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/pGgp38I.png"
+  },
+  {
+   "sbx_id": "sbx_en_rotana_classic",
+   "name": "Rotana Classic",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Aghani Men Haflat Qadeemah",
+     "start": "2026-12-31T23:30:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/pMMUvkt.png"
+  },
+  {
+   "sbx_id": "sbx_en_rotana_comedy",
+   "name": "Rotana Comedy",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Al Raqesa Wal Tabal",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/IlT8U6S.png"
+  },
+  {
+   "sbx_id": "sbx_en_rotana_drama",
+   "name": "Rotana Drama",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "Kohol Abyadh",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/btnhPjZ.png"
+  },
+  {
+   "sbx_id": "sbx_en_rotana_khaleejiah",
+   "name": "Rotana Khaleejiah",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "Haflat Rotana",
+     "start": "2026-12-31T23:30:00+00:00",
+     "stop": "2027-01-01T00:30:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/6HMluzv.png"
+  },
+  {
+   "sbx_id": "sbx_sada_el_balad",
+   "name": "Sada El Balad",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Match",
+     "start": "2026-12-31T23:30:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "sbx_id": "sbx_sada_el_balad_2",
+   "name": "Sada El Balad 2",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "After The End",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "sbx_id": "sbx_sada_el_balad_drama",
+   "name": "Sada El Balad Drama",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "The Gallant Woman",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
+    }
+   ]
   },
   {
    "sbx_id": "sbx_sky_movies_family",
@@ -259,6 +714,150 @@
     }
    ],
    "logo": "https://i.imgur.com/ga6EOsb.png"
+  },
+  {
+   "sbx_id": "sbx_zee_aflam",
+   "name": "Zee Aflam",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "From This Turning Point",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ZxknutA.png"
+  },
+  {
+   "sbx_id": "sbx_en_zee_aflam_live",
+   "name": "Zee Aflam - Live",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Second Hand Husband",
+     "start": "2026-12-31T23:45:00+00:00",
+     "stop": "2027-01-01T02:15:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ZxknutA.png"
+  },
+  {
+   "sbx_id": "sbx_en_zee_alwan",
+   "name": "Zee Alwan",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "Makanak fel Qalb Hwa Alqalb Kolo S8",
+     "start": "2026-12-31T23:45:00+00:00",
+     "stop": "2027-01-01T00:40:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/OLuCox7.png"
+  },
+  {
+   "sbx_id": "sbx_zee_alwan_egypt",
+   "name": "Zee Alwan Egypt",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "The Luxury Travel Show",
+     "start": "2026-12-31T23:28:00+00:00",
+     "stop": "2026-12-31T23:55:00+00:00"
+    },
+    {
+     "title": "Alaska's Ultimate Bush Pilots",
+     "start": "2026-12-31T23:55:00+00:00",
+     "stop": "2027-01-01T00:21:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/OLuCox7.png"
+  },
+  {
+   "sbx_id": "sbx_en_zee_cinema",
+   "name": "Zee Cinema",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Dastak",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T02:00:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Zee_Cinema_2025.svg/960px-Zee_Cinema_2025.svg.png"
+  },
+  {
+   "sbx_id": "sbx_ar_41",
+   "name": "روتانا دراما",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "كحل أبيض",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/btnhPjZ.png"
+  },
+  {
+   "sbx_id": "sbx_ar_85",
+   "name": "روتانا سينما السعودية",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "حلق حوش",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/pGgp38I.png"
+  },
+  {
+   "sbx_id": "sbx_ar_84",
+   "name": "زي أفلام - مباشر",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Second Hand Husband",
+     "start": "2026-12-31T23:45:00+00:00",
+     "stop": "2027-01-01T02:15:00+00:00"
+    }
+   ]
+  },
+  {
+   "sbx_id": "sbx_ar_65",
+   "name": "زي سينما",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "داستاك",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T02:00:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Zee_Cinema_2025.svg/960px-Zee_Cinema_2025.svg.png"
+  },
+  {
+   "sbx_id": "sbx_ar_37",
+   "name": "كنال دي دراما",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "فاطمة",
+     "start": "2026-12-31T23:30:00+00:00",
+     "stop": "2027-01-01T00:30:00+00:00"
+    }
+   ],
+   "logo": "https://i.ibb.co/7ykfjhL/unnamed-removebg.png"
   }
  ]
 }
