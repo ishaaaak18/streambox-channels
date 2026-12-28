@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-28T16:31:21.197865+00:00",
+ "source_generated_at": "2026-12-28T19:31:29.402405+00:00",
  "channels": [
   {
    "sbx_id": "sbx_fmacthd_v_film_action",
@@ -140,6 +140,20 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png"
   },
   {
+   "sbx_id": "sbx_canal_cinema",
+   "name": "Canal+ Cinéma",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Braquage en or",
+     "start": "2026-12-31T23:23:00+00:00",
+     "stop": "2027-01-01T00:54:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/fvPoNEa.jpeg"
+  },
+  {
    "sbx_id": "sbx_cbc_drama",
    "name": "CBC Drama",
    "arabic": true,
@@ -152,6 +166,20 @@
     }
    ],
    "logo": "https://i.imgur.com/I8YdakH.png"
+  },
+  {
+   "sbx_id": "sbx_disney_channel_2",
+   "name": "Disney Channel",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Der unglaubliche Dr. Pol",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/330px-2022_Disney_Channel_logo.svg.png"
   },
   {
    "sbx_id": "sbx_dmc_drama_2",
@@ -423,12 +451,12 @@
     {
      "title": "Pure Outdoor",
      "start": "2026-12-31T23:00:00+00:00",
-     "stop": "2026-12-31T23:24:00+00:00"
+     "stop": "2026-12-31T23:30:00+00:00"
     },
     {
      "title": "Pure Outdoor",
      "start": "2026-12-31T23:30:00+00:00",
-     "stop": "2026-12-31T23:54:00+00:00"
+     "stop": "2027-01-01T00:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/OWZAghw.png"
@@ -507,6 +535,20 @@
     }
    ],
    "logo": "https://i.imgur.com/o2elx0u.png"
+  },
+  {
+   "sbx_id": "sbx_en_movies_action",
+   "name": "Movies Action",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Avengement",
+     "start": "2026-12-31T23:28:08+00:00",
+     "stop": "2026-12-31T23:59:59+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/NIVhISa.png"
   },
   {
    "sbx_id": "sbx_moviesphere",
@@ -674,6 +716,34 @@
    ]
   },
   {
+   "sbx_id": "sbx_sky_cinema_action_2",
+   "name": "Sky Cinema Action HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "World War Z – Extended Version",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sky_Cinema_Action_-_Logo_2021.svg/960px-Sky_Cinema_Action_-_Logo_2021.svg.png"
+  },
+  {
+   "sbx_id": "sbx_sky_cinema_premiere",
+   "name": "Sky Cinema Premiere HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Obsession – Du sollst mich lieben",
+     "start": "2026-12-31T23:10:00+00:00",
+     "stop": "2027-01-01T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/Di39qLn.png"
+  },
+  {
    "sbx_id": "sbx_sky_movies_family",
    "name": "Sky Movies Family",
    "arabic": false,
@@ -714,6 +784,20 @@
     }
    ],
    "logo": "https://i.imgur.com/ga6EOsb.png"
+  },
+  {
+   "sbx_id": "sbx_warner_tv_film",
+   "name": "Warner TV Film",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Judge Dredd",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T00:40:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/U3PCFFJ.png"
   },
   {
    "sbx_id": "sbx_zee_aflam",
