@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-28T04:32:06.623011+00:00",
+ "source_generated_at": "2026-12-28T07:31:12.782341+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -537,6 +537,144 @@
      "title": "Aaryaa Cinema",
      "start": "2026-12-30T17:30:00+00:00",
      "stop": "2026-12-30T18:29:59+00:00"
+    },
+    {
+     "title": "Aaryaa Cinema",
+     "start": "2026-12-30T18:30:00+00:00",
+     "stop": "2026-12-30T19:30:00+00:00"
+    },
+    {
+     "title": "Aaryaa Cinema",
+     "start": "2026-12-30T19:30:00+00:00",
+     "stop": "2026-12-30T20:30:00+00:00"
+    },
+    {
+     "title": "Aaryaa Cinema",
+     "start": "2026-12-30T20:30:00+00:00",
+     "stop": "2026-12-30T21:30:00+00:00"
+    },
+    {
+     "title": "Aaryaa Cinema",
+     "start": "2026-12-30T21:30:00+00:00",
+     "stop": "2026-12-30T22:30:00+00:00"
+    },
+    {
+     "title": "Aaryaa Cinema",
+     "start": "2026-12-30T22:30:00+00:00",
+     "stop": "2026-12-30T23:30:00+00:00"
+    }
+   ]
+  },
+  {
+   "sbx_id": "sbx_abo_movies_thangathirai",
+   "name": "ABO Movies Thangathirai HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "2 IN 1",
+     "start": "2026-12-30T00:00:00+00:00",
+     "stop": "2026-12-30T00:30:00+00:00"
+    },
+    {
+     "title": "Hit List",
+     "start": "2026-12-30T00:30:00+00:00",
+     "stop": "2026-12-30T01:00:00+00:00"
+    },
+    {
+     "title": "Flag",
+     "start": "2026-12-30T01:00:00+00:00",
+     "stop": "2026-12-30T03:00:00+00:00"
+    },
+    {
+     "title": "2 IN 1",
+     "start": "2026-12-30T03:00:00+00:00",
+     "stop": "2026-12-30T03:30:00+00:00"
+    },
+    {
+     "title": "Hit List",
+     "start": "2026-12-30T03:30:00+00:00",
+     "stop": "2026-12-30T04:00:00+00:00"
+    },
+    {
+     "title": "All Pass",
+     "start": "2026-12-30T04:00:00+00:00",
+     "stop": "2026-12-30T06:00:00+00:00"
+    },
+    {
+     "title": "2 IN 1",
+     "start": "2026-12-30T06:00:00+00:00",
+     "stop": "2026-12-30T06:30:00+00:00"
+    },
+    {
+     "title": "Hit List",
+     "start": "2026-12-30T06:30:00+00:00",
+     "stop": "2026-12-30T07:00:00+00:00"
+    },
+    {
+     "title": "Once More",
+     "start": "2026-12-30T07:00:00+00:00",
+     "stop": "2026-12-30T09:30:00+00:00"
+    },
+    {
+     "title": "Hit List",
+     "start": "2026-12-30T09:30:00+00:00",
+     "stop": "2026-12-30T10:00:00+00:00"
+    },
+    {
+     "title": "Aazhi",
+     "start": "2026-12-30T10:00:00+00:00",
+     "stop": "2026-12-30T12:00:00+00:00"
+    },
+    {
+     "title": "2 IN 1",
+     "start": "2026-12-30T12:00:00+00:00",
+     "stop": "2026-12-30T12:30:00+00:00"
+    },
+    {
+     "title": "Hit List",
+     "start": "2026-12-30T12:30:00+00:00",
+     "stop": "2026-12-30T13:00:00+00:00"
+    },
+    {
+     "title": "Flag",
+     "start": "2026-12-30T13:00:00+00:00",
+     "stop": "2026-12-30T15:00:00+00:00"
+    },
+    {
+     "title": "2 IN 1",
+     "start": "2026-12-30T15:00:00+00:00",
+     "stop": "2026-12-30T15:30:00+00:00"
+    },
+    {
+     "title": "Hit List",
+     "start": "2026-12-30T15:30:00+00:00",
+     "stop": "2026-12-30T18:30:00+00:00"
+    },
+    {
+     "title": "Hit List",
+     "start": "2026-12-30T18:30:00+00:00",
+     "stop": "2026-12-30T19:00:00+00:00"
+    },
+    {
+     "title": "Aazhi",
+     "start": "2026-12-30T19:00:00+00:00",
+     "stop": "2026-12-30T21:00:00+00:00"
+    },
+    {
+     "title": "2 IN 1",
+     "start": "2026-12-30T21:00:00+00:00",
+     "stop": "2026-12-30T21:30:00+00:00"
+    },
+    {
+     "title": "Hit List",
+     "start": "2026-12-30T21:30:00+00:00",
+     "stop": "2026-12-30T22:00:00+00:00"
+    },
+    {
+     "title": "Flag",
+     "start": "2026-12-30T22:00:00+00:00",
+     "stop": "2026-12-31T00:00:00+00:00"
     }
    ]
   },
@@ -1914,6 +2052,51 @@
      "title": "Parallel World Pharmacy",
      "start": "2026-12-30T18:00:00+00:00",
      "stop": "2026-12-30T18:29:59+00:00"
+    },
+    {
+     "title": "Parallel World Pharmacy",
+     "start": "2026-12-30T18:30:00+00:00",
+     "stop": "2026-12-30T19:00:00+00:00"
+    },
+    {
+     "title": "D.Gray-man",
+     "start": "2026-12-30T19:00:00+00:00",
+     "stop": "2026-12-30T19:30:00+00:00"
+    },
+    {
+     "title": "D.Gray-man",
+     "start": "2026-12-30T19:30:00+00:00",
+     "stop": "2026-12-30T20:00:00+00:00"
+    },
+    {
+     "title": "Parallel World Pharmacy",
+     "start": "2026-12-30T20:00:00+00:00",
+     "stop": "2026-12-30T20:30:00+00:00"
+    },
+    {
+     "title": "Parallel World Pharmacy",
+     "start": "2026-12-30T20:30:00+00:00",
+     "stop": "2026-12-30T21:00:00+00:00"
+    },
+    {
+     "title": "D.Gray-man",
+     "start": "2026-12-30T21:00:00+00:00",
+     "stop": "2026-12-30T21:30:00+00:00"
+    },
+    {
+     "title": "D.Gray-man",
+     "start": "2026-12-30T21:30:00+00:00",
+     "stop": "2026-12-30T22:00:00+00:00"
+    },
+    {
+     "title": "Parallel World Pharmacy",
+     "start": "2026-12-30T22:00:00+00:00",
+     "stop": "2026-12-30T22:30:00+00:00"
+    },
+    {
+     "title": "Nyaight of the Living Cat",
+     "start": "2026-12-30T22:30:00+00:00",
+     "stop": "2026-12-30T23:00:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Animax.png/960px-Animax.png"
@@ -2272,9 +2455,148 @@
      "title": "THE RED RANGER BECOMES AN ADVENTURER IN ANOTHER WORLD",
      "start": "2026-12-30T15:00:00+00:00",
      "stop": "2026-12-30T15:30:00+00:00"
+    },
+    {
+     "title": "THE RED RANGER BECOMES AN ADVENTURER IN ANOTHER WORLD",
+     "start": "2026-12-30T15:30:00+00:00",
+     "stop": "2026-12-30T16:00:00+00:00"
+    },
+    {
+     "title": "BLACK CLOVER SEASON 2",
+     "start": "2026-12-30T16:00:00+00:00",
+     "stop": "2026-12-30T16:30:00+00:00"
+    },
+    {
+     "title": "BLACK CLOVER SEASON 2",
+     "start": "2026-12-30T16:30:00+00:00",
+     "stop": "2026-12-30T17:00:00+00:00"
+    },
+    {
+     "title": "THE VEXATIONS OF A SHUT-IN VAMPIRE PRINCESS",
+     "start": "2026-12-30T17:00:00+00:00",
+     "stop": "2026-12-30T17:30:00+00:00"
+    },
+    {
+     "title": "MAGIC MAKER: HOW TO MAKE MAGIC IN ANOTHER WORLD",
+     "start": "2026-12-30T17:30:00+00:00",
+     "stop": "2026-12-30T18:00:00+00:00"
+    },
+    {
+     "title": "MY LOVE STORY WITH YAMADA-KUN AT LV999",
+     "start": "2026-12-30T18:00:00+00:00",
+     "stop": "2026-12-30T18:30:00+00:00"
+    },
+    {
+     "title": "MY LOVE STORY WITH YAMADA-KUN AT LV999",
+     "start": "2026-12-30T18:30:00+00:00",
+     "stop": "2026-12-30T19:00:00+00:00"
+    },
+    {
+     "title": "THE RED RANGER BECOMES AN ADVENTURER IN ANOTHER WORLD",
+     "start": "2026-12-30T19:00:00+00:00",
+     "stop": "2026-12-30T19:30:00+00:00"
+    },
+    {
+     "title": "THE RED RANGER BECOMES AN ADVENTURER IN ANOTHER WORLD",
+     "start": "2026-12-30T19:30:00+00:00",
+     "stop": "2026-12-30T20:00:00+00:00"
+    },
+    {
+     "title": "BLACK CLOVER SEASON 2",
+     "start": "2026-12-30T20:00:00+00:00",
+     "stop": "2026-12-30T20:30:00+00:00"
+    },
+    {
+     "title": "BLACK CLOVER SEASON 2",
+     "start": "2026-12-30T20:30:00+00:00",
+     "stop": "2026-12-30T21:00:00+00:00"
+    },
+    {
+     "title": "THE VEXATIONS OF A SHUT-IN VAMPIRE PRINCESS",
+     "start": "2026-12-30T21:00:00+00:00",
+     "stop": "2026-12-30T21:30:00+00:00"
+    },
+    {
+     "title": "MAGIC MAKER: HOW TO MAKE MAGIC IN ANOTHER WORLD",
+     "start": "2026-12-30T21:30:00+00:00",
+     "stop": "2026-12-30T22:00:00+00:00"
+    },
+    {
+     "title": "MY LOVE STORY WITH YAMADA-KUN AT LV999",
+     "start": "2026-12-30T22:00:00+00:00",
+     "stop": "2026-12-30T22:30:00+00:00"
+    },
+    {
+     "title": "MY LOVE STORY WITH YAMADA-KUN AT LV999",
+     "start": "2026-12-30T22:30:00+00:00",
+     "stop": "2026-12-30T23:00:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Animax.png/960px-Animax.png"
+  },
+  {
+   "sbx_id": "sbx_art_aflam_1",
+   "name": "ART AFLAM 1",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Laylatan easal",
+     "start": "2026-12-30T00:30:00+00:00",
+     "stop": "2026-12-30T03:00:00+00:00"
+    },
+    {
+     "title": "Al Hob Fil Thalaja",
+     "start": "2026-12-30T03:00:00+00:00",
+     "stop": "2026-12-30T05:00:00+00:00"
+    },
+    {
+     "title": "Salma",
+     "start": "2026-12-30T05:00:00+00:00",
+     "stop": "2026-12-30T07:00:00+00:00"
+    },
+    {
+     "title": "Ayam Alkhadema Ahlam",
+     "start": "2026-12-30T07:00:00+00:00",
+     "stop": "2026-12-30T09:00:00+00:00"
+    },
+    {
+     "title": "Eyal Habeeba",
+     "start": "2026-12-30T09:00:00+00:00",
+     "stop": "2026-12-30T11:30:00+00:00"
+    },
+    {
+     "title": "Kimo Wi Anteemo",
+     "start": "2026-12-30T11:30:00+00:00",
+     "stop": "2026-12-30T13:30:00+00:00"
+    },
+    {
+     "title": "Qas Wa Lazq",
+     "start": "2026-12-30T13:30:00+00:00",
+     "stop": "2026-12-30T16:00:00+00:00"
+    },
+    {
+     "title": "Estaradat Al Wan",
+     "start": "2026-12-30T16:00:00+00:00",
+     "stop": "2026-12-30T18:00:00+00:00"
+    },
+    {
+     "title": "Aris min geha amneya",
+     "start": "2026-12-30T18:00:00+00:00",
+     "stop": "2026-12-30T20:00:00+00:00"
+    },
+    {
+     "title": "El Farah",
+     "start": "2026-12-30T20:00:00+00:00",
+     "stop": "2026-12-30T22:00:00+00:00"
+    },
+    {
+     "title": "Can't Complain",
+     "start": "2026-12-30T22:00:00+00:00",
+     "stop": "2026-12-31T00:30:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/aeY4ax8.png"
   },
   {
    "sbx_id": "sbx_asianet_movies",
@@ -2306,6 +2628,26 @@
      "title": "Mayamohini",
      "start": "2026-12-30T10:30:00+00:00",
      "stop": "2026-12-30T13:30:00+00:00"
+    },
+    {
+     "title": "Dhurandhar",
+     "start": "2026-12-30T13:30:00+00:00",
+     "stop": "2026-12-30T18:00:00+00:00"
+    },
+    {
+     "title": "Mukundan Unni Associates",
+     "start": "2026-12-30T18:00:00+00:00",
+     "stop": "2026-12-30T19:30:00+00:00"
+    },
+    {
+     "title": "Vaazha",
+     "start": "2026-12-30T19:30:00+00:00",
+     "stop": "2026-12-30T21:30:00+00:00"
+    },
+    {
+     "title": "Seelabathi",
+     "start": "2026-12-30T21:30:00+00:00",
+     "stop": "2026-12-30T23:30:00+00:00"
     }
    ],
    "logo": "https://dtil.tmsimg.com/assets/s142677_ld_h15_aa.png?lock=720x540"
@@ -2963,6 +3305,71 @@
      "title": "Dehşet Gecesi",
      "start": "2026-12-29T23:15:00+00:00",
      "stop": "2026-12-30T00:45:00+00:00"
+    },
+    {
+     "title": "Sıralardaki Heyecan",
+     "start": "2026-12-30T00:45:00+00:00",
+     "stop": "2026-12-30T03:00:00+00:00"
+    },
+    {
+     "title": "Kara Murat: Denizler Hakimi",
+     "start": "2026-12-30T03:00:00+00:00",
+     "stop": "2026-12-30T04:25:00+00:00"
+    },
+    {
+     "title": "Yekta Kopan'la Set Arası",
+     "start": "2026-12-30T04:25:00+00:00",
+     "stop": "2026-12-30T05:20:00+00:00"
+    },
+    {
+     "title": "Leyla İle Mecnun",
+     "start": "2026-12-30T05:20:00+00:00",
+     "stop": "2026-12-30T07:05:00+00:00"
+    },
+    {
+     "title": "Karılar Koğuşu",
+     "start": "2026-12-30T07:05:00+00:00",
+     "stop": "2026-12-30T09:40:00+00:00"
+    },
+    {
+     "title": "Sapık Kadın",
+     "start": "2026-12-30T09:40:00+00:00",
+     "stop": "2026-12-30T11:15:00+00:00"
+    },
+    {
+     "title": "Kara Murat Devler Savaşıyor",
+     "start": "2026-12-30T11:15:00+00:00",
+     "stop": "2026-12-30T12:55:00+00:00"
+    },
+    {
+     "title": "Bayi Toplantisi",
+     "start": "2026-12-30T12:55:00+00:00",
+     "stop": "2026-12-30T15:00:00+00:00"
+    },
+    {
+     "title": "Beni Sevenler Listesi",
+     "start": "2026-12-30T15:00:00+00:00",
+     "stop": "2026-12-30T16:45:00+00:00"
+    },
+    {
+     "title": "Ses: Sonu Olmayan Gece",
+     "start": "2026-12-30T16:45:00+00:00",
+     "stop": "2026-12-30T19:00:00+00:00"
+    },
+    {
+     "title": "Cici Babam",
+     "start": "2026-12-30T19:00:00+00:00",
+     "stop": "2026-12-30T20:50:00+00:00"
+    },
+    {
+     "title": "O Kadın",
+     "start": "2026-12-30T20:50:00+00:00",
+     "stop": "2026-12-30T22:30:00+00:00"
+    },
+    {
+     "title": "Yekta Kopan'la Set Arası",
+     "start": "2026-12-30T22:30:00+00:00",
+     "stop": "2026-12-30T23:25:00+00:00"
     }
    ]
   },
@@ -3363,6 +3770,46 @@
      "title": "Looney Tunes",
      "start": "2026-12-30T10:10:00+00:00",
      "stop": "2026-12-30T10:20:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-30T10:20:00+00:00",
+     "stop": "2026-12-30T10:30:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-30T10:30:00+00:00",
+     "stop": "2026-12-30T10:40:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-30T10:40:00+00:00",
+     "stop": "2026-12-30T10:50:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-30T10:50:00+00:00",
+     "stop": "2026-12-30T11:00:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-30T11:00:00+00:00",
+     "stop": "2026-12-30T11:10:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-30T11:10:00+00:00",
+     "stop": "2026-12-30T11:20:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-30T11:20:00+00:00",
+     "stop": "2026-12-30T11:30:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-30T11:30:00+00:00",
+     "stop": "2026-12-30T11:40:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -4874,7 +5321,7 @@
    "logo": "https://i.imgur.com/fvPoNEa.jpeg"
   },
   {
-   "sbx_id": "sbx_canal_cinema_s",
+   "sbx_id": "sbx_canal_cinema_s_2",
    "name": "CANAL+CINEMA.S",
    "arabic": false,
    "category": "movie",
@@ -4888,6 +5335,61 @@
      "title": "Super plan en LSF",
      "start": "2026-12-30T02:42:00+00:00",
      "stop": "2026-12-30T03:00:00+00:00"
+    },
+    {
+     "title": "Fin des programmes",
+     "start": "2026-12-30T03:00:00+00:00",
+     "stop": "2026-12-30T05:25:00+00:00"
+    },
+    {
+     "title": "Six jours, ce printemps-là",
+     "start": "2026-12-30T05:25:00+00:00",
+     "stop": "2026-12-30T06:55:00+00:00"
+    },
+    {
+     "title": "La Maison des femmes",
+     "start": "2026-12-30T06:55:00+00:00",
+     "stop": "2026-12-30T08:42:00+00:00"
+    },
+    {
+     "title": "Le Gâteau du président",
+     "start": "2026-12-30T08:42:00+00:00",
+     "stop": "2026-12-30T10:25:00+00:00"
+    },
+    {
+     "title": "Words of War",
+     "start": "2026-12-30T10:25:00+00:00",
+     "stop": "2026-12-30T12:17:00+00:00"
+    },
+    {
+     "title": "Not Without Hope",
+     "start": "2026-12-30T12:17:00+00:00",
+     "stop": "2026-12-30T14:14:00+00:00"
+    },
+    {
+     "title": "La grazia",
+     "start": "2026-12-30T14:14:00+00:00",
+     "stop": "2026-12-30T16:22:00+00:00"
+    },
+    {
+     "title": "The Drama",
+     "start": "2026-12-30T16:22:00+00:00",
+     "stop": "2026-12-30T18:05:00+00:00"
+    },
+    {
+     "title": "Pour l'éternité",
+     "start": "2026-12-30T18:05:00+00:00",
+     "stop": "2026-12-30T19:56:00+00:00"
+    },
+    {
+     "title": "Ice Fall",
+     "start": "2026-12-30T20:00:00+00:00",
+     "stop": "2026-12-30T21:33:00+00:00"
+    },
+    {
+     "title": "Cash Out 3",
+     "start": "2026-12-30T21:33:00+00:00",
+     "stop": "2026-12-30T23:07:00+00:00"
     }
    ]
   },
@@ -5006,6 +5508,61 @@
      "title": "Lo straordinario mondo di Gumball",
      "start": "2026-12-30T05:00:00+00:00",
      "stop": "2026-12-30T05:25:00+00:00"
+    },
+    {
+     "title": "Lo straordinario mondo di Gumball",
+     "start": "2026-12-30T05:25:00+00:00",
+     "stop": "2026-12-30T05:45:00+00:00"
+    },
+    {
+     "title": "Lo straordinario mondo di Gumball",
+     "start": "2026-12-30T05:45:00+00:00",
+     "stop": "2026-12-30T06:05:00+00:00"
+    },
+    {
+     "title": "Lo strano e meraviglioso mondo di...",
+     "start": "2026-12-30T06:05:00+00:00",
+     "stop": "2026-12-30T06:20:00+00:00"
+    },
+    {
+     "title": "Lo straordinario mondo di Gumball",
+     "start": "2026-12-30T06:20:00+00:00",
+     "stop": "2026-12-30T06:30:00+00:00"
+    },
+    {
+     "title": "Lo straordinario mondo di Gumball",
+     "start": "2026-12-30T06:30:00+00:00",
+     "stop": "2026-12-30T06:40:00+00:00"
+    },
+    {
+     "title": "Lo straordinario mondo di Gumball",
+     "start": "2026-12-30T06:40:00+00:00",
+     "stop": "2026-12-30T06:50:00+00:00"
+    },
+    {
+     "title": "Lo straordinario mondo di Gumball",
+     "start": "2026-12-30T06:50:00+00:00",
+     "stop": "2026-12-30T07:05:00+00:00"
+    },
+    {
+     "title": "Lo strano e meraviglioso mondo di...",
+     "start": "2026-12-30T07:05:00+00:00",
+     "stop": "2026-12-30T07:15:00+00:00"
+    },
+    {
+     "title": "Lo strano e meraviglioso mondo di...",
+     "start": "2026-12-30T07:15:00+00:00",
+     "stop": "2026-12-30T07:30:00+00:00"
+    },
+    {
+     "title": "Lo strano e meraviglioso mondo di...",
+     "start": "2026-12-30T07:30:00+00:00",
+     "stop": "2026-12-30T07:40:00+00:00"
+    },
+    {
+     "title": "Lo strano e meraviglioso mondo di...",
+     "start": "2026-12-30T07:40:00+00:00",
+     "stop": "2026-12-30T07:50:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -5320,6 +5877,36 @@
      "title": "The Amazing World of Gumball",
      "start": "2026-12-30T19:30:00+00:00",
      "stop": "2026-12-30T19:45:00+00:00"
+    },
+    {
+     "title": "The Amazing World of Gumball",
+     "start": "2026-12-30T19:45:00+00:00",
+     "stop": "2026-12-30T20:00:00+00:00"
+    },
+    {
+     "title": "The Amazing World of Gumball",
+     "start": "2026-12-30T20:00:00+00:00",
+     "stop": "2026-12-30T20:15:00+00:00"
+    },
+    {
+     "title": "The Amazing World of Gumball",
+     "start": "2026-12-30T20:15:00+00:00",
+     "stop": "2026-12-30T20:30:00+00:00"
+    },
+    {
+     "title": "The Amazing World of Gumball",
+     "start": "2026-12-30T20:30:00+00:00",
+     "stop": "2026-12-30T20:45:00+00:00"
+    },
+    {
+     "title": "The Amazing World of Gumball",
+     "start": "2026-12-30T20:45:00+00:00",
+     "stop": "2026-12-30T21:00:00+00:00"
+    },
+    {
+     "title": "Regular Show",
+     "start": "2026-12-30T21:00:00+00:00",
+     "stop": "2026-12-30T21:15:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -5618,6 +6205,80 @@
    "logo": "https://i.imgur.com/I8YdakH.png"
   },
   {
+   "sbx_id": "sbx_celestial_classic_movies",
+   "name": "Celestial Classic Movies",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Deadly Knives",
+     "start": "2026-12-30T00:35:00+00:00",
+     "stop": "2026-12-30T02:05:00+00:00"
+    },
+    {
+     "title": "Descendant of the Sun",
+     "start": "2026-12-30T02:05:00+00:00",
+     "stop": "2026-12-30T03:40:00+00:00"
+    },
+    {
+     "title": "Rear Entrance",
+     "start": "2026-12-30T03:40:00+00:00",
+     "stop": "2026-12-30T05:30:00+00:00"
+    },
+    {
+     "title": "Death Valley",
+     "start": "2026-12-30T05:30:00+00:00",
+     "stop": "2026-12-30T07:15:00+00:00"
+    },
+    {
+     "title": "The Mad Monk Strikes Again",
+     "start": "2026-12-30T07:15:00+00:00",
+     "stop": "2026-12-30T08:55:00+00:00"
+    },
+    {
+     "title": "Bat Without Wings",
+     "start": "2026-12-30T08:55:00+00:00",
+     "stop": "2026-12-30T10:30:00+00:00"
+    },
+    {
+     "title": "The Mirror and the Lichee",
+     "start": "2026-12-30T10:30:00+00:00",
+     "stop": "2026-12-30T12:15:00+00:00"
+    },
+    {
+     "title": "The Invincible Fist",
+     "start": "2026-12-30T12:15:00+00:00",
+     "stop": "2026-12-30T14:00:00+00:00"
+    },
+    {
+     "title": "Mr Funny Bone",
+     "start": "2026-12-30T14:00:00+00:00",
+     "stop": "2026-12-30T15:35:00+00:00"
+    },
+    {
+     "title": "Four Riders",
+     "start": "2026-12-30T15:35:00+00:00",
+     "stop": "2026-12-30T19:05:00+00:00"
+    },
+    {
+     "title": "The Trail of the Broken Blade",
+     "start": "2026-12-30T19:05:00+00:00",
+     "stop": "2026-12-30T21:00:00+00:00"
+    },
+    {
+     "title": "Hell Has No Boundary",
+     "start": "2026-12-30T21:00:00+00:00",
+     "stop": "2026-12-30T22:35:00+00:00"
+    },
+    {
+     "title": "The 5 Billion Dollar Legacy",
+     "start": "2026-12-30T22:35:00+00:00",
+     "stop": "2026-12-31T00:15:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/1VhXilw.png"
+  },
+  {
    "sbx_id": "sbx_celestial_movies_2",
    "name": "Celestial Movies (HD)",
    "arabic": false,
@@ -5667,6 +6328,105 @@
      "title": "霹雳先锋 / Final Justice (1988)",
      "start": "2026-12-30T13:00:00+00:00",
      "stop": "2026-12-30T14:40:00+00:00"
+    },
+    {
+     "title": "三十处男 / Mr. Virgin",
+     "start": "2026-12-30T14:40:00+00:00",
+     "stop": "2026-12-30T16:10:00+00:00"
+    },
+    {
+     "title": "见怪 / Detrimental",
+     "start": "2026-12-30T16:10:00+00:00",
+     "stop": "2026-12-30T17:35:00+00:00"
+    },
+    {
+     "title": "无味神探 / Loving You",
+     "start": "2026-12-30T17:35:00+00:00",
+     "stop": "2026-12-30T19:00:00+00:00"
+    },
+    {
+     "title": "女人心 / Women",
+     "start": "2026-12-30T19:00:00+00:00",
+     "stop": "2026-12-30T20:35:00+00:00"
+    },
+    {
+     "title": "中华英雄 / A Man Called Hero",
+     "start": "2026-12-30T20:35:00+00:00",
+     "stop": "2026-12-30T22:35:00+00:00"
+    },
+    {
+     "title": "殭尸叔叔 / Mr Vampire Saga 4",
+     "start": "2026-12-30T22:35:00+00:00",
+     "stop": "2026-12-31T00:10:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/Mb5ssnu.png"
+  },
+  {
+   "sbx_id": "sbx_celestial_movies",
+   "name": "Celestial Movies HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Always Have Always Will",
+     "start": "2026-12-30T00:20:00+00:00",
+     "stop": "2026-12-30T02:10:00+00:00"
+    },
+    {
+     "title": "The Brotherhood of Rebel",
+     "start": "2026-12-30T02:10:00+00:00",
+     "stop": "2026-12-30T03:55:00+00:00"
+    },
+    {
+     "title": "77 Heartwarmings",
+     "start": "2026-12-30T03:55:00+00:00",
+     "stop": "2026-12-30T05:40:00+00:00"
+    },
+    {
+     "title": "Out of Order",
+     "start": "2026-12-30T05:40:00+00:00",
+     "stop": "2026-12-30T07:35:00+00:00"
+    },
+    {
+     "title": "Love Punch",
+     "start": "2026-12-30T07:35:00+00:00",
+     "stop": "2026-12-30T09:15:00+00:00"
+    },
+    {
+     "title": "Untouchable",
+     "start": "2026-12-30T09:15:00+00:00",
+     "stop": "2026-12-30T11:15:00+00:00"
+    },
+    {
+     "title": "She's Got No Name",
+     "start": "2026-12-30T11:15:00+00:00",
+     "stop": "2026-12-30T13:00:00+00:00"
+    },
+    {
+     "title": "God of Gambler's Return",
+     "start": "2026-12-30T13:00:00+00:00",
+     "stop": "2026-12-30T15:10:00+00:00"
+    },
+    {
+     "title": "Fight For Tomorrow",
+     "start": "2026-12-30T15:10:00+00:00",
+     "stop": "2026-12-30T18:45:00+00:00"
+    },
+    {
+     "title": "Hong Kong Family",
+     "start": "2026-12-30T18:45:00+00:00",
+     "stop": "2026-12-30T20:45:00+00:00"
+    },
+    {
+     "title": "Ip Man 3",
+     "start": "2026-12-30T20:45:00+00:00",
+     "stop": "2026-12-30T22:35:00+00:00"
+    },
+    {
+     "title": "My First Of May",
+     "start": "2026-12-30T22:35:00+00:00",
+     "stop": "2026-12-31T00:15:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/Mb5ssnu.png"
@@ -5721,6 +6481,31 @@
      "title": "刑警张玉贵之三执法者",
      "start": "2026-12-30T13:01:00+00:00",
      "stop": "2026-12-30T14:47:00+00:00"
+    },
+    {
+     "title": "刑警张玉贵",
+     "start": "2026-12-30T14:47:00+00:00",
+     "stop": "2026-12-30T16:20:00+00:00"
+    },
+    {
+     "title": "杨德财征婚",
+     "start": "2026-12-30T16:20:00+00:00",
+     "stop": "2026-12-30T17:54:00+00:00"
+    },
+    {
+     "title": "戏杀",
+     "start": "2026-12-30T17:54:00+00:00",
+     "stop": "2026-12-30T19:58:00+00:00"
+    },
+    {
+     "title": "麒麟幻镇",
+     "start": "2026-12-30T19:58:00+00:00",
+     "stop": "2026-12-30T21:26:00+00:00"
+    },
+    {
+     "title": "陆小凤传奇之血衣之谜",
+     "start": "2026-12-30T21:26:00+00:00",
+     "stop": "2026-12-30T23:02:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/9fKBR99.png"
@@ -5898,6 +6683,31 @@
      "title": "MAY NAGMAMAHAL SA ‘YO",
      "start": "2026-12-30T12:00:00+00:00",
      "stop": "2026-12-30T14:00:00+00:00"
+    },
+    {
+     "title": "ANG TAG-ARAW NI TWINKLE",
+     "start": "2026-12-30T14:00:00+00:00",
+     "stop": "2026-12-30T16:00:00+00:00"
+    },
+    {
+     "title": "HARRY & PATTY",
+     "start": "2026-12-30T16:00:00+00:00",
+     "stop": "2026-12-30T18:00:00+00:00"
+    },
+    {
+     "title": "UNBREAKABLE",
+     "start": "2026-12-30T18:00:00+00:00",
+     "stop": "2026-12-30T20:00:00+00:00"
+    },
+    {
+     "title": "DEKADA '70",
+     "start": "2026-12-30T20:00:00+00:00",
+     "stop": "2026-12-30T22:00:00+00:00"
+    },
+    {
+     "title": "MICHAEL AND MADONNA",
+     "start": "2026-12-30T22:00:00+00:00",
+     "stop": "2026-12-31T00:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/zN8mfDR.png"
@@ -6448,6 +7258,36 @@
      "title": "INDIANA JONES AND THE TEMPLE OF DOOM",
      "start": "2026-12-30T12:00:00+00:00",
      "stop": "2026-12-30T14:00:00+00:00"
+    },
+    {
+     "title": "INDIANA JONES AND THE LAST CRUSADE",
+     "start": "2026-12-30T14:00:00+00:00",
+     "stop": "2026-12-30T16:05:00+00:00"
+    },
+    {
+     "title": "WRATH OF THE TITANS",
+     "start": "2026-12-30T16:05:00+00:00",
+     "stop": "2026-12-30T17:45:00+00:00"
+    },
+    {
+     "title": "PARANORMAL ACTIVITY 3",
+     "start": "2026-12-30T17:45:00+00:00",
+     "stop": "2026-12-30T19:15:00+00:00"
+    },
+    {
+     "title": "NOBODY 2",
+     "start": "2026-12-30T19:15:00+00:00",
+     "stop": "2026-12-30T20:40:00+00:00"
+    },
+    {
+     "title": "SCARY MOVIE 2",
+     "start": "2026-12-30T20:40:00+00:00",
+     "stop": "2026-12-30T22:00:00+00:00"
+    },
+    {
+     "title": "PATH TO WAR",
+     "start": "2026-12-30T22:00:00+00:00",
+     "stop": "2026-12-31T00:40:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/cZWoJWD.png"
@@ -7439,6 +8279,21 @@
      "title": "Zulfiqar",
      "start": "2026-12-30T17:40:00+00:00",
      "stop": "2026-12-30T18:29:59+00:00"
+    },
+    {
+     "title": "Zulfiqar",
+     "start": "2026-12-30T18:30:00+00:00",
+     "stop": "2026-12-30T20:10:00+00:00"
+    },
+    {
+     "title": "Ghawre Bairey Aaj",
+     "start": "2026-12-30T20:10:00+00:00",
+     "stop": "2026-12-30T22:30:00+00:00"
+    },
+    {
+     "title": "Shiv Shakti",
+     "start": "2026-12-30T22:30:00+00:00",
+     "stop": "2026-12-30T23:00:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_BANGLA_CINEMA/images/LOGO_HD/image.png"
@@ -7483,6 +8338,21 @@
      "title": "Wrong Side Raju",
      "start": "2026-12-30T16:30:00+00:00",
      "stop": "2026-12-30T18:29:59+00:00"
+    },
+    {
+     "title": "Wrong Side Raju",
+     "start": "2026-12-30T18:30:00+00:00",
+     "stop": "2026-12-30T19:15:00+00:00"
+    },
+    {
+     "title": "Kul Deepave Dikri",
+     "start": "2026-12-30T19:15:00+00:00",
+     "stop": "2026-12-30T21:15:00+00:00"
+    },
+    {
+     "title": "Desi Beats",
+     "start": "2026-12-30T21:15:00+00:00",
+     "stop": "2026-12-31T00:00:00+00:00"
     }
    ],
    "logo": "https://dtil.tmsimg.com/assets/s142751_ld_h15_aa.png?lock=720x540"
@@ -7522,6 +8392,21 @@
      "title": "Yamanige Ganda",
      "start": "2026-12-30T17:00:00+00:00",
      "stop": "2026-12-30T18:29:59+00:00"
+    },
+    {
+     "title": "Yamanige Ganda",
+     "start": "2026-12-30T18:30:00+00:00",
+     "stop": "2026-12-30T19:30:00+00:00"
+    },
+    {
+     "title": "Kannad Gothilla",
+     "start": "2026-12-30T19:30:00+00:00",
+     "stop": "2026-12-30T22:00:00+00:00"
+    },
+    {
+     "title": "Rajahamsa",
+     "start": "2026-12-30T22:00:00+00:00",
+     "stop": "2026-12-31T01:00:00+00:00"
     }
    ],
    "logo": "https://dtil.tmsimg.com/assets/s142752_ld_h15_aa.png?lock=720x540"
@@ -7932,6 +8817,90 @@
      "title": "Im Fadenkreuz – Allein gegen alle",
      "start": "2026-12-30T21:00:00+00:00",
      "stop": "2026-12-30T23:00:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/330px-2022_Disney_Channel_logo.svg.png"
+  },
+  {
+   "sbx_id": "sbx_disney_channel_4",
+   "name": "DISNEY CHANNEL",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2026-12-29T23:15:00+00:00",
+     "stop": "2026-12-29T23:45:00+00:00"
+    },
+    {
+     "title": "Robogobo",
+     "start": "2026-12-29T23:45:00+00:00",
+     "stop": "2026-12-30T00:05:00+00:00"
+    },
+    {
+     "title": "Robogobo",
+     "start": "2026-12-30T00:05:00+00:00",
+     "stop": "2026-12-30T00:30:00+00:00"
+    },
+    {
+     "title": "Robogobo",
+     "start": "2026-12-30T00:30:00+00:00",
+     "stop": "2026-12-30T00:55:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-30T01:00:00+00:00",
+     "stop": "2026-12-30T01:10:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-30T01:25:00+00:00",
+     "stop": "2026-12-30T01:35:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-30T01:45:00+00:00",
+     "stop": "2026-12-30T01:55:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-30T02:00:00+00:00",
+     "stop": "2026-12-30T02:10:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2026-12-30T02:10:00+00:00",
+     "stop": "2026-12-30T02:35:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2026-12-30T02:35:00+00:00",
+     "stop": "2026-12-30T03:00:00+00:00"
+    },
+    {
+     "title": "Mickey'nin Kulüp Evi+",
+     "start": "2026-12-30T03:00:00+00:00",
+     "stop": "2026-12-30T03:25:00+00:00"
+    },
+    {
+     "title": "Prenses Sofia: Sihirli Arkadaşlar",
+     "start": "2026-12-30T03:25:00+00:00",
+     "stop": "2026-12-30T03:50:00+00:00"
+    },
+    {
+     "title": "Süper Kediler",
+     "start": "2026-12-30T03:50:00+00:00",
+     "stop": "2026-12-30T04:15:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-30T04:15:00+00:00",
+     "stop": "2026-12-30T04:25:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-30T04:30:00+00:00",
+     "stop": "2026-12-30T04:40:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/330px-2022_Disney_Channel_logo.svg.png"
@@ -8677,6 +9646,50 @@
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/330px-2015_Disney_XD_logo.svg.png"
+  },
+  {
+   "sbx_id": "sbx_dmc_drama",
+   "name": "DMC Drama",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "DMC Drama",
+     "start": "2026-12-30T00:00:00+00:00",
+     "stop": "2026-12-30T06:00:00+00:00"
+    },
+    {
+     "title": "DMC Drama",
+     "start": "2026-12-30T06:00:00+00:00",
+     "stop": "2026-12-30T09:00:00+00:00"
+    },
+    {
+     "title": "DMC Drama",
+     "start": "2026-12-30T09:00:00+00:00",
+     "stop": "2026-12-30T12:00:00+00:00"
+    },
+    {
+     "title": "DMC Drama",
+     "start": "2026-12-30T12:00:00+00:00",
+     "stop": "2026-12-30T15:00:00+00:00"
+    },
+    {
+     "title": "DMC Drama",
+     "start": "2026-12-30T15:00:00+00:00",
+     "stop": "2026-12-30T18:00:00+00:00"
+    },
+    {
+     "title": "DMC Drama",
+     "start": "2026-12-30T18:00:00+00:00",
+     "stop": "2026-12-30T21:00:00+00:00"
+    },
+    {
+     "title": "DMC Drama",
+     "start": "2026-12-30T21:00:00+00:00",
+     "stop": "2026-12-31T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/OOXylJI.png"
   },
   {
    "sbx_id": "sbx_dmc_drama_2",
@@ -9537,6 +10550,29 @@
    ]
   },
   {
+   "sbx_id": "sbx_eurofilm",
+   "name": "EuroFilm",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Ndyrësi",
+     "start": "2026-12-29T23:45:00+00:00",
+     "stop": "2026-12-30T01:24:00+00:00"
+    },
+    {
+     "title": "Kanibali",
+     "start": "2026-12-30T01:24:00+00:00",
+     "stop": "2026-12-30T03:19:00+00:00"
+    },
+    {
+     "title": "Tingulli i zhurmës",
+     "start": "2026-12-30T03:19:00+00:00",
+     "stop": "2026-12-30T04:52:00+00:00"
+    }
+   ]
+  },
+  {
    "sbx_id": "sbx_family_movie_classics",
    "name": "Family Movie Classics",
    "arabic": false,
@@ -9927,6 +10963,99 @@
    "logo": "https://static.wikia.nocookie.net/logopedia/images/1/19/Film4_2026.svg/revision/latest?cb=20260903130958"
   },
   {
+   "sbx_id": "sbx_film_aksion",
+   "name": "Film Aksion",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Largo Uinc 2",
+     "start": "2026-12-29T23:50:00+00:00",
+     "stop": "2026-12-30T01:45:00+00:00"
+    },
+    {
+     "title": "I padiskutueshmi III Shpagimi",
+     "start": "2026-12-30T01:45:00+00:00",
+     "stop": "2026-12-30T04:00:00+00:00"
+    },
+    {
+     "title": "Film Aksion",
+     "start": "2026-12-30T04:00:00+00:00",
+     "stop": "2026-12-30T06:00:00+00:00"
+    },
+    {
+     "title": "Film Aksion",
+     "start": "2026-12-30T06:00:00+00:00",
+     "stop": "2026-12-30T08:00:00+00:00"
+    },
+    {
+     "title": "Film Aksion",
+     "start": "2026-12-30T08:00:00+00:00",
+     "stop": "2026-12-30T10:00:00+00:00"
+    },
+    {
+     "title": "Film Aksion",
+     "start": "2026-12-30T10:00:00+00:00",
+     "stop": "2026-12-30T12:00:00+00:00"
+    },
+    {
+     "title": "Film Aksion",
+     "start": "2026-12-30T12:00:00+00:00",
+     "stop": "2026-12-30T14:00:00+00:00"
+    },
+    {
+     "title": "Film Aksion",
+     "start": "2026-12-30T14:00:00+00:00",
+     "stop": "2026-12-30T16:00:00+00:00"
+    },
+    {
+     "title": "Film Aksion",
+     "start": "2026-12-30T16:00:00+00:00",
+     "stop": "2026-12-30T18:00:00+00:00"
+    },
+    {
+     "title": "Film Aksion",
+     "start": "2026-12-30T18:00:00+00:00",
+     "stop": "2026-12-30T20:00:00+00:00"
+    },
+    {
+     "title": "Film Aksion",
+     "start": "2026-12-30T20:00:00+00:00",
+     "stop": "2026-12-30T22:00:00+00:00"
+    },
+    {
+     "title": "Film Aksion",
+     "start": "2026-12-30T22:00:00+00:00",
+     "stop": "2026-12-31T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/8r56J9U.png"
+  },
+  {
+   "sbx_id": "sbx_film_autor",
+   "name": "Film Autor",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Nënat paralele",
+     "start": "2026-12-30T00:05:00+00:00",
+     "stop": "2026-12-30T02:10:00+00:00"
+    },
+    {
+     "title": "Gra pa burra",
+     "start": "2026-12-30T02:10:00+00:00",
+     "stop": "2026-12-30T03:55:00+00:00"
+    },
+    {
+     "title": "Shpella e qenit te verdhe",
+     "start": "2026-12-30T03:55:00+00:00",
+     "stop": "2026-12-30T05:23:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/Cv5azzV.png"
+  },
+  {
    "sbx_id": "sbx_film_box_stars",
    "name": "Film Box Stars",
    "arabic": false,
@@ -10174,6 +11303,25 @@
    "logo": "https://i.imgur.com/jaKRnzU.png"
   },
   {
+   "sbx_id": "sbx_film_drame",
+   "name": "Film Drame",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Ja kush jam",
+     "start": "2026-12-30T00:24:00+00:00",
+     "stop": "2026-12-30T02:15:00+00:00"
+    },
+    {
+     "title": "I dënuar në liri",
+     "start": "2026-12-30T02:15:00+00:00",
+     "stop": "2026-12-30T03:35:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/fORAe7T.png"
+  },
+  {
    "sbx_id": "sbx_film_europe",
    "name": "Film Europe +",
    "arabic": false,
@@ -10315,6 +11463,49 @@
     }
    ],
    "logo": "https://www.sms.cz/kategorie/televize/bmp/loga/velka/filmeurope.png"
+  },
+  {
+   "sbx_id": "sbx_film_hits",
+   "name": "Film Hits HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Për një jetë të mirë",
+     "start": "2026-12-30T01:05:00+00:00",
+     "stop": "2026-12-30T02:50:00+00:00"
+    },
+    {
+     "title": "I panjohuri",
+     "start": "2026-12-30T02:50:00+00:00",
+     "stop": "2026-12-30T04:50:00+00:00"
+    },
+    {
+     "title": "Faji im",
+     "start": "2026-12-30T04:50:00+00:00",
+     "stop": "2026-12-30T06:43:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/hdUJdUo.png"
+  },
+  {
+   "sbx_id": "sbx_film_komedi",
+   "name": "Film Komedi",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Binge",
+     "start": "2026-12-29T23:45:00+00:00",
+     "stop": "2026-12-30T01:20:00+00:00"
+    },
+    {
+     "title": "Tigra letre",
+     "start": "2026-12-30T01:20:00+00:00",
+     "stop": "2026-12-30T03:05:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/Jwn0uJz.png"
   },
   {
    "sbx_id": "sbx_film_mania_2",
@@ -10567,6 +11758,25 @@
     }
    ],
    "logo": "https://i.imgur.com/sSoRvGz.png"
+  },
+  {
+   "sbx_id": "sbx_film_thriller",
+   "name": "Film Thriller",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Bilbili",
+     "start": "2026-12-30T00:20:00+00:00",
+     "stop": "2026-12-30T02:32:00+00:00"
+    },
+    {
+     "title": "Çmimi i pafajësisë",
+     "start": "2026-12-30T02:32:00+00:00",
+     "stop": "2026-12-30T04:22:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/zMtpc2W.png"
   },
   {
    "sbx_id": "sbx_film",
@@ -11483,6 +12693,96 @@
      "title": "Mardi gras",
      "start": "2026-12-29T23:15:00+00:00",
      "stop": "2026-12-30T00:50:00+00:00"
+    },
+    {
+     "title": "Mr Wong détective",
+     "start": "2026-12-30T00:50:00+00:00",
+     "stop": "2026-12-30T02:00:00+00:00"
+    },
+    {
+     "title": "Campus",
+     "start": "2026-12-30T02:00:00+00:00",
+     "stop": "2026-12-30T03:05:00+00:00"
+    },
+    {
+     "title": "L'homme au bras d'or",
+     "start": "2026-12-30T03:05:00+00:00",
+     "stop": "2026-12-30T05:00:00+00:00"
+    },
+    {
+     "title": "The Mysterious Mr Wong",
+     "start": "2026-12-30T05:00:00+00:00",
+     "stop": "2026-12-30T06:00:00+00:00"
+    },
+    {
+     "title": "Guerrero",
+     "start": "2026-12-30T06:00:00+00:00",
+     "stop": "2026-12-30T07:50:00+00:00"
+    },
+    {
+     "title": "Career Girl",
+     "start": "2026-12-30T07:50:00+00:00",
+     "stop": "2026-12-30T08:55:00+00:00"
+    },
+    {
+     "title": "L'Evadé de l'enfer",
+     "start": "2026-12-30T08:55:00+00:00",
+     "stop": "2026-12-30T10:35:00+00:00"
+    },
+    {
+     "title": "Corps disparus",
+     "start": "2026-12-30T10:35:00+00:00",
+     "stop": "2026-12-30T11:40:00+00:00"
+    },
+    {
+     "title": "New Voices in an Old Flower",
+     "start": "2026-12-30T11:40:00+00:00",
+     "stop": "2026-12-30T12:50:00+00:00"
+    },
+    {
+     "title": "Range War",
+     "start": "2026-12-30T12:50:00+00:00",
+     "stop": "2026-12-30T13:55:00+00:00"
+    },
+    {
+     "title": "Le roi des zombies",
+     "start": "2026-12-30T13:55:00+00:00",
+     "stop": "2026-12-30T15:00:00+00:00"
+    },
+    {
+     "title": "Ombre sur la piste",
+     "start": "2026-12-30T15:00:00+00:00",
+     "stop": "2026-12-30T16:10:00+00:00"
+    },
+    {
+     "title": "Les trois âges",
+     "start": "2026-12-30T16:10:00+00:00",
+     "stop": "2026-12-30T17:15:00+00:00"
+    },
+    {
+     "title": "Le fier rebelle",
+     "start": "2026-12-30T17:15:00+00:00",
+     "stop": "2026-12-30T18:55:00+00:00"
+    },
+    {
+     "title": "Renegade Girl",
+     "start": "2026-12-30T18:55:00+00:00",
+     "stop": "2026-12-30T20:00:00+00:00"
+    },
+    {
+     "title": "The Light of Western Stars",
+     "start": "2026-12-30T20:00:00+00:00",
+     "stop": "2026-12-30T21:05:00+00:00"
+    },
+    {
+     "title": "Schiet om te doden",
+     "start": "2026-12-30T21:05:00+00:00",
+     "stop": "2026-12-30T22:10:00+00:00"
+    },
+    {
+     "title": "L'étoile du Nord",
+     "start": "2026-12-30T22:10:00+00:00",
+     "stop": "2026-12-30T23:55:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/hDg35ne.png"
@@ -12228,6 +13528,20 @@
     }
    ],
    "logo": "https://i.imgur.com/CGFyAyc.png"
+  },
+  {
+   "sbx_id": "sbx_filmbox",
+   "name": "FILMBOX HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Korku Kayıtları",
+     "start": "2026-12-30T22:05:00+00:00",
+     "stop": "2026-12-30T23:35:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/VyaslIY.png"
   },
   {
    "sbx_id": "sbx_filmbox_5",
@@ -14168,6 +15482,26 @@
      "title": "కన్నయ్య కిట్టయ్య",
      "start": "2026-12-30T16:30:00+00:00",
      "stop": "2026-12-30T18:29:59+00:00"
+    },
+    {
+     "title": "కన్నయ్య కిట్టయ్య",
+     "start": "2026-12-30T18:30:00+00:00",
+     "stop": "2026-12-30T19:30:00+00:00"
+    },
+    {
+     "title": "నవ్వులే నవ్వులు",
+     "start": "2026-12-30T19:30:00+00:00",
+     "stop": "2026-12-30T20:00:00+00:00"
+    },
+    {
+     "title": "ఆలయ దీపం",
+     "start": "2026-12-30T20:00:00+00:00",
+     "stop": "2026-12-30T22:30:00+00:00"
+    },
+    {
+     "title": "నవ్వులే నవ్వులు",
+     "start": "2026-12-30T22:30:00+00:00",
+     "stop": "2026-12-30T23:00:00+00:00"
     }
    ],
    "logo": "https://dtil.tmsimg.com/assets/s143076_ld_h9_aa.png"
@@ -16644,6 +17978,111 @@
      "title": "ABOMINABLE",
      "start": "2026-12-30T12:45:00+00:00",
      "stop": "2026-12-30T14:25:00+00:00"
+    },
+    {
+     "title": "SUPERMAN: THE MOVIE",
+     "start": "2026-12-30T14:25:00+00:00",
+     "stop": "2026-12-30T16:45:00+00:00"
+    },
+    {
+     "title": "BEL-AIR S3",
+     "start": "2026-12-30T16:45:00+00:00",
+     "stop": "2026-12-30T17:35:00+00:00"
+    },
+    {
+     "title": "BEN 10 S3",
+     "start": "2026-12-30T17:35:00+00:00",
+     "stop": "2026-12-30T17:46:00+00:00"
+    },
+    {
+     "title": "BEN 10 S3",
+     "start": "2026-12-30T17:46:00+00:00",
+     "stop": "2026-12-30T17:57:00+00:00"
+    },
+    {
+     "title": "BEN 10 S3",
+     "start": "2026-12-30T17:57:00+00:00",
+     "stop": "2026-12-30T18:07:00+00:00"
+    },
+    {
+     "title": "BEN 10 S3",
+     "start": "2026-12-30T18:07:00+00:00",
+     "stop": "2026-12-30T18:17:00+00:00"
+    },
+    {
+     "title": "BEN 10 S3",
+     "start": "2026-12-30T18:17:00+00:00",
+     "stop": "2026-12-30T18:35:00+00:00"
+    },
+    {
+     "title": "THE LIFE & TIMES OF JUNIPER LEE S2",
+     "start": "2026-12-30T18:35:00+00:00",
+     "stop": "2026-12-30T18:57:00+00:00"
+    },
+    {
+     "title": "THE LIFE & TIMES OF JUNIPER LEE S2",
+     "start": "2026-12-30T18:57:00+00:00",
+     "stop": "2026-12-30T19:25:00+00:00"
+    },
+    {
+     "title": "THE LIFE & TIMES OF JUNIPER LEE S3",
+     "start": "2026-12-30T19:25:00+00:00",
+     "stop": "2026-12-30T19:50:00+00:00"
+    },
+    {
+     "title": "BEL-AIR S3",
+     "start": "2026-12-30T19:50:00+00:00",
+     "stop": "2026-12-30T20:40:00+00:00"
+    },
+    {
+     "title": "SQUIRREL BOY S2",
+     "start": "2026-12-30T20:40:00+00:00",
+     "stop": "2026-12-30T20:52:00+00:00"
+    },
+    {
+     "title": "SQUIRREL BOY S2",
+     "start": "2026-12-30T20:52:00+00:00",
+     "stop": "2026-12-30T21:04:00+00:00"
+    },
+    {
+     "title": "SQUIRREL BOY S2",
+     "start": "2026-12-30T21:04:00+00:00",
+     "stop": "2026-12-30T21:16:00+00:00"
+    },
+    {
+     "title": "SQUIRREL BOY S2",
+     "start": "2026-12-30T21:16:00+00:00",
+     "stop": "2026-12-30T21:35:00+00:00"
+    },
+    {
+     "title": "SUMMER CAMP ISLAND S1",
+     "start": "2026-12-30T21:35:00+00:00",
+     "stop": "2026-12-30T21:46:00+00:00"
+    },
+    {
+     "title": "SUMMER CAMP ISLAND S1",
+     "start": "2026-12-30T21:46:00+00:00",
+     "stop": "2026-12-30T21:57:00+00:00"
+    },
+    {
+     "title": "SUMMER CAMP ISLAND S1",
+     "start": "2026-12-30T21:57:00+00:00",
+     "stop": "2026-12-30T22:08:00+00:00"
+    },
+    {
+     "title": "SUMMER CAMP ISLAND S1",
+     "start": "2026-12-30T22:08:00+00:00",
+     "stop": "2026-12-30T22:25:00+00:00"
+    },
+    {
+     "title": "HAPPILY EVER AFTER: FAIRY TALES FOR EVERY CHILD S1",
+     "start": "2026-12-30T22:25:00+00:00",
+     "stop": "2026-12-30T22:50:00+00:00"
+    },
+    {
+     "title": "HAPPILY EVER AFTER: FAIRY TALES FOR EVERY CHILD S1",
+     "start": "2026-12-30T22:50:00+00:00",
+     "stop": "2026-12-30T23:20:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png"
@@ -16861,6 +18300,31 @@
      "title": "JURASSIC WORLD",
      "start": "2026-12-30T13:00:00+00:00",
      "stop": "2026-12-30T15:05:00+00:00"
+    },
+    {
+     "title": "HAPPY FEET",
+     "start": "2026-12-30T15:05:00+00:00",
+     "stop": "2026-12-30T16:55:00+00:00"
+    },
+    {
+     "title": "BAYWATCH",
+     "start": "2026-12-30T16:55:00+00:00",
+     "stop": "2026-12-30T19:00:00+00:00"
+    },
+    {
+     "title": "FANTASTIC BEASTS: THE SECRETS OF DUMBLEDORE",
+     "start": "2026-12-30T19:00:00+00:00",
+     "stop": "2026-12-30T21:25:00+00:00"
+    },
+    {
+     "title": "THE SECRET LIFE OF PETS",
+     "start": "2026-12-30T21:25:00+00:00",
+     "stop": "2026-12-30T22:55:00+00:00"
+    },
+    {
+     "title": "SUPERMAN RETURNS",
+     "start": "2026-12-30T22:55:00+00:00",
+     "stop": "2026-12-31T01:30:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png"
@@ -17152,6 +18616,31 @@
      "title": "LAST CHRISTMAS",
      "start": "2026-12-30T13:15:00+00:00",
      "stop": "2026-12-30T15:00:00+00:00"
+    },
+    {
+     "title": "VAN HELSING",
+     "start": "2026-12-30T15:00:00+00:00",
+     "stop": "2026-12-30T17:10:00+00:00"
+    },
+    {
+     "title": "TURTLES ALL THE WAY DOWN",
+     "start": "2026-12-30T17:10:00+00:00",
+     "stop": "2026-12-30T19:00:00+00:00"
+    },
+    {
+     "title": "HOLLYWOOD ON SET S1",
+     "start": "2026-12-30T19:00:00+00:00",
+     "stop": "2026-12-30T19:30:00+00:00"
+    },
+    {
+     "title": "WARDRIVER",
+     "start": "2026-12-30T19:30:00+00:00",
+     "stop": "2026-12-30T21:05:00+00:00"
+    },
+    {
+     "title": "PACIFIC RIM: UPRISING",
+     "start": "2026-12-30T21:05:00+00:00",
+     "stop": "2026-12-30T23:00:00+00:00"
     }
    ],
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/HBO_Hits_Logo.svg/960px-HBO_Hits_Logo.svg.png"
@@ -17838,6 +19327,31 @@
      "title": "REGRETTING YOU",
      "start": "2026-12-30T14:00:00+00:00",
      "stop": "2026-12-30T15:55:00+00:00"
+    },
+    {
+     "title": "SALEM'S LOT",
+     "start": "2026-12-30T15:55:00+00:00",
+     "stop": "2026-12-30T17:45:00+00:00"
+    },
+    {
+     "title": "THE CURSE OF THE NECKLACE",
+     "start": "2026-12-30T17:45:00+00:00",
+     "stop": "2026-12-30T19:25:00+00:00"
+    },
+    {
+     "title": "GETTING ON S1",
+     "start": "2026-12-30T19:25:00+00:00",
+     "stop": "2026-12-30T19:55:00+00:00"
+    },
+    {
+     "title": "MORTAL KOMBAT II",
+     "start": "2026-12-30T19:55:00+00:00",
+     "stop": "2026-12-30T21:50:00+00:00"
+    },
+    {
+     "title": "BURY MY HEART AT WOUNDED KNEE",
+     "start": "2026-12-30T21:50:00+00:00",
+     "stop": "2026-12-31T00:00:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png"
@@ -18396,45 +19910,51 @@
      "title": "Freedom Writers",
      "start": "2026-12-29T23:45:00+00:00",
      "stop": "2026-12-30T02:00:00+00:00"
-    }
-   ],
-   "logo": "https://i.imgur.com/kyE3vXf.png"
-  },
-  {
-   "sbx_id": "sbx_hits_movies_2",
-   "name": "HITS Movies HD",
-   "arabic": false,
-   "category": "movie",
-   "programmes": [
+    },
     {
      "title": "Xanadu",
-     "start": "2026-12-30T01:00:00+00:00",
-     "stop": "2026-12-30T03:00:00+00:00"
+     "start": "2026-12-30T02:00:00+00:00",
+     "stop": "2026-12-30T04:00:00+00:00"
     },
     {
      "title": "Rear Window",
-     "start": "2026-12-30T03:00:00+00:00",
-     "stop": "2026-12-30T05:00:00+00:00"
+     "start": "2026-12-30T04:00:00+00:00",
+     "stop": "2026-12-30T06:00:00+00:00"
     },
     {
      "title": "A Civil Action",
-     "start": "2026-12-30T05:00:00+00:00",
-     "stop": "2026-12-30T07:15:00+00:00"
+     "start": "2026-12-30T06:00:00+00:00",
+     "stop": "2026-12-30T08:15:00+00:00"
     },
     {
      "title": "Freedom Writers",
-     "start": "2026-12-30T07:15:00+00:00",
-     "stop": "2026-12-30T09:30:00+00:00"
+     "start": "2026-12-30T08:15:00+00:00",
+     "stop": "2026-12-30T10:30:00+00:00"
     },
     {
-     "title": "It's A Wonderful Life",
-     "start": "2026-12-30T09:30:00+00:00",
-     "stop": "2026-12-30T12:00:00+00:00"
+     "title": "It's a Wonderful Life",
+     "start": "2026-12-30T10:30:00+00:00",
+     "stop": "2026-12-30T13:00:00+00:00"
     },
     {
      "title": "Hotel Transylvania",
-     "start": "2026-12-30T12:00:00+00:00",
-     "stop": "2026-12-30T14:00:00+00:00"
+     "start": "2026-12-30T13:00:00+00:00",
+     "stop": "2026-12-30T15:00:00+00:00"
+    },
+    {
+     "title": "The Taking of Pelham 1 2 3",
+     "start": "2026-12-30T15:00:00+00:00",
+     "stop": "2026-12-30T18:45:00+00:00"
+    },
+    {
+     "title": "Coach Carter",
+     "start": "2026-12-30T18:45:00+00:00",
+     "stop": "2026-12-30T21:15:00+00:00"
+    },
+    {
+     "title": "Rear Window",
+     "start": "2026-12-30T21:15:00+00:00",
+     "stop": "2026-12-30T23:30:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/kyE3vXf.png"
@@ -18517,6 +20037,60 @@
     }
    ],
    "logo": "https://i.imgur.com/5Auduch.png"
+  },
+  {
+   "sbx_id": "sbx_kanal_d_2",
+   "name": "KANAL D",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Çirkin Şansı",
+     "start": "2026-12-30T00:00:00+00:00",
+     "stop": "2026-12-30T01:30:00+00:00"
+    },
+    {
+     "title": "Üç Kız Kardeş",
+     "start": "2026-12-30T01:30:00+00:00",
+     "stop": "2026-12-30T04:00:00+00:00"
+    },
+    {
+     "title": "Küçük Ağa",
+     "start": "2026-12-30T04:00:00+00:00",
+     "stop": "2026-12-30T06:00:00+00:00"
+    },
+    {
+     "title": "Neler Oluyor Hayatta?",
+     "start": "2026-12-30T06:00:00+00:00",
+     "stop": "2026-12-30T08:00:00+00:00"
+    },
+    {
+     "title": "Yaprak Dökümü",
+     "start": "2026-12-30T08:00:00+00:00",
+     "stop": "2026-12-30T10:45:00+00:00"
+    },
+    {
+     "title": "Gelinim Mutfakta",
+     "start": "2026-12-30T10:45:00+00:00",
+     "stop": "2026-12-30T13:45:00+00:00"
+    },
+    {
+     "title": "Karpuz Kabuğundan Gemiler Yapmak",
+     "start": "2026-12-30T13:45:00+00:00",
+     "stop": "2026-12-30T16:00:00+00:00"
+    },
+    {
+     "title": "Kanal D Ana Haber",
+     "start": "2026-12-30T16:00:00+00:00",
+     "stop": "2026-12-30T17:00:00+00:00"
+    },
+    {
+     "title": "Uzak Şehir",
+     "start": "2026-12-30T17:00:00+00:00",
+     "stop": "2026-12-30T21:15:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/15ILp0P.png"
   },
   {
    "sbx_id": "sbx_en_kanal_d_drama",
@@ -19324,6 +20898,45 @@
      "title": "Lana Longbeard",
      "start": "2026-12-30T19:35:00+00:00",
      "stop": "2026-12-31T00:05:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/TzOKMMy.png"
+  },
+  {
+   "sbx_id": "sbx_en_majid_tv",
+   "name": "Majid TV",
+   "arabic": true,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Amouna Al Mazyouna",
+     "start": "2026-12-29T23:00:00+00:00",
+     "stop": "2026-12-29T23:15:00+00:00"
+    },
+    {
+     "title": "FATEEN",
+     "start": "2026-12-29T23:15:00+00:00",
+     "stop": "2026-12-29T23:30:00+00:00"
+    },
+    {
+     "title": "AL SAYIDA MELAAKA",
+     "start": "2026-12-29T23:30:00+00:00",
+     "stop": "2026-12-29T23:45:00+00:00"
+    },
+    {
+     "title": "AL SAYIDA MELAAKA",
+     "start": "2026-12-29T23:45:00+00:00",
+     "stop": "2026-12-30T00:00:00+00:00"
+    },
+    {
+     "title": "Ella, Oscar & Hoo",
+     "start": "2026-12-30T00:00:00+00:00",
+     "stop": "2026-12-30T00:15:00+00:00"
+    },
+    {
+     "title": "Ella, Oscar & Hoo",
+     "start": "2026-12-30T00:15:00+00:00",
+     "stop": "2026-12-30T00:30:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/TzOKMMy.png"
@@ -22925,6 +24538,26 @@
      "title": "Blues Clues und Du",
      "start": "2026-12-30T14:10:00+00:00",
      "stop": "2026-12-30T14:30:00+00:00"
+    },
+    {
+     "title": "Dora",
+     "start": "2026-12-30T15:30:00+00:00",
+     "stop": "2026-12-30T15:50:00+00:00"
+    },
+    {
+     "title": "Dora",
+     "start": "2026-12-30T15:50:00+00:00",
+     "stop": "2026-12-30T16:00:00+00:00"
+    },
+    {
+     "title": "HexVets & die magischen Tiere",
+     "start": "2026-12-30T16:00:00+00:00",
+     "stop": "2026-12-30T16:25:00+00:00"
+    },
+    {
+     "title": "BARBAPAPA und Familie",
+     "start": "2026-12-30T16:25:00+00:00",
+     "stop": "2026-12-30T16:45:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png"
@@ -23169,12 +24802,92 @@
      "title": "SpongeBob",
      "start": "2026-12-30T10:00:00+00:00",
      "stop": "2026-12-30T10:15:00+00:00"
+    },
+    {
+     "title": "Lo Show di Patrick Stella",
+     "start": "2026-12-30T10:15:00+00:00",
+     "stop": "2026-12-30T10:40:00+00:00"
+    },
+    {
+     "title": "I Marsupilami",
+     "start": "2026-12-30T10:40:00+00:00",
+     "stop": "2026-12-30T11:05:00+00:00"
+    },
+    {
+     "title": "Alvinnn!!! And the Chipmunks",
+     "start": "2026-12-30T11:05:00+00:00",
+     "stop": "2026-12-30T11:30:00+00:00"
+    },
+    {
+     "title": "Alvinnn!!! And the Chipmunks",
+     "start": "2026-12-30T11:30:00+00:00",
+     "stop": "2026-12-30T11:55:00+00:00"
+    },
+    {
+     "title": "SpongeBob",
+     "start": "2026-12-30T11:55:00+00:00",
+     "stop": "2026-12-30T12:20:00+00:00"
+    },
+    {
+     "title": "SpongeBob",
+     "start": "2026-12-30T12:20:00+00:00",
+     "stop": "2026-12-30T12:55:00+00:00"
+    },
+    {
+     "title": "Henry Danger",
+     "start": "2026-12-30T12:55:00+00:00",
+     "stop": "2026-12-30T13:20:00+00:00"
+    },
+    {
+     "title": "Henry Danger",
+     "start": "2026-12-30T13:20:00+00:00",
+     "stop": "2026-12-30T13:45:00+00:00"
+    },
+    {
+     "title": "Alvinnn!!! And the Chipmunks",
+     "start": "2026-12-30T13:45:00+00:00",
+     "stop": "2026-12-30T14:30:00+00:00"
+    },
+    {
+     "title": "The Boss Baby",
+     "start": "2026-12-30T14:30:00+00:00",
+     "stop": "2026-12-30T14:55:00+00:00"
+    },
+    {
+     "title": "A casa dei Loud",
+     "start": "2026-12-30T14:55:00+00:00",
+     "stop": "2026-12-30T15:05:00+00:00"
+    },
+    {
+     "title": "A casa dei Loud",
+     "start": "2026-12-30T15:05:00+00:00",
+     "stop": "2026-12-30T15:30:00+00:00"
+    },
+    {
+     "title": "I Marsupilami",
+     "start": "2026-12-30T15:30:00+00:00",
+     "stop": "2026-12-30T16:25:00+00:00"
+    },
+    {
+     "title": "Lo show di Patrick Stella",
+     "start": "2026-12-30T16:25:00+00:00",
+     "stop": "2026-12-30T16:45:00+00:00"
+    },
+    {
+     "title": "A Casa dei Loud",
+     "start": "2026-12-30T16:45:00+00:00",
+     "stop": "2026-12-30T17:10:00+00:00"
+    },
+    {
+     "title": "A casa dei Loud",
+     "start": "2026-12-30T17:10:00+00:00",
+     "stop": "2026-12-30T17:35:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/E84jnP8.png"
   },
   {
-   "sbx_id": "sbx_nickelodeon_3",
+   "sbx_id": "sbx_nickelodeon_4",
    "name": "Nickelodeon",
    "arabic": false,
    "category": "kids",
@@ -23193,6 +24906,326 @@
      "title": "Les Marsupilamis",
      "start": "2026-12-29T23:58:00+00:00",
      "stop": "2026-12-30T00:21:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2026-12-30T00:21:00+00:00",
+     "stop": "2026-12-30T00:45:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2026-12-30T00:45:00+00:00",
+     "stop": "2026-12-30T01:09:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2026-12-30T01:09:00+00:00",
+     "stop": "2026-12-30T01:21:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T01:21:00+00:00",
+     "stop": "2026-12-30T01:46:00+00:00"
+    },
+    {
+     "title": "Les Thunderman : Incognito",
+     "start": "2026-12-30T01:46:00+00:00",
+     "stop": "2026-12-30T02:10:00+00:00"
+    },
+    {
+     "title": "Danger Force",
+     "start": "2026-12-30T02:10:00+00:00",
+     "stop": "2026-12-30T02:34:00+00:00"
+    },
+    {
+     "title": "Henry Danger",
+     "start": "2026-12-30T02:34:00+00:00",
+     "stop": "2026-12-30T02:58:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T02:58:00+00:00",
+     "stop": "2026-12-30T03:09:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T03:09:00+00:00",
+     "stop": "2026-12-30T03:23:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T03:23:00+00:00",
+     "stop": "2026-12-30T03:49:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T03:49:00+00:00",
+     "stop": "2026-12-30T04:00:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T04:00:00+00:00",
+     "stop": "2026-12-30T04:24:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T04:24:00+00:00",
+     "stop": "2026-12-30T04:48:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T04:48:00+00:00",
+     "stop": "2026-12-30T05:00:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2026-12-30T05:00:00+00:00",
+     "stop": "2026-12-30T05:24:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2026-12-30T05:24:00+00:00",
+     "stop": "2026-12-30T05:37:00+00:00"
+    },
+    {
+     "title": "Les Marsupilamis",
+     "start": "2026-12-30T05:37:00+00:00",
+     "stop": "2026-12-30T06:00:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T06:00:00+00:00",
+     "stop": "2026-12-30T06:24:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T06:24:00+00:00",
+     "stop": "2026-12-30T06:47:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T06:47:00+00:00",
+     "stop": "2026-12-30T07:11:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T07:11:00+00:00",
+     "stop": "2026-12-30T07:33:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2026-12-30T07:33:00+00:00",
+     "stop": "2026-12-30T07:54:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2026-12-30T07:54:00+00:00",
+     "stop": "2026-12-30T08:04:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T08:04:00+00:00",
+     "stop": "2026-12-30T08:29:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T08:29:00+00:00",
+     "stop": "2026-12-30T08:41:00+00:00"
+    },
+    {
+     "title": "Les Marsupilamis",
+     "start": "2026-12-30T08:41:00+00:00",
+     "stop": "2026-12-30T09:05:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T09:05:00+00:00",
+     "stop": "2026-12-30T09:29:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T09:29:00+00:00",
+     "stop": "2026-12-30T09:50:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T09:50:00+00:00",
+     "stop": "2026-12-30T10:04:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T10:04:00+00:00",
+     "stop": "2026-12-30T10:28:00+00:00"
+    },
+    {
+     "title": "Les Thunderman : Incognito",
+     "start": "2026-12-30T10:28:00+00:00",
+     "stop": "2026-12-30T10:51:00+00:00"
+    },
+    {
+     "title": "Danger Force",
+     "start": "2026-12-30T10:51:00+00:00",
+     "stop": "2026-12-30T11:15:00+00:00"
+    },
+    {
+     "title": "Henry Danger",
+     "start": "2026-12-30T11:15:00+00:00",
+     "stop": "2026-12-30T11:37:00+00:00"
+    },
+    {
+     "title": "Henry Danger",
+     "start": "2026-12-30T11:37:00+00:00",
+     "stop": "2026-12-30T11:59:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T11:59:00+00:00",
+     "stop": "2026-12-30T12:23:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T12:23:00+00:00",
+     "stop": "2026-12-30T12:47:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T12:47:00+00:00",
+     "stop": "2026-12-30T13:10:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T13:10:00+00:00",
+     "stop": "2026-12-30T13:32:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T13:32:00+00:00",
+     "stop": "2026-12-30T13:57:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T13:57:00+00:00",
+     "stop": "2026-12-30T14:19:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T14:19:00+00:00",
+     "stop": "2026-12-30T14:43:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T14:43:00+00:00",
+     "stop": "2026-12-30T14:56:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T14:56:00+00:00",
+     "stop": "2026-12-30T15:20:00+00:00"
+    },
+    {
+     "title": "Les Marsupilamis",
+     "start": "2026-12-30T15:20:00+00:00",
+     "stop": "2026-12-30T15:44:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2026-12-30T15:44:00+00:00",
+     "stop": "2026-12-30T16:06:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T16:06:00+00:00",
+     "stop": "2026-12-30T16:30:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T16:30:00+00:00",
+     "stop": "2026-12-30T16:54:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T16:54:00+00:00",
+     "stop": "2026-12-30T17:06:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T17:06:00+00:00",
+     "stop": "2026-12-30T17:30:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T17:30:00+00:00",
+     "stop": "2026-12-30T17:54:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T17:54:00+00:00",
+     "stop": "2026-12-30T18:06:00+00:00"
+    },
+    {
+     "title": "Henry Danger",
+     "start": "2026-12-30T18:06:00+00:00",
+     "stop": "2026-12-30T18:30:00+00:00"
+    },
+    {
+     "title": "Henry Danger",
+     "start": "2026-12-30T18:30:00+00:00",
+     "stop": "2026-12-30T18:55:00+00:00"
+    },
+    {
+     "title": "Danger Force",
+     "start": "2026-12-30T18:55:00+00:00",
+     "stop": "2026-12-30T19:18:00+00:00"
+    },
+    {
+     "title": "Les Thunderman",
+     "start": "2026-12-30T19:18:00+00:00",
+     "stop": "2026-12-30T19:42:00+00:00"
+    },
+    {
+     "title": "Lay Lay dans la place",
+     "start": "2026-12-30T19:42:00+00:00",
+     "stop": "2026-12-30T20:04:00+00:00"
+    },
+    {
+     "title": "iCarly",
+     "start": "2026-12-30T20:04:00+00:00",
+     "stop": "2026-12-30T20:29:00+00:00"
+    },
+    {
+     "title": "iCarly",
+     "start": "2026-12-30T20:29:00+00:00",
+     "stop": "2026-12-30T20:53:00+00:00"
+    },
+    {
+     "title": "Victorious",
+     "start": "2026-12-30T20:53:00+00:00",
+     "stop": "2026-12-30T21:18:00+00:00"
+    },
+    {
+     "title": "Sam & Cat",
+     "start": "2026-12-30T21:18:00+00:00",
+     "stop": "2026-12-30T21:42:00+00:00"
+    },
+    {
+     "title": "Légendes des Tortues Ninja",
+     "start": "2026-12-30T21:42:00+00:00",
+     "stop": "2026-12-30T22:03:00+00:00"
+    },
+    {
+     "title": "Légendes des Tortues Ninja",
+     "start": "2026-12-30T22:03:00+00:00",
+     "stop": "2026-12-30T22:26:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T22:26:00+00:00",
+     "stop": "2026-12-30T22:50:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T22:50:00+00:00",
+     "stop": "2026-12-30T23:15:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/E84jnP8.png"
@@ -23382,7 +25415,7 @@
    "logo": "https://i.imgur.com/E84jnP8.png"
   },
   {
-   "sbx_id": "sbx_nickelodeon_junior",
+   "sbx_id": "sbx_nickelodeon_junior_2",
    "name": "Nickelodeon Junior",
    "arabic": false,
    "category": "kids",
@@ -23396,6 +25429,16 @@
      "title": "Bubulle Guppies",
      "start": "2026-12-29T23:39:00+00:00",
      "stop": "2026-12-30T00:01:00+00:00"
+    },
+    {
+     "title": "Bubulle Guppies",
+     "start": "2026-12-30T00:01:00+00:00",
+     "stop": "2026-12-30T00:24:00+00:00"
+    },
+    {
+     "title": "Bubulle Guppies",
+     "start": "2026-12-30T00:24:00+00:00",
+     "stop": "2026-12-30T00:46:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nickelodeon_Junior.png/960px-Nickelodeon_Junior.png"
@@ -23420,6 +25463,351 @@
      "title": "Alvinnn !!! et les Chipmunks",
      "start": "2026-12-29T23:47:00+00:00",
      "stop": "2026-12-30T00:09:00+00:00"
+    },
+    {
+     "title": "Alvinnn !!! et les Chipmunks",
+     "start": "2026-12-30T00:09:00+00:00",
+     "stop": "2026-12-30T00:30:00+00:00"
+    },
+    {
+     "title": "Alvinnn !!! et les Chipmunks",
+     "start": "2026-12-30T00:30:00+00:00",
+     "stop": "2026-12-30T00:52:00+00:00"
+    },
+    {
+     "title": "Harvey Beaks",
+     "start": "2026-12-30T00:52:00+00:00",
+     "stop": "2026-12-30T01:13:00+00:00"
+    },
+    {
+     "title": "Wallykazam !",
+     "start": "2026-12-30T01:13:00+00:00",
+     "stop": "2026-12-30T01:36:00+00:00"
+    },
+    {
+     "title": "Top Wing, toutes ailes dehors !",
+     "start": "2026-12-30T01:36:00+00:00",
+     "stop": "2026-12-30T01:57:00+00:00"
+    },
+    {
+     "title": "Avatar, le dernier maître de l'air",
+     "start": "2026-12-30T01:57:00+00:00",
+     "stop": "2026-12-30T02:19:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T02:19:00+00:00",
+     "stop": "2026-12-30T02:41:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T02:41:00+00:00",
+     "stop": "2026-12-30T02:53:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T02:53:00+00:00",
+     "stop": "2026-12-30T03:15:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T03:15:00+00:00",
+     "stop": "2026-12-30T03:38:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T03:38:00+00:00",
+     "stop": "2026-12-30T04:00:00+00:00"
+    },
+    {
+     "title": "Légendes des Tortues Ninja",
+     "start": "2026-12-30T04:00:00+00:00",
+     "stop": "2026-12-30T04:20:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T04:20:00+00:00",
+     "stop": "2026-12-30T04:43:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T04:43:00+00:00",
+     "stop": "2026-12-30T05:06:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T05:06:00+00:00",
+     "stop": "2026-12-30T05:19:00+00:00"
+    },
+    {
+     "title": "Kamp Koral : Bob la petite éponge",
+     "start": "2026-12-30T05:19:00+00:00",
+     "stop": "2026-12-30T05:41:00+00:00"
+    },
+    {
+     "title": "Kamp Koral : Bob la petite éponge",
+     "start": "2026-12-30T05:41:00+00:00",
+     "stop": "2026-12-30T06:03:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2026-12-30T06:03:00+00:00",
+     "stop": "2026-12-30T06:15:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2026-12-30T06:15:00+00:00",
+     "stop": "2026-12-30T06:37:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T06:37:00+00:00",
+     "stop": "2026-12-30T07:00:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T07:00:00+00:00",
+     "stop": "2026-12-30T07:23:00+00:00"
+    },
+    {
+     "title": "Pierre, Feuille, Ciseaux",
+     "start": "2026-12-30T07:23:00+00:00",
+     "stop": "2026-12-30T07:45:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T07:45:00+00:00",
+     "stop": "2026-12-30T07:56:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T07:56:00+00:00",
+     "stop": "2026-12-30T08:18:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T08:18:00+00:00",
+     "stop": "2026-12-30T08:30:00+00:00"
+    },
+    {
+     "title": "Wylde Pak",
+     "start": "2026-12-30T08:30:00+00:00",
+     "stop": "2026-12-30T08:52:00+00:00"
+    },
+    {
+     "title": "Sonic Prime",
+     "start": "2026-12-30T08:52:00+00:00",
+     "stop": "2026-12-30T09:14:00+00:00"
+    },
+    {
+     "title": "Pinky Malinky",
+     "start": "2026-12-30T09:14:00+00:00",
+     "stop": "2026-12-30T09:26:00+00:00"
+    },
+    {
+     "title": "Pinky Malinky",
+     "start": "2026-12-30T09:26:00+00:00",
+     "stop": "2026-12-30T09:48:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Casagrandes",
+     "start": "2026-12-30T09:48:00+00:00",
+     "stop": "2026-12-30T10:10:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Casagrandes",
+     "start": "2026-12-30T10:10:00+00:00",
+     "stop": "2026-12-30T10:33:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T10:33:00+00:00",
+     "stop": "2026-12-30T10:55:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T10:55:00+00:00",
+     "stop": "2026-12-30T11:17:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T11:17:00+00:00",
+     "stop": "2026-12-30T11:29:00+00:00"
+    },
+    {
+     "title": "Wylde Pak",
+     "start": "2026-12-30T11:29:00+00:00",
+     "stop": "2026-12-30T11:51:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T11:51:00+00:00",
+     "stop": "2026-12-30T12:14:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2026-12-30T12:14:00+00:00",
+     "stop": "2026-12-30T12:36:00+00:00"
+    },
+    {
+     "title": "Les pingouins de Madagascar",
+     "start": "2026-12-30T12:36:00+00:00",
+     "stop": "2026-12-30T12:59:00+00:00"
+    },
+    {
+     "title": "Les Pingouins de Madagascar",
+     "start": "2026-12-30T12:59:00+00:00",
+     "stop": "2026-12-30T13:11:00+00:00"
+    },
+    {
+     "title": "Les pingouins de Madagascar",
+     "start": "2026-12-30T13:11:00+00:00",
+     "stop": "2026-12-30T13:34:00+00:00"
+    },
+    {
+     "title": "Pinky Malinky",
+     "start": "2026-12-30T13:34:00+00:00",
+     "stop": "2026-12-30T13:56:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2026-12-30T13:56:00+00:00",
+     "stop": "2026-12-30T14:18:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T14:18:00+00:00",
+     "stop": "2026-12-30T14:41:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T14:41:00+00:00",
+     "stop": "2026-12-30T14:54:00+00:00"
+    },
+    {
+     "title": "Pierre, Feuille, Ciseaux",
+     "start": "2026-12-30T14:54:00+00:00",
+     "stop": "2026-12-30T15:16:00+00:00"
+    },
+    {
+     "title": "Pierre, Feuille, Ciseaux",
+     "start": "2026-12-30T15:16:00+00:00",
+     "stop": "2026-12-30T15:28:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T15:28:00+00:00",
+     "stop": "2026-12-30T15:40:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T15:40:00+00:00",
+     "stop": "2026-12-30T16:04:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T16:04:00+00:00",
+     "stop": "2026-12-30T16:15:00+00:00"
+    },
+    {
+     "title": "Wylde Pak",
+     "start": "2026-12-30T16:15:00+00:00",
+     "stop": "2026-12-30T16:37:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2026-12-30T16:37:00+00:00",
+     "stop": "2026-12-30T16:59:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T16:59:00+00:00",
+     "stop": "2026-12-30T17:22:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T17:22:00+00:00",
+     "stop": "2026-12-30T17:44:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T17:44:00+00:00",
+     "stop": "2026-12-30T17:57:00+00:00"
+    },
+    {
+     "title": "Pinky Malinky",
+     "start": "2026-12-30T17:57:00+00:00",
+     "stop": "2026-12-30T18:19:00+00:00"
+    },
+    {
+     "title": "Pinky Malinky",
+     "start": "2026-12-30T18:19:00+00:00",
+     "stop": "2026-12-30T18:31:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T18:31:00+00:00",
+     "stop": "2026-12-30T18:53:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T18:53:00+00:00",
+     "stop": "2026-12-30T19:05:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2026-12-30T19:05:00+00:00",
+     "stop": "2026-12-30T19:27:00+00:00"
+    },
+    {
+     "title": "Wylde Pak",
+     "start": "2026-12-30T19:27:00+00:00",
+     "stop": "2026-12-30T19:49:00+00:00"
+    },
+    {
+     "title": "Wylde Pak",
+     "start": "2026-12-30T19:49:00+00:00",
+     "stop": "2026-12-30T20:11:00+00:00"
+    },
+    {
+     "title": "Pinky Malinky",
+     "start": "2026-12-30T20:11:00+00:00",
+     "stop": "2026-12-30T20:34:00+00:00"
+    },
+    {
+     "title": "Pinky Malinky",
+     "start": "2026-12-30T20:34:00+00:00",
+     "stop": "2026-12-30T20:56:00+00:00"
+    },
+    {
+     "title": "Kung Fu Panda : l'incroyable légende",
+     "start": "2026-12-30T20:56:00+00:00",
+     "stop": "2026-12-30T21:19:00+00:00"
+    },
+    {
+     "title": "Avatar, le dernier maître de l'air",
+     "start": "2026-12-30T21:19:00+00:00",
+     "stop": "2026-12-30T21:42:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T21:42:00+00:00",
+     "stop": "2026-12-30T22:05:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2026-12-30T22:05:00+00:00",
+     "stop": "2026-12-30T22:29:00+00:00"
+    },
+    {
+     "title": "Légendes des Tortues Ninja",
+     "start": "2026-12-30T22:29:00+00:00",
+     "stop": "2026-12-30T22:49:00+00:00"
+    },
+    {
+     "title": "Légendes des Tortues Ninja",
+     "start": "2026-12-30T22:49:00+00:00",
+     "stop": "2026-12-30T23:08:00+00:00"
     }
    ],
    "logo": "https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoPNG_1767888207915.png"
@@ -24232,6 +26620,51 @@
      "title": "SpongeBob Schwammkopf",
      "start": "2026-12-30T17:45:00+00:00",
      "stop": "2026-12-30T17:55:00+00:00"
+    },
+    {
+     "title": "Pinky Malinky",
+     "start": "2026-12-30T17:55:00+00:00",
+     "stop": "2026-12-30T18:20:00+00:00"
+    },
+    {
+     "title": "Pinky Malinky",
+     "start": "2026-12-30T18:20:00+00:00",
+     "stop": "2026-12-30T18:30:00+00:00"
+    },
+    {
+     "title": "Willkommen bei den Louds",
+     "start": "2026-12-30T18:30:00+00:00",
+     "stop": "2026-12-30T18:50:00+00:00"
+    },
+    {
+     "title": "Willkommen bei den Louds",
+     "start": "2026-12-30T18:50:00+00:00",
+     "stop": "2026-12-30T19:05:00+00:00"
+    },
+    {
+     "title": "Willkommen bei den Louds",
+     "start": "2026-12-30T19:05:00+00:00",
+     "stop": "2026-12-30T19:25:00+00:00"
+    },
+    {
+     "title": "Wylde Pak",
+     "start": "2026-12-30T19:25:00+00:00",
+     "stop": "2026-12-30T19:50:00+00:00"
+    },
+    {
+     "title": "Wylde Pak",
+     "start": "2026-12-30T19:50:00+00:00",
+     "stop": "2026-12-30T20:10:00+00:00"
+    },
+    {
+     "title": "Pinky Malinky",
+     "start": "2026-12-30T20:10:00+00:00",
+     "stop": "2026-12-30T20:35:00+00:00"
+    },
+    {
+     "title": "Pinky Malinky",
+     "start": "2026-12-30T20:35:00+00:00",
+     "stop": "2026-12-30T20:55:00+00:00"
     }
    ],
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png"
@@ -25069,59 +27502,74 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "신비아파트:고스트볼의 비밀",
-     "start": "2026-12-29T23:10:00+00:00",
-     "stop": "2026-12-29T23:50:00+00:00"
+     "title": "얼럿: 실종사건전담반 시즌3",
+     "start": "2026-12-29T23:00:00+00:00",
+     "stop": "2026-12-30T00:00:00+00:00"
     },
     {
-     "title": "신비아파트:고스트볼의 비밀",
-     "start": "2026-12-29T23:50:00+00:00",
-     "stop": "2026-12-30T00:30:00+00:00"
+     "title": "얼럿: 실종사건전담반 시즌3",
+     "start": "2026-12-30T00:00:00+00:00",
+     "stop": "2026-12-30T01:00:00+00:00"
     },
     {
-     "title": "신비아파트:고스트볼의 비밀",
-     "start": "2026-12-30T00:30:00+00:00",
-     "stop": "2026-12-30T01:10:00+00:00"
+     "title": "얼럿: 실종사건전담반 시즌3",
+     "start": "2026-12-30T01:00:00+00:00",
+     "stop": "2026-12-30T02:00:00+00:00"
     },
     {
-     "title": "신비아파트:고스트볼의 비밀",
-     "start": "2026-12-30T01:10:00+00:00",
-     "stop": "2026-12-30T01:50:00+00:00"
+     "title": "얼럿: 실종사건전담반 시즌3",
+     "start": "2026-12-30T02:00:00+00:00",
+     "stop": "2026-12-30T03:00:00+00:00"
     },
     {
-     "title": "놉",
-     "start": "2026-12-30T01:50:00+00:00",
-     "stop": "2026-12-30T04:20:00+00:00"
+     "title": "프로포즈",
+     "start": "2026-12-30T03:00:00+00:00",
+     "stop": "2026-12-30T05:00:00+00:00"
     },
     {
-     "title": "예스맨",
-     "start": "2026-12-30T04:20:00+00:00",
-     "stop": "2026-12-30T06:10:00+00:00"
+     "title": "장손",
+     "start": "2026-12-30T05:00:00+00:00",
+     "stop": "2026-12-30T07:20:00+00:00"
     },
     {
-     "title": "국제수사",
-     "start": "2026-12-30T06:10:00+00:00",
-     "stop": "2026-12-30T08:10:00+00:00"
+     "title": "전지적 독자 시점",
+     "start": "2026-12-30T07:20:00+00:00",
+     "stop": "2026-12-30T09:40:00+00:00"
     },
     {
-     "title": "분노의 질주:라이드 오어 다이",
-     "start": "2026-12-30T08:10:00+00:00",
-     "stop": "2026-12-30T10:40:00+00:00"
+     "title": "상하이 나이츠",
+     "start": "2026-12-30T09:40:00+00:00",
+     "stop": "2026-12-30T11:40:00+00:00"
     },
     {
-     "title": "나쁜 녀석들:더 무비",
-     "start": "2026-12-30T10:40:00+00:00",
-     "stop": "2026-12-30T12:50:00+00:00"
+     "title": "듄",
+     "start": "2026-12-30T11:40:00+00:00",
+     "stop": "2026-12-30T14:20:00+00:00"
     },
     {
-     "title": "크림슨 타이드",
-     "start": "2026-12-30T12:50:00+00:00",
-     "stop": "2026-12-30T15:00:00+00:00"
+     "title": "범죄와의 전쟁",
+     "start": "2026-12-30T14:20:00+00:00",
+     "stop": "2026-12-30T16:50:00+00:00"
     },
     {
-     "title": "우는 남자",
-     "start": "2026-12-30T15:00:00+00:00",
-     "stop": "2026-12-30T17:10:00+00:00"
+     "title": "시간의 수레바퀴 시즌2",
+     "start": "2026-12-30T16:50:00+00:00",
+     "stop": "2026-12-30T18:00:00+00:00"
+    },
+    {
+     "title": "시간의 수레바퀴 시즌2",
+     "start": "2026-12-30T18:00:00+00:00",
+     "stop": "2026-12-30T19:20:00+00:00"
+    },
+    {
+     "title": "패스파인더",
+     "start": "2026-12-30T19:20:00+00:00",
+     "stop": "2026-12-30T21:20:00+00:00"
+    },
+    {
+     "title": "데시벨",
+     "start": "2026-12-30T21:20:00+00:00",
+     "stop": "2026-12-30T23:40:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/VwPHXfi.png"
@@ -25134,58 +27582,73 @@
    "programmes": [
     {
      "title": "구해줘",
-     "start": "2026-12-29T23:00:00+00:00",
-     "stop": "2026-12-30T00:30:00+00:00"
+     "start": "2026-12-30T00:00:00+00:00",
+     "stop": "2026-12-30T01:10:00+00:00"
     },
     {
      "title": "구해줘",
-     "start": "2026-12-30T00:30:00+00:00",
-     "stop": "2026-12-30T02:00:00+00:00"
+     "start": "2026-12-30T01:10:00+00:00",
+     "stop": "2026-12-30T02:30:00+00:00"
     },
     {
      "title": "구해줘",
-     "start": "2026-12-30T02:00:00+00:00",
-     "stop": "2026-12-30T03:20:00+00:00"
+     "start": "2026-12-30T02:30:00+00:00",
+     "stop": "2026-12-30T03:50:00+00:00"
     },
     {
      "title": "구해줘",
-     "start": "2026-12-30T03:20:00+00:00",
-     "stop": "2026-12-30T04:40:00+00:00"
+     "start": "2026-12-30T03:50:00+00:00",
+     "stop": "2026-12-30T05:10:00+00:00"
     },
     {
      "title": "구해줘",
-     "start": "2026-12-30T04:40:00+00:00",
-     "stop": "2026-12-30T06:10:00+00:00"
+     "start": "2026-12-30T05:10:00+00:00",
+     "stop": "2026-12-30T06:30:00+00:00"
     },
     {
      "title": "구해줘",
-     "start": "2026-12-30T06:10:00+00:00",
-     "stop": "2026-12-30T07:30:00+00:00"
+     "start": "2026-12-30T06:30:00+00:00",
+     "stop": "2026-12-30T07:40:00+00:00"
     },
     {
      "title": "구해줘",
-     "start": "2026-12-30T07:30:00+00:00",
-     "stop": "2026-12-30T08:40:00+00:00"
+     "start": "2026-12-30T07:40:00+00:00",
+     "stop": "2026-12-30T09:00:00+00:00"
     },
     {
      "title": "구해줘",
-     "start": "2026-12-30T08:40:00+00:00",
-     "stop": "2026-12-30T10:00:00+00:00"
+     "start": "2026-12-30T09:00:00+00:00",
+     "stop": "2026-12-30T10:30:00+00:00"
     },
     {
-     "title": "위어드",
-     "start": "2026-12-30T10:00:00+00:00",
-     "stop": "2026-12-30T12:00:00+00:00"
+     "title": "미이라",
+     "start": "2026-12-30T10:30:00+00:00",
+     "stop": "2026-12-30T12:40:00+00:00"
     },
     {
-     "title": "나우 유 씨 미 2",
-     "start": "2026-12-30T12:00:00+00:00",
-     "stop": "2026-12-30T14:20:00+00:00"
+     "title": "미이라 2",
+     "start": "2026-12-30T12:40:00+00:00",
+     "stop": "2026-12-30T15:00:00+00:00"
     },
     {
-     "title": "전우치",
-     "start": "2026-12-30T14:20:00+00:00",
-     "stop": "2026-12-30T16:40:00+00:00"
+     "title": "헤어질 결심",
+     "start": "2026-12-30T15:00:00+00:00",
+     "stop": "2026-12-30T17:30:00+00:00"
+    },
+    {
+     "title": "윈드리버:감독판",
+     "start": "2026-12-30T17:30:00+00:00",
+     "stop": "2026-12-30T19:30:00+00:00"
+    },
+    {
+     "title": "윈터스 본",
+     "start": "2026-12-30T19:30:00+00:00",
+     "stop": "2026-12-30T21:30:00+00:00"
+    },
+    {
+     "title": "커플즈",
+     "start": "2026-12-30T21:30:00+00:00",
+     "stop": "2026-12-30T23:40:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/VwPHXfi.png"
@@ -25439,6 +27902,26 @@
      "title": "Sadabahar Songs",
      "start": "2026-12-30T17:30:00+00:00",
      "stop": "2026-12-30T18:29:59+00:00"
+    },
+    {
+     "title": "Sadabahar Songs",
+     "start": "2026-12-30T18:30:00+00:00",
+     "stop": "2026-12-30T20:30:00+00:00"
+    },
+    {
+     "title": "Mai Ke Jagran",
+     "start": "2026-12-30T20:30:00+00:00",
+     "stop": "2026-12-30T22:00:00+00:00"
+    },
+    {
+     "title": "Sringar Aarti",
+     "start": "2026-12-30T22:00:00+00:00",
+     "stop": "2026-12-30T22:30:00+00:00"
+    },
+    {
+     "title": "Bhakti Bhav",
+     "start": "2026-12-30T22:30:00+00:00",
+     "stop": "2026-12-31T00:30:00+00:00"
     }
    ]
   },
@@ -25736,6 +28219,16 @@
      "title": "मूवी",
      "start": "2026-12-30T15:30:00+00:00",
      "stop": "2026-12-30T18:29:59+00:00"
+    },
+    {
+     "title": "मूवी",
+     "start": "2026-12-30T18:30:00+00:00",
+     "stop": "2026-12-30T21:30:00+00:00"
+    },
+    {
+     "title": "मूवी",
+     "start": "2026-12-30T21:30:00+00:00",
+     "stop": "2026-12-31T00:30:00+00:00"
     }
    ],
    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/p_pktflm.png"
@@ -26297,6 +28790,74 @@
    "logo": "https://i.imgur.com/pGgp38I.png"
   },
   {
+   "sbx_id": "sbx_rotana_cinema",
+   "name": "Rotana Cinéma+ FR",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Mohamed Hussein",
+     "start": "2026-12-30T00:00:00+00:00",
+     "stop": "2026-12-30T02:00:00+00:00"
+    },
+    {
+     "title": "Ahla Al Awqat",
+     "start": "2026-12-30T02:00:00+00:00",
+     "stop": "2026-12-30T04:00:00+00:00"
+    },
+    {
+     "title": "The Walls of the Moon",
+     "start": "2026-12-30T04:00:00+00:00",
+     "stop": "2026-12-30T06:00:00+00:00"
+    },
+    {
+     "title": "Yegaalo Amar",
+     "start": "2026-12-30T06:00:00+00:00",
+     "stop": "2026-12-30T08:00:00+00:00"
+    },
+    {
+     "title": "Zarf Tareq",
+     "start": "2026-12-30T08:00:00+00:00",
+     "stop": "2026-12-30T10:00:00+00:00"
+    },
+    {
+     "title": "I love you",
+     "start": "2026-12-30T10:00:00+00:00",
+     "stop": "2026-12-30T12:00:00+00:00"
+    },
+    {
+     "title": "Can't Complain",
+     "start": "2026-12-30T12:00:00+00:00",
+     "stop": "2026-12-30T14:00:00+00:00"
+    },
+    {
+     "title": "Bolteya Al 'aima",
+     "start": "2026-12-30T14:00:00+00:00",
+     "stop": "2026-12-30T16:00:00+00:00"
+    },
+    {
+     "title": "Farhaan Melaazem Adam",
+     "start": "2026-12-30T16:00:00+00:00",
+     "stop": "2026-12-30T18:00:00+00:00"
+    },
+    {
+     "title": "Al-Alamy",
+     "start": "2026-12-30T18:00:00+00:00",
+     "stop": "2026-12-30T20:00:00+00:00"
+    },
+    {
+     "title": "Al Wa'ad",
+     "start": "2026-12-30T20:00:00+00:00",
+     "stop": "2026-12-30T22:00:00+00:00"
+    },
+    {
+     "title": "Men Agl Zeko",
+     "start": "2026-12-30T22:00:00+00:00",
+     "stop": "2026-12-31T00:00:00+00:00"
+    }
+   ]
+  },
+  {
    "sbx_id": "sbx_rotana_classic_2",
    "name": "Rotana Classic",
    "arabic": true,
@@ -26464,6 +29025,61 @@
      "title": "Love Station",
      "start": "2026-12-29T23:00:00+00:00",
      "stop": "2026-12-30T01:00:00+00:00"
+    },
+    {
+     "title": "Women Can't Lie",
+     "start": "2026-12-30T01:00:00+00:00",
+     "stop": "2026-12-30T03:00:00+00:00"
+    },
+    {
+     "title": "Sweet Oblivion",
+     "start": "2026-12-30T03:00:00+00:00",
+     "stop": "2026-12-30T05:00:00+00:00"
+    },
+    {
+     "title": "Morning Lies",
+     "start": "2026-12-30T05:00:00+00:00",
+     "stop": "2026-12-30T07:00:00+00:00"
+    },
+    {
+     "title": "Love Station",
+     "start": "2026-12-30T07:00:00+00:00",
+     "stop": "2026-12-30T09:00:00+00:00"
+    },
+    {
+     "title": "Women Can't Lie",
+     "start": "2026-12-30T09:00:00+00:00",
+     "stop": "2026-12-30T11:00:00+00:00"
+    },
+    {
+     "title": "Sweet Oblivion",
+     "start": "2026-12-30T11:00:00+00:00",
+     "stop": "2026-12-30T13:00:00+00:00"
+    },
+    {
+     "title": "Morning Lies",
+     "start": "2026-12-30T13:00:00+00:00",
+     "stop": "2026-12-30T15:00:00+00:00"
+    },
+    {
+     "title": "Love Station",
+     "start": "2026-12-30T15:00:00+00:00",
+     "stop": "2026-12-30T17:00:00+00:00"
+    },
+    {
+     "title": "7 Days in Heaven",
+     "start": "2026-12-30T17:00:00+00:00",
+     "stop": "2026-12-30T19:00:00+00:00"
+    },
+    {
+     "title": "Four on an Official Mission",
+     "start": "2026-12-30T19:00:00+00:00",
+     "stop": "2026-12-30T21:00:00+00:00"
+    },
+    {
+     "title": "The Apple of My Eye",
+     "start": "2026-12-30T21:00:00+00:00",
+     "stop": "2026-12-30T23:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/IlT8U6S.png"
@@ -28159,6 +30775,26 @@
      "title": "Romance Night",
      "start": "2026-12-30T17:30:00+00:00",
      "stop": "2026-12-30T18:29:59+00:00"
+    },
+    {
+     "title": "Romance Night",
+     "start": "2026-12-30T18:30:00+00:00",
+     "stop": "2026-12-30T19:30:00+00:00"
+    },
+    {
+     "title": "Bollywood Show",
+     "start": "2026-12-30T19:30:00+00:00",
+     "stop": "2026-12-30T20:30:00+00:00"
+    },
+    {
+     "title": "Music Café",
+     "start": "2026-12-30T20:30:00+00:00",
+     "stop": "2026-12-30T22:30:00+00:00"
+    },
+    {
+     "title": "Melody Makers",
+     "start": "2026-12-30T22:30:00+00:00",
+     "stop": "2026-12-31T00:30:00+00:00"
     }
    ],
    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/0d5b07555b2d4415aa9f145273095ed7.png"
@@ -31126,6 +33762,80 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/STAR_Movies_logo.svg/960px-STAR_Movies_logo.svg.png"
   },
   {
+   "sbx_id": "sbx_star_movies_3",
+   "name": "Star Movies",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Vajza daneze",
+     "start": "2026-12-30T00:00:00+00:00",
+     "stop": "2026-12-30T02:00:00+00:00"
+    },
+    {
+     "title": "S4E12 - Anger management",
+     "start": "2026-12-30T02:00:00+00:00",
+     "stop": "2026-12-30T02:35:00+00:00"
+    },
+    {
+     "title": "Snatch",
+     "start": "2026-12-30T02:35:00+00:00",
+     "stop": "2026-12-30T04:15:00+00:00"
+    },
+    {
+     "title": "S1E18 - Lost",
+     "start": "2026-12-30T04:15:00+00:00",
+     "stop": "2026-12-30T05:00:00+00:00"
+    },
+    {
+     "title": "S4E13 - Anger management",
+     "start": "2026-12-30T05:00:00+00:00",
+     "stop": "2026-12-30T05:30:00+00:00"
+    },
+    {
+     "title": "Ritëm i përsosur",
+     "start": "2026-12-30T05:30:00+00:00",
+     "stop": "2026-12-30T07:40:00+00:00"
+    },
+    {
+     "title": "Bebja e Brixhet Xhonsit",
+     "start": "2026-12-30T07:40:00+00:00",
+     "stop": "2026-12-30T10:10:00+00:00"
+    },
+    {
+     "title": "Shrek 2",
+     "start": "2026-12-30T10:10:00+00:00",
+     "stop": "2026-12-30T12:15:00+00:00"
+    },
+    {
+     "title": "Xhumanxhi: Niveli tjetër",
+     "start": "2026-12-30T12:15:00+00:00",
+     "stop": "2026-12-30T14:40:00+00:00"
+    },
+    {
+     "title": "Si të bësh para pa punuar",
+     "start": "2026-12-30T14:40:00+00:00",
+     "stop": "2026-12-30T17:05:00+00:00"
+    },
+    {
+     "title": "Ritëm i përsosur 3",
+     "start": "2026-12-30T17:05:00+00:00",
+     "stop": "2026-12-30T19:00:00+00:00"
+    },
+    {
+     "title": "Martesa e mikut tim më të mirë",
+     "start": "2026-12-30T19:00:00+00:00",
+     "stop": "2026-12-30T21:10:00+00:00"
+    },
+    {
+     "title": "Planeti i Kuq",
+     "start": "2026-12-30T21:10:00+00:00",
+     "stop": "2026-12-30T23:20:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/STAR_Movies_logo.svg/960px-STAR_Movies_logo.svg.png"
+  },
+  {
    "sbx_id": "sbx_star_movies",
    "name": "Star Movies HD",
    "arabic": false,
@@ -32741,6 +35451,71 @@
      "title": "Ça commence à Vera Cruz",
      "start": "2026-12-29T23:40:00+00:00",
      "stop": "2026-12-30T00:50:00+00:00"
+    },
+    {
+     "title": "Feux croisés",
+     "start": "2026-12-30T00:50:00+00:00",
+     "stop": "2026-12-30T02:20:00+00:00"
+    },
+    {
+     "title": "Berlin Express",
+     "start": "2026-12-30T02:20:00+00:00",
+     "stop": "2026-12-30T03:45:00+00:00"
+    },
+    {
+     "title": "Tendresse",
+     "start": "2026-12-30T03:45:00+00:00",
+     "stop": "2026-12-30T06:05:00+00:00"
+    },
+    {
+     "title": "The Extra Day",
+     "start": "2026-12-30T06:05:00+00:00",
+     "stop": "2026-12-30T07:30:00+00:00"
+    },
+    {
+     "title": "La bête humaine",
+     "start": "2026-12-30T07:30:00+00:00",
+     "stop": "2026-12-30T09:10:00+00:00"
+    },
+    {
+     "title": "Désirs humains",
+     "start": "2026-12-30T09:10:00+00:00",
+     "stop": "2026-12-30T10:45:00+00:00"
+    },
+    {
+     "title": "Gens de Dublin",
+     "start": "2026-12-30T10:45:00+00:00",
+     "stop": "2026-12-30T12:10:00+00:00"
+    },
+    {
+     "title": "Carol",
+     "start": "2026-12-30T12:10:00+00:00",
+     "stop": "2026-12-30T14:10:00+00:00"
+    },
+    {
+     "title": "La leçon de piano",
+     "start": "2026-12-30T14:10:00+00:00",
+     "stop": "2026-12-30T16:10:00+00:00"
+    },
+    {
+     "title": "De si jolis chevaux",
+     "start": "2026-12-30T16:10:00+00:00",
+     "stop": "2026-12-30T18:05:00+00:00"
+    },
+    {
+     "title": "All Is Lost",
+     "start": "2026-12-30T18:05:00+00:00",
+     "stop": "2026-12-30T19:50:00+00:00"
+    },
+    {
+     "title": "Le solitaire de Fort Humboldt",
+     "start": "2026-12-30T19:50:00+00:00",
+     "stop": "2026-12-30T21:25:00+00:00"
+    },
+    {
+     "title": "C'est arrivé entre midi et trois heures",
+     "start": "2026-12-30T21:25:00+00:00",
+     "stop": "2026-12-30T23:05:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/fT4XxM6.png"
@@ -32755,6 +35530,131 @@
      "title": "Programmes de la nuit",
      "start": "2026-12-29T23:45:00+00:00",
      "stop": "2026-12-30T05:20:00+00:00"
+    },
+    {
+     "title": "Amour, gloire et beauté",
+     "start": "2026-12-30T05:20:00+00:00",
+     "stop": "2026-12-30T05:50:00+00:00"
+    },
+    {
+     "title": "Petits secrets en famille",
+     "start": "2026-12-30T05:50:00+00:00",
+     "stop": "2026-12-30T06:15:00+00:00"
+    },
+    {
+     "title": "Petits secrets en famille",
+     "start": "2026-12-30T06:15:00+00:00",
+     "stop": "2026-12-30T06:40:00+00:00"
+    },
+    {
+     "title": "Petits secrets en famille",
+     "start": "2026-12-30T06:40:00+00:00",
+     "stop": "2026-12-30T07:10:00+00:00"
+    },
+    {
+     "title": "Petits secrets en famille",
+     "start": "2026-12-30T07:10:00+00:00",
+     "stop": "2026-12-30T07:40:00+00:00"
+    },
+    {
+     "title": "Petits secrets en famille",
+     "start": "2026-12-30T07:40:00+00:00",
+     "stop": "2026-12-30T08:10:00+00:00"
+    },
+    {
+     "title": "Petits secrets en famille",
+     "start": "2026-12-30T08:10:00+00:00",
+     "stop": "2026-12-30T08:40:00+00:00"
+    },
+    {
+     "title": "Petits secrets en famille",
+     "start": "2026-12-30T08:40:00+00:00",
+     "stop": "2026-12-30T09:10:00+00:00"
+    },
+    {
+     "title": "Petits secrets en famille",
+     "start": "2026-12-30T09:10:00+00:00",
+     "stop": "2026-12-30T09:40:00+00:00"
+    },
+    {
+     "title": "Petits secrets en famille",
+     "start": "2026-12-30T09:40:00+00:00",
+     "stop": "2026-12-30T10:10:00+00:00"
+    },
+    {
+     "title": "Petits secrets en famille",
+     "start": "2026-12-30T10:10:00+00:00",
+     "stop": "2026-12-30T10:45:00+00:00"
+    },
+    {
+     "title": "Petits secrets en famille",
+     "start": "2026-12-30T10:45:00+00:00",
+     "stop": "2026-12-30T11:15:00+00:00"
+    },
+    {
+     "title": "Petits secrets en famille",
+     "start": "2026-12-30T11:15:00+00:00",
+     "stop": "2026-12-30T11:50:00+00:00"
+    },
+    {
+     "title": "Petits secrets en famille",
+     "start": "2026-12-30T11:50:00+00:00",
+     "stop": "2026-12-30T12:20:00+00:00"
+    },
+    {
+     "title": "Petits secrets en famille",
+     "start": "2026-12-30T12:20:00+00:00",
+     "stop": "2026-12-30T12:55:00+00:00"
+    },
+    {
+     "title": "Beverly Hills",
+     "start": "2026-12-30T13:00:00+00:00",
+     "stop": "2026-12-30T13:50:00+00:00"
+    },
+    {
+     "title": "Beverly Hills",
+     "start": "2026-12-30T13:50:00+00:00",
+     "stop": "2026-12-30T14:40:00+00:00"
+    },
+    {
+     "title": "Beverly Hills",
+     "start": "2026-12-30T14:40:00+00:00",
+     "stop": "2026-12-30T15:30:00+00:00"
+    },
+    {
+     "title": "Beverly Hills",
+     "start": "2026-12-30T15:30:00+00:00",
+     "stop": "2026-12-30T16:20:00+00:00"
+    },
+    {
+     "title": "Beverly Hills",
+     "start": "2026-12-30T16:20:00+00:00",
+     "stop": "2026-12-30T17:10:00+00:00"
+    },
+    {
+     "title": "Beverly Hills",
+     "start": "2026-12-30T17:10:00+00:00",
+     "stop": "2026-12-30T18:05:00+00:00"
+    },
+    {
+     "title": "Beverly Hills",
+     "start": "2026-12-30T18:05:00+00:00",
+     "stop": "2026-12-30T19:00:00+00:00"
+    },
+    {
+     "title": "Beverly Hills",
+     "start": "2026-12-30T19:00:00+00:00",
+     "stop": "2026-12-30T20:05:00+00:00"
+    },
+    {
+     "title": "Les jeunes années d'une reine",
+     "start": "2026-12-30T20:10:00+00:00",
+     "stop": "2026-12-30T22:10:00+00:00"
+    },
+    {
+     "title": "Sissi face à son destin",
+     "start": "2026-12-30T22:10:00+00:00",
+     "stop": "2026-12-31T00:18:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/4CJIDKQ.png"
@@ -33490,6 +36390,66 @@
      "title": "Pretty Crazy",
      "start": "2026-12-29T23:00:00+00:00",
      "stop": "2026-12-30T00:55:00+00:00"
+    },
+    {
+     "title": "Dragon Inn Part 1: the City of Sadness",
+     "start": "2026-12-30T00:55:00+00:00",
+     "stop": "2026-12-30T02:35:00+00:00"
+    },
+    {
+     "title": "Beautiful Audrey",
+     "start": "2026-12-30T02:35:00+00:00",
+     "stop": "2026-12-30T04:20:00+00:00"
+    },
+    {
+     "title": "Homme Fatale",
+     "start": "2026-12-30T04:20:00+00:00",
+     "stop": "2026-12-30T06:20:00+00:00"
+    },
+    {
+     "title": "Midnight Runners",
+     "start": "2026-12-30T06:20:00+00:00",
+     "stop": "2026-12-30T08:15:00+00:00"
+    },
+    {
+     "title": "Omniscient Reader: the Prophecy",
+     "start": "2026-12-30T08:15:00+00:00",
+     "stop": "2026-12-30T10:15:00+00:00"
+    },
+    {
+     "title": "The Silenced",
+     "start": "2026-12-30T10:15:00+00:00",
+     "stop": "2026-12-30T12:00:00+00:00"
+    },
+    {
+     "title": "Colony",
+     "start": "2026-12-30T12:00:00+00:00",
+     "stop": "2026-12-30T14:05:00+00:00"
+    },
+    {
+     "title": "Boss",
+     "start": "2026-12-30T14:05:00+00:00",
+     "stop": "2026-12-30T15:45:00+00:00"
+    },
+    {
+     "title": "Dr. Cheon and the Lost Talisman",
+     "start": "2026-12-30T15:45:00+00:00",
+     "stop": "2026-12-30T19:10:00+00:00"
+    },
+    {
+     "title": "The Glorious My Revenge",
+     "start": "2026-12-30T19:10:00+00:00",
+     "stop": "2026-12-30T20:45:00+00:00"
+    },
+    {
+     "title": "Bear Man",
+     "start": "2026-12-30T20:45:00+00:00",
+     "stop": "2026-12-30T22:30:00+00:00"
+    },
+    {
+     "title": "Collectors",
+     "start": "2026-12-30T22:30:00+00:00",
+     "stop": "2026-12-31T00:30:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/c4XvwO2.png"
@@ -33658,6 +36618,11 @@
      "title": "Chalet à vendre, cœur à prendre",
      "start": "2026-12-30T20:10:00+00:00",
      "stop": "2026-12-30T21:35:00+00:00"
+    },
+    {
+     "title": "Un Noël de star",
+     "start": "2026-12-30T21:35:00+00:00",
+     "stop": "2026-12-30T23:00:00+00:00"
     }
    ]
   },
@@ -34060,11 +37025,11 @@
     {
      "title": "Stirb langsam – Ein guter Tag zum Sterben",
      "start": "2026-12-30T01:30:00+00:00",
-     "stop": "2026-12-30T03:10:00+00:00"
+     "stop": "2026-12-30T03:05:00+00:00"
     },
     {
      "title": "Hinter den Kulissen",
-     "start": "2026-12-30T03:10:00+00:00",
+     "start": "2026-12-30T03:05:00+00:00",
      "stop": "2026-12-30T03:25:00+00:00"
     },
     {
@@ -35038,6 +38003,50 @@
      "title": "Simmba",
      "start": "2026-12-30T20:30:00+00:00",
      "stop": "2026-12-30T23:45:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Zee_Cinema_2025.svg/960px-Zee_Cinema_2025.svg.png"
+  },
+  {
+   "sbx_id": "sbx_zee_cinema_3",
+   "name": "Zee Cinema",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Kanjoos Makhichoos",
+     "start": "2026-12-30T01:00:00+00:00",
+     "stop": "2026-12-30T04:00:00+00:00"
+    },
+    {
+     "title": "Bhoot Returns",
+     "start": "2026-12-30T04:00:00+00:00",
+     "stop": "2026-12-30T07:00:00+00:00"
+    },
+    {
+     "title": "Aitraaz",
+     "start": "2026-12-30T07:00:00+00:00",
+     "stop": "2026-12-30T10:00:00+00:00"
+    },
+    {
+     "title": "Chaalbaaz",
+     "start": "2026-12-30T10:00:00+00:00",
+     "stop": "2026-12-30T13:00:00+00:00"
+    },
+    {
+     "title": "Dabangg 2",
+     "start": "2026-12-30T13:00:00+00:00",
+     "stop": "2026-12-30T19:00:00+00:00"
+    },
+    {
+     "title": "Luck by Chance",
+     "start": "2026-12-30T19:00:00+00:00",
+     "stop": "2026-12-30T22:00:00+00:00"
+    },
+    {
+     "title": "Aitraaz",
+     "start": "2026-12-30T22:00:00+00:00",
+     "stop": "2026-12-31T01:00:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Zee_Cinema_2025.svg/960px-Zee_Cinema_2025.svg.png"
