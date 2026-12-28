@@ -1,7 +1,7 @@
 {
  "date": "2026-12-28",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-27T22:31:20.016298+00:00",
+ "source_generated_at": "2026-12-28T01:31:09.971108+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -6333,7 +6333,7 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "Ip Man 4: El final",
+     "title": "Ip Man 4 El final",
      "start": "2026-12-27T23:06:00+00:00",
      "stop": "2026-12-28T01:00:00+00:00"
     },
@@ -6388,7 +6388,7 @@
      "stop": "2026-12-28T15:51:00+00:00"
     },
     {
-     "title": "Ip Man 4: El final",
+     "title": "Ip Man 4 El final",
      "start": "2026-12-28T15:51:00+00:00",
      "stop": "2026-12-28T17:46:00+00:00"
     },
@@ -11811,7 +11811,7 @@
    "logo": "https://i.imgur.com/cZWoJWD.png"
   },
   {
-   "sbx_id": "sbx_cinemax_6",
+   "sbx_id": "sbx_cinemax_7",
    "name": "CineMAX",
    "arabic": false,
    "category": "movie",
@@ -12285,7 +12285,7 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png"
   },
   {
-   "sbx_id": "sbx_cinemax_2_7",
+   "sbx_id": "sbx_cinemax_2_6",
    "name": "Cinemax 2",
    "arabic": false,
    "category": "movie",
@@ -17136,6 +17136,80 @@
      "stop": "2026-12-28T19:49:59+00:00"
     },
     {
+     "title": "Specialistul în gelozie",
+     "start": "2026-12-28T19:50:00+00:00",
+     "stop": "2026-12-28T21:19:59+00:00"
+    },
+    {
+     "title": "Resident Evil : Viața de apoi",
+     "start": "2026-12-28T21:20:00+00:00",
+     "stop": "2026-12-28T22:54:59+00:00"
+    },
+    {
+     "title": "Lunetistul",
+     "start": "2026-12-28T22:55:00+00:00",
+     "stop": "2026-12-29T00:59:59+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/sSoRvGz.png"
+  },
+  {
+   "sbx_id": "sbx_film_now_2",
+   "name": "Film Now HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "IT",
+     "start": "2026-12-28T00:25:00+00:00",
+     "stop": "2026-12-28T02:39:59+00:00"
+    },
+    {
+     "title": "Conspiraţia din Sevilla",
+     "start": "2026-12-28T02:40:00+00:00",
+     "stop": "2026-12-28T04:44:59+00:00"
+    },
+    {
+     "title": "Jurassic World: Dominația",
+     "start": "2026-12-28T04:45:00+00:00",
+     "stop": "2026-12-28T07:09:59+00:00"
+    },
+    {
+     "title": "Angry Birds - Filmul",
+     "start": "2026-12-28T07:10:00+00:00",
+     "stop": "2026-12-28T08:44:59+00:00"
+    },
+    {
+     "title": "Paddington în Peru",
+     "start": "2026-12-28T08:45:00+00:00",
+     "stop": "2026-12-28T10:29:59+00:00"
+    },
+    {
+     "title": "Detectiv în pași de dans: Tangoul morții",
+     "start": "2026-12-28T10:30:00+00:00",
+     "stop": "2026-12-28T11:54:59+00:00"
+    },
+    {
+     "title": "Cazul lui Richard Jewell",
+     "start": "2026-12-28T11:55:00+00:00",
+     "stop": "2026-12-28T14:04:59+00:00"
+    },
+    {
+     "title": "Campioni",
+     "start": "2026-12-28T14:05:00+00:00",
+     "stop": "2026-12-28T16:09:59+00:00"
+    },
+    {
+     "title": "O chema Sarah",
+     "start": "2026-12-28T16:10:00+00:00",
+     "stop": "2026-12-28T17:59:59+00:00"
+    },
+    {
+     "title": "Povești din L.A.",
+     "start": "2026-12-28T18:00:00+00:00",
+     "stop": "2026-12-28T19:49:59+00:00"
+    },
+    {
      "title": "Lanțul crimelor",
      "start": "2026-12-28T19:50:00+00:00",
      "stop": "2026-12-28T21:19:59+00:00"
@@ -20876,9 +20950,9 @@
      "stop": "2026-12-28T02:23:00+00:00"
     },
     {
-     "title": "London Has Fallen",
-     "start": "2026-12-28T02:23:00+00:00",
-     "stop": "2026-12-28T04:37:00+00:00"
+     "title": "Sleepless",
+     "start": "2026-12-28T04:37:00+00:00",
+     "stop": "2026-12-28T06:47:00+00:00"
     },
     {
      "title": "Paris, Texas",
@@ -24455,11 +24529,6 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "La edad dorada",
-     "start": "2026-12-27T23:00:00+00:00",
-     "stop": "2026-12-27T23:55:00+00:00"
-    },
-    {
      "title": "El caballero de los Siete Reinos",
      "start": "2026-12-27T23:55:00+00:00",
      "stop": "2026-12-28T00:35:00+00:00"
@@ -26022,11 +26091,11 @@
     {
      "title": "Johnny English Strikes Again",
      "start": "2026-12-28T11:55:00+00:00",
-     "stop": "2026-12-28T13:30:00+00:00"
+     "stop": "2026-12-28T13:29:00+00:00"
     },
     {
      "title": "The Housewives Of The North Pole",
-     "start": "2026-12-28T13:30:00+00:00",
+     "start": "2026-12-28T13:29:00+00:00",
      "stop": "2026-12-28T14:55:00+00:00"
     },
     {
@@ -29683,7 +29752,7 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Movies%21_logo.svg/960px-Movies%21_logo.svg.png"
   },
   {
-   "sbx_id": "sbx_movies24",
+   "sbx_id": "sbx_movies24_2",
    "name": "Movies24",
    "arabic": false,
    "category": "movie",
@@ -29747,7 +29816,7 @@
    "logo": "https://i.imgur.com/ndf8v1j.png"
   },
   {
-   "sbx_id": "sbx_movies24_2",
+   "sbx_id": "sbx_movies24",
    "name": "Movies24+",
    "arabic": false,
    "category": "movie",
@@ -35910,7 +35979,7 @@
    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/p_pktflm.png"
   },
   {
-   "sbx_id": "sbx_pro_cinema_2",
+   "sbx_id": "sbx_pro_cinema",
    "name": "Pro Cinema",
    "arabic": false,
    "category": "movie",
@@ -38454,11 +38523,6 @@
     {
      "title": "The Honeymooners",
      "start": "2026-12-28T16:30:00+00:00",
-     "stop": "2026-12-28T18:00:00+00:00"
-    },
-    {
-     "title": "A Very Brady Sequel",
-     "start": "2026-12-28T18:00:00+00:00",
      "stop": "2026-12-28T19:30:00+00:00"
     },
     {
@@ -42709,69 +42773,69 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "Nuestra hermana menor",
-     "start": "2026-12-28T00:43:00+00:00",
-     "stop": "2026-12-28T02:47:00+00:00"
+     "title": "Mia madre",
+     "start": "2026-12-28T00:21:00+00:00",
+     "stop": "2026-12-28T02:06:00+00:00"
     },
     {
-     "title": "Alta Sociedad",
-     "start": "2026-12-28T02:47:00+00:00",
-     "stop": "2026-12-28T04:31:00+00:00"
+     "title": "La huella",
+     "start": "2026-12-28T02:06:00+00:00",
+     "stop": "2026-12-28T04:20:00+00:00"
     },
     {
-     "title": "Cold War",
-     "start": "2026-12-28T04:31:00+00:00",
-     "stop": "2026-12-28T05:55:00+00:00"
+     "title": "Chocolat",
+     "start": "2026-12-28T04:20:00+00:00",
+     "stop": "2026-12-28T06:17:00+00:00"
+    },
+    {
+     "title": "Entrevistas TCM",
+     "start": "2026-12-28T06:17:00+00:00",
+     "stop": "2026-12-28T06:33:00+00:00"
+    },
+    {
+     "title": "Instinto básico",
+     "start": "2026-12-28T06:33:00+00:00",
+     "stop": "2026-12-28T08:38:00+00:00"
+    },
+    {
+     "title": "Cómo eliminar a su jefe",
+     "start": "2026-12-28T08:38:00+00:00",
+     "stop": "2026-12-28T10:25:00+00:00"
+    },
+    {
+     "title": "Huracán Carter",
+     "start": "2026-12-28T10:25:00+00:00",
+     "stop": "2026-12-28T12:48:00+00:00"
+    },
+    {
+     "title": "Malcolm X",
+     "start": "2026-12-28T12:48:00+00:00",
+     "stop": "2026-12-28T16:06:00+00:00"
+    },
+    {
+     "title": "Mad Max. Salvajes de autopista",
+     "start": "2026-12-28T16:06:00+00:00",
+     "stop": "2026-12-28T17:39:00+00:00"
+    },
+    {
+     "title": "Mad Max II, el guerrero de la carretera",
+     "start": "2026-12-28T17:39:00+00:00",
+     "stop": "2026-12-28T19:14:00+00:00"
+    },
+    {
+     "title": "Mad Max III, más allá de la cúpula del trueno",
+     "start": "2026-12-28T19:14:00+00:00",
+     "stop": "2026-12-28T20:59:00+00:00"
+    },
+    {
+     "title": "Mad Max: Furia en la carretera",
+     "start": "2026-12-28T20:59:00+00:00",
+     "stop": "2026-12-28T22:57:00+00:00"
     },
     {
      "title": "Niebla en el alma",
-     "start": "2026-12-28T06:00:00+00:00",
-     "stop": "2026-12-28T07:14:00+00:00"
-    },
-    {
-     "title": "Tú y yo",
-     "start": "2026-12-28T07:14:00+00:00",
-     "stop": "2026-12-28T09:05:00+00:00"
-    },
-    {
-     "title": "Centauros del desierto",
-     "start": "2026-12-28T09:05:00+00:00",
-     "stop": "2026-12-28T11:02:00+00:00"
-    },
-    {
-     "title": "Quiz Show (El dilema)",
-     "start": "2026-12-28T11:02:00+00:00",
-     "stop": "2026-12-28T13:13:00+00:00"
-    },
-    {
-     "title": "Pulp Fiction",
-     "start": "2026-12-28T13:13:00+00:00",
-     "stop": "2026-12-28T15:45:00+00:00"
-    },
-    {
-     "title": "Los productores",
-     "start": "2026-12-28T15:45:00+00:00",
-     "stop": "2026-12-28T17:13:00+00:00"
-    },
-    {
-     "title": "Eva al desnudo",
-     "start": "2026-12-28T17:13:00+00:00",
-     "stop": "2026-12-28T19:30:00+00:00"
-    },
-    {
-     "title": "In and Out (Dentro o fuera)",
-     "start": "2026-12-28T19:30:00+00:00",
-     "stop": "2026-12-28T21:00:00+00:00"
-    },
-    {
-     "title": "Matrimonio a la italiana",
-     "start": "2026-12-28T21:00:00+00:00",
-     "stop": "2026-12-28T22:38:00+00:00"
-    },
-    {
-     "title": "Contra el imperio de la droga",
-     "start": "2026-12-28T22:38:00+00:00",
-     "stop": "2026-12-29T00:21:00+00:00"
+     "start": "2026-12-28T22:57:00+00:00",
+     "stop": "2026-12-29T00:14:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png"

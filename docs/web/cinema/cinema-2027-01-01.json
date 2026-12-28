@@ -1,0 +1,63 @@
+{
+ "date": "2027-01-01",
+ "timezone": "Africa/Algiers",
+ "source_generated_at": "2026-12-28T01:31:09.971108+00:00",
+ "channels": [
+  {
+   "sbx_id": "sbx_canal_film_arts",
+   "name": "Canal Film & Arts",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Graham Norton Show",
+     "start": "2026-12-31T23:25:00+00:00",
+     "stop": "2027-01-01T00:20:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ukdmEKD.png"
+  },
+  {
+   "sbx_id": "sbx_canal_hbo_pop_2",
+   "name": "Canal HBO Pop",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Noche de Juegos",
+     "start": "2026-12-31T23:30:00+00:00",
+     "stop": "2027-01-01T01:15:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png"
+  },
+  {
+   "sbx_id": "sbx_canal_hbo_signature_latinoamerica_2",
+   "name": "Canal HBO Signature Latinoamérica",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Game of Thrones",
+     "start": "2026-12-31T23:01:00+00:00",
+     "stop": "2027-01-01T00:01:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png"
+  },
+  {
+   "sbx_id": "sbx_moviesphere",
+   "name": "Moviesphere",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Moviesphere",
+     "start": "2026-12-31T23:59:00+00:00",
+     "stop": "2027-01-01T01:59:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/0sfk3yp.png"
+  }
+ ]
+}
