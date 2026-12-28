@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-28T07:31:12.782341+00:00",
+ "source_generated_at": "2026-12-28T10:31:25.963341+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -2257,6 +2257,20 @@
      "stop": "2026-12-31T02:15:00+00:00"
     }
    ]
+  },
+  {
+   "sbx_id": "sbx_cartoon_network",
+   "name": "Cartoon Network HD",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Bob's Burgers",
+     "start": "2026-12-30T23:00:00+00:00",
+     "stop": "2026-12-30T23:30:00+00:00"
+    }
+   ],
+   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
   },
   {
    "sbx_id": "sbx_cartoonito_3",
@@ -9423,6 +9437,30 @@
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png"
   },
   {
+   "sbx_id": "sbx_nicktoons_2",
+   "name": "Nicktoons",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Die Abenteuer der Teenage Mutant Ninja Turtles",
+     "start": "2026-12-30T23:05:00+00:00",
+     "stop": "2026-12-30T23:25:00+00:00"
+    },
+    {
+     "title": "Transformers: EarthSpark",
+     "start": "2026-12-30T23:25:00+00:00",
+     "stop": "2026-12-30T23:45:00+00:00"
+    },
+    {
+     "title": "ALVINNN!!! und die Chipmunks",
+     "start": "2026-12-30T23:45:00+00:00",
+     "stop": "2026-12-31T00:10:00+00:00"
+    }
+   ],
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png"
+  },
+  {
    "sbx_id": "sbx_nicktoons_3",
    "name": "Nicktoons",
    "arabic": false,
@@ -11788,6 +11826,31 @@
      "title": "Vegesaurs",
      "start": "2026-12-31T03:45:00+00:00",
      "stop": "2026-12-31T04:00:00+00:00"
+    },
+    {
+     "title": "Blippi's Fun Learning Adventures for Kids",
+     "start": "2026-12-31T04:45:00+00:00",
+     "stop": "2026-12-31T05:00:00+00:00"
+    },
+    {
+     "title": "Anesah Alef",
+     "start": "2026-12-31T05:00:00+00:00",
+     "stop": "2026-12-31T05:30:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-31T05:45:00+00:00",
+     "stop": "2026-12-31T06:00:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-31T06:00:00+00:00",
+     "stop": "2026-12-31T06:15:00+00:00"
+    },
+    {
+     "title": "Anesah Alef",
+     "start": "2026-12-31T06:45:00+00:00",
+     "stop": "2026-12-31T07:15:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/N64TBqj.png"

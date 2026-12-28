@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-28T07:31:12.782341+00:00",
+ "source_generated_at": "2026-12-28T10:31:25.963341+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -3810,6 +3810,56 @@
      "title": "Looney Tunes",
      "start": "2026-12-30T11:30:00+00:00",
      "stop": "2026-12-30T11:40:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-30T11:40:00+00:00",
+     "stop": "2026-12-30T11:50:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-30T11:50:00+00:00",
+     "stop": "2026-12-30T12:00:00+00:00"
+    },
+    {
+     "title": "Foster's Home for Imaginary Friends",
+     "start": "2026-12-30T12:00:00+00:00",
+     "stop": "2026-12-30T12:30:00+00:00"
+    },
+    {
+     "title": "Foster's Home for Imaginary Friends",
+     "start": "2026-12-30T12:30:00+00:00",
+     "stop": "2026-12-30T13:00:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-30T13:00:00+00:00",
+     "stop": "2026-12-30T13:10:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-30T13:10:00+00:00",
+     "stop": "2026-12-30T13:20:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-30T13:20:00+00:00",
+     "stop": "2026-12-30T13:30:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-30T13:30:00+00:00",
+     "stop": "2026-12-30T13:40:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-30T13:40:00+00:00",
+     "stop": "2026-12-30T13:50:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-30T13:50:00+00:00",
+     "stop": "2026-12-30T14:00:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -5563,6 +5613,100 @@
      "title": "Lo strano e meraviglioso mondo di...",
      "start": "2026-12-30T07:40:00+00:00",
      "stop": "2026-12-30T07:50:00+00:00"
+    },
+    {
+     "title": "Lo strano e meraviglioso mondo di...",
+     "start": "2026-12-30T07:50:00+00:00",
+     "stop": "2026-12-30T08:00:00+00:00"
+    },
+    {
+     "title": "Lo strano e meraviglioso mondo di...",
+     "start": "2026-12-30T08:00:00+00:00",
+     "stop": "2026-12-30T08:10:00+00:00"
+    },
+    {
+     "title": "Lo strano e meraviglioso mondo di...",
+     "start": "2026-12-30T08:10:00+00:00",
+     "stop": "2026-12-30T08:20:00+00:00"
+    },
+    {
+     "title": "Lo strano e meraviglioso mondo di...",
+     "start": "2026-12-30T08:20:00+00:00",
+     "stop": "2026-12-30T08:30:00+00:00"
+    },
+    {
+     "title": "Lo strano e meraviglioso mondo di...",
+     "start": "2026-12-30T08:30:00+00:00",
+     "stop": "2026-12-30T08:45:00+00:00"
+    },
+    {
+     "title": "Lo strano e meraviglioso mondo di...",
+     "start": "2026-12-30T08:45:00+00:00",
+     "stop": "2026-12-30T09:00:00+00:00"
+    },
+    {
+     "title": "Lo strano e meraviglioso mondo di...",
+     "start": "2026-12-30T09:00:00+00:00",
+     "stop": "2026-12-30T09:10:00+00:00"
+    },
+    {
+     "title": "Lo strano e meraviglioso mondo di...",
+     "start": "2026-12-30T09:10:00+00:00",
+     "stop": "2026-12-30T09:20:00+00:00"
+    },
+    {
+     "title": "Lo strano e meraviglioso mondo di...",
+     "start": "2026-12-30T09:20:00+00:00",
+     "stop": "2026-12-30T09:30:00+00:00"
+    },
+    {
+     "title": "Lo strano e meraviglioso mondo di...",
+     "start": "2026-12-30T09:30:00+00:00",
+     "stop": "2026-12-30T09:40:00+00:00"
+    }
+   ],
+   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
+  },
+  {
+   "sbx_id": "sbx_cartoon_network_5",
+   "name": "CARTOON NETWORK",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Uncle Grandpa",
+     "start": "2026-12-29T23:00:00+00:00",
+     "stop": "2026-12-29T23:15:00+00:00"
+    },
+    {
+     "title": "Ben 10",
+     "start": "2026-12-29T23:15:00+00:00",
+     "stop": "2026-12-29T23:25:00+00:00"
+    },
+    {
+     "title": "Ben 10",
+     "start": "2026-12-29T23:25:00+00:00",
+     "stop": "2026-12-29T23:40:00+00:00"
+    },
+    {
+     "title": "Ben 10",
+     "start": "2026-12-29T23:40:00+00:00",
+     "stop": "2026-12-29T23:50:00+00:00"
+    },
+    {
+     "title": "Ben 10",
+     "start": "2026-12-29T23:50:00+00:00",
+     "stop": "2026-12-30T00:05:00+00:00"
+    },
+    {
+     "title": "Kral Şakir",
+     "start": "2026-12-30T00:05:00+00:00",
+     "stop": "2026-12-30T00:15:00+00:00"
+    },
+    {
+     "title": "Kral Şakir",
+     "start": "2026-12-30T00:15:00+00:00",
+     "stop": "2026-12-30T00:30:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -5907,6 +6051,31 @@
      "title": "Regular Show",
      "start": "2026-12-30T21:00:00+00:00",
      "stop": "2026-12-30T21:15:00+00:00"
+    },
+    {
+     "title": "Regular Show",
+     "start": "2026-12-30T21:15:00+00:00",
+     "stop": "2026-12-30T21:30:00+00:00"
+    },
+    {
+     "title": "Regular Show",
+     "start": "2026-12-30T21:30:00+00:00",
+     "stop": "2026-12-30T21:45:00+00:00"
+    },
+    {
+     "title": "Regular Show: The Lost Tapes",
+     "start": "2026-12-30T21:45:00+00:00",
+     "stop": "2026-12-30T22:00:00+00:00"
+    },
+    {
+     "title": "Courage the Cowardly Dog",
+     "start": "2026-12-30T22:00:00+00:00",
+     "stop": "2026-12-30T22:30:00+00:00"
+    },
+    {
+     "title": "Courage the Cowardly Dog",
+     "start": "2026-12-30T22:30:00+00:00",
+     "stop": "2026-12-30T23:00:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -8901,6 +9070,46 @@
      "title": "Bluey",
      "start": "2026-12-30T04:30:00+00:00",
      "stop": "2026-12-30T04:40:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-30T04:45:00+00:00",
+     "stop": "2026-12-30T04:55:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-30T05:00:00+00:00",
+     "stop": "2026-12-30T05:10:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2026-12-30T05:10:00+00:00",
+     "stop": "2026-12-30T05:35:00+00:00"
+    },
+    {
+     "title": "Prenses Sofia: Sihirli Arkadaşlar",
+     "start": "2026-12-30T05:35:00+00:00",
+     "stop": "2026-12-30T06:00:00+00:00"
+    },
+    {
+     "title": "Mickey'nin Kulüp Evi+",
+     "start": "2026-12-30T06:00:00+00:00",
+     "stop": "2026-12-30T06:25:00+00:00"
+    },
+    {
+     "title": "Mickey'nin Kulüp Evi+",
+     "start": "2026-12-30T06:25:00+00:00",
+     "stop": "2026-12-30T06:50:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-30T06:50:00+00:00",
+     "stop": "2026-12-30T07:00:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-30T07:10:00+00:00",
+     "stop": "2026-12-30T07:20:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/330px-2022_Disney_Channel_logo.svg.png"
@@ -20937,6 +21146,36 @@
      "title": "Ella, Oscar & Hoo",
      "start": "2026-12-30T00:15:00+00:00",
      "stop": "2026-12-30T00:30:00+00:00"
+    },
+    {
+     "title": "TAINA AND THE AMAZON'S GAURDIANS",
+     "start": "2026-12-30T01:00:00+00:00",
+     "stop": "2026-12-30T01:15:00+00:00"
+    },
+    {
+     "title": "TAINA AND THE AMAZON'S GAURDIANS",
+     "start": "2026-12-30T01:15:00+00:00",
+     "stop": "2026-12-30T01:30:00+00:00"
+    },
+    {
+     "title": "Amouna Al Mazyouna",
+     "start": "2026-12-30T01:30:00+00:00",
+     "stop": "2026-12-30T01:45:00+00:00"
+    },
+    {
+     "title": "FATEEN",
+     "start": "2026-12-30T01:45:00+00:00",
+     "stop": "2026-12-30T02:00:00+00:00"
+    },
+    {
+     "title": "Ella, Oscar & Hoo",
+     "start": "2026-12-30T02:00:00+00:00",
+     "stop": "2026-12-30T02:15:00+00:00"
+    },
+    {
+     "title": "Ella, Oscar & Hoo",
+     "start": "2026-12-30T02:15:00+00:00",
+     "stop": "2026-12-30T02:30:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/TzOKMMy.png"
@@ -24558,6 +24797,36 @@
      "title": "BARBAPAPA und Familie",
      "start": "2026-12-30T16:25:00+00:00",
      "stop": "2026-12-30T16:45:00+00:00"
+    },
+    {
+     "title": "BARBAPAPA und Familie",
+     "start": "2026-12-30T16:45:00+00:00",
+     "stop": "2026-12-30T16:55:00+00:00"
+    },
+    {
+     "title": "Rubble & Crew",
+     "start": "2026-12-30T16:55:00+00:00",
+     "stop": "2026-12-30T17:20:00+00:00"
+    },
+    {
+     "title": "Rubble & Crew",
+     "start": "2026-12-30T17:20:00+00:00",
+     "stop": "2026-12-30T17:30:00+00:00"
+    },
+    {
+     "title": "Paw Patrol: Helfer auf vier Pfoten",
+     "start": "2026-12-30T17:30:00+00:00",
+     "stop": "2026-12-30T17:50:00+00:00"
+    },
+    {
+     "title": "PAW Patrol",
+     "start": "2026-12-30T17:50:00+00:00",
+     "stop": "2026-12-30T18:05:00+00:00"
+    },
+    {
+     "title": "Santiago auf hoher See",
+     "start": "2026-12-30T18:05:00+00:00",
+     "stop": "2026-12-30T18:25:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png"
@@ -24882,6 +25151,51 @@
      "title": "A casa dei Loud",
      "start": "2026-12-30T17:10:00+00:00",
      "stop": "2026-12-30T17:35:00+00:00"
+    },
+    {
+     "title": "A casa dei Loud",
+     "start": "2026-12-30T17:35:00+00:00",
+     "stop": "2026-12-30T18:00:00+00:00"
+    },
+    {
+     "title": "I Thunderman: in missione",
+     "start": "2026-12-30T18:00:00+00:00",
+     "stop": "2026-12-30T18:25:00+00:00"
+    },
+    {
+     "title": "Henry Danger",
+     "start": "2026-12-30T18:25:00+00:00",
+     "stop": "2026-12-30T18:45:00+00:00"
+    },
+    {
+     "title": "Henry Danger",
+     "start": "2026-12-30T18:45:00+00:00",
+     "stop": "2026-12-30T19:15:00+00:00"
+    },
+    {
+     "title": "The Boss Baby",
+     "start": "2026-12-30T19:15:00+00:00",
+     "stop": "2026-12-30T19:40:00+00:00"
+    },
+    {
+     "title": "I Marsupilami",
+     "start": "2026-12-30T19:40:00+00:00",
+     "stop": "2026-12-30T20:05:00+00:00"
+    },
+    {
+     "title": "Alvinnn!!! and the Chipmunks",
+     "start": "2026-12-30T20:05:00+00:00",
+     "stop": "2026-12-30T20:30:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2026-12-30T20:30:00+00:00",
+     "stop": "2026-12-30T20:40:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2026-12-30T20:40:00+00:00",
+     "stop": "2026-12-30T20:55:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/E84jnP8.png"
@@ -26665,6 +26979,36 @@
      "title": "Pinky Malinky",
      "start": "2026-12-30T20:35:00+00:00",
      "stop": "2026-12-30T20:55:00+00:00"
+    },
+    {
+     "title": "Kung Fu Panda: Legenden mit Fell und Fu",
+     "start": "2026-12-30T20:55:00+00:00",
+     "stop": "2026-12-30T21:20:00+00:00"
+    },
+    {
+     "title": "Avatar – Der Herr der Elemente",
+     "start": "2026-12-30T21:20:00+00:00",
+     "stop": "2026-12-30T21:40:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2026-12-30T21:40:00+00:00",
+     "stop": "2026-12-30T22:05:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2026-12-30T22:05:00+00:00",
+     "stop": "2026-12-30T22:30:00+00:00"
+    },
+    {
+     "title": "Die Abenteuer der Teenage Mutant Ninja Turtles",
+     "start": "2026-12-30T22:30:00+00:00",
+     "stop": "2026-12-30T22:50:00+00:00"
+    },
+    {
+     "title": "Die Abenteuer der Teenage Mutant Ninja Turtles",
+     "start": "2026-12-30T22:50:00+00:00",
+     "stop": "2026-12-30T23:05:00+00:00"
     }
    ],
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png"
