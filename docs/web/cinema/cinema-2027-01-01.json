@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-29T07:31:55.909426+00:00",
+ "source_generated_at": "2026-12-29T09:41:02.734076+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -9372,6 +9372,45 @@
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png"
   },
   {
+   "sbx_id": "sbx_nicktoons_2",
+   "name": "Nicktoons",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Die Abenteuer der Teenage Mutant Ninja Turtles",
+     "start": "2026-12-31T23:10:00+00:00",
+     "stop": "2026-12-31T23:30:00+00:00"
+    },
+    {
+     "title": "Transformers: EarthSpark",
+     "start": "2026-12-31T23:30:00+00:00",
+     "stop": "2026-12-31T23:50:00+00:00"
+    },
+    {
+     "title": "ALVINNN!!! und die Chipmunks",
+     "start": "2026-12-31T23:50:00+00:00",
+     "stop": "2027-01-01T00:10:00+00:00"
+    },
+    {
+     "title": "ALVINNN!!! und die Chipmunks",
+     "start": "2027-01-01T00:10:00+00:00",
+     "stop": "2027-01-01T00:30:00+00:00"
+    },
+    {
+     "title": "ALVINNN!!! und die Chipmunks",
+     "start": "2027-01-01T00:30:00+00:00",
+     "stop": "2027-01-01T00:55:00+00:00"
+    },
+    {
+     "title": "Dora",
+     "start": "2027-01-01T00:55:00+00:00",
+     "stop": "2027-01-01T01:15:00+00:00"
+    }
+   ],
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png"
+  },
+  {
    "sbx_id": "sbx_nicktoons_3",
    "name": "Nicktoons",
    "arabic": false,
@@ -11715,6 +11754,31 @@
      "title": "Maruko",
      "start": "2027-01-01T03:15:00+00:00",
      "stop": "2027-01-01T03:45:00+00:00"
+    },
+    {
+     "title": "Blippi's Fun Learning Adventures for Kids",
+     "start": "2027-01-01T04:45:00+00:00",
+     "stop": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "title": "Vegesaurs",
+     "start": "2027-01-01T05:00:00+00:00",
+     "stop": "2027-01-01T05:15:00+00:00"
+    },
+    {
+     "title": "Oddbods",
+     "start": "2027-01-01T05:15:00+00:00",
+     "stop": "2027-01-01T05:30:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-01T05:45:00+00:00",
+     "stop": "2027-01-01T06:00:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-01T06:00:00+00:00",
+     "stop": "2027-01-01T06:15:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/N64TBqj.png"
