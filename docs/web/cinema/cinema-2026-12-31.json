@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-29T09:41:02.734076+00:00",
+ "source_generated_at": "2026-12-29T10:31:11.027959+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -3858,6 +3858,16 @@
      "title": "Looney Tunes",
      "start": "2026-12-31T13:30:00+00:00",
      "stop": "2026-12-31T13:40:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-31T13:40:00+00:00",
+     "stop": "2026-12-31T13:50:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-31T13:50:00+00:00",
+     "stop": "2026-12-31T14:00:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -5679,6 +5689,26 @@
      "title": "Lo strano e meraviglioso mondo di...",
      "start": "2026-12-31T09:00:00+00:00",
      "stop": "2026-12-31T09:10:00+00:00"
+    },
+    {
+     "title": "Lo strano e meraviglioso mondo di...",
+     "start": "2026-12-31T09:10:00+00:00",
+     "stop": "2026-12-31T09:20:00+00:00"
+    },
+    {
+     "title": "Lo strano e meraviglioso mondo di...",
+     "start": "2026-12-31T09:20:00+00:00",
+     "stop": "2026-12-31T09:30:00+00:00"
+    },
+    {
+     "title": "Lo strano e meraviglioso mondo di...",
+     "start": "2026-12-31T09:30:00+00:00",
+     "stop": "2026-12-31T09:40:00+00:00"
+    },
+    {
+     "title": "Lo strano e meraviglioso mondo di...",
+     "start": "2026-12-31T09:40:00+00:00",
+     "stop": "2026-12-31T09:50:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -5708,6 +5738,26 @@
      "title": "Ben 10",
      "start": "2026-12-30T23:40:00+00:00",
      "stop": "2026-12-30T23:50:00+00:00"
+    },
+    {
+     "title": "Ben 10",
+     "start": "2026-12-30T23:50:00+00:00",
+     "stop": "2026-12-31T00:05:00+00:00"
+    },
+    {
+     "title": "Kral Şakir",
+     "start": "2026-12-31T00:05:00+00:00",
+     "stop": "2026-12-31T00:15:00+00:00"
+    },
+    {
+     "title": "Kral Şakir",
+     "start": "2026-12-31T00:15:00+00:00",
+     "stop": "2026-12-31T00:30:00+00:00"
+    },
+    {
+     "title": "Kral Şakir",
+     "start": "2026-12-31T00:30:00+00:00",
+     "stop": "2026-12-31T00:40:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -6067,9 +6117,57 @@
      "title": "Courage the Cowardly Dog",
      "start": "2026-12-31T22:00:00+00:00",
      "stop": "2026-12-31T22:30:00+00:00"
+    },
+    {
+     "title": "Courage the Cowardly Dog",
+     "start": "2026-12-31T22:30:00+00:00",
+     "stop": "2026-12-31T23:00:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
+  },
+  {
+   "sbx_id": "sbx_cartoonito",
+   "name": "Cartoonito",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Dino Ranch",
+     "start": "2026-12-30T23:00:00+00:00",
+     "stop": "2026-12-30T23:10:00+00:00"
+    },
+    {
+     "title": "Sam Il Pompiere",
+     "start": "2026-12-30T23:10:00+00:00",
+     "stop": "2026-12-30T23:20:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/6vYWCD0.png"
+  },
+  {
+   "sbx_id": "sbx_cartoonito_2",
+   "name": "Cartoonito",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2026-12-30T23:05:00+00:00",
+     "stop": "2026-12-30T23:20:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2026-12-30T23:20:00+00:00",
+     "stop": "2026-12-30T23:35:00+00:00"
+    },
+    {
+     "title": "Grizzy und die Lemminge",
+     "start": "2026-12-30T23:40:00+00:00",
+     "stop": "2026-12-30T23:50:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/6vYWCD0.png"
   },
   {
    "sbx_id": "sbx_cartoonito_3",
@@ -8918,6 +9016,16 @@
      "title": "Prenses Sofia: Sihirli Arkadaşlar",
      "start": "2026-12-31T07:48:00+00:00",
      "stop": "2026-12-31T08:01:00+00:00"
+    },
+    {
+     "title": "Süper Kediler",
+     "start": "2026-12-31T08:01:00+00:00",
+     "stop": "2026-12-31T08:31:00+00:00"
+    },
+    {
+     "title": "Prenses Sofia: Sihirli Arkadaşlar",
+     "start": "2026-12-31T08:31:00+00:00",
+     "stop": "2026-12-31T08:55:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/330px-2022_Disney_Channel_logo.svg.png"
@@ -24585,6 +24693,16 @@
      "title": "Monster Loving Maniacs",
      "start": "2026-12-31T20:40:00+00:00",
      "stop": "2026-12-31T20:55:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2026-12-31T20:55:00+00:00",
+     "stop": "2026-12-31T21:05:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2026-12-31T21:05:00+00:00",
+     "stop": "2026-12-31T21:15:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/E84jnP8.png"
@@ -25091,6 +25209,25 @@
     }
    ],
    "logo": "https://i.imgur.com/E84jnP8.png"
+  },
+  {
+   "sbx_id": "sbx_nickelodeon_junior_2",
+   "name": "Nickelodeon Junior",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Deer Squad : Les Super-cerfs",
+     "start": "2026-12-30T23:22:00+00:00",
+     "stop": "2026-12-30T23:47:00+00:00"
+    },
+    {
+     "title": "Bubulle Guppies",
+     "start": "2026-12-30T23:47:00+00:00",
+     "stop": "2026-12-31T00:11:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nickelodeon_Junior.png/960px-Nickelodeon_Junior.png"
   },
   {
    "sbx_id": "sbx_nickelodeon_teen",

@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-29T09:41:02.734076+00:00",
+ "source_generated_at": "2026-12-29T10:31:11.027959+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -9406,6 +9406,16 @@
      "title": "Dora",
      "start": "2027-01-01T00:55:00+00:00",
      "stop": "2027-01-01T01:15:00+00:00"
+    },
+    {
+     "title": "Dora",
+     "start": "2027-01-01T01:15:00+00:00",
+     "stop": "2027-01-01T01:35:00+00:00"
+    },
+    {
+     "title": "Die Abenteuer von Kid Danger",
+     "start": "2027-01-01T01:35:00+00:00",
+     "stop": "2027-01-01T02:00:00+00:00"
     }
    ],
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png"
