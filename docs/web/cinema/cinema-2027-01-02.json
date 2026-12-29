@@ -1,7 +1,7 @@
 {
  "date": "2027-01-02",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-29T16:31:28.399666+00:00",
+ "source_generated_at": "2026-12-29T19:31:22.522762+00:00",
  "channels": [
   {
    "sbx_id": "sbx_fmacthd_v_film_action",
@@ -30,6 +30,20 @@
     }
    ],
    "logo": "https://i.imgur.com/ga6EOsb.png"
+  },
+  {
+   "sbx_id": "sbx_en_aflam",
+   "name": "Aflam",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Alashan Rabbena Yehebbak",
+     "start": "2027-01-01T23:13:50+00:00",
+     "stop": "2027-01-01T23:59:59+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/cTLj7Yt.png"
   },
   {
    "sbx_id": "sbx_al_nahar_noor",
@@ -133,6 +147,34 @@
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png"
+  },
+  {
+   "sbx_id": "sbx_canal_cinema",
+   "name": "Canal+ Cinéma",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Tornado",
+     "start": "2027-01-01T23:54:00+00:00",
+     "stop": "2027-01-02T01:27:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/fvPoNEa.jpeg"
+  },
+  {
+   "sbx_id": "sbx_disney_channel_2",
+   "name": "Disney Channel",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Der unglaubliche Dr. Pol",
+     "start": "2027-01-01T23:10:00+00:00",
+     "stop": "2027-01-02T00:05:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/330px-2022_Disney_Channel_logo.svg.png"
   },
   {
    "sbx_id": "sbx_el_fadjrdrama_dz",
@@ -757,6 +799,61 @@
    "logo": "https://i.imgur.com/9JH6JSc.png"
   },
   {
+   "sbx_id": "sbx_sky_cinema_action_2",
+   "name": "Sky Cinema Action HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Alone – Du kannst nicht entkommen",
+     "start": "2027-01-01T23:05:00+00:00",
+     "stop": "2027-01-02T00:45:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sky_Cinema_Action_-_Logo_2021.svg/960px-Sky_Cinema_Action_-_Logo_2021.svg.png"
+  },
+  {
+   "sbx_id": "sbx_sky_cinema_classics",
+   "name": "Sky Cinema Classics HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Zwei Missionare",
+     "start": "2027-01-01T23:25:00+00:00",
+     "stop": "2027-01-02T00:55:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Sky_Cinema_Classics_DE_Logo_2020.svg/960px-Sky_Cinema_Classics_DE_Logo_2020.svg.png"
+  },
+  {
+   "sbx_id": "sbx_sky_cinema_highlights",
+   "name": "Sky Cinema Highlights HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Terminator: Genisys",
+     "start": "2027-01-01T23:40:00+00:00",
+     "stop": "2027-01-02T01:45:00+00:00"
+    }
+   ]
+  },
+  {
+   "sbx_id": "sbx_sky_cinema_premiere",
+   "name": "Sky Cinema Premiere HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Bad Cop",
+     "start": "2027-01-01T23:55:00+00:00",
+     "stop": "2027-01-02T01:35:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/Di39qLn.png"
+  },
+  {
    "sbx_id": "sbx_sky_movies_action",
    "name": "Sky Movies Action",
    "arabic": false,
@@ -852,6 +949,20 @@
     }
    ],
    "logo": "https://i.imgur.com/ga6EOsb.png"
+  },
+  {
+   "sbx_id": "sbx_warner_tv_film",
+   "name": "Warner TV Film",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Die Stunde der Patrioten",
+     "start": "2027-01-01T23:05:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/U3PCFFJ.png"
   },
   {
    "sbx_id": "sbx_en_zee_aflam_live",

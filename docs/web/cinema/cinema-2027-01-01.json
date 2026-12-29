@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-29T16:31:28.399666+00:00",
+ "source_generated_at": "2026-12-29T19:31:22.522762+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -512,28 +512,78 @@
    "programmes": [
     {
      "title": "Alzheimer's",
-     "start": "2026-12-31T23:29:45+00:00",
+     "start": "2026-12-31T23:25:37+00:00",
      "stop": "2026-12-31T23:59:59+00:00"
     },
     {
      "title": "Alzheimer's",
      "start": "2027-01-01T00:00:00+00:00",
-     "stop": "2027-01-01T01:25:05+00:00"
+     "stop": "2027-01-01T01:20:57+00:00"
     },
     {
      "title": "Hob Ela Al Abad",
-     "start": "2027-01-01T01:25:05+00:00",
-     "stop": "2027-01-01T03:21:26+00:00"
+     "start": "2027-01-01T01:20:57+00:00",
+     "stop": "2027-01-01T03:17:18+00:00"
     },
     {
      "title": "Lailet Soqout Baghdad",
-     "start": "2027-01-01T03:21:26+00:00",
-     "stop": "2027-01-01T05:11:46+00:00"
+     "start": "2027-01-01T03:17:18+00:00",
+     "stop": "2027-01-01T05:07:39+00:00"
     },
     {
      "title": "Anakeed",
-     "start": "2027-01-01T05:11:46+00:00",
-     "stop": "2027-01-01T06:08:07+00:00"
+     "start": "2027-01-01T05:07:39+00:00",
+     "stop": "2027-01-01T06:04:00+00:00"
+    },
+    {
+     "title": "Alashan Rabbena Yehebbak",
+     "start": "2027-01-01T06:04:00+00:00",
+     "stop": "2027-01-01T07:46:35+00:00"
+    },
+    {
+     "title": "In Adat Fahiya Lak",
+     "start": "2027-01-01T07:46:35+00:00",
+     "stop": "2027-01-01T09:37:22+00:00"
+    },
+    {
+     "title": "El Ragol El Abyad El Motawassit",
+     "start": "2027-01-01T09:37:22+00:00",
+     "stop": "2027-01-01T11:32:33+00:00"
+    },
+    {
+     "title": "Anakeed",
+     "start": "2027-01-01T11:32:33+00:00",
+     "stop": "2027-01-01T12:31:30+00:00"
+    },
+    {
+     "title": "Li Ajlina",
+     "start": "2027-01-01T12:31:30+00:00",
+     "stop": "2027-01-01T14:38:54+00:00"
+    },
+    {
+     "title": "Alashan Rabbena Yehebbak",
+     "start": "2027-01-01T14:38:54+00:00",
+     "stop": "2027-01-01T16:21:30+00:00"
+    },
+    {
+     "title": "In Adat Fahiya Lak",
+     "start": "2027-01-01T16:21:30+00:00",
+     "stop": "2027-01-01T18:12:17+00:00"
+    },
+    {
+     "title": "El Ragol El Abyad El Motawassit",
+     "start": "2027-01-01T18:12:17+00:00",
+     "stop": "2027-01-01T20:07:28+00:00"
+    },
+    {
+     "title": "Anakeed",
+     "start": "2027-01-01T20:07:28+00:00",
+     "stop": "2027-01-01T21:06:25+00:00"
+    },
+    {
+     "title": "Li Ajlina",
+     "start": "2027-01-01T21:06:25+00:00",
+     "stop": "2027-01-01T23:13:50+00:00"
     }
    ],
    "logo": "https://i.imgur.com/cTLj7Yt.png"
@@ -1963,6 +2013,25 @@
    "logo": "https://i.imgur.com/bEMUpHZ.png"
   },
   {
+   "sbx_id": "sbx_boomerang",
+   "name": "Boomerang",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Tom & Jerry",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2026-12-31T23:10:00+00:00"
+    },
+    {
+     "title": "Tom & Jerry",
+     "start": "2026-12-31T23:10:00+00:00",
+     "stop": "2026-12-31T23:20:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
+  },
+  {
    "sbx_id": "sbx_boomerang_3",
    "name": "Boomerang HD",
    "arabic": false,
@@ -2048,6 +2117,90 @@
      "stop": "2027-01-02T00:30:00+00:00"
     }
    ]
+  },
+  {
+   "sbx_id": "sbx_btv_cinema",
+   "name": "bTV Cinema",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Лански",
+     "start": "2027-01-01T01:15:00+00:00",
+     "stop": "2027-01-01T03:45:00+00:00"
+    },
+    {
+     "title": "На фокус",
+     "start": "2027-01-01T03:45:00+00:00",
+     "stop": "2027-01-01T04:00:00+00:00"
+    },
+    {
+     "title": "От местопрестъплението",
+     "start": "2027-01-01T04:00:00+00:00",
+     "stop": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "title": "От местопрестъплението",
+     "start": "2027-01-01T05:00:00+00:00",
+     "stop": "2027-01-01T06:00:00+00:00"
+    },
+    {
+     "title": "Клюки",
+     "start": "2027-01-01T06:00:00+00:00",
+     "stop": "2027-01-01T07:45:00+00:00"
+    },
+    {
+     "title": "На фокус",
+     "start": "2027-01-01T07:45:00+00:00",
+     "stop": "2027-01-01T08:00:00+00:00"
+    },
+    {
+     "title": "От местопрестъплението",
+     "start": "2027-01-01T08:00:00+00:00",
+     "stop": "2027-01-01T09:00:00+00:00"
+    },
+    {
+     "title": "От местопрестъплението",
+     "start": "2027-01-01T09:00:00+00:00",
+     "stop": "2027-01-01T10:00:00+00:00"
+    },
+    {
+     "title": "На фокус",
+     "start": "2027-01-01T10:00:00+00:00",
+     "stop": "2027-01-01T10:15:00+00:00"
+    },
+    {
+     "title": "Конг: Островът на черепа",
+     "start": "2027-01-01T10:15:00+00:00",
+     "stop": "2027-01-01T12:30:00+00:00"
+    },
+    {
+     "title": "От местопрестъплението",
+     "start": "2027-01-01T12:30:00+00:00",
+     "stop": "2027-01-01T13:30:00+00:00"
+    },
+    {
+     "title": "От местопрестъплението",
+     "start": "2027-01-01T13:30:00+00:00",
+     "stop": "2027-01-01T17:00:00+00:00"
+    },
+    {
+     "title": "От местопрестъплението",
+     "start": "2027-01-01T17:00:00+00:00",
+     "stop": "2027-01-01T18:00:00+00:00"
+    },
+    {
+     "title": "От местопрестъплението",
+     "start": "2027-01-01T18:00:00+00:00",
+     "stop": "2027-01-01T19:00:00+00:00"
+    },
+    {
+     "title": "Кучето",
+     "start": "2027-01-01T19:00:00+00:00",
+     "stop": "2027-01-01T21:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/uV81rS4.png"
   },
   {
    "sbx_id": "sbx_canal_amc_series_mexico",
@@ -2953,6 +3106,56 @@
      "title": "Fin des programmes",
      "start": "2027-01-01T03:15:00+00:00",
      "stop": "2027-01-01T05:43:00+00:00"
+    },
+    {
+     "title": "Triple 9",
+     "start": "2027-01-01T05:43:00+00:00",
+     "stop": "2027-01-01T07:35:00+00:00"
+    },
+    {
+     "title": "Wardriver",
+     "start": "2027-01-01T07:35:00+00:00",
+     "stop": "2027-01-01T09:06:00+00:00"
+    },
+    {
+     "title": "Mikaela",
+     "start": "2027-01-01T09:06:00+00:00",
+     "stop": "2027-01-01T10:35:00+00:00"
+    },
+    {
+     "title": "Hold Ups",
+     "start": "2027-01-01T10:35:00+00:00",
+     "stop": "2027-01-01T12:13:00+00:00"
+    },
+    {
+     "title": "Pour l'éternité",
+     "start": "2027-01-01T12:13:00+00:00",
+     "stop": "2027-01-01T14:04:00+00:00"
+    },
+    {
+     "title": "Regretting You",
+     "start": "2027-01-01T14:04:00+00:00",
+     "stop": "2027-01-01T15:57:00+00:00"
+    },
+    {
+     "title": "Reminders of Him",
+     "start": "2027-01-01T15:57:00+00:00",
+     "stop": "2027-01-01T17:48:00+00:00"
+    },
+    {
+     "title": "\"Hurlevent\"",
+     "start": "2027-01-01T17:48:00+00:00",
+     "stop": "2027-01-01T20:00:00+00:00"
+    },
+    {
+     "title": "Un braquage d'exception",
+     "start": "2027-01-01T20:00:00+00:00",
+     "stop": "2027-01-01T21:36:00+00:00"
+    },
+    {
+     "title": "The Shadow's Edge",
+     "start": "2027-01-01T21:36:00+00:00",
+     "stop": "2027-01-01T23:54:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/fvPoNEa.jpeg"
@@ -3431,6 +3634,153 @@
    "logo": "https://i.imgur.com/zN8mfDR.png"
   },
   {
+   "sbx_id": "sbx_cinema_tv",
+   "name": "Cinema TV",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Uglađeni huligan",
+     "start": "2027-01-01T09:00:00+00:00",
+     "stop": "2027-01-01T10:20:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/brnGBxu.png"
+  },
+  {
+   "sbx_id": "sbx_cinemania",
+   "name": "Cinemania",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Уловен от приливите",
+     "start": "2027-01-01T00:00:00+00:00",
+     "stop": "2027-01-01T02:00:00+00:00"
+    },
+    {
+     "title": "Карнавалът свърши",
+     "start": "2027-01-01T02:00:00+00:00",
+     "stop": "2027-01-01T04:00:00+00:00"
+    },
+    {
+     "title": "Един обикновен случай",
+     "start": "2027-01-01T04:00:00+00:00",
+     "stop": "2027-01-01T06:00:00+00:00"
+    },
+    {
+     "title": "Какво знае Мариеле",
+     "start": "2027-01-01T06:00:00+00:00",
+     "stop": "2027-01-01T08:00:00+00:00"
+    },
+    {
+     "title": "В пустинята няма сянка",
+     "start": "2027-01-01T08:00:00+00:00",
+     "stop": "2027-01-01T10:00:00+00:00"
+    },
+    {
+     "title": "Синдикалистката",
+     "start": "2027-01-01T10:00:00+00:00",
+     "stop": "2027-01-01T12:00:00+00:00"
+    },
+    {
+     "title": "Предопределение",
+     "start": "2027-01-01T12:00:00+00:00",
+     "stop": "2027-01-01T14:00:00+00:00"
+    },
+    {
+     "title": "От Африка с любов",
+     "start": "2027-01-01T14:00:00+00:00",
+     "stop": "2027-01-01T16:00:00+00:00"
+    },
+    {
+     "title": "Новата играчка",
+     "start": "2027-01-01T16:00:00+00:00",
+     "stop": "2027-01-01T18:00:00+00:00"
+    },
+    {
+     "title": "Престъплението е мое",
+     "start": "2027-01-01T18:00:00+00:00",
+     "stop": "2027-01-01T20:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/Gl5Ds3O.png"
+  },
+  {
+   "sbx_id": "sbx_cinemax_4",
+   "name": "Cinemax",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "A Sólyom végveszélyben<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2026-12-31T23:47:00+00:00",
+     "stop": "2027-01-01T02:10:00+00:00"
+    },
+    {
+     "title": "A tenger sója<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T02:10:00+00:00",
+     "stop": "2027-01-01T02:30:00+00:00"
+    },
+    {
+     "title": "Esőember<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T02:30:00+00:00",
+     "stop": "2027-01-01T05:01:00+00:00"
+    },
+    {
+     "title": "Köln 75<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T05:01:00+00:00",
+     "stop": "2027-01-01T06:55:00+00:00"
+    },
+    {
+     "title": "Dunkirk<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T06:55:00+00:00",
+     "stop": "2027-01-01T08:45:00+00:00"
+    },
+    {
+     "title": "Omaha<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T08:45:00+00:00",
+     "stop": "2027-01-01T10:10:00+00:00"
+    },
+    {
+     "title": "Míg a jackpot el nem választ<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T10:10:00+00:00",
+     "stop": "2027-01-01T11:50:00+00:00"
+    },
+    {
+     "title": "Szomszéd<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T11:50:00+00:00",
+     "stop": "2027-01-01T13:25:00+00:00"
+    },
+    {
+     "title": "Gettómilliomos<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T13:25:00+00:00",
+     "stop": "2027-01-01T15:25:00+00:00"
+    },
+    {
+     "title": "Dunkirk<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T15:25:00+00:00",
+     "stop": "2027-01-01T17:15:00+00:00"
+    },
+    {
+     "title": "Whiplash<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T17:15:00+00:00",
+     "stop": "2027-01-01T19:01:00+00:00"
+    },
+    {
+     "title": "Ponyvaregény<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T19:01:00+00:00",
+     "stop": "2027-01-01T21:32:00+00:00"
+    },
+    {
+     "title": "A kukkolók<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T21:32:00+00:00",
+     "stop": "2027-01-01T23:25:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/cZWoJWD.png"
+  },
+  {
    "sbx_id": "sbx_cinemax_7",
    "name": "CineMAX",
    "arabic": false,
@@ -3592,6 +3942,80 @@
    "logo": "https://i.imgur.com/cZWoJWD.png"
   },
   {
+   "sbx_id": "sbx_cinemax_2_4",
+   "name": "Cinemax 2",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Mechanikus narancs (Feliratos változat)<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T00:25:00+00:00",
+     "stop": "2027-01-01T02:40:00+00:00"
+    },
+    {
+     "title": "Hurikán<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T02:40:00+00:00",
+     "stop": "2027-01-01T02:55:00+00:00"
+    },
+    {
+     "title": "Nincs lehetetlen<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T02:55:00+00:00",
+     "stop": "2027-01-01T05:01:00+00:00"
+    },
+    {
+     "title": "CJ7 - A kis zöld látogató<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T05:01:00+00:00",
+     "stop": "2027-01-01T06:30:00+00:00"
+    },
+    {
+     "title": "Ki nevel a végén?<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T06:30:00+00:00",
+     "stop": "2027-01-01T08:15:00+00:00"
+    },
+    {
+     "title": "A kismenő<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T08:15:00+00:00",
+     "stop": "2027-01-01T09:50:00+00:00"
+    },
+    {
+     "title": "Séta az ördöggel<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T09:50:00+00:00",
+     "stop": "2027-01-01T11:15:00+00:00"
+    },
+    {
+     "title": "Nincs lehetetlen<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T11:15:00+00:00",
+     "stop": "2027-01-01T13:20:00+00:00"
+    },
+    {
+     "title": "Örömjárgány<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T13:20:00+00:00",
+     "stop": "2027-01-01T15:10:00+00:00"
+    },
+    {
+     "title": "Ki nevel a végén?<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T15:10:00+00:00",
+     "stop": "2027-01-01T16:55:00+00:00"
+    },
+    {
+     "title": "2012<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T16:55:00+00:00",
+     "stop": "2027-01-01T19:30:00+00:00"
+    },
+    {
+     "title": "Mad Max - A harag útja<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T19:30:00+00:00",
+     "stop": "2027-01-01T21:30:00+00:00"
+    },
+    {
+     "title": "Csillagok között<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T21:30:00+00:00",
+     "stop": "2027-01-02T00:15:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png"
+  },
+  {
    "sbx_id": "sbx_cinemax_2_7",
    "name": "Cinemax 2",
    "arabic": false,
@@ -3728,6 +4152,55 @@
      "title": "De neoprit",
      "start": "2027-01-01T02:55:00+00:00",
      "stop": "2027-01-01T04:59:59+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png"
+  },
+  {
+   "sbx_id": "sbx_cinemax_2_hd_bih",
+   "name": "Cinemax 2 HD (BIH)",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Paklena naranča",
+     "start": "2027-01-01T00:25:00+00:00",
+     "stop": "2027-01-01T02:40:00+00:00"
+    },
+    {
+     "title": "Hurikán",
+     "start": "2027-01-01T02:40:00+00:00",
+     "stop": "2027-01-01T02:55:00+00:00"
+    },
+    {
+     "title": "Nezaustavljiv",
+     "start": "2027-01-01T02:55:00+00:00",
+     "stop": "2027-01-01T05:01:00+00:00"
+    },
+    {
+     "title": "CJ7 - Mali zeleni",
+     "start": "2027-01-01T05:01:00+00:00",
+     "stop": "2027-01-01T06:30:00+00:00"
+    },
+    {
+     "title": "Bijes pod kontrolom",
+     "start": "2027-01-01T06:30:00+00:00",
+     "stop": "2027-01-01T08:15:00+00:00"
+    },
+    {
+     "title": "Slučajni milijunaš",
+     "start": "2027-01-01T08:15:00+00:00",
+     "stop": "2027-01-01T09:50:00+00:00"
+    },
+    {
+     "title": "Pod ruku s vragom",
+     "start": "2027-01-01T09:50:00+00:00",
+     "stop": "2027-01-01T11:15:00+00:00"
+    },
+    {
+     "title": "Nezaustavljiv",
+     "start": "2027-01-01T11:15:00+00:00",
+     "stop": "2027-01-01T13:20:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png"
@@ -3942,6 +4415,60 @@
      "title": "Eliberarea găinilor",
      "start": "2027-01-01T04:40:00+00:00",
      "stop": "2027-01-01T04:59:59+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/cZWoJWD.png"
+  },
+  {
+   "sbx_id": "sbx_cinemax_hd_bih",
+   "name": "Cinemax HD (BIH)",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Pad crnog jastreba",
+     "start": "2026-12-31T23:47:00+00:00",
+     "stop": "2027-01-01T02:10:00+00:00"
+    },
+    {
+     "title": "Morska sol",
+     "start": "2027-01-01T02:10:00+00:00",
+     "stop": "2027-01-01T02:30:00+00:00"
+    },
+    {
+     "title": "Kišni čovjek",
+     "start": "2027-01-01T02:30:00+00:00",
+     "stop": "2027-01-01T04:40:00+00:00"
+    },
+    {
+     "title": "Oslobodite kokoši",
+     "start": "2027-01-01T04:40:00+00:00",
+     "stop": "2027-01-01T05:01:00+00:00"
+    },
+    {
+     "title": "Köln 75",
+     "start": "2027-01-01T05:01:00+00:00",
+     "stop": "2027-01-01T06:55:00+00:00"
+    },
+    {
+     "title": "Denkerk",
+     "start": "2027-01-01T06:55:00+00:00",
+     "stop": "2027-01-01T08:45:00+00:00"
+    },
+    {
+     "title": "Omaha",
+     "start": "2027-01-01T08:45:00+00:00",
+     "stop": "2027-01-01T10:10:00+00:00"
+    },
+    {
+     "title": "Dok nas jackpot ne rastavi",
+     "start": "2027-01-01T10:10:00+00:00",
+     "stop": "2027-01-01T11:50:00+00:00"
+    },
+    {
+     "title": "Zajedljivi susjed",
+     "start": "2027-01-01T11:50:00+00:00",
+     "stop": "2027-01-01T13:25:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/cZWoJWD.png"
@@ -4314,8 +4841,168 @@
    "programmes": [
     {
      "title": "Der unglaubliche Dr. Pol",
-     "start": "2026-12-31T23:00:00+00:00",
-     "stop": "2027-01-01T00:00:00+00:00"
+     "start": "2026-12-31T23:10:00+00:00",
+     "stop": "2027-01-01T00:10:00+00:00"
+    },
+    {
+     "title": "Alice in der Wunderland-Bäckerei",
+     "start": "2027-01-01T04:45:00+00:00",
+     "stop": "2027-01-01T05:10:00+00:00"
+    },
+    {
+     "title": "Micky Maus Wunderhaus+",
+     "start": "2027-01-01T05:10:00+00:00",
+     "stop": "2027-01-01T05:30:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-01T05:30:00+00:00",
+     "stop": "2027-01-01T05:40:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-01T06:00:00+00:00",
+     "stop": "2027-01-01T06:10:00+00:00"
+    },
+    {
+     "title": "Iron Man und seine fantastischen Freunde",
+     "start": "2027-01-01T06:15:00+00:00",
+     "stop": "2027-01-01T06:35:00+00:00"
+    },
+    {
+     "title": "Iron Man und seine fantastischen Freunde",
+     "start": "2027-01-01T06:35:00+00:00",
+     "stop": "2027-01-01T06:50:00+00:00"
+    },
+    {
+     "title": "Sofia die Erste: Königliche Zauberschule",
+     "start": "2027-01-01T06:50:00+00:00",
+     "stop": "2027-01-01T07:10:00+00:00"
+    },
+    {
+     "title": "Magicampers",
+     "start": "2027-01-01T07:10:00+00:00",
+     "stop": "2027-01-01T07:30:00+00:00"
+    },
+    {
+     "title": "Ein Königreich für ein Lama 2 – Kronks großes Abenteuer",
+     "start": "2027-01-01T07:30:00+00:00",
+     "stop": "2027-01-01T08:35:00+00:00"
+    },
+    {
+     "title": "Phineas und Ferb: Quer durch die 2. Dimension",
+     "start": "2027-01-01T08:35:00+00:00",
+     "stop": "2027-01-01T09:50:00+00:00"
+    },
+    {
+     "title": "Phineas und Ferb: Star Wars",
+     "start": "2027-01-01T09:50:00+00:00",
+     "stop": "2027-01-01T10:35:00+00:00"
+    },
+    {
+     "title": "Phineas und Ferb",
+     "start": "2027-01-01T10:35:00+00:00",
+     "stop": "2027-01-01T11:00:00+00:00"
+    },
+    {
+     "title": "Phineas und Ferb",
+     "start": "2027-01-01T11:00:00+00:00",
+     "stop": "2027-01-01T11:20:00+00:00"
+    },
+    {
+     "title": "Phineas und Ferb",
+     "start": "2027-01-01T11:20:00+00:00",
+     "stop": "2027-01-01T11:40:00+00:00"
+    },
+    {
+     "title": "Phineas und Ferb",
+     "start": "2027-01-01T11:40:00+00:00",
+     "stop": "2027-01-01T12:00:00+00:00"
+    },
+    {
+     "title": "Phineas und Ferb",
+     "start": "2027-01-01T12:00:00+00:00",
+     "stop": "2027-01-01T12:20:00+00:00"
+    },
+    {
+     "title": "Phineas und Ferb",
+     "start": "2027-01-01T12:20:00+00:00",
+     "stop": "2027-01-01T12:35:00+00:00"
+    },
+    {
+     "title": "Phineas und Ferb: Mission Marvel",
+     "start": "2027-01-01T12:35:00+00:00",
+     "stop": "2027-01-01T13:20:00+00:00"
+    },
+    {
+     "title": "Schlimmer geht's immer mit Milo Murphy",
+     "start": "2027-01-01T13:20:00+00:00",
+     "stop": "2027-01-01T14:05:00+00:00"
+    },
+    {
+     "title": "Schlimmer geht's immer mit Milo Murphy",
+     "start": "2027-01-01T14:05:00+00:00",
+     "stop": "2027-01-01T14:30:00+00:00"
+    },
+    {
+     "title": "Schlimmer geht's immer mit Milo Murphy",
+     "start": "2027-01-01T14:30:00+00:00",
+     "stop": "2027-01-01T14:50:00+00:00"
+    },
+    {
+     "title": "Schlimmer geht's immer mit Milo Murphy",
+     "start": "2027-01-01T14:50:00+00:00",
+     "stop": "2027-01-01T15:15:00+00:00"
+    },
+    {
+     "title": "Schlimmer geht's immer mit Milo Murphy",
+     "start": "2027-01-01T15:15:00+00:00",
+     "stop": "2027-01-01T15:35:00+00:00"
+    },
+    {
+     "title": "Schlimmer geht's immer mit Milo Murphy",
+     "start": "2027-01-01T15:35:00+00:00",
+     "stop": "2027-01-01T16:00:00+00:00"
+    },
+    {
+     "title": "Schlimmer geht's immer mit Milo Murphy",
+     "start": "2027-01-01T16:00:00+00:00",
+     "stop": "2027-01-01T16:20:00+00:00"
+    },
+    {
+     "title": "Schlimmer geht's immer mit Milo Murphy",
+     "start": "2027-01-01T16:20:00+00:00",
+     "stop": "2027-01-01T16:30:00+00:00"
+    },
+    {
+     "title": "Schlimmer geht's immer mit Milo Murphy",
+     "start": "2027-01-01T16:30:00+00:00",
+     "stop": "2027-01-01T16:40:00+00:00"
+    },
+    {
+     "title": "DuckTales: Der Film – Jäger der verlorenen Lampe",
+     "start": "2027-01-01T16:40:00+00:00",
+     "stop": "2027-01-01T17:55:00+00:00"
+    },
+    {
+     "title": "Ein Königreich für ein Lama",
+     "start": "2027-01-01T17:55:00+00:00",
+     "stop": "2027-01-01T19:15:00+00:00"
+    },
+    {
+     "title": "Aristocats",
+     "start": "2027-01-01T19:15:00+00:00",
+     "stop": "2027-01-01T20:50:00+00:00"
+    },
+    {
+     "title": "Der König der Löwen 3 – Hakuna Matata",
+     "start": "2027-01-01T20:50:00+00:00",
+     "stop": "2027-01-01T22:15:00+00:00"
+    },
+    {
+     "title": "Der unglaubliche Dr. Pol",
+     "start": "2027-01-01T22:15:00+00:00",
+     "stop": "2027-01-01T23:10:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/330px-2022_Disney_Channel_logo.svg.png"
@@ -5002,6 +5689,95 @@
    "logo": "https://i.imgur.com/jaKRnzU.png"
   },
   {
+   "sbx_id": "sbx_film_cafe",
+   "name": "Film Café",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Az ördög ügyvédje",
+     "start": "2027-01-01T00:15:00+00:00",
+     "stop": "2027-01-01T02:35:00+00:00"
+    },
+    {
+     "title": "Ház az erdő mélyén<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T02:35:00+00:00",
+     "stop": "2027-01-01T04:05:00+00:00"
+    },
+    {
+     "title": "Close Up",
+     "start": "2027-01-01T04:05:00+00:00",
+     "stop": "2027-01-01T04:30:00+00:00"
+    },
+    {
+     "title": "Close Up",
+     "start": "2027-01-01T04:30:00+00:00",
+     "stop": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "title": "Zoom In",
+     "start": "2027-01-01T05:00:00+00:00",
+     "stop": "2027-01-01T05:10:00+00:00"
+    },
+    {
+     "title": "Close Up",
+     "start": "2027-01-01T05:15:00+00:00",
+     "stop": "2027-01-01T05:45:00+00:00"
+    },
+    {
+     "title": "Csonthülye 3.",
+     "start": "2027-01-01T05:45:00+00:00",
+     "stop": "2027-01-01T07:20:00+00:00"
+    },
+    {
+     "title": "Megtalálni a nagy Őt",
+     "start": "2027-01-01T07:20:00+00:00",
+     "stop": "2027-01-01T09:10:00+00:00"
+    },
+    {
+     "title": "Hanta-palinta",
+     "start": "2027-01-01T09:10:00+00:00",
+     "stop": "2027-01-01T11:00:00+00:00"
+    },
+    {
+     "title": "Édes kis semmiség",
+     "start": "2027-01-01T11:00:00+00:00",
+     "stop": "2027-01-01T12:25:00+00:00"
+    },
+    {
+     "title": "Szellemirtók",
+     "start": "2027-01-01T12:25:00+00:00",
+     "stop": "2027-01-01T14:20:00+00:00"
+    },
+    {
+     "title": "Átkozott boszorkák",
+     "start": "2027-01-01T14:20:00+00:00",
+     "stop": "2027-01-01T16:15:00+00:00"
+    },
+    {
+     "title": "Válótársak",
+     "start": "2027-01-01T16:15:00+00:00",
+     "stop": "2027-01-01T17:45:00+00:00"
+    },
+    {
+     "title": "Batman visszatér",
+     "start": "2027-01-01T17:45:00+00:00",
+     "stop": "2027-01-01T20:00:00+00:00"
+    },
+    {
+     "title": "Donnie Darko",
+     "start": "2027-01-01T20:00:00+00:00",
+     "stop": "2027-01-01T22:00:00+00:00"
+    },
+    {
+     "title": "Szüzet szüntess",
+     "start": "2027-01-01T22:00:00+00:00",
+     "stop": "2027-01-01T23:55:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/jaKRnzU.png"
+  },
+  {
    "sbx_id": "sbx_film_europe",
    "name": "Film Europe +",
    "arabic": false,
@@ -5169,6 +5945,105 @@
    "logo": "https://i.imgur.com/crhsomk.png"
   },
   {
+   "sbx_id": "sbx_film_mania",
+   "name": "Film Mánia",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Aljas nyolcas<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2026-12-31T23:10:00+00:00",
+     "stop": "2027-01-01T02:05:00+00:00"
+    },
+    {
+     "title": "Kísértethajó",
+     "start": "2027-01-01T02:05:00+00:00",
+     "stop": "2027-01-01T03:45:00+00:00"
+    },
+    {
+     "title": "Close Up<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T03:45:00+00:00",
+     "stop": "2027-01-01T04:10:00+00:00"
+    },
+    {
+     "title": "Close Up<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T04:10:00+00:00",
+     "stop": "2027-01-01T04:40:00+00:00"
+    },
+    {
+     "title": "Zoom In<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T04:40:00+00:00",
+     "stop": "2027-01-01T04:50:00+00:00"
+    },
+    {
+     "title": "Zoom In<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T04:50:00+00:00",
+     "stop": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "title": "Zoom In<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T05:00:00+00:00",
+     "stop": "2027-01-01T05:10:00+00:00"
+    },
+    {
+     "title": "Zoom In<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T05:10:00+00:00",
+     "stop": "2027-01-01T05:20:00+00:00"
+    },
+    {
+     "title": "Megtalálni a nagy Őt<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
+     "start": "2027-01-01T05:20:00+00:00",
+     "stop": "2027-01-01T07:10:00+00:00"
+    },
+    {
+     "title": "Rubinvörös<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T07:10:00+00:00",
+     "stop": "2027-01-01T09:25:00+00:00"
+    },
+    {
+     "title": "Velem vagy nélküled<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
+     "start": "2027-01-01T09:25:00+00:00",
+     "stop": "2027-01-01T11:10:00+00:00"
+    },
+    {
+     "title": "Bújj, bújj, ördög!<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T11:10:00+00:00",
+     "stop": "2027-01-01T12:40:00+00:00"
+    },
+    {
+     "title": "Éretlenek<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T12:40:00+00:00",
+     "stop": "2027-01-01T14:20:00+00:00"
+    },
+    {
+     "title": "Kongó<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T14:20:00+00:00",
+     "stop": "2027-01-01T16:15:00+00:00"
+    },
+    {
+     "title": "Szent György és a sárkány<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T16:15:00+00:00",
+     "stop": "2027-01-01T17:50:00+00:00"
+    },
+    {
+     "title": "Az éhezők viadala: A kiválasztott - 1. rész<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T17:50:00+00:00",
+     "stop": "2027-01-01T20:00:00+00:00"
+    },
+    {
+     "title": "Nincs bocsánat",
+     "start": "2027-01-01T20:00:00+00:00",
+     "stop": "2027-01-01T22:15:00+00:00"
+    },
+    {
+     "title": "Kísértethajó",
+     "start": "2027-01-01T22:15:00+00:00",
+     "stop": "2027-01-02T00:10:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/crhsomk.png"
+  },
+  {
    "sbx_id": "sbx_film_now",
    "name": "Film Now",
    "arabic": false,
@@ -5215,6 +6090,70 @@
     }
    ],
    "logo": "https://i.imgur.com/sSoRvGz.png"
+  },
+  {
+   "sbx_id": "sbx_film",
+   "name": "Film+",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Széttörve<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
+     "start": "2026-12-31T23:00:00+00:00",
+     "stop": "2027-01-01T01:05:00+00:00"
+    },
+    {
+     "title": "Füstölgő Ászok<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T01:05:00+00:00",
+     "stop": "2027-01-01T04:55:00+00:00"
+    },
+    {
+     "title": "Ámbár tanár úr<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T04:55:00+00:00",
+     "stop": "2027-01-01T06:40:00+00:00"
+    },
+    {
+     "title": "Féltesók<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T06:40:00+00:00",
+     "stop": "2027-01-01T08:30:00+00:00"
+    },
+    {
+     "title": "Elnökök<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T08:30:00+00:00",
+     "stop": "2027-01-01T10:25:00+00:00"
+    },
+    {
+     "title": "Zöld könyv<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T10:25:00+00:00",
+     "stop": "2027-01-01T12:50:00+00:00"
+    },
+    {
+     "title": "Reszkessetek, betörők!<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T12:50:00+00:00",
+     "stop": "2027-01-01T14:50:00+00:00"
+    },
+    {
+     "title": "Reszkessetek, betörők! 2.: Elveszve New Yorkban<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T14:50:00+00:00",
+     "stop": "2027-01-01T17:10:00+00:00"
+    },
+    {
+     "title": "Reszkessetek, betörők! 3.<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T17:10:00+00:00",
+     "stop": "2027-01-01T19:00:00+00:00"
+    },
+    {
+     "title": "Halálos iramban: Hobbs & Shaw<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T19:00:00+00:00",
+     "stop": "2027-01-01T21:25:00+00:00"
+    },
+    {
+     "title": "Morbius<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
+     "start": "2027-01-01T21:25:00+00:00",
+     "stop": "2027-01-01T23:20:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/OBYuY3S.png"
   },
   {
    "sbx_id": "sbx_film_hu",
@@ -5649,6 +6588,75 @@
    "logo": "https://i.imgur.com/Kn9LX8i.png"
   },
   {
+   "sbx_id": "sbx_film4_2",
+   "name": "Film4",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Szándék nélkül<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T00:40:00+00:00",
+     "stop": "2027-01-01T03:55:00+00:00"
+    },
+    {
+     "title": "A kelletlen herceg",
+     "start": "2027-01-01T03:55:00+00:00",
+     "stop": "2027-01-01T05:25:00+00:00"
+    },
+    {
+     "title": "Újra az irodában",
+     "start": "2027-01-01T05:25:00+00:00",
+     "stop": "2027-01-01T07:10:00+00:00"
+    },
+    {
+     "title": "A kelletlen herceg",
+     "start": "2027-01-01T07:10:00+00:00",
+     "stop": "2027-01-01T08:50:00+00:00"
+    },
+    {
+     "title": "Egy kalapnyi szerelem",
+     "start": "2027-01-01T08:50:00+00:00",
+     "stop": "2027-01-01T10:30:00+00:00"
+    },
+    {
+     "title": "Rendkívül csodás dolgok",
+     "start": "2027-01-01T10:30:00+00:00",
+     "stop": "2027-01-01T12:15:00+00:00"
+    },
+    {
+     "title": "A tökéletes társ",
+     "start": "2027-01-01T12:15:00+00:00",
+     "stop": "2027-01-01T13:55:00+00:00"
+    },
+    {
+     "title": "Egy kis hétköznapi dráma",
+     "start": "2027-01-01T13:55:00+00:00",
+     "stop": "2027-01-01T15:40:00+00:00"
+    },
+    {
+     "title": "Újra az irodában",
+     "start": "2027-01-01T15:40:00+00:00",
+     "stop": "2027-01-01T17:20:00+00:00"
+    },
+    {
+     "title": "A szerelem zarándokútján",
+     "start": "2027-01-01T17:20:00+00:00",
+     "stop": "2027-01-01T19:00:00+00:00"
+    },
+    {
+     "title": "A nyerő csapat",
+     "start": "2027-01-01T19:00:00+00:00",
+     "stop": "2027-01-01T20:45:00+00:00"
+    },
+    {
+     "title": "Rocketman<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T20:45:00+00:00",
+     "stop": "2027-01-01T23:00:00+00:00"
+    }
+   ],
+   "logo": "https://static.wikia.nocookie.net/logopedia/images/1/19/Film4_2026.svg/revision/latest?cb=20260903130958"
+  },
+  {
    "sbx_id": "sbx_film4_3",
    "name": "Film4",
    "arabic": false,
@@ -5746,6 +6754,80 @@
    "logo": "https://i.imgur.com/VyaslIY.png"
   },
   {
+   "sbx_id": "sbx_filmbox_3",
+   "name": "FilmBox",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Универсален войник 4: Денят на разплатата",
+     "start": "2027-01-01T00:00:00+00:00",
+     "stop": "2027-01-01T01:50:00+00:00"
+    },
+    {
+     "title": "Остров Джекил",
+     "start": "2027-01-01T01:50:00+00:00",
+     "stop": "2027-01-01T03:10:00+00:00"
+    },
+    {
+     "title": "Night Board",
+     "start": "2027-01-01T03:10:00+00:00",
+     "stop": "2027-01-01T04:10:00+00:00"
+    },
+    {
+     "title": "Професионална грешка",
+     "start": "2027-01-01T04:10:00+00:00",
+     "stop": "2027-01-01T05:45:00+00:00"
+    },
+    {
+     "title": "Последното състезание",
+     "start": "2027-01-01T05:45:00+00:00",
+     "stop": "2027-01-01T07:20:00+00:00"
+    },
+    {
+     "title": "Спасяването на Линкълн",
+     "start": "2027-01-01T07:20:00+00:00",
+     "stop": "2027-01-01T09:00:00+00:00"
+    },
+    {
+     "title": "Изумителна благодат",
+     "start": "2027-01-01T09:00:00+00:00",
+     "stop": "2027-01-01T10:30:00+00:00"
+    },
+    {
+     "title": "Два билета за Марс",
+     "start": "2027-01-01T10:30:00+00:00",
+     "stop": "2027-01-01T12:05:00+00:00"
+    },
+    {
+     "title": "Истинска усмивка",
+     "start": "2027-01-01T12:05:00+00:00",
+     "stop": "2027-01-01T13:30:00+00:00"
+    },
+    {
+     "title": "Маратонът",
+     "start": "2027-01-01T13:30:00+00:00",
+     "stop": "2027-01-01T15:20:00+00:00"
+    },
+    {
+     "title": "Приемлива жертва",
+     "start": "2027-01-01T15:20:00+00:00",
+     "stop": "2027-01-01T17:00:00+00:00"
+    },
+    {
+     "title": "Полето на изгубените обувки",
+     "start": "2027-01-01T17:00:00+00:00",
+     "stop": "2027-01-01T18:35:00+00:00"
+    },
+    {
+     "title": "Гуидо суперзвездата",
+     "start": "2027-01-01T18:35:00+00:00",
+     "stop": "2027-01-01T20:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/VyaslIY.png"
+  },
+  {
    "sbx_id": "sbx_filmbox_6",
    "name": "Filmbox",
    "arabic": false,
@@ -5837,6 +6919,85 @@
      "title": "Kosti Moje Sestre",
      "start": "2027-01-01T03:30:00+00:00",
      "stop": "2027-01-01T04:45:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ML7SlIW.png"
+  },
+  {
+   "sbx_id": "sbx_filmbox_extra_2",
+   "name": "FilmBox Extra HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Булевардът на спасението",
+     "start": "2027-01-01T00:30:00+00:00",
+     "stop": "2027-01-01T02:05:00+00:00"
+    },
+    {
+     "title": "Мухоловка",
+     "start": "2027-01-01T02:05:00+00:00",
+     "stop": "2027-01-01T03:30:00+00:00"
+    },
+    {
+     "title": "Сестрински останки",
+     "start": "2027-01-01T03:30:00+00:00",
+     "stop": "2027-01-01T04:45:00+00:00"
+    },
+    {
+     "title": "Pause",
+     "start": "2027-01-01T04:45:00+00:00",
+     "stop": "2027-01-01T05:05:00+00:00"
+    },
+    {
+     "title": "Адът на 63-та",
+     "start": "2027-01-01T05:05:00+00:00",
+     "stop": "2027-01-01T06:50:00+00:00"
+    },
+    {
+     "title": "Овчарка: Историята на едно куче-герой",
+     "start": "2027-01-01T06:50:00+00:00",
+     "stop": "2027-01-01T08:20:00+00:00"
+    },
+    {
+     "title": "Изгубената Коледа",
+     "start": "2027-01-01T08:20:00+00:00",
+     "stop": "2027-01-01T10:00:00+00:00"
+    },
+    {
+     "title": "Изкуплението на призрака",
+     "start": "2027-01-01T10:00:00+00:00",
+     "stop": "2027-01-01T11:50:00+00:00"
+    },
+    {
+     "title": "Последният шампион",
+     "start": "2027-01-01T11:50:00+00:00",
+     "stop": "2027-01-01T13:50:00+00:00"
+    },
+    {
+     "title": "Далечен квартал",
+     "start": "2027-01-01T13:50:00+00:00",
+     "stop": "2027-01-01T15:25:00+00:00"
+    },
+    {
+     "title": "В името на мечтите",
+     "start": "2027-01-01T15:25:00+00:00",
+     "stop": "2027-01-01T17:00:00+00:00"
+    },
+    {
+     "title": "Волна птица",
+     "start": "2027-01-01T17:00:00+00:00",
+     "stop": "2027-01-01T18:30:00+00:00"
+    },
+    {
+     "title": "Понякога винаги никога",
+     "start": "2027-01-01T18:30:00+00:00",
+     "stop": "2027-01-01T20:00:00+00:00"
+    },
+    {
+     "title": "Дяволското гърло",
+     "start": "2027-01-01T20:00:00+00:00",
+     "stop": "2027-01-01T20:50:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/ML7SlIW.png"
@@ -5948,6 +7109,100 @@
     }
    ],
    "logo": "https://i.imgur.com/ML7SlIW.png"
+  },
+  {
+   "sbx_id": "sbx_filmbox_family",
+   "name": "Filmbox Family",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Rabulejtő szerelem<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
+     "start": "2026-12-31T23:50:00+00:00",
+     "stop": "2027-01-01T01:10:00+00:00"
+    },
+    {
+     "title": "Night Board - Night Board<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T01:10:00+00:00",
+     "stop": "2027-01-01T05:05:00+00:00"
+    },
+    {
+     "title": "10 dolog, amit meg kell tennünk szakítás előtt<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T05:05:00+00:00",
+     "stop": "2027-01-01T06:20:00+00:00"
+    },
+    {
+     "title": "Minden út Rómába vezet<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T06:20:00+00:00",
+     "stop": "2027-01-01T07:50:00+00:00"
+    },
+    {
+     "title": "Eredeti Jonathan<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T07:50:00+00:00",
+     "stop": "2027-01-01T09:10:00+00:00"
+    },
+    {
+     "title": "Randizás lépésről lépésre",
+     "start": "2027-01-01T09:10:00+00:00",
+     "stop": "2027-01-01T10:40:00+00:00"
+    },
+    {
+     "title": "Brad helyzete<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T10:40:00+00:00",
+     "stop": "2027-01-01T12:20:00+00:00"
+    },
+    {
+     "title": "Egyél müzlit!<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T12:20:00+00:00",
+     "stop": "2027-01-01T13:50:00+00:00"
+    },
+    {
+     "title": "Üldözési mánia<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T13:50:00+00:00",
+     "stop": "2027-01-01T15:40:00+00:00"
+    },
+    {
+     "title": "Marmalade<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T15:40:00+00:00",
+     "stop": "2027-01-01T17:20:00+00:00"
+    },
+    {
+     "title": "The Goldbergs - 5. évad - A vezetés körforgása, újra<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T17:20:00+00:00",
+     "stop": "2027-01-01T17:45:00+00:00"
+    },
+    {
+     "title": "The Goldbergs - 5. évad - Az ősök nem értenek meg<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T17:45:00+00:00",
+     "stop": "2027-01-01T18:10:00+00:00"
+    },
+    {
+     "title": "The Goldbergs - 5. évad - Ki gyújtja a tüzet?<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T18:10:00+00:00",
+     "stop": "2027-01-01T18:35:00+00:00"
+    },
+    {
+     "title": "The Goldbergs - 5. évad - A Goldberg-lányok<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T18:35:00+00:00",
+     "stop": "2027-01-01T19:00:00+00:00"
+    },
+    {
+     "title": "Kecskebűvölők<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
+     "start": "2027-01-01T19:00:00+00:00",
+     "stop": "2027-01-01T20:30:00+00:00"
+    },
+    {
+     "title": "Nincs Helsing - Rémes Film<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
+     "start": "2027-01-01T20:30:00+00:00",
+     "stop": "2027-01-01T22:00:00+00:00"
+    },
+    {
+     "title": "Már megint kidobtak<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T22:00:00+00:00",
+     "stop": "2027-01-01T23:35:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/CGFyAyc.png"
   },
   {
    "sbx_id": "sbx_filmbox_family_2",
@@ -6091,80 +7346,6 @@
     }
    ],
    "logo": "https://i.imgur.com/CGFyAyc.png"
-  },
-  {
-   "sbx_id": "sbx_filmbox",
-   "name": "FILMBOX HD",
-   "arabic": false,
-   "category": "movie",
-   "programmes": [
-    {
-     "title": "Adam Asmaca",
-     "start": "2027-01-01T00:25:00+00:00",
-     "stop": "2027-01-01T02:05:00+00:00"
-    },
-    {
-     "title": "Koruma",
-     "start": "2027-01-01T02:05:00+00:00",
-     "stop": "2027-01-01T03:40:00+00:00"
-    },
-    {
-     "title": "Kayıp 10 Dakika",
-     "start": "2027-01-01T03:40:00+00:00",
-     "stop": "2027-01-01T05:15:00+00:00"
-    },
-    {
-     "title": "Mektup Yazarı",
-     "start": "2027-01-01T05:15:00+00:00",
-     "stop": "2027-01-01T06:40:00+00:00"
-    },
-    {
-     "title": "Aslan Çocuk",
-     "start": "2027-01-01T06:40:00+00:00",
-     "stop": "2027-01-01T07:55:00+00:00"
-    },
-    {
-     "title": "Max Cloud",
-     "start": "2027-01-01T07:55:00+00:00",
-     "stop": "2027-01-01T09:20:00+00:00"
-    },
-    {
-     "title": "Yılbaşı Postası",
-     "start": "2027-01-01T09:20:00+00:00",
-     "stop": "2027-01-01T10:50:00+00:00"
-    },
-    {
-     "title": "Vur Emri",
-     "start": "2027-01-01T10:50:00+00:00",
-     "stop": "2027-01-01T12:55:00+00:00"
-    },
-    {
-     "title": "Son Vuruş",
-     "start": "2027-01-01T12:55:00+00:00",
-     "stop": "2027-01-01T14:40:00+00:00"
-    },
-    {
-     "title": "Sarhoş Ebeveynler",
-     "start": "2027-01-01T14:40:00+00:00",
-     "stop": "2027-01-01T16:15:00+00:00"
-    },
-    {
-     "title": "Her Şey Her Yerde Aynı Anda",
-     "start": "2027-01-01T16:15:00+00:00",
-     "stop": "2027-01-01T18:30:00+00:00"
-    },
-    {
-     "title": "Parasite",
-     "start": "2027-01-01T18:30:00+00:00",
-     "stop": "2027-01-01T20:35:00+00:00"
-    },
-    {
-     "title": "Soldato",
-     "start": "2027-01-01T20:35:00+00:00",
-     "stop": "2027-01-01T22:35:00+00:00"
-    }
-   ],
-   "logo": "https://i.imgur.com/VyaslIY.png"
   },
   {
    "sbx_id": "sbx_filmbox_5",
@@ -6377,6 +7558,312 @@
     }
    ],
    "logo": "https://i.imgur.com/RydfsE9.png"
+  },
+  {
+   "sbx_id": "sbx_filmbox_premium_hd_bih",
+   "name": "FilmBox Premium HD (BIH)",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Loši Momci Zauvijek",
+     "start": "2026-12-31T23:20:00+00:00",
+     "stop": "2027-01-01T01:20:00+00:00"
+    },
+    {
+     "title": "Duboka voda",
+     "start": "2027-01-01T01:20:00+00:00",
+     "stop": "2027-01-01T03:15:00+00:00"
+    },
+    {
+     "title": "Gola istina",
+     "start": "2027-01-01T03:15:00+00:00",
+     "stop": "2027-01-01T04:45:00+00:00"
+    },
+    {
+     "title": "Night Board",
+     "start": "2027-01-01T04:45:00+00:00",
+     "stop": "2027-01-01T05:05:00+00:00"
+    },
+    {
+     "title": "Pirati s velikog slanog jezera",
+     "start": "2027-01-01T05:05:00+00:00",
+     "stop": "2027-01-01T06:30:00+00:00"
+    },
+    {
+     "title": "Spy kids 4",
+     "start": "2027-01-01T06:30:00+00:00",
+     "stop": "2027-01-01T07:55:00+00:00"
+    },
+    {
+     "title": "Restoran",
+     "start": "2027-01-01T07:55:00+00:00",
+     "stop": "2027-01-01T09:15:00+00:00"
+    },
+    {
+     "title": "Tad - izgubljeni pustolov",
+     "start": "2027-01-01T09:15:00+00:00",
+     "stop": "2027-01-01T10:45:00+00:00"
+    },
+    {
+     "title": "Nas dvojica",
+     "start": "2027-01-01T10:45:00+00:00",
+     "stop": "2027-01-01T12:10:00+00:00"
+    },
+    {
+     "title": "Marmelada",
+     "start": "2027-01-01T12:10:00+00:00",
+     "stop": "2027-01-01T13:50:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/RydfsE9.png"
+  },
+  {
+   "sbx_id": "sbx_filmbox_premium_2",
+   "name": "FilmBox Prémium",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Sok sikert, mulass jól, éld túl!<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
+     "start": "2026-12-31T23:15:00+00:00",
+     "stop": "2027-01-01T01:25:00+00:00"
+    },
+    {
+     "title": "John Doe - Ébredj fel!<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
+     "start": "2027-01-01T01:25:00+00:00",
+     "stop": "2027-01-01T02:50:00+00:00"
+    },
+    {
+     "title": "Night Board - Night Board<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T02:50:00+00:00",
+     "stop": "2027-01-01T04:20:00+00:00"
+    },
+    {
+     "title": "10 dolog, amit meg kell tennünk szakítás előtt<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T04:20:00+00:00",
+     "stop": "2027-01-01T05:35:00+00:00"
+    },
+    {
+     "title": "Tad Stones csudálatos kalandjai",
+     "start": "2027-01-01T05:35:00+00:00",
+     "stop": "2027-01-01T07:05:00+00:00"
+    },
+    {
+     "title": "A három testőr<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T07:05:00+00:00",
+     "stop": "2027-01-01T08:55:00+00:00"
+    },
+    {
+     "title": "A berni követ<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T08:55:00+00:00",
+     "stop": "2027-01-01T10:15:00+00:00"
+    },
+    {
+     "title": "Könnyed erkölcsök<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T10:15:00+00:00",
+     "stop": "2027-01-01T11:50:00+00:00"
+    },
+    {
+     "title": "Oviapu",
+     "start": "2027-01-01T11:50:00+00:00",
+     "stop": "2027-01-01T13:20:00+00:00"
+    },
+    {
+     "title": "Judy<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T13:20:00+00:00",
+     "stop": "2027-01-01T15:15:00+00:00"
+    },
+    {
+     "title": "Fackham Hall<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T15:15:00+00:00",
+     "stop": "2027-01-01T16:55:00+00:00"
+    },
+    {
+     "title": "Zöld könyv<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T16:55:00+00:00",
+     "stop": "2027-01-01T19:00:00+00:00"
+    },
+    {
+     "title": "Ó testvér, merre visz az utad?<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T19:00:00+00:00",
+     "stop": "2027-01-01T20:45:00+00:00"
+    },
+    {
+     "title": "Az ember, akit Ottónak hívnak<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
+     "start": "2027-01-01T20:45:00+00:00",
+     "stop": "2027-01-01T22:50:00+00:00"
+    },
+    {
+     "title": "Hogyan kaszálj nagyot<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
+     "start": "2027-01-01T22:50:00+00:00",
+     "stop": "2027-01-02T00:30:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/RydfsE9.png"
+  },
+  {
+   "sbx_id": "sbx_filmbox_stars",
+   "name": "FilmBox Stars",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Малкото голямо момиче",
+     "start": "2026-12-31T23:05:00+00:00",
+     "stop": "2027-01-01T00:45:00+00:00"
+    },
+    {
+     "title": "Добрият съсед",
+     "start": "2027-01-01T00:45:00+00:00",
+     "stop": "2027-01-01T02:20:00+00:00"
+    },
+    {
+     "title": "Мащеха от ада",
+     "start": "2027-01-01T02:20:00+00:00",
+     "stop": "2027-01-01T03:45:00+00:00"
+    },
+    {
+     "title": "Pause",
+     "start": "2027-01-01T03:45:00+00:00",
+     "stop": "2027-01-01T05:10:00+00:00"
+    },
+    {
+     "title": "ДИСКО",
+     "start": "2027-01-01T05:10:00+00:00",
+     "stop": "2027-01-01T06:50:00+00:00"
+    },
+    {
+     "title": "Кози уши",
+     "start": "2027-01-01T06:50:00+00:00",
+     "stop": "2027-01-01T08:40:00+00:00"
+    },
+    {
+     "title": "ВЕЛИКОЛЕПНИТЕ АМБЕРСЪН",
+     "start": "2027-01-01T08:40:00+00:00",
+     "stop": "2027-01-01T10:45:00+00:00"
+    },
+    {
+     "title": "Трошичко: Надпреварата за златната мина",
+     "start": "2027-01-01T10:45:00+00:00",
+     "stop": "2027-01-01T12:05:00+00:00"
+    },
+    {
+     "title": "Любов от първи лайк",
+     "start": "2027-01-01T12:05:00+00:00",
+     "stop": "2027-01-01T13:35:00+00:00"
+    },
+    {
+     "title": "Търси се принцеса",
+     "start": "2027-01-01T13:35:00+00:00",
+     "stop": "2027-01-01T15:10:00+00:00"
+    },
+    {
+     "title": "КОКО ПРЕДИ ШАНЕЛ",
+     "start": "2027-01-01T15:10:00+00:00",
+     "stop": "2027-01-01T17:00:00+00:00"
+    },
+    {
+     "title": "Принцът и аз II: Кралска сватба",
+     "start": "2027-01-01T17:00:00+00:00",
+     "stop": "2027-01-01T18:35:00+00:00"
+    },
+    {
+     "title": "Коледно изпитание",
+     "start": "2027-01-01T18:35:00+00:00",
+     "stop": "2027-01-01T20:00:00+00:00"
+    },
+    {
+     "title": "Студентски съвет",
+     "start": "2027-01-01T20:00:00+00:00",
+     "stop": "2027-01-01T21:30:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/eZFdHbR.png"
+  },
+  {
+   "sbx_id": "sbx_filmbox_stars_2",
+   "name": "FilmBox Stars",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Túltolva<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2026-12-31T23:10:00+00:00",
+     "stop": "2027-01-01T00:45:00+00:00"
+    },
+    {
+     "title": "Az elveszett medál legendája",
+     "start": "2027-01-01T00:45:00+00:00",
+     "stop": "2027-01-01T02:15:00+00:00"
+    },
+    {
+     "title": "Négylábú bajtárs<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T02:15:00+00:00",
+     "stop": "2027-01-01T03:45:00+00:00"
+    },
+    {
+     "title": "Night Board - Night Board<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T03:45:00+00:00",
+     "stop": "2027-01-01T05:25:00+00:00"
+    },
+    {
+     "title": "Hajszál híján - mese az önbecsülésről<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T05:25:00+00:00",
+     "stop": "2027-01-01T07:10:00+00:00"
+    },
+    {
+     "title": "Majdnem barátok<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T07:10:00+00:00",
+     "stop": "2027-01-01T08:50:00+00:00"
+    },
+    {
+     "title": "Szerelem első lájkra<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T08:50:00+00:00",
+     "stop": "2027-01-01T10:20:00+00:00"
+    },
+    {
+     "title": "Coco Chanel",
+     "start": "2027-01-01T10:20:00+00:00",
+     "stop": "2027-01-01T12:10:00+00:00"
+    },
+    {
+     "title": "Úriember revolverrel<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T12:10:00+00:00",
+     "stop": "2027-01-01T13:40:00+00:00"
+    },
+    {
+     "title": "Karácsonyváros",
+     "start": "2027-01-01T13:40:00+00:00",
+     "stop": "2027-01-01T15:05:00+00:00"
+    },
+    {
+     "title": "David Copperfield rendkívüli élete<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T15:05:00+00:00",
+     "stop": "2027-01-01T17:00:00+00:00"
+    },
+    {
+     "title": "Elyse esete<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T17:00:00+00:00",
+     "stop": "2027-01-01T18:30:00+00:00"
+    },
+    {
+     "title": "Az elveszett medál legendája",
+     "start": "2027-01-01T18:30:00+00:00",
+     "stop": "2027-01-01T20:00:00+00:00"
+    },
+    {
+     "title": "Karácsonyi randi apunak<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T20:00:00+00:00",
+     "stop": "2027-01-01T21:30:00+00:00"
+    },
+    {
+     "title": "Az árulás csapdájában<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
+     "start": "2027-01-01T21:30:00+00:00",
+     "stop": "2027-01-01T23:15:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/eZFdHbR.png"
   },
   {
    "sbx_id": "sbx_filmbox_stars_4",
@@ -7560,6 +9047,164 @@
    "logo": "https://i.imgur.com/wFqhK3p.png"
   },
   {
+   "sbx_id": "sbx_hbo_4",
+   "name": "HBO",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Счетоводителят",
+     "start": "2026-12-31T23:10:00+00:00",
+     "stop": "2027-01-01T01:15:00+00:00"
+    },
+    {
+     "title": "Счетоводителят 2",
+     "start": "2027-01-01T01:15:00+00:00",
+     "stop": "2027-01-01T03:25:00+00:00"
+    },
+    {
+     "title": "Маймуната",
+     "start": "2027-01-01T03:25:00+00:00",
+     "stop": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "title": "Пирати безделници: Зеленчукова приказка",
+     "start": "2027-01-01T05:00:00+00:00",
+     "stop": "2027-01-01T06:25:00+00:00"
+    },
+    {
+     "title": "Лов на диви хора",
+     "start": "2027-01-01T06:25:00+00:00",
+     "stop": "2027-01-01T08:05:00+00:00"
+    },
+    {
+     "title": "Коледна молитва",
+     "start": "2027-01-01T08:05:00+00:00",
+     "stop": "2027-01-01T09:30:00+00:00"
+    },
+    {
+     "title": "Военна песен",
+     "start": "2027-01-01T09:30:00+00:00",
+     "stop": "2027-01-01T11:20:00+00:00"
+    },
+    {
+     "title": "В кадър, сез.24, еп.1",
+     "start": "2027-01-01T11:20:00+00:00",
+     "stop": "2027-01-01T11:45:00+00:00"
+    },
+    {
+     "title": "Батман в началото",
+     "start": "2027-01-01T11:45:00+00:00",
+     "stop": "2027-01-01T14:00:00+00:00"
+    },
+    {
+     "title": "Ергенски запой",
+     "start": "2027-01-01T14:00:00+00:00",
+     "stop": "2027-01-01T15:40:00+00:00"
+    },
+    {
+     "title": "Поредният ергенски запой",
+     "start": "2027-01-01T15:40:00+00:00",
+     "stop": "2027-01-01T17:20:00+00:00"
+    },
+    {
+     "title": "Ергенски запой 3",
+     "start": "2027-01-01T17:20:00+00:00",
+     "stop": "2027-01-01T19:00:00+00:00"
+    },
+    {
+     "title": "Между тоновете",
+     "start": "2027-01-01T19:00:00+00:00",
+     "stop": "2027-01-01T20:35:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png"
+  },
+  {
+   "sbx_id": "sbx_hbo_5",
+   "name": "HBO",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "A könyvelő<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2026-12-31T23:10:00+00:00",
+     "stop": "2027-01-01T01:16:00+00:00"
+    },
+    {
+     "title": "A könyvelő 2.<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T01:16:00+00:00",
+     "stop": "2027-01-01T03:26:00+00:00"
+    },
+    {
+     "title": "Jaj, szia!<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T03:26:00+00:00",
+     "stop": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "title": "Mihaszna kalózok",
+     "start": "2027-01-01T05:00:00+00:00",
+     "stop": "2027-01-01T06:26:00+00:00"
+    },
+    {
+     "title": "Vademberek hajszája<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T06:26:00+00:00",
+     "stop": "2027-01-01T08:06:00+00:00"
+    },
+    {
+     "title": "Karácsonyi ima<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T08:06:00+00:00",
+     "stop": "2027-01-01T09:31:00+00:00"
+    },
+    {
+     "title": "A kórus<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T09:31:00+00:00",
+     "stop": "2027-01-01T11:21:00+00:00"
+    },
+    {
+     "title": "Felvétel indul!",
+     "start": "2027-01-01T11:21:00+00:00",
+     "stop": "2027-01-01T11:46:00+00:00"
+    },
+    {
+     "title": "Batman: Kezdődik<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T11:46:00+00:00",
+     "stop": "2027-01-01T14:02:00+00:00"
+    },
+    {
+     "title": "Másnaposok<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
+     "start": "2027-01-01T14:02:00+00:00",
+     "stop": "2027-01-01T15:40:00+00:00"
+    },
+    {
+     "title": "Másnaposok 2.<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
+     "start": "2027-01-01T15:40:00+00:00",
+     "stop": "2027-01-01T17:21:00+00:00"
+    },
+    {
+     "title": "Másnaposok 3.<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T17:21:00+00:00",
+     "stop": "2027-01-01T19:02:00+00:00"
+    },
+    {
+     "title": "Suttogás a háttérben<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T19:02:00+00:00",
+     "stop": "2027-01-01T20:37:00+00:00"
+    },
+    {
+     "title": "21 Jump Street - A kopasz osztag<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T20:37:00+00:00",
+     "stop": "2027-01-01T22:25:00+00:00"
+    },
+    {
+     "title": "22 Jump Street - A túlkoros osztag<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T22:25:00+00:00",
+     "stop": "2027-01-02T00:15:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png"
+  },
+  {
    "sbx_id": "sbx_hbo_9",
    "name": "HBO",
    "arabic": false,
@@ -7657,6 +9302,100 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png"
   },
   {
+   "sbx_id": "sbx_hbo_2_2",
+   "name": "HBO 2",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Még egy kis szívesség<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
+     "start": "2026-12-31T23:48:00+00:00",
+     "stop": "2027-01-01T01:44:00+00:00"
+    },
+    {
+     "title": "Christy<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
+     "start": "2027-01-01T01:44:00+00:00",
+     "stop": "2027-01-01T03:16:00+00:00"
+    },
+    {
+     "title": "Hinned kell<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T03:16:00+00:00",
+     "stop": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "title": "Lili és a kenguru",
+     "start": "2027-01-01T05:00:00+00:00",
+     "stop": "2027-01-01T06:43:00+00:00"
+    },
+    {
+     "title": "Egy kutya hazatér",
+     "start": "2027-01-01T06:43:00+00:00",
+     "stop": "2027-01-01T08:16:00+00:00"
+    },
+    {
+     "title": "Csizmás, a kandúr",
+     "start": "2027-01-01T08:16:00+00:00",
+     "stop": "2027-01-01T09:45:00+00:00"
+    },
+    {
+     "title": "Ready Player One<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T09:45:00+00:00",
+     "stop": "2027-01-01T12:02:00+00:00"
+    },
+    {
+     "title": "Agymenők<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T12:02:00+00:00",
+     "stop": "2027-01-01T12:22:00+00:00"
+    },
+    {
+     "title": "Agymenők<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T12:22:00+00:00",
+     "stop": "2027-01-01T12:40:00+00:00"
+    },
+    {
+     "title": "Agymenők<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T12:40:00+00:00",
+     "stop": "2027-01-01T13:05:00+00:00"
+    },
+    {
+     "title": "Még egy kis szívesség<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
+     "start": "2027-01-01T13:05:00+00:00",
+     "stop": "2027-01-01T15:02:00+00:00"
+    },
+    {
+     "title": "Harry Potter és a Bölcsek Köve",
+     "start": "2027-01-01T15:02:00+00:00",
+     "stop": "2027-01-01T16:02:00+00:00"
+    },
+    {
+     "title": "Harry Potter és a Bölcsek Köve",
+     "start": "2027-01-01T16:02:00+00:00",
+     "stop": "2027-01-01T17:06:00+00:00"
+    },
+    {
+     "title": "Angelo a titkok erdejében",
+     "start": "2027-01-01T17:06:00+00:00",
+     "stop": "2027-01-01T18:30:00+00:00"
+    },
+    {
+     "title": "Többesélyes szerelem<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T18:30:00+00:00",
+     "stop": "2027-01-01T20:24:00+00:00"
+    },
+    {
+     "title": "Apás délután<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T20:24:00+00:00",
+     "stop": "2027-01-01T21:54:00+00:00"
+    },
+    {
+     "title": "Freaky<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T21:54:00+00:00",
+     "stop": "2027-01-01T23:33:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png"
+  },
+  {
    "sbx_id": "sbx_hbo_2_4",
    "name": "HBO 2",
    "arabic": false,
@@ -7748,6 +9487,303 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png"
   },
   {
+   "sbx_id": "sbx_hbo_2_hd_bih",
+   "name": "HBO 2 HD (BIH)",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Slatka mala tajna 2",
+     "start": "2026-12-31T23:48:00+00:00",
+     "stop": "2027-01-01T01:44:00+00:00"
+    },
+    {
+     "title": "Christy",
+     "start": "2027-01-01T01:44:00+00:00",
+     "stop": "2027-01-01T03:16:00+00:00"
+    },
+    {
+     "title": "Moraš vjerovati",
+     "start": "2027-01-01T03:16:00+00:00",
+     "stop": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "title": "Klokan",
+     "start": "2027-01-01T05:00:00+00:00",
+     "stop": "2027-01-01T06:43:00+00:00"
+    },
+    {
+     "title": "Jedan pas se vraća kući",
+     "start": "2027-01-01T06:43:00+00:00",
+     "stop": "2027-01-01T08:16:00+00:00"
+    },
+    {
+     "title": "Mačak u čizmama",
+     "start": "2027-01-01T08:16:00+00:00",
+     "stop": "2027-01-01T09:45:00+00:00"
+    },
+    {
+     "title": "Igrač br. 1",
+     "start": "2027-01-01T09:45:00+00:00",
+     "stop": "2027-01-01T12:02:00+00:00"
+    },
+    {
+     "title": "Teorija velikog praska",
+     "start": "2027-01-01T12:02:00+00:00",
+     "stop": "2027-01-01T12:22:00+00:00"
+    },
+    {
+     "title": "Teorija velikog praska",
+     "start": "2027-01-01T12:22:00+00:00",
+     "stop": "2027-01-01T12:40:00+00:00"
+    },
+    {
+     "title": "Teorija velikog praska",
+     "start": "2027-01-01T12:40:00+00:00",
+     "stop": "2027-01-01T13:05:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png"
+  },
+  {
+   "sbx_id": "sbx_hbo_3_2",
+   "name": "HBO 3",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Страстно съперничество, сез.1, еп.5",
+     "start": "2026-12-31T23:05:00+00:00",
+     "stop": "2026-12-31T23:55:00+00:00"
+    },
+    {
+     "title": "Страстно съперничество, сез.1, еп.6",
+     "start": "2026-12-31T23:55:00+00:00",
+     "stop": "2027-01-01T00:50:00+00:00"
+    },
+    {
+     "title": "Играй мръсно",
+     "start": "2027-01-01T00:50:00+00:00",
+     "stop": "2027-01-01T02:55:00+00:00"
+    },
+    {
+     "title": "Градът",
+     "start": "2027-01-01T02:55:00+00:00",
+     "stop": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "title": "Нетолерантна мода: Brandy Melville",
+     "start": "2027-01-01T05:00:00+00:00",
+     "stop": "2027-01-01T06:30:00+00:00"
+    },
+    {
+     "title": "Хортън",
+     "start": "2027-01-01T06:30:00+00:00",
+     "stop": "2027-01-01T07:55:00+00:00"
+    },
+    {
+     "title": "Раждането на лъжата",
+     "start": "2027-01-01T07:55:00+00:00",
+     "stop": "2027-01-01T09:30:00+00:00"
+    },
+    {
+     "title": "Лятно училище, 2001",
+     "start": "2027-01-01T09:30:00+00:00",
+     "stop": "2027-01-01T11:15:00+00:00"
+    },
+    {
+     "title": "Миниатюрната съпруга, сез.1, еп.1",
+     "start": "2027-01-01T11:15:00+00:00",
+     "stop": "2027-01-01T11:55:00+00:00"
+    },
+    {
+     "title": "Миниатюрната съпруга, сез.1, еп.2",
+     "start": "2027-01-01T11:55:00+00:00",
+     "stop": "2027-01-01T12:35:00+00:00"
+    },
+    {
+     "title": "Миниатюрната съпруга, сез.1, еп.3",
+     "start": "2027-01-01T12:35:00+00:00",
+     "stop": "2027-01-01T13:20:00+00:00"
+    },
+    {
+     "title": "Миниатюрната съпруга, сез.1, еп.4",
+     "start": "2027-01-01T13:20:00+00:00",
+     "stop": "2027-01-01T14:05:00+00:00"
+    },
+    {
+     "title": "Миниатюрната съпруга, сез.1, еп.5",
+     "start": "2027-01-01T14:05:00+00:00",
+     "stop": "2027-01-01T14:45:00+00:00"
+    },
+    {
+     "title": "Миниатюрната съпруга, сез.1, еп.6",
+     "start": "2027-01-01T14:45:00+00:00",
+     "stop": "2027-01-01T15:30:00+00:00"
+    },
+    {
+     "title": "Миниатюрната съпруга, сез.1, еп.7",
+     "start": "2027-01-01T15:30:00+00:00",
+     "stop": "2027-01-01T16:10:00+00:00"
+    },
+    {
+     "title": "Миниатюрната съпруга, сез.1, еп.8",
+     "start": "2027-01-01T16:10:00+00:00",
+     "stop": "2027-01-01T16:50:00+00:00"
+    },
+    {
+     "title": "Миниатюрната съпруга, сез.1, еп.9",
+     "start": "2027-01-01T16:50:00+00:00",
+     "stop": "2027-01-01T17:35:00+00:00"
+    },
+    {
+     "title": "Миниатюрната съпруга, сез.1, еп.10",
+     "start": "2027-01-01T17:35:00+00:00",
+     "stop": "2027-01-01T18:20:00+00:00"
+    },
+    {
+     "title": "Сребърна звезда",
+     "start": "2027-01-01T18:20:00+00:00",
+     "stop": "2027-01-01T20:00:00+00:00"
+    },
+    {
+     "title": "Еуфория, сез.1, еп.1",
+     "start": "2027-01-01T20:00:00+00:00",
+     "stop": "2027-01-01T20:55:00+00:00"
+    },
+    {
+     "title": "Еуфория, сез.1, еп.2",
+     "start": "2027-01-01T20:55:00+00:00",
+     "stop": "2027-01-01T21:50:00+00:00"
+    }
+   ],
+   "logo": "https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202"
+  },
+  {
+   "sbx_id": "sbx_hbo_3_3",
+   "name": "HBO 3",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Heated Rivalry - Forró viszály<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2026-12-31T23:03:00+00:00",
+     "stop": "2026-12-31T23:57:00+00:00"
+    },
+    {
+     "title": "Heated Rivalry - Forró viszály<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2026-12-31T23:57:00+00:00",
+     "stop": "2027-01-01T00:51:00+00:00"
+    },
+    {
+     "title": "Mocskos játszma<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T00:51:00+00:00",
+     "stop": "2027-01-01T02:56:00+00:00"
+    },
+    {
+     "title": "Tolvajok városa<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
+     "start": "2027-01-01T02:56:00+00:00",
+     "stop": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "title": "Brandy Mellville - a fast fashion bugyraiban<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T05:00:00+00:00",
+     "stop": "2027-01-01T06:31:00+00:00"
+    },
+    {
+     "title": "Horton",
+     "start": "2027-01-01T06:31:00+00:00",
+     "stop": "2027-01-01T07:55:00+00:00"
+    },
+    {
+     "title": "Lódító hódító<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T07:55:00+00:00",
+     "stop": "2027-01-01T09:31:00+00:00"
+    },
+    {
+     "title": "Nyári iskola<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T09:31:00+00:00",
+     "stop": "2027-01-01T11:16:00+00:00"
+    },
+    {
+     "title": "A miniatűr feleség<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
+     "start": "2027-01-01T11:16:00+00:00",
+     "stop": "2027-01-01T11:55:00+00:00"
+    },
+    {
+     "title": "A miniatűr feleség<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
+     "start": "2027-01-01T11:55:00+00:00",
+     "stop": "2027-01-01T12:36:00+00:00"
+    },
+    {
+     "title": "A miniatűr feleség<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
+     "start": "2027-01-01T12:36:00+00:00",
+     "stop": "2027-01-01T13:20:00+00:00"
+    },
+    {
+     "title": "A miniatűr feleség<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
+     "start": "2027-01-01T13:20:00+00:00",
+     "stop": "2027-01-01T14:04:00+00:00"
+    },
+    {
+     "title": "A miniatűr feleség<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
+     "start": "2027-01-01T14:04:00+00:00",
+     "stop": "2027-01-01T14:46:00+00:00"
+    },
+    {
+     "title": "A miniatűr feleség<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
+     "start": "2027-01-01T14:46:00+00:00",
+     "stop": "2027-01-01T15:31:00+00:00"
+    },
+    {
+     "title": "A miniatűr feleség<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
+     "start": "2027-01-01T15:31:00+00:00",
+     "stop": "2027-01-01T16:11:00+00:00"
+    },
+    {
+     "title": "A miniatűr feleség<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
+     "start": "2027-01-01T16:11:00+00:00",
+     "stop": "2027-01-01T16:51:00+00:00"
+    },
+    {
+     "title": "A miniatűr feleség<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
+     "start": "2027-01-01T16:51:00+00:00",
+     "stop": "2027-01-01T17:33:00+00:00"
+    },
+    {
+     "title": "A miniatűr feleség<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
+     "start": "2027-01-01T17:33:00+00:00",
+     "stop": "2027-01-01T18:20:00+00:00"
+    },
+    {
+     "title": "Ezüst csillag<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T18:20:00+00:00",
+     "stop": "2027-01-01T20:01:00+00:00"
+    },
+    {
+     "title": "Eufória<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T20:01:00+00:00",
+     "stop": "2027-01-01T20:53:00+00:00"
+    },
+    {
+     "title": "Eufória<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T20:53:00+00:00",
+     "stop": "2027-01-01T21:51:00+00:00"
+    },
+    {
+     "title": "Eufória<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T21:51:00+00:00",
+     "stop": "2027-01-01T22:46:00+00:00"
+    },
+    {
+     "title": "Eufória<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
+     "start": "2027-01-01T22:46:00+00:00",
+     "stop": "2027-01-01T23:40:00+00:00"
+    }
+   ],
+   "logo": "https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202"
+  },
+  {
    "sbx_id": "sbx_hbo_3_4",
    "name": "HBO 3",
    "arabic": false,
@@ -7828,6 +9864,84 @@
     }
    ],
    "logo": "https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202"
+  },
+  {
+   "sbx_id": "sbx_hbo_3_hd_bih",
+   "name": "HBO 3 HD (BIH)",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Vruće suparništvo",
+     "start": "2026-12-31T23:03:00+00:00",
+     "stop": "2026-12-31T23:57:00+00:00"
+    },
+    {
+     "title": "Vruće suparništvo",
+     "start": "2026-12-31T23:57:00+00:00",
+     "stop": "2027-01-01T00:51:00+00:00"
+    },
+    {
+     "title": "Igraj prljavo",
+     "start": "2027-01-01T00:51:00+00:00",
+     "stop": "2027-01-01T02:56:00+00:00"
+    },
+    {
+     "title": "Grad lopova",
+     "start": "2027-01-01T02:56:00+00:00",
+     "stop": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "title": "Brandy Melville: Pakleni kult brze mode",
+     "start": "2027-01-01T05:00:00+00:00",
+     "stop": "2027-01-01T06:31:00+00:00"
+    },
+    {
+     "title": "Horton",
+     "start": "2027-01-01T06:31:00+00:00",
+     "stop": "2027-01-01T07:55:00+00:00"
+    },
+    {
+     "title": "Umijeće laganja",
+     "start": "2027-01-01T07:55:00+00:00",
+     "stop": "2027-01-01T09:31:00+00:00"
+    },
+    {
+     "title": "Ljetna škola 2001.",
+     "start": "2027-01-01T09:31:00+00:00",
+     "stop": "2027-01-01T11:16:00+00:00"
+    },
+    {
+     "title": "Džepna supruga",
+     "start": "2027-01-01T11:16:00+00:00",
+     "stop": "2027-01-01T11:55:00+00:00"
+    },
+    {
+     "title": "Džepna supruga",
+     "start": "2027-01-01T11:55:00+00:00",
+     "stop": "2027-01-01T12:36:00+00:00"
+    },
+    {
+     "title": "Džepna supruga",
+     "start": "2027-01-01T12:36:00+00:00",
+     "stop": "2027-01-01T13:20:00+00:00"
+    }
+   ],
+   "logo": "https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202"
+  },
+  {
+   "sbx_id": "sbx_hbo_comedy_2",
+   "name": "HBO Comedy",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Детска игра",
+     "start": "2027-01-01T20:25:00+00:00",
+     "stop": "2027-01-01T21:55:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/3QIHh2V.png"
   },
   {
    "sbx_id": "sbx_hbo_comedy",
@@ -8415,6 +10529,55 @@
      "title": "PACIFIC RIM",
      "start": "2027-01-01T13:00:00+00:00",
      "stop": "2027-01-01T15:15:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png"
+  },
+  {
+   "sbx_id": "sbx_hbo_hd_bih",
+   "name": "HBO HD (BIH)",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Računovođa",
+     "start": "2026-12-31T23:10:00+00:00",
+     "stop": "2027-01-01T01:15:00+00:00"
+    },
+    {
+     "title": "Računovođa 2",
+     "start": "2027-01-01T01:15:00+00:00",
+     "stop": "2027-01-01T03:23:00+00:00"
+    },
+    {
+     "title": "Majmun",
+     "start": "2027-01-01T03:23:00+00:00",
+     "stop": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "title": "Pirati koji ne rade ništa: Priče o povrću",
+     "start": "2027-01-01T05:00:00+00:00",
+     "stop": "2027-01-01T06:25:00+00:00"
+    },
+    {
+     "title": "Lov na divljake",
+     "start": "2027-01-01T06:25:00+00:00",
+     "stop": "2027-01-01T08:05:00+00:00"
+    },
+    {
+     "title": "Božićna molitva",
+     "start": "2027-01-01T08:05:00+00:00",
+     "stop": "2027-01-01T09:30:00+00:00"
+    },
+    {
+     "title": "Zboristi",
+     "start": "2027-01-01T09:30:00+00:00",
+     "stop": "2027-01-01T11:21:00+00:00"
+    },
+    {
+     "title": "Hollywood: Na snimanju",
+     "start": "2027-01-01T11:21:00+00:00",
+     "stop": "2027-01-01T11:47:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png"
@@ -12108,6 +14271,46 @@
      "title": "Monster Loving Maniacs",
      "start": "2027-01-01T00:00:00+00:00",
      "stop": "2027-01-01T00:10:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-01T00:10:00+00:00",
+     "stop": "2027-01-01T00:20:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-01T00:20:00+00:00",
+     "stop": "2027-01-01T00:30:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-01T00:30:00+00:00",
+     "stop": "2027-01-01T00:40:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-01T00:40:00+00:00",
+     "stop": "2027-01-01T00:50:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-01T00:50:00+00:00",
+     "stop": "2027-01-01T01:05:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-01T01:05:00+00:00",
+     "stop": "2027-01-01T01:15:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-01T01:15:00+00:00",
+     "stop": "2027-01-01T01:25:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-01T01:25:00+00:00",
+     "stop": "2027-01-01T01:35:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/E84jnP8.png"
@@ -12337,6 +14540,126 @@
      "title": "SpongeBob Schwammkopf",
      "start": "2027-01-01T03:35:00+00:00",
      "stop": "2027-01-01T04:00:00+00:00"
+    },
+    {
+     "title": "Die Abenteuer der Teenage Mutant Ninja Turtles",
+     "start": "2027-01-01T04:00:00+00:00",
+     "stop": "2027-01-01T04:20:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2027-01-01T04:20:00+00:00",
+     "stop": "2027-01-01T04:40:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2027-01-01T04:40:00+00:00",
+     "stop": "2027-01-01T05:05:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2027-01-01T05:05:00+00:00",
+     "stop": "2027-01-01T05:15:00+00:00"
+    },
+    {
+     "title": "Kamp Koral: SpongeBobs Kinderjahre",
+     "start": "2027-01-01T05:15:00+00:00",
+     "stop": "2027-01-01T05:40:00+00:00"
+    },
+    {
+     "title": "Kamp Koral: SpongeBobs Kinderjahre",
+     "start": "2027-01-01T05:40:00+00:00",
+     "stop": "2027-01-01T06:00:00+00:00"
+    },
+    {
+     "title": "Die Patrick Star Show",
+     "start": "2027-01-01T06:00:00+00:00",
+     "stop": "2027-01-01T06:15:00+00:00"
+    },
+    {
+     "title": "Die Patrick Star Show",
+     "start": "2027-01-01T06:15:00+00:00",
+     "stop": "2027-01-01T06:35:00+00:00"
+    },
+    {
+     "title": "Kamp Koral: SpongeBobs Kinderjahre",
+     "start": "2027-01-01T06:35:00+00:00",
+     "stop": "2027-01-01T06:55:00+00:00"
+    },
+    {
+     "title": "Kamp Koral: SpongeBobs Kinderjahre",
+     "start": "2027-01-01T06:55:00+00:00",
+     "stop": "2027-01-01T07:20:00+00:00"
+    },
+    {
+     "title": "Kamp Koral: SpongeBobs Kinderjahre",
+     "start": "2027-01-01T07:20:00+00:00",
+     "stop": "2027-01-01T07:40:00+00:00"
+    },
+    {
+     "title": "Kamp Koral: SpongeBobs Kinderjahre",
+     "start": "2027-01-01T07:40:00+00:00",
+     "stop": "2027-01-01T08:05:00+00:00"
+    },
+    {
+     "title": "Kamp Koral: SpongeBobs Kinderjahre",
+     "start": "2027-01-01T08:05:00+00:00",
+     "stop": "2027-01-01T08:25:00+00:00"
+    },
+    {
+     "title": "Cosmo & Wanda: Wenn Elfen helfen",
+     "start": "2027-01-01T08:25:00+00:00",
+     "stop": "2027-01-01T08:50:00+00:00"
+    },
+    {
+     "title": "Cosmo & Wanda: Wenn Elfen helfen",
+     "start": "2027-01-01T08:50:00+00:00",
+     "stop": "2027-01-01T09:10:00+00:00"
+    },
+    {
+     "title": "Cosmo & Wanda: Wenn Elfen helfen",
+     "start": "2027-01-01T09:10:00+00:00",
+     "stop": "2027-01-01T09:25:00+00:00"
+    },
+    {
+     "title": "Cosmo & Wanda: Wenn Elfen helfen",
+     "start": "2027-01-01T09:25:00+00:00",
+     "stop": "2027-01-01T09:45:00+00:00"
+    },
+    {
+     "title": "Cosmo & Wanda: Wenn Elfen helfen",
+     "start": "2027-01-01T09:45:00+00:00",
+     "stop": "2027-01-01T10:05:00+00:00"
+    },
+    {
+     "title": "Cosmo & Wanda: Wenn Elfen helfen",
+     "start": "2027-01-01T10:05:00+00:00",
+     "stop": "2027-01-01T10:30:00+00:00"
+    },
+    {
+     "title": "Die Casagrandes",
+     "start": "2027-01-01T10:30:00+00:00",
+     "stop": "2027-01-01T10:55:00+00:00"
+    },
+    {
+     "title": "Die Casagrandes",
+     "start": "2027-01-01T10:55:00+00:00",
+     "stop": "2027-01-01T11:15:00+00:00"
+    },
+    {
+     "title": "Die Casagrandes",
+     "start": "2027-01-01T11:15:00+00:00",
+     "stop": "2027-01-01T11:30:00+00:00"
+    },
+    {
+     "title": "Die Casagrandes",
+     "start": "2027-01-01T11:30:00+00:00",
+     "stop": "2027-01-01T11:50:00+00:00"
+    },
+    {
+     "title": "Die Casagrandes",
+     "start": "2027-01-01T11:50:00+00:00",
+     "stop": "2027-01-01T12:10:00+00:00"
     }
    ],
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png"
@@ -13005,6 +15328,133 @@
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Paramount%2B_with_Showtime_logo.svg/960px-Paramount%2B_with_Showtime_logo.svg.png"
+  },
+  {
+   "sbx_id": "sbx_pink_film_bih",
+   "name": "Pink Film (BiH)",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Psi umiru sami",
+     "start": "2026-12-31T23:30:00+00:00",
+     "stop": "2027-01-01T01:00:00+00:00"
+    },
+    {
+     "title": "Ekipa",
+     "start": "2027-01-01T01:00:00+00:00",
+     "stop": "2027-01-01T02:45:00+00:00"
+    },
+    {
+     "title": "Šešir profesora Koste Vujića",
+     "start": "2027-01-01T02:45:00+00:00",
+     "stop": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "title": "Stvar srca",
+     "start": "2027-01-01T05:00:00+00:00",
+     "stop": "2027-01-01T06:30:00+00:00"
+    },
+    {
+     "title": "Ona voli zvezdu",
+     "start": "2027-01-01T06:30:00+00:00",
+     "stop": "2027-01-01T08:15:00+00:00"
+    },
+    {
+     "title": "Dohvati nebo",
+     "start": "2027-01-01T08:15:00+00:00",
+     "stop": "2027-01-01T09:45:00+00:00"
+    },
+    {
+     "title": "Usta puna zemlje",
+     "start": "2027-01-01T09:45:00+00:00",
+     "stop": "2027-01-01T11:30:00+00:00"
+    },
+    {
+     "title": "Psi umiru sami",
+     "start": "2027-01-01T11:30:00+00:00",
+     "stop": "2027-01-01T13:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/i6Il48Y.png"
+  },
+  {
+   "sbx_id": "sbx_pink_movies_bih",
+   "name": "Pink Movies (BIH)",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Forest Gamp",
+     "start": "2027-01-01T00:00:00+00:00",
+     "stop": "2027-01-01T02:00:00+00:00"
+    },
+    {
+     "title": "Marvinova soba",
+     "start": "2027-01-01T02:00:00+00:00",
+     "stop": "2027-01-01T04:00:00+00:00"
+    },
+    {
+     "title": "Lassie",
+     "start": "2027-01-01T04:00:00+00:00",
+     "stop": "2027-01-01T06:00:00+00:00"
+    },
+    {
+     "title": "Forest Gamp",
+     "start": "2027-01-01T06:00:00+00:00",
+     "stop": "2027-01-01T08:00:00+00:00"
+    },
+    {
+     "title": "Marvinova soba",
+     "start": "2027-01-01T08:00:00+00:00",
+     "stop": "2027-01-01T10:00:00+00:00"
+    },
+    {
+     "title": "Lassie",
+     "start": "2027-01-01T10:00:00+00:00",
+     "stop": "2027-01-01T12:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/QQvLaqf.png"
+  },
+  {
+   "sbx_id": "sbx_pink_world_cinema_bih",
+   "name": "Pink World Cinema (BIH)",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Moja slatko paprena zemlja",
+     "start": "2027-01-01T00:00:00+00:00",
+     "stop": "2027-01-01T02:00:00+00:00"
+    },
+    {
+     "title": "L.627",
+     "start": "2027-01-01T02:00:00+00:00",
+     "stop": "2027-01-01T04:00:00+00:00"
+    },
+    {
+     "title": "Privatno preduzetništvo",
+     "start": "2027-01-01T04:00:00+00:00",
+     "stop": "2027-01-01T06:00:00+00:00"
+    },
+    {
+     "title": "Živeti svoj život",
+     "start": "2027-01-01T06:00:00+00:00",
+     "stop": "2027-01-01T08:00:00+00:00"
+    },
+    {
+     "title": "Anarhistice",
+     "start": "2027-01-01T08:00:00+00:00",
+     "stop": "2027-01-01T10:00:00+00:00"
+    },
+    {
+     "title": "Razjareni Feniks",
+     "start": "2027-01-01T10:00:00+00:00",
+     "stop": "2027-01-01T12:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/bhSrZiK.png"
   },
   {
    "sbx_id": "sbx_plus_movies",
@@ -15235,6 +17685,56 @@
      "title": "The Black Demon",
      "start": "2027-01-01T02:50:00+00:00",
      "stop": "2027-01-01T04:30:00+00:00"
+    },
+    {
+     "title": "Scouts vs. Zombies – Handbuch zur Zombie-Apokalypse",
+     "start": "2027-01-01T04:30:00+00:00",
+     "stop": "2027-01-01T06:05:00+00:00"
+    },
+    {
+     "title": "Master Gardener",
+     "start": "2027-01-01T06:05:00+00:00",
+     "stop": "2027-01-01T07:55:00+00:00"
+    },
+    {
+     "title": "Kandahar",
+     "start": "2027-01-01T07:55:00+00:00",
+     "stop": "2027-01-01T10:00:00+00:00"
+    },
+    {
+     "title": "Resident Evil: Welcome to Raccoon City",
+     "start": "2027-01-01T10:00:00+00:00",
+     "stop": "2027-01-01T11:50:00+00:00"
+    },
+    {
+     "title": "Muzzle – K9 Narcotics Unit",
+     "start": "2027-01-01T11:50:00+00:00",
+     "stop": "2027-01-01T13:30:00+00:00"
+    },
+    {
+     "title": "The Black Demon",
+     "start": "2027-01-01T13:30:00+00:00",
+     "stop": "2027-01-01T15:10:00+00:00"
+    },
+    {
+     "title": "Fast & Furious: Hobbs & Shaw",
+     "start": "2027-01-01T15:10:00+00:00",
+     "stop": "2027-01-01T17:25:00+00:00"
+    },
+    {
+     "title": "The Expendables 4",
+     "start": "2027-01-01T17:25:00+00:00",
+     "stop": "2027-01-01T19:15:00+00:00"
+    },
+    {
+     "title": "World War Z – Extended Version",
+     "start": "2027-01-01T19:15:00+00:00",
+     "stop": "2027-01-01T21:15:00+00:00"
+    },
+    {
+     "title": "The Fast And the Furious",
+     "start": "2027-01-01T21:15:00+00:00",
+     "stop": "2027-01-01T23:05:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sky_Cinema_Action_-_Logo_2021.svg/960px-Sky_Cinema_Action_-_Logo_2021.svg.png"
@@ -15259,6 +17759,51 @@
      "title": "Steiner – Das Eiserne Kreuz",
      "start": "2027-01-01T03:30:00+00:00",
      "stop": "2027-01-01T05:45:00+00:00"
+    },
+    {
+     "title": "Wenn man vom Teufel spricht...",
+     "start": "2027-01-01T05:45:00+00:00",
+     "stop": "2027-01-01T07:25:00+00:00"
+    },
+    {
+     "title": "Der jüngste Tag",
+     "start": "2027-01-01T07:25:00+00:00",
+     "stop": "2027-01-01T08:50:00+00:00"
+    },
+    {
+     "title": "Das Geheimnis des verborgenen Tempels",
+     "start": "2027-01-01T08:50:00+00:00",
+     "stop": "2027-01-01T10:40:00+00:00"
+    },
+    {
+     "title": "Die Brücke von Arnheim",
+     "start": "2027-01-01T10:40:00+00:00",
+     "stop": "2027-01-01T13:25:00+00:00"
+    },
+    {
+     "title": "König der Freibeuter",
+     "start": "2027-01-01T13:25:00+00:00",
+     "stop": "2027-01-01T15:25:00+00:00"
+    },
+    {
+     "title": "Eine Faust geht nach Westen",
+     "start": "2027-01-01T15:25:00+00:00",
+     "stop": "2027-01-01T17:00:00+00:00"
+    },
+    {
+     "title": "Steiner – Das Eiserne Kreuz",
+     "start": "2027-01-01T17:00:00+00:00",
+     "stop": "2027-01-01T19:15:00+00:00"
+    },
+    {
+     "title": "Eine total, total verrückte Welt",
+     "start": "2027-01-01T19:15:00+00:00",
+     "stop": "2027-01-01T21:45:00+00:00"
+    },
+    {
+     "title": "Die Schatzinsel",
+     "start": "2027-01-01T21:45:00+00:00",
+     "stop": "2027-01-01T23:25:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Sky_Cinema_Classics_DE_Logo_2020.svg/960px-Sky_Cinema_Classics_DE_Logo_2020.svg.png"
@@ -15412,6 +17957,61 @@
      "title": "Werner – Gekotzt wird später",
      "start": "2027-01-01T03:05:00+00:00",
      "stop": "2027-01-01T04:20:00+00:00"
+    },
+    {
+     "title": "Werner – Eiskalt",
+     "start": "2027-01-01T04:20:00+00:00",
+     "stop": "2027-01-01T06:00:00+00:00"
+    },
+    {
+     "title": "Asterix bei den Olympischen Spielen",
+     "start": "2027-01-01T06:00:00+00:00",
+     "stop": "2027-01-01T08:00:00+00:00"
+    },
+    {
+     "title": "Fack Ju Göhte",
+     "start": "2027-01-01T08:00:00+00:00",
+     "stop": "2027-01-01T09:55:00+00:00"
+    },
+    {
+     "title": "Fack Ju Göhte 2",
+     "start": "2027-01-01T09:55:00+00:00",
+     "stop": "2027-01-01T11:50:00+00:00"
+    },
+    {
+     "title": "Fack Ju Göhte 3",
+     "start": "2027-01-01T11:50:00+00:00",
+     "stop": "2027-01-01T13:55:00+00:00"
+    },
+    {
+     "title": "Meine erfundene Frau",
+     "start": "2027-01-01T13:55:00+00:00",
+     "stop": "2027-01-01T15:50:00+00:00"
+    },
+    {
+     "title": "50 erste Dates",
+     "start": "2027-01-01T15:50:00+00:00",
+     "stop": "2027-01-01T17:30:00+00:00"
+    },
+    {
+     "title": "Dora und die goldene Stadt",
+     "start": "2027-01-01T17:30:00+00:00",
+     "stop": "2027-01-01T19:15:00+00:00"
+    },
+    {
+     "title": "Bad Neighbors",
+     "start": "2027-01-01T19:15:00+00:00",
+     "stop": "2027-01-01T20:55:00+00:00"
+    },
+    {
+     "title": "Scary Movie",
+     "start": "2027-01-01T20:55:00+00:00",
+     "stop": "2027-01-01T22:25:00+00:00"
+    },
+    {
+     "title": "50 erste Dates",
+     "start": "2027-01-01T22:25:00+00:00",
+     "stop": "2027-01-02T00:05:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Sky_Cinema_Family_-_Logo_2021.svg/960px-Sky_Cinema_Family_-_Logo_2021.svg.png"
@@ -15431,6 +18031,56 @@
      "title": "Ghostbusters",
      "start": "2027-01-01T02:15:00+00:00",
      "stop": "2027-01-01T04:10:00+00:00"
+    },
+    {
+     "title": "Sonic the Hedgehog",
+     "start": "2027-01-01T04:10:00+00:00",
+     "stop": "2027-01-01T05:50:00+00:00"
+    },
+    {
+     "title": "Terminator: Genisys",
+     "start": "2027-01-01T05:50:00+00:00",
+     "stop": "2027-01-01T07:55:00+00:00"
+    },
+    {
+     "title": "Pompeii",
+     "start": "2027-01-01T07:55:00+00:00",
+     "stop": "2027-01-01T09:40:00+00:00"
+    },
+    {
+     "title": "Poker Face",
+     "start": "2027-01-01T09:40:00+00:00",
+     "stop": "2027-01-01T11:15:00+00:00"
+    },
+    {
+     "title": "Monster Hunter",
+     "start": "2027-01-01T11:15:00+00:00",
+     "stop": "2027-01-01T12:55:00+00:00"
+    },
+    {
+     "title": "xXx: Die Rückkehr des Xander Cage",
+     "start": "2027-01-01T12:55:00+00:00",
+     "stop": "2027-01-01T14:45:00+00:00"
+    },
+    {
+     "title": "Robin Hood – Director's Cut",
+     "start": "2027-01-01T14:45:00+00:00",
+     "stop": "2027-01-01T17:20:00+00:00"
+    },
+    {
+     "title": "The Huntsman & The Ice Queen",
+     "start": "2027-01-01T17:20:00+00:00",
+     "stop": "2027-01-01T19:15:00+00:00"
+    },
+    {
+     "title": "Godzilla",
+     "start": "2027-01-01T19:15:00+00:00",
+     "stop": "2027-01-01T21:30:00+00:00"
+    },
+    {
+     "title": "Battleship",
+     "start": "2027-01-01T21:30:00+00:00",
+     "stop": "2027-01-01T23:40:00+00:00"
     }
    ]
   },
@@ -15454,6 +18104,66 @@
      "title": "Anemone",
      "start": "2027-01-01T03:05:00+00:00",
      "stop": "2027-01-01T05:15:00+00:00"
+    },
+    {
+     "title": "Minions – Auf der Suche nach dem Mini-Boss",
+     "start": "2027-01-01T05:15:00+00:00",
+     "stop": "2027-01-01T06:40:00+00:00"
+    },
+    {
+     "title": "Ich – Einfach unverbesserlich",
+     "start": "2027-01-01T06:40:00+00:00",
+     "stop": "2027-01-01T08:20:00+00:00"
+    },
+    {
+     "title": "Ich – Einfach unverbesserlich 2",
+     "start": "2027-01-01T08:20:00+00:00",
+     "stop": "2027-01-01T09:55:00+00:00"
+    },
+    {
+     "title": "Ich – Einfach unverbesserlich 3",
+     "start": "2027-01-01T09:55:00+00:00",
+     "stop": "2027-01-01T11:25:00+00:00"
+    },
+    {
+     "title": "Minions",
+     "start": "2027-01-01T11:25:00+00:00",
+     "stop": "2027-01-01T13:00:00+00:00"
+    },
+    {
+     "title": "Minions – Auf der Suche nach dem Mini-Boss",
+     "start": "2027-01-01T13:00:00+00:00",
+     "stop": "2027-01-01T14:30:00+00:00"
+    },
+    {
+     "title": "Ich – Einfach unverbesserlich",
+     "start": "2027-01-01T14:30:00+00:00",
+     "stop": "2027-01-01T16:05:00+00:00"
+    },
+    {
+     "title": "Ich – Einfach unverbesserlich 2",
+     "start": "2027-01-01T16:05:00+00:00",
+     "stop": "2027-01-01T17:40:00+00:00"
+    },
+    {
+     "title": "Ich – Einfach unverbesserlich 3",
+     "start": "2027-01-01T17:40:00+00:00",
+     "stop": "2027-01-01T19:15:00+00:00"
+    },
+    {
+     "title": "Minions & Monster",
+     "start": "2027-01-01T19:15:00+00:00",
+     "stop": "2027-01-01T20:45:00+00:00"
+    },
+    {
+     "title": "Der Super Mario Galaxy Film",
+     "start": "2027-01-01T20:45:00+00:00",
+     "stop": "2027-01-01T22:25:00+00:00"
+    },
+    {
+     "title": "Diablo",
+     "start": "2027-01-01T22:25:00+00:00",
+     "stop": "2027-01-01T23:55:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/Di39qLn.png"
@@ -16288,6 +18998,36 @@
      "title": "The Story of Pollyanna, Girl of Love",
      "start": "2027-01-01T11:00:00+00:00",
      "stop": "2027-01-01T11:30:00+00:00"
+    },
+    {
+     "title": "Ice Hockey in the USA - The Z Team",
+     "start": "2027-01-01T11:30:00+00:00",
+     "stop": "2027-01-01T11:45:00+00:00"
+    },
+    {
+     "title": "Ael'at Al Mawadah",
+     "start": "2027-01-01T11:45:00+00:00",
+     "stop": "2027-01-01T12:00:00+00:00"
+    },
+    {
+     "title": "Maruko",
+     "start": "2027-01-01T12:00:00+00:00",
+     "stop": "2027-01-01T12:30:00+00:00"
+    },
+    {
+     "title": "Red Cat Ramen",
+     "start": "2027-01-01T12:30:00+00:00",
+     "stop": "2027-01-01T13:00:00+00:00"
+    },
+    {
+     "title": "Ahjar Al Dheya'",
+     "start": "2027-01-01T13:00:00+00:00",
+     "stop": "2027-01-01T13:30:00+00:00"
+    },
+    {
+     "title": "LBX: Little Battlers Experience",
+     "start": "2027-01-01T13:30:00+00:00",
+     "stop": "2027-01-01T14:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/N64TBqj.png"
@@ -16302,6 +19042,50 @@
      "title": "Evita",
      "start": "2026-12-31T23:50:00+00:00",
      "stop": "2027-01-01T02:30:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/STAR_Movies_logo.svg/960px-STAR_Movies_logo.svg.png"
+  },
+  {
+   "sbx_id": "sbx_star_movies_hd_bih",
+   "name": "STAR Movies HD (BIH)",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Evita",
+     "start": "2026-12-31T23:50:00+00:00",
+     "stop": "2027-01-01T02:30:00+00:00"
+    },
+    {
+     "title": "Divlji zapad",
+     "start": "2027-01-01T02:30:00+00:00",
+     "stop": "2027-01-01T04:10:00+00:00"
+    },
+    {
+     "title": "Izgubljen",
+     "start": "2027-01-01T04:10:00+00:00",
+     "stop": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "title": "Džumandži: Dobrodošli u Džunglu",
+     "start": "2027-01-01T05:00:00+00:00",
+     "stop": "2027-01-01T07:05:00+00:00"
+    },
+    {
+     "title": "Savršen korak 3",
+     "start": "2027-01-01T07:05:00+00:00",
+     "stop": "2027-01-01T08:55:00+00:00"
+    },
+    {
+     "title": "Vanila skaj",
+     "start": "2027-01-01T08:55:00+00:00",
+     "stop": "2027-01-01T11:35:00+00:00"
+    },
+    {
+     "title": "Shrek uvijek i zauvijek",
+     "start": "2027-01-01T11:35:00+00:00",
+     "stop": "2027-01-01T13:30:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/STAR_Movies_logo.svg/960px-STAR_Movies_logo.svg.png"
@@ -17368,6 +20152,145 @@
    "logo": "https://i.imgur.com/QdFKe21.png"
   },
   {
+   "sbx_id": "sbx_viasat_film",
+   "name": "Viasat Film",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Átkozottul veszett, sokkolóan gonosz és hitvány<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
+     "start": "2026-12-31T23:05:00+00:00",
+     "stop": "2027-01-01T01:05:00+00:00"
+    },
+    {
+     "title": "Bőröndgyilkosságok<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T01:05:00+00:00",
+     "stop": "2027-01-01T01:50:00+00:00"
+    },
+    {
+     "title": "A világ leggonoszabb gyilkosai",
+     "start": "2027-01-01T01:50:00+00:00",
+     "stop": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "title": "A világ leggonoszabb gyilkosai",
+     "start": "2027-01-01T05:00:00+00:00",
+     "stop": "2027-01-01T05:50:00+00:00"
+    },
+    {
+     "title": "A világ leggonoszabb gyilkosai",
+     "start": "2027-01-01T05:50:00+00:00",
+     "stop": "2027-01-01T06:40:00+00:00"
+    },
+    {
+     "title": "A világ leggonoszabb gyilkosai",
+     "start": "2027-01-01T06:40:00+00:00",
+     "stop": "2027-01-01T07:35:00+00:00"
+    },
+    {
+     "title": "A gonosz arcai",
+     "start": "2027-01-01T07:35:00+00:00",
+     "stop": "2027-01-01T08:25:00+00:00"
+    },
+    {
+     "title": "A világ legveszélyesebb rabjai",
+     "start": "2027-01-01T08:25:00+00:00",
+     "stop": "2027-01-01T09:20:00+00:00"
+    },
+    {
+     "title": "Bőröndgyilkosságok<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T09:20:00+00:00",
+     "stop": "2027-01-01T10:15:00+00:00"
+    },
+    {
+     "title": "Bűnügyi akták 2.0",
+     "start": "2027-01-01T10:15:00+00:00",
+     "stop": "2027-01-01T10:40:00+00:00"
+    },
+    {
+     "title": "Bűnügyi akták 2.0",
+     "start": "2027-01-01T10:40:00+00:00",
+     "stop": "2027-01-01T11:10:00+00:00"
+    },
+    {
+     "title": "A világ legveszélyesebb rabjai",
+     "start": "2027-01-01T11:10:00+00:00",
+     "stop": "2027-01-01T12:05:00+00:00"
+    },
+    {
+     "title": "Elkaptam a gyilkost",
+     "start": "2027-01-01T12:05:00+00:00",
+     "stop": "2027-01-01T13:00:00+00:00"
+    },
+    {
+     "title": "Bűnügyi akták 2.0",
+     "start": "2027-01-01T13:00:00+00:00",
+     "stop": "2027-01-01T13:25:00+00:00"
+    },
+    {
+     "title": "Bűnügyi akták 2.0",
+     "start": "2027-01-01T13:25:00+00:00",
+     "stop": "2027-01-01T13:50:00+00:00"
+    },
+    {
+     "title": "Túléltem egy sorozatgyilkost",
+     "start": "2027-01-01T13:50:00+00:00",
+     "stop": "2027-01-01T14:45:00+00:00"
+    },
+    {
+     "title": "A világ leggonoszabb gyilkosai",
+     "start": "2027-01-01T14:45:00+00:00",
+     "stop": "2027-01-01T15:45:00+00:00"
+    },
+    {
+     "title": "A gonosz arcai",
+     "start": "2027-01-01T15:45:00+00:00",
+     "stop": "2027-01-01T16:40:00+00:00"
+    },
+    {
+     "title": "Gyilkos ösztönök<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T16:40:00+00:00",
+     "stop": "2027-01-01T17:30:00+00:00"
+    },
+    {
+     "title": "Elkaptam a gyilkost",
+     "start": "2027-01-01T17:30:00+00:00",
+     "stop": "2027-01-01T18:20:00+00:00"
+    },
+    {
+     "title": "A világ legveszélyesebb rabjai",
+     "start": "2027-01-01T18:20:00+00:00",
+     "stop": "2027-01-01T19:15:00+00:00"
+    },
+    {
+     "title": "Bűnügyi akták 2.0",
+     "start": "2027-01-01T19:15:00+00:00",
+     "stop": "2027-01-01T19:40:00+00:00"
+    },
+    {
+     "title": "Bűnügyi akták 2.0",
+     "start": "2027-01-01T19:40:00+00:00",
+     "stop": "2027-01-01T20:05:00+00:00"
+    },
+    {
+     "title": "Túléltem egy sorozatgyilkost",
+     "start": "2027-01-01T20:05:00+00:00",
+     "stop": "2027-01-01T21:00:00+00:00"
+    },
+    {
+     "title": "Ted Bundy: Sorozatszörnyeteg<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
+     "start": "2027-01-01T21:00:00+00:00",
+     "stop": "2027-01-01T21:55:00+00:00"
+    },
+    {
+     "title": "22 Jump Street - A túlkoros osztag<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-01T21:55:00+00:00",
+     "stop": "2027-01-02T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/5CoP6ex.png"
+  },
+  {
    "sbx_id": "sbx_village_cinema",
    "name": "Village Cinema HD",
    "arabic": false,
@@ -17456,6 +20379,51 @@
      "title": "Stirb langsam 3 – Jetzt erst recht",
      "start": "2027-01-01T02:55:00+00:00",
      "stop": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "title": "Eddie the Eagle – Alles ist möglich",
+     "start": "2027-01-01T05:00:00+00:00",
+     "stop": "2027-01-01T06:50:00+00:00"
+    },
+    {
+     "title": "Miss Marple: Mörder Ahoi!",
+     "start": "2027-01-01T06:50:00+00:00",
+     "stop": "2027-01-01T08:25:00+00:00"
+    },
+    {
+     "title": "Mord im Orient Express",
+     "start": "2027-01-01T08:25:00+00:00",
+     "stop": "2027-01-01T10:20:00+00:00"
+    },
+    {
+     "title": "Tod auf dem Nil",
+     "start": "2027-01-01T10:20:00+00:00",
+     "stop": "2027-01-01T12:30:00+00:00"
+    },
+    {
+     "title": "A Haunting in Venice",
+     "start": "2027-01-01T12:30:00+00:00",
+     "stop": "2027-01-01T14:15:00+00:00"
+    },
+    {
+     "title": "Königreich der Himmel (Director's Cut)",
+     "start": "2027-01-01T14:15:00+00:00",
+     "stop": "2027-01-01T17:25:00+00:00"
+    },
+    {
+     "title": "Cop Land",
+     "start": "2027-01-01T17:25:00+00:00",
+     "stop": "2027-01-01T19:15:00+00:00"
+    },
+    {
+     "title": "Presidio",
+     "start": "2027-01-01T19:15:00+00:00",
+     "stop": "2027-01-01T20:55:00+00:00"
+    },
+    {
+     "title": "Die Wiege der Sonne",
+     "start": "2027-01-01T20:55:00+00:00",
+     "stop": "2027-01-01T23:05:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/U3PCFFJ.png"

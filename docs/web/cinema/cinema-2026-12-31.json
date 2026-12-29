@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-29T16:31:28.399666+00:00",
+ "source_generated_at": "2026-12-29T19:31:22.522762+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -825,78 +825,73 @@
    "programmes": [
     {
      "title": "Amir El Behar",
-     "start": "2026-12-30T23:02:59+00:00",
-     "stop": "2026-12-30T23:59:59+00:00"
-    },
-    {
-     "title": "Amir El Behar",
      "start": "2026-12-31T00:00:00+00:00",
-     "stop": "2026-12-31T01:00:56+00:00"
+     "stop": "2026-12-31T00:55:58+00:00"
     },
     {
      "title": "Akhi Al Aziz",
-     "start": "2026-12-31T01:00:56+00:00",
-     "stop": "2026-12-31T03:02:42+00:00"
+     "start": "2026-12-31T00:55:58+00:00",
+     "stop": "2026-12-31T02:57:48+00:00"
     },
     {
      "title": "Anakeed",
-     "start": "2026-12-31T03:02:42+00:00",
-     "stop": "2026-12-31T03:59:42+00:00"
+     "start": "2026-12-31T02:57:48+00:00",
+     "stop": "2026-12-31T03:54:51+00:00"
     },
     {
      "title": "Cima Ali Baba",
-     "start": "2026-12-31T03:59:42+00:00",
-     "stop": "2026-12-31T06:06:21+00:00"
+     "start": "2026-12-31T03:54:51+00:00",
+     "stop": "2026-12-31T06:01:36+00:00"
     },
     {
      "title": "Alzheimer's",
-     "start": "2026-12-31T06:06:21+00:00",
-     "stop": "2026-12-31T08:01:39+00:00"
+     "start": "2026-12-31T06:01:36+00:00",
+     "stop": "2026-12-31T07:56:56+00:00"
     },
     {
      "title": "Hob Ela Al Abad",
-     "start": "2026-12-31T08:01:39+00:00",
-     "stop": "2026-12-31T09:57:55+00:00"
+     "start": "2026-12-31T07:56:56+00:00",
+     "stop": "2026-12-31T09:53:16+00:00"
     },
     {
      "title": "Lailet Soqout Baghdad",
-     "start": "2026-12-31T09:57:55+00:00",
-     "stop": "2026-12-31T11:48:12+00:00"
+     "start": "2026-12-31T09:53:16+00:00",
+     "stop": "2026-12-31T11:43:36+00:00"
     },
     {
      "title": "Anakeed",
-     "start": "2026-12-31T11:48:12+00:00",
-     "stop": "2026-12-31T12:44:32+00:00"
+     "start": "2026-12-31T11:43:36+00:00",
+     "stop": "2026-12-31T12:39:56+00:00"
     },
     {
      "title": "Nahno Hakatha",
-     "start": "2026-12-31T12:44:32+00:00",
-     "stop": "2026-12-31T14:48:08+00:00"
+     "start": "2026-12-31T12:39:56+00:00",
+     "stop": "2026-12-31T14:43:36+00:00"
     },
     {
      "title": "Alzheimer's",
-     "start": "2026-12-31T14:48:08+00:00",
-     "stop": "2026-12-31T16:43:22+00:00"
+     "start": "2026-12-31T14:43:36+00:00",
+     "stop": "2026-12-31T16:38:57+00:00"
     },
     {
      "title": "Hob Ela Al Abad",
-     "start": "2026-12-31T16:43:22+00:00",
-     "stop": "2026-12-31T18:39:36+00:00"
+     "start": "2026-12-31T16:38:57+00:00",
+     "stop": "2026-12-31T18:35:15+00:00"
     },
     {
      "title": "Lailet Soqout Baghdad",
-     "start": "2026-12-31T18:39:36+00:00",
-     "stop": "2026-12-31T20:29:51+00:00"
+     "start": "2026-12-31T18:35:15+00:00",
+     "stop": "2026-12-31T20:25:36+00:00"
     },
     {
      "title": "Anakeed",
-     "start": "2026-12-31T20:29:51+00:00",
-     "stop": "2026-12-31T21:26:09+00:00"
+     "start": "2026-12-31T20:25:36+00:00",
+     "stop": "2026-12-31T21:21:56+00:00"
     },
     {
      "title": "Nahno Hakatha",
-     "start": "2026-12-31T21:26:09+00:00",
-     "stop": "2026-12-31T23:29:45+00:00"
+     "start": "2026-12-31T21:21:56+00:00",
+     "stop": "2026-12-31T23:25:37+00:00"
     }
    ],
    "logo": "https://i.imgur.com/cTLj7Yt.png"
@@ -4043,6 +4038,66 @@
      "title": "Looney Tunes",
      "start": "2026-12-31T20:10:00+00:00",
      "stop": "2026-12-31T20:20:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-31T20:20:00+00:00",
+     "stop": "2026-12-31T20:30:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-31T20:30:00+00:00",
+     "stop": "2026-12-31T20:40:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-31T20:40:00+00:00",
+     "stop": "2026-12-31T20:50:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-31T20:50:00+00:00",
+     "stop": "2026-12-31T21:00:00+00:00"
+    },
+    {
+     "title": "Foster's Home for Imaginary Friends",
+     "start": "2026-12-31T21:00:00+00:00",
+     "stop": "2026-12-31T21:30:00+00:00"
+    },
+    {
+     "title": "Foster's Home for Imaginary Friends",
+     "start": "2026-12-31T21:30:00+00:00",
+     "stop": "2026-12-31T22:00:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-31T22:00:00+00:00",
+     "stop": "2026-12-31T22:10:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-31T22:10:00+00:00",
+     "stop": "2026-12-31T22:20:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-31T22:20:00+00:00",
+     "stop": "2026-12-31T22:30:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-31T22:30:00+00:00",
+     "stop": "2026-12-31T22:40:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-31T22:40:00+00:00",
+     "stop": "2026-12-31T22:50:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2026-12-31T22:50:00+00:00",
+     "stop": "2026-12-31T23:00:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -4062,6 +4117,101 @@
      "title": "Ben 10: Ultimate Challenge",
      "start": "2026-12-30T23:45:00+00:00",
      "stop": "2026-12-31T00:10:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2026-12-31T00:10:00+00:00",
+     "stop": "2026-12-31T00:35:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2026-12-31T00:35:00+00:00",
+     "stop": "2026-12-31T01:00:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2026-12-31T01:00:00+00:00",
+     "stop": "2026-12-31T01:25:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2026-12-31T01:25:00+00:00",
+     "stop": "2026-12-31T01:50:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2026-12-31T01:50:00+00:00",
+     "stop": "2026-12-31T02:10:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2026-12-31T02:10:00+00:00",
+     "stop": "2026-12-31T02:35:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2026-12-31T02:35:00+00:00",
+     "stop": "2026-12-31T02:55:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2026-12-31T02:55:00+00:00",
+     "stop": "2026-12-31T03:15:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2026-12-31T03:15:00+00:00",
+     "stop": "2026-12-31T03:35:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2026-12-31T03:35:00+00:00",
+     "stop": "2026-12-31T04:05:00+00:00"
+    },
+    {
+     "title": "Grizzy e i Lemming",
+     "start": "2026-12-31T04:05:00+00:00",
+     "stop": "2026-12-31T04:15:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2026-12-31T04:15:00+00:00",
+     "stop": "2026-12-31T04:35:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2026-12-31T04:35:00+00:00",
+     "stop": "2026-12-31T05:00:00+00:00"
+    },
+    {
+     "title": "Grizzy e i Lemming",
+     "start": "2026-12-31T05:10:00+00:00",
+     "stop": "2026-12-31T05:20:00+00:00"
+    },
+    {
+     "title": "Grizzy e i Lemming",
+     "start": "2026-12-31T05:30:00+00:00",
+     "stop": "2026-12-31T05:40:00+00:00"
+    },
+    {
+     "title": "La casa delle bambole di Gabby",
+     "start": "2026-12-31T05:40:00+00:00",
+     "stop": "2026-12-31T06:00:00+00:00"
+    },
+    {
+     "title": "La casa delle bambole di Gabby",
+     "start": "2026-12-31T06:00:00+00:00",
+     "stop": "2026-12-31T06:20:00+00:00"
+    },
+    {
+     "title": "La casa delle bambole di Gabby",
+     "start": "2026-12-31T06:20:00+00:00",
+     "stop": "2026-12-31T06:45:00+00:00"
+    },
+    {
+     "title": "Karters",
+     "start": "2026-12-31T06:45:00+00:00",
+     "stop": "2026-12-31T06:55:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -4111,6 +4261,56 @@
      "title": "Looney Tunes Cartoons",
      "start": "2026-12-31T00:40:00+00:00",
      "stop": "2026-12-31T00:55:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2026-12-31T01:00:00+00:00",
+     "stop": "2026-12-31T01:15:00+00:00"
+    },
+    {
+     "title": "Tom et Jerry Show",
+     "start": "2026-12-31T01:20:00+00:00",
+     "stop": "2026-12-31T01:30:00+00:00"
+    },
+    {
+     "title": "Tom et Jerry Show",
+     "start": "2026-12-31T01:30:00+00:00",
+     "stop": "2026-12-31T01:40:00+00:00"
+    },
+    {
+     "title": "Tom et Jerry Show",
+     "start": "2026-12-31T01:45:00+00:00",
+     "stop": "2026-12-31T01:55:00+00:00"
+    },
+    {
+     "title": "Tom et Jerry Show",
+     "start": "2026-12-31T01:55:00+00:00",
+     "stop": "2026-12-31T02:05:00+00:00"
+    },
+    {
+     "title": "Tom et Jerry Show",
+     "start": "2026-12-31T02:05:00+00:00",
+     "stop": "2026-12-31T02:15:00+00:00"
+    },
+    {
+     "title": "Tom et Jerry Show",
+     "start": "2026-12-31T02:25:00+00:00",
+     "stop": "2026-12-31T02:35:00+00:00"
+    },
+    {
+     "title": "Tom et Jerry Show",
+     "start": "2026-12-31T02:35:00+00:00",
+     "stop": "2026-12-31T02:45:00+00:00"
+    },
+    {
+     "title": "Tom et Jerry Show",
+     "start": "2026-12-31T02:45:00+00:00",
+     "stop": "2026-12-31T02:55:00+00:00"
+    },
+    {
+     "title": "Tom et Jerry Show",
+     "start": "2026-12-31T02:55:00+00:00",
+     "stop": "2026-12-31T03:05:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -4461,6 +4661,16 @@
      "title": "От местопрестъплението",
      "start": "2026-12-31T18:00:00+00:00",
      "stop": "2026-12-31T19:00:00+00:00"
+    },
+    {
+     "title": "Appetite For Democracy: Live At The Hard Rock Casino -",
+     "start": "2026-12-31T19:00:00+00:00",
+     "stop": "2026-12-31T22:45:00+00:00"
+    },
+    {
+     "title": "Стрелецът",
+     "start": "2026-12-31T22:45:00+00:00",
+     "stop": "2027-01-01T01:15:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/uV81rS4.png"
@@ -6072,6 +6282,41 @@
      "title": "Adventure Time: Missioni Leggendarie",
      "start": "2026-12-31T14:40:00+00:00",
      "stop": "2026-12-31T14:55:00+00:00"
+    },
+    {
+     "title": "Adventure Time: Missioni Leggendarie",
+     "start": "2026-12-31T14:55:00+00:00",
+     "stop": "2026-12-31T15:05:00+00:00"
+    },
+    {
+     "title": "Adventure Time: Missioni Leggendarie",
+     "start": "2026-12-31T15:05:00+00:00",
+     "stop": "2026-12-31T15:20:00+00:00"
+    },
+    {
+     "title": "Adventure Time: Missioni Leggendarie",
+     "start": "2026-12-31T15:20:00+00:00",
+     "stop": "2026-12-31T15:30:00+00:00"
+    },
+    {
+     "title": "Adventure Time: Missioni Leggendarie",
+     "start": "2026-12-31T15:30:00+00:00",
+     "stop": "2026-12-31T15:40:00+00:00"
+    },
+    {
+     "title": "Adventure Time: Missioni Leggendarie",
+     "start": "2026-12-31T15:40:00+00:00",
+     "stop": "2026-12-31T15:50:00+00:00"
+    },
+    {
+     "title": "Adventure Time: Missioni Leggendarie",
+     "start": "2026-12-31T15:50:00+00:00",
+     "stop": "2026-12-31T16:00:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2026-12-31T16:00:00+00:00",
+     "stop": "2026-12-31T16:25:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -6236,6 +6481,76 @@
      "title": "Die fantastische Welt von Gumball",
      "start": "2026-12-31T05:10:00+00:00",
      "stop": "2026-12-31T05:20:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2026-12-31T05:20:00+00:00",
+     "stop": "2026-12-31T05:35:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2026-12-31T05:35:00+00:00",
+     "stop": "2026-12-31T05:45:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2026-12-31T05:45:00+00:00",
+     "stop": "2026-12-31T05:55:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2026-12-31T05:55:00+00:00",
+     "stop": "2026-12-31T06:05:00+00:00"
+    },
+    {
+     "title": "Die wunderbar schräge Welt von Gumball",
+     "start": "2026-12-31T06:05:00+00:00",
+     "stop": "2026-12-31T06:20:00+00:00"
+    },
+    {
+     "title": "Die wunderbar schräge Welt von Gumball",
+     "start": "2026-12-31T06:20:00+00:00",
+     "stop": "2026-12-31T06:30:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2026-12-31T06:30:00+00:00",
+     "stop": "2026-12-31T06:40:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2026-12-31T06:40:00+00:00",
+     "stop": "2026-12-31T06:55:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2026-12-31T06:55:00+00:00",
+     "stop": "2026-12-31T07:05:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2026-12-31T07:05:00+00:00",
+     "stop": "2026-12-31T07:15:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2026-12-31T07:15:00+00:00",
+     "stop": "2026-12-31T07:30:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2026-12-31T07:30:00+00:00",
+     "stop": "2026-12-31T07:40:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2026-12-31T07:40:00+00:00",
+     "stop": "2026-12-31T07:55:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2026-12-31T08:00:00+00:00",
+     "stop": "2026-12-31T08:15:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -6400,6 +6715,81 @@
      "title": "Le monde incroyable de Gumball",
      "start": "2026-12-31T05:10:00+00:00",
      "stop": "2026-12-31T05:20:00+00:00"
+    },
+    {
+     "title": "Le monde incroyable de Gumball",
+     "start": "2026-12-31T05:20:00+00:00",
+     "stop": "2026-12-31T05:30:00+00:00"
+    },
+    {
+     "title": "Le monde incroyable de Gumball",
+     "start": "2026-12-31T05:30:00+00:00",
+     "stop": "2026-12-31T05:45:00+00:00"
+    },
+    {
+     "title": "Le monde incroyable de Gumball",
+     "start": "2026-12-31T05:45:00+00:00",
+     "stop": "2026-12-31T05:55:00+00:00"
+    },
+    {
+     "title": "Le monde incroyable de Gumball",
+     "start": "2026-12-31T05:55:00+00:00",
+     "stop": "2026-12-31T06:05:00+00:00"
+    },
+    {
+     "title": "Le monde merveilleusement bizarre de Gumball",
+     "start": "2026-12-31T06:05:00+00:00",
+     "stop": "2026-12-31T06:15:00+00:00"
+    },
+    {
+     "title": "Le monde merveilleusement bizarre de Gumball",
+     "start": "2026-12-31T06:15:00+00:00",
+     "stop": "2026-12-31T06:30:00+00:00"
+    },
+    {
+     "title": "Le monde incroyable de Gumball",
+     "start": "2026-12-31T06:30:00+00:00",
+     "stop": "2026-12-31T06:40:00+00:00"
+    },
+    {
+     "title": "Le monde incroyable de Gumball",
+     "start": "2026-12-31T06:40:00+00:00",
+     "stop": "2026-12-31T06:50:00+00:00"
+    },
+    {
+     "title": "Le monde incroyable de Gumball",
+     "start": "2026-12-31T06:50:00+00:00",
+     "stop": "2026-12-31T07:05:00+00:00"
+    },
+    {
+     "title": "Le monde incroyable de Gumball",
+     "start": "2026-12-31T07:05:00+00:00",
+     "stop": "2026-12-31T07:15:00+00:00"
+    },
+    {
+     "title": "Le monde incroyable de Gumball",
+     "start": "2026-12-31T07:15:00+00:00",
+     "stop": "2026-12-31T07:25:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2026-12-31T07:25:00+00:00",
+     "stop": "2026-12-31T07:40:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2026-12-31T07:40:00+00:00",
+     "stop": "2026-12-31T07:50:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2026-12-31T07:50:00+00:00",
+     "stop": "2026-12-31T08:00:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2026-12-31T08:00:00+00:00",
+     "stop": "2026-12-31T08:15:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -6507,53 +6897,158 @@
     },
     {
      "title": "Tom ve Jerry Şov",
-     "start": "2026-12-31T03:10:00+00:00",
+     "start": "2026-12-31T03:00:00+00:00",
      "stop": "2026-12-31T03:20:00+00:00"
     },
     {
-     "title": "Tom ve Jerry Şov",
-     "start": "2026-12-31T03:35:00+00:00",
+     "title": "Kafadar Ayılar",
+     "start": "2026-12-31T03:25:00+00:00",
      "stop": "2026-12-31T03:45:00+00:00"
     },
     {
-     "title": "Tom ve Jerry Şov",
+     "title": "Teen Titans Go!",
      "start": "2026-12-31T03:45:00+00:00",
      "stop": "2026-12-31T04:00:00+00:00"
     },
     {
-     "title": "Maşa ile Koca Ayı",
-     "start": "2026-12-31T04:10:00+00:00",
-     "stop": "2026-12-31T04:20:00+00:00"
+     "title": "Cesur Prens Ivandoe",
+     "start": "2026-12-31T04:00:00+00:00",
+     "stop": "2026-12-31T04:15:00+00:00"
     },
     {
-     "title": "Maşa ile Koca Ayı",
-     "start": "2026-12-31T04:20:00+00:00",
-     "stop": "2026-12-31T04:35:00+00:00"
+     "title": "Uncle Grandpa",
+     "start": "2026-12-31T04:15:00+00:00",
+     "stop": "2026-12-31T04:30:00+00:00"
     },
     {
-     "title": "Maşa ile Koca Ayı",
-     "start": "2026-12-31T04:40:00+00:00",
-     "stop": "2026-12-31T04:50:00+00:00"
+     "title": "Kafadar Ayılar",
+     "start": "2026-12-31T04:30:00+00:00",
+     "stop": "2026-12-31T04:45:00+00:00"
     },
     {
-     "title": "Maşa ile Koca Ayı",
-     "start": "2026-12-31T04:50:00+00:00",
+     "title": "Mr. Bean",
+     "start": "2026-12-31T04:45:00+00:00",
      "stop": "2026-12-31T05:00:00+00:00"
     },
     {
-     "title": "Kaboom- Kazoom Gücü",
-     "start": "2026-12-31T05:10:00+00:00",
-     "stop": "2026-12-31T05:30:00+00:00"
+     "title": "Scooby-Doo! Buz Gibi",
+     "start": "2026-12-31T05:00:00+00:00",
+     "stop": "2026-12-31T06:30:00+00:00"
     },
     {
-     "title": "Kaboom- Kazoom Gücü",
-     "start": "2026-12-31T05:40:00+00:00",
-     "stop": "2026-12-31T06:00:00+00:00"
+     "title": "Gumball'ın Muhteşem Tuhaf Dünyası",
+     "start": "2026-12-31T06:30:00+00:00",
+     "stop": "2026-12-31T06:45:00+00:00"
     },
     {
-     "title": "Kucho Süper Sıradan Köpek",
-     "start": "2026-12-31T06:00:00+00:00",
-     "stop": "2026-12-31T06:10:00+00:00"
+     "title": "Adventure Time",
+     "start": "2026-12-31T06:45:00+00:00",
+     "stop": "2026-12-31T07:00:00+00:00"
+    },
+    {
+     "title": "Tom ve Jerry: Mars'a Yolculuk",
+     "start": "2026-12-31T07:00:00+00:00",
+     "stop": "2026-12-31T08:30:00+00:00"
+    },
+    {
+     "title": "Gumball'ın Muhteşem Tuhaf Dünyası",
+     "start": "2026-12-31T08:30:00+00:00",
+     "stop": "2026-12-31T08:45:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2026-12-31T08:45:00+00:00",
+     "stop": "2026-12-31T09:00:00+00:00"
+    },
+    {
+     "title": "Scooby-Doo!: Hollywood'a Gidiyor",
+     "start": "2026-12-31T09:00:00+00:00",
+     "stop": "2026-12-31T10:00:00+00:00"
+    },
+    {
+     "title": "Minik Kahramanlar...",
+     "start": "2026-12-31T10:00:00+00:00",
+     "stop": "2026-12-31T11:00:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2026-12-31T11:00:00+00:00",
+     "stop": "2026-12-31T11:15:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2026-12-31T11:15:00+00:00",
+     "stop": "2026-12-31T11:30:00+00:00"
+    },
+    {
+     "title": "Gumball'ın Muhteşem Tuhaf Dünyası",
+     "start": "2026-12-31T11:30:00+00:00",
+     "stop": "2026-12-31T11:45:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2026-12-31T11:45:00+00:00",
+     "stop": "2026-12-31T12:00:00+00:00"
+    },
+    {
+     "title": "Tom ve Jerry: Film",
+     "start": "2026-12-31T12:00:00+00:00",
+     "stop": "2026-12-31T13:30:00+00:00"
+    },
+    {
+     "title": "Sürekli Dizi",
+     "start": "2026-12-31T13:30:00+00:00",
+     "stop": "2026-12-31T13:45:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2026-12-31T13:45:00+00:00",
+     "stop": "2026-12-31T14:00:00+00:00"
+    },
+    {
+     "title": "Scooby-Doo!: Gizem Başlıyor",
+     "start": "2026-12-31T14:00:00+00:00",
+     "stop": "2026-12-31T15:30:00+00:00"
+    },
+    {
+     "title": "Gumball'ın Muhteşem Tuhaf Dünyası",
+     "start": "2026-12-31T15:30:00+00:00",
+     "stop": "2026-12-31T15:45:00+00:00"
+    },
+    {
+     "title": "Mr. Bean",
+     "start": "2026-12-31T15:45:00+00:00",
+     "stop": "2026-12-31T16:00:00+00:00"
+    },
+    {
+     "title": "Sürekli Dizi",
+     "start": "2026-12-31T16:00:00+00:00",
+     "stop": "2026-12-31T16:15:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2026-12-31T16:15:00+00:00",
+     "stop": "2026-12-31T16:30:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2026-12-31T16:30:00+00:00",
+     "stop": "2026-12-31T16:45:00+00:00"
+    },
+    {
+     "title": "Tom ve Jerry Şov",
+     "start": "2026-12-31T16:45:00+00:00",
+     "stop": "2026-12-31T17:00:00+00:00"
+    },
+    {
+     "title": "Tom ve Jerry: Fındıkkıran Masalı",
+     "start": "2026-12-31T17:00:00+00:00",
+     "stop": "2026-12-31T18:00:00+00:00"
+    },
+    {
+     "title": "Tom ve Jerry Şov",
+     "start": "2026-12-31T18:00:00+00:00",
+     "stop": "2026-12-31T18:30:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -7012,6 +7507,41 @@
      "title": "Simone",
      "start": "2026-12-31T02:15:00+00:00",
      "stop": "2026-12-31T02:25:00+00:00"
+    },
+    {
+     "title": "C'erano Una Volta...gli Oggetti",
+     "start": "2026-12-31T02:50:00+00:00",
+     "stop": "2026-12-31T03:00:00+00:00"
+    },
+    {
+     "title": "C'erano Una Volta...gli Oggetti",
+     "start": "2026-12-31T03:05:00+00:00",
+     "stop": "2026-12-31T03:15:00+00:00"
+    },
+    {
+     "title": "C'erano Una Volta...gli Oggetti",
+     "start": "2026-12-31T03:15:00+00:00",
+     "stop": "2026-12-31T03:25:00+00:00"
+    },
+    {
+     "title": "C'erano Una Volta...gli Oggetti",
+     "start": "2026-12-31T03:30:00+00:00",
+     "stop": "2026-12-31T03:40:00+00:00"
+    },
+    {
+     "title": "C'erano Una Volta...gli Oggetti",
+     "start": "2026-12-31T03:45:00+00:00",
+     "stop": "2026-12-31T03:55:00+00:00"
+    },
+    {
+     "title": "C'erano Una Volta...gli Oggetti",
+     "start": "2026-12-31T03:55:00+00:00",
+     "stop": "2026-12-31T04:05:00+00:00"
+    },
+    {
+     "title": "C'erano Una Volta...gli Oggetti",
+     "start": "2026-12-31T04:10:00+00:00",
+     "stop": "2026-12-31T04:20:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6vYWCD0.png"
@@ -7136,6 +7666,66 @@
      "title": "Flipi und die Pilzlinge",
      "start": "2026-12-31T04:30:00+00:00",
      "stop": "2026-12-31T04:40:00+00:00"
+    },
+    {
+     "title": "Flipi und die Pilzlinge",
+     "start": "2026-12-31T04:40:00+00:00",
+     "stop": "2026-12-31T05:00:00+00:00"
+    },
+    {
+     "title": "Die Tom und Jerry Show",
+     "start": "2026-12-31T05:05:00+00:00",
+     "stop": "2026-12-31T05:15:00+00:00"
+    },
+    {
+     "title": "Die Tom und Jerry Show",
+     "start": "2026-12-31T05:15:00+00:00",
+     "stop": "2026-12-31T05:30:00+00:00"
+    },
+    {
+     "title": "Karters - Helden auf vier Rädern",
+     "start": "2026-12-31T05:30:00+00:00",
+     "stop": "2026-12-31T05:40:00+00:00"
+    },
+    {
+     "title": "Karters - Helden auf vier Rädern",
+     "start": "2026-12-31T05:40:00+00:00",
+     "stop": "2026-12-31T06:00:00+00:00"
+    },
+    {
+     "title": "Grizzy und die Lemminge",
+     "start": "2026-12-31T06:10:00+00:00",
+     "stop": "2026-12-31T06:25:00+00:00"
+    },
+    {
+     "title": "Dino Ranch: Die Inselentdecker",
+     "start": "2026-12-31T06:25:00+00:00",
+     "stop": "2026-12-31T06:35:00+00:00"
+    },
+    {
+     "title": "Dino Ranch: Die Inselentdecker",
+     "start": "2026-12-31T06:35:00+00:00",
+     "stop": "2026-12-31T06:45:00+00:00"
+    },
+    {
+     "title": "Tom und Jerry",
+     "start": "2026-12-31T06:45:00+00:00",
+     "stop": "2026-12-31T07:00:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2026-12-31T07:00:00+00:00",
+     "stop": "2026-12-31T07:10:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2026-12-31T07:10:00+00:00",
+     "stop": "2026-12-31T07:25:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2026-12-31T07:25:00+00:00",
+     "stop": "2026-12-31T07:40:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6vYWCD0.png"
@@ -7344,6 +7934,66 @@
      "title": "Interstellaire Ella",
      "start": "2026-12-31T00:05:00+00:00",
      "stop": "2026-12-31T00:15:00+00:00"
+    },
+    {
+     "title": "Interstellaire Ella",
+     "start": "2026-12-31T00:15:00+00:00",
+     "stop": "2026-12-31T00:25:00+00:00"
+    },
+    {
+     "title": "Lou et sa petite troupe",
+     "start": "2026-12-31T00:30:00+00:00",
+     "stop": "2026-12-31T00:40:00+00:00"
+    },
+    {
+     "title": "Lou et sa petite troupe",
+     "start": "2026-12-31T00:50:00+00:00",
+     "stop": "2026-12-31T01:00:00+00:00"
+    },
+    {
+     "title": "Alice & Lewis",
+     "start": "2026-12-31T01:00:00+00:00",
+     "stop": "2026-12-31T01:10:00+00:00"
+    },
+    {
+     "title": "Alice & Lewis",
+     "start": "2026-12-31T01:10:00+00:00",
+     "stop": "2026-12-31T01:20:00+00:00"
+    },
+    {
+     "title": "Alice & Lewis",
+     "start": "2026-12-31T01:20:00+00:00",
+     "stop": "2026-12-31T01:30:00+00:00"
+    },
+    {
+     "title": "Alice & Lewis",
+     "start": "2026-12-31T01:30:00+00:00",
+     "stop": "2026-12-31T01:40:00+00:00"
+    },
+    {
+     "title": "Alice & Lewis",
+     "start": "2026-12-31T01:40:00+00:00",
+     "stop": "2026-12-31T01:50:00+00:00"
+    },
+    {
+     "title": "Alice & Lewis",
+     "start": "2026-12-31T01:50:00+00:00",
+     "stop": "2026-12-31T02:00:00+00:00"
+    },
+    {
+     "title": "Bugs Bunny Constructeurs",
+     "start": "2026-12-31T02:00:00+00:00",
+     "stop": "2026-12-31T02:10:00+00:00"
+    },
+    {
+     "title": "Bugs Bunny Constructeurs",
+     "start": "2026-12-31T02:10:00+00:00",
+     "stop": "2026-12-31T02:20:00+00:00"
+    },
+    {
+     "title": "Bugs Bunny Constructeurs",
+     "start": "2026-12-31T02:20:00+00:00",
+     "stop": "2026-12-31T02:30:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6vYWCD0.png"
@@ -7990,6 +8640,26 @@
      "title": "Nacionalna klasa",
      "start": "2026-12-31T10:30:00+00:00",
      "stop": "2026-12-31T11:00:00+00:00"
+    },
+    {
+     "title": "Američki prijatelj",
+     "start": "2026-12-31T14:00:00+00:00",
+     "stop": "2026-12-31T16:00:00+00:00"
+    },
+    {
+     "title": "Hokus Pokus Alfie",
+     "start": "2026-12-31T16:00:00+00:00",
+     "stop": "2026-12-31T17:10:00+00:00"
+    },
+    {
+     "title": "Mama Roma",
+     "start": "2026-12-31T19:00:00+00:00",
+     "stop": "2026-12-31T20:45:00+00:00"
+    },
+    {
+     "title": "Kralj New Yorka",
+     "start": "2026-12-31T20:45:00+00:00",
+     "stop": "2026-12-31T22:28:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/brnGBxu.png"
@@ -8054,6 +8724,11 @@
      "title": "Един обикновен случай",
      "start": "2026-12-31T20:00:00+00:00",
      "stop": "2026-12-31T22:00:00+00:00"
+    },
+    {
+     "title": "Сродни души",
+     "start": "2026-12-31T22:00:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/Gl5Ds3O.png"
@@ -8119,67 +8794,67 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "Volt egyszer egy... Hollywood",
+     "title": "Volt egyszer egy... Hollywood<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-30T23:57:00+00:00",
      "stop": "2026-12-31T02:34:00+00:00"
     },
     {
-     "title": "A jelentés",
+     "title": "A jelentés<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T02:34:00+00:00",
      "stop": "2026-12-31T05:01:00+00:00"
     },
     {
-     "title": "Aranyoskám",
+     "title": "Aranyoskám<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T05:01:00+00:00",
      "stop": "2026-12-31T06:55:00+00:00"
     },
     {
-     "title": "Taplógáz: Ricky Bobby legendája",
+     "title": "Taplógáz: Ricky Bobby legendája<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T06:55:00+00:00",
      "stop": "2026-12-31T08:41:00+00:00"
     },
     {
-     "title": "Rocky",
+     "title": "Rocky<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T08:41:00+00:00",
      "stop": "2026-12-31T10:37:00+00:00"
     },
     {
-     "title": "Rocky II",
+     "title": "Rocky II<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T10:37:00+00:00",
      "stop": "2026-12-31T12:33:00+00:00"
     },
     {
-     "title": "Rocky III",
+     "title": "Rocky III<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T12:33:00+00:00",
      "stop": "2026-12-31T14:11:00+00:00"
     },
     {
-     "title": "Rocky IV",
+     "title": "Rocky IV<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T14:11:00+00:00",
      "stop": "2026-12-31T15:41:00+00:00"
     },
     {
-     "title": "Rocky V",
+     "title": "Rocky V<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T15:41:00+00:00",
      "stop": "2026-12-31T17:24:00+00:00"
     },
     {
-     "title": "Rocky Balboa",
+     "title": "Rocky Balboa<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T17:24:00+00:00",
      "stop": "2026-12-31T19:04:00+00:00"
     },
     {
-     "title": "Dupla dinamit",
+     "title": "Dupla dinamit<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T19:04:00+00:00",
      "stop": "2026-12-31T20:52:00+00:00"
     },
     {
-     "title": "Véres játék",
+     "title": "Véres játék<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T20:52:00+00:00",
      "stop": "2026-12-31T22:23:00+00:00"
     },
     {
-     "title": "Cyborg - A robotnő",
+     "title": "Cyborg - A robotnő<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T22:23:00+00:00",
      "stop": "2026-12-31T23:47:00+00:00"
     }
@@ -8563,62 +9238,62 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "Nyolcadik osztály",
+     "title": "Nyolcadik osztály<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-30T23:10:00+00:00",
      "stop": "2026-12-31T00:45:00+00:00"
     },
     {
-     "title": "Kontinental '25",
+     "title": "Kontinental '25<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T00:45:00+00:00",
      "stop": "2026-12-31T02:35:00+00:00"
     },
     {
-     "title": "Engedetlenek",
+     "title": "Engedetlenek<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T02:35:00+00:00",
      "stop": "2026-12-31T05:01:00+00:00"
     },
     {
-     "title": "Hogyan nevezzelek?",
+     "title": "Hogyan nevezzelek?<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T05:01:00+00:00",
      "stop": "2026-12-31T06:50:00+00:00"
     },
     {
-     "title": "Respect",
+     "title": "Respect<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T06:50:00+00:00",
      "stop": "2026-12-31T09:10:00+00:00"
     },
     {
-     "title": "Szólíts a neveden",
+     "title": "Szólíts a neveden<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T09:10:00+00:00",
      "stop": "2026-12-31T11:20:00+00:00"
     },
     {
-     "title": "Requiem egy lányért",
+     "title": "Requiem egy lányért<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T11:20:00+00:00",
      "stop": "2026-12-31T12:55:00+00:00"
     },
     {
-     "title": "Az első tehén",
+     "title": "Az első tehén<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T12:55:00+00:00",
      "stop": "2026-12-31T14:55:00+00:00"
     },
     {
-     "title": "Respect",
+     "title": "Respect<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T14:55:00+00:00",
      "stop": "2026-12-31T17:20:00+00:00"
     },
     {
-     "title": "Zöld könyv - Útmutató az élethez",
+     "title": "Zöld könyv - Útmutató az élethez<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T17:20:00+00:00",
      "stop": "2026-12-31T19:30:00+00:00"
     },
     {
-     "title": "Tágra zárt szemek",
+     "title": "Tágra zárt szemek<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T19:30:00+00:00",
      "stop": "2026-12-31T22:05:00+00:00"
     },
     {
-     "title": "Ragyogás",
+     "title": "Ragyogás<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T22:05:00+00:00",
      "stop": "2027-01-01T00:25:00+00:00"
     }
@@ -8892,6 +9567,31 @@
      "title": "Rekvijem",
      "start": "2026-12-31T11:20:00+00:00",
      "stop": "2026-12-31T12:55:00+00:00"
+    },
+    {
+     "title": "Prva krava",
+     "start": "2026-12-31T12:55:00+00:00",
+     "stop": "2026-12-31T14:55:00+00:00"
+    },
+    {
+     "title": "Respect",
+     "start": "2026-12-31T14:55:00+00:00",
+     "stop": "2026-12-31T17:20:00+00:00"
+    },
+    {
+     "title": "Zelena knjiga",
+     "start": "2026-12-31T17:20:00+00:00",
+     "stop": "2026-12-31T19:30:00+00:00"
+    },
+    {
+     "title": "Oči širom zatvorene",
+     "start": "2026-12-31T19:30:00+00:00",
+     "stop": "2026-12-31T22:05:00+00:00"
+    },
+    {
+     "title": "Isijavanje",
+     "start": "2026-12-31T22:05:00+00:00",
+     "stop": "2027-01-01T00:25:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png"
@@ -9321,6 +10021,41 @@
      "title": "Rocky 2",
      "start": "2026-12-31T10:37:00+00:00",
      "stop": "2026-12-31T12:33:00+00:00"
+    },
+    {
+     "title": "Rocky 3",
+     "start": "2026-12-31T12:33:00+00:00",
+     "stop": "2026-12-31T14:11:00+00:00"
+    },
+    {
+     "title": "Rocky 4",
+     "start": "2026-12-31T14:11:00+00:00",
+     "stop": "2026-12-31T15:41:00+00:00"
+    },
+    {
+     "title": "Roki 5",
+     "start": "2026-12-31T15:41:00+00:00",
+     "stop": "2026-12-31T17:24:00+00:00"
+    },
+    {
+     "title": "Rocky Balboa",
+     "start": "2026-12-31T17:24:00+00:00",
+     "stop": "2026-12-31T19:04:00+00:00"
+    },
+    {
+     "title": "Osveta blizanaca",
+     "start": "2026-12-31T19:04:00+00:00",
+     "stop": "2026-12-31T20:52:00+00:00"
+    },
+    {
+     "title": "Krvavi sport",
+     "start": "2026-12-31T20:52:00+00:00",
+     "stop": "2026-12-31T22:23:00+00:00"
+    },
+    {
+     "title": "Kiborg",
+     "start": "2026-12-31T22:23:00+00:00",
+     "stop": "2026-12-31T23:47:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/cZWoJWD.png"
@@ -9805,17 +10540,17 @@
     },
     {
      "title": "Bluey",
-     "start": "2026-12-31T06:00:00+00:00",
-     "stop": "2026-12-31T06:10:00+00:00"
+     "start": "2026-12-31T05:55:00+00:00",
+     "stop": "2026-12-31T06:05:00+00:00"
     },
     {
      "title": "Iron Man und seine fantastischen Freunde",
      "start": "2026-12-31T06:15:00+00:00",
-     "stop": "2026-12-31T06:35:00+00:00"
+     "stop": "2026-12-31T06:40:00+00:00"
     },
     {
      "title": "Iron Man und seine fantastischen Freunde",
-     "start": "2026-12-31T06:35:00+00:00",
+     "start": "2026-12-31T06:40:00+00:00",
      "stop": "2026-12-31T06:50:00+00:00"
     },
     {
@@ -9826,16 +10561,16 @@
     {
      "title": "Magicampers",
      "start": "2026-12-31T07:10:00+00:00",
-     "stop": "2026-12-31T07:30:00+00:00"
+     "stop": "2026-12-31T07:35:00+00:00"
     },
     {
      "title": "101 Dalmatiner 2 – Auf kleinen Pfoten zum großen Star",
-     "start": "2026-12-31T07:30:00+00:00",
-     "stop": "2026-12-31T08:35:00+00:00"
+     "start": "2026-12-31T07:35:00+00:00",
+     "stop": "2026-12-31T08:40:00+00:00"
     },
     {
      "title": "DuckTales: Der Film – Jäger der verlorenen Lampe",
-     "start": "2026-12-31T08:35:00+00:00",
+     "start": "2026-12-31T08:40:00+00:00",
      "stop": "2026-12-31T09:45:00+00:00"
     },
     {
@@ -9846,21 +10581,21 @@
     {
      "title": "Marvel Avengers: Die virale Bedrohung",
      "start": "2026-12-31T10:20:00+00:00",
-     "stop": "2026-12-31T10:40:00+00:00"
+     "stop": "2026-12-31T10:45:00+00:00"
     },
     {
      "title": "Marvel Avengers: Die virale Bedrohung",
-     "start": "2026-12-31T10:40:00+00:00",
-     "stop": "2026-12-31T11:00:00+00:00"
+     "start": "2026-12-31T10:45:00+00:00",
+     "stop": "2026-12-31T11:05:00+00:00"
     },
     {
      "title": "Hamster & Gretel",
-     "start": "2026-12-31T11:00:00+00:00",
-     "stop": "2026-12-31T11:20:00+00:00"
+     "start": "2026-12-31T11:05:00+00:00",
+     "stop": "2026-12-31T11:25:00+00:00"
     },
     {
      "title": "Hamster & Gretel",
-     "start": "2026-12-31T11:20:00+00:00",
+     "start": "2026-12-31T11:25:00+00:00",
      "stop": "2026-12-31T11:45:00+00:00"
     },
     {
@@ -9876,26 +10611,26 @@
     {
      "title": "Hamster & Gretel",
      "start": "2026-12-31T12:30:00+00:00",
-     "stop": "2026-12-31T12:50:00+00:00"
+     "stop": "2026-12-31T12:55:00+00:00"
     },
     {
      "title": "Hamster & Gretel",
-     "start": "2026-12-31T12:50:00+00:00",
-     "stop": "2026-12-31T13:10:00+00:00"
+     "start": "2026-12-31T12:55:00+00:00",
+     "stop": "2026-12-31T13:15:00+00:00"
     },
     {
      "title": "Hamster & Gretel",
-     "start": "2026-12-31T13:10:00+00:00",
+     "start": "2026-12-31T13:15:00+00:00",
      "stop": "2026-12-31T13:35:00+00:00"
     },
     {
      "title": "Miraculous World: New York, United Heroez",
      "start": "2026-12-31T13:35:00+00:00",
-     "stop": "2026-12-31T14:40:00+00:00"
+     "stop": "2026-12-31T14:45:00+00:00"
     },
     {
      "title": "Miraculous – Geschichten von Ladybug und Cat Noir",
-     "start": "2026-12-31T14:40:00+00:00",
+     "start": "2026-12-31T14:45:00+00:00",
      "stop": "2026-12-31T15:05:00+00:00"
     },
     {
@@ -9906,11 +10641,11 @@
     {
      "title": "Miraculous – Geschichten von Ladybug und Cat Noir",
      "start": "2026-12-31T15:30:00+00:00",
-     "stop": "2026-12-31T15:50:00+00:00"
+     "stop": "2026-12-31T15:55:00+00:00"
     },
     {
      "title": "Miraculous – Geschichten von Ladybug und Cat Noir",
-     "start": "2026-12-31T15:50:00+00:00",
+     "start": "2026-12-31T15:55:00+00:00",
      "stop": "2026-12-31T16:20:00+00:00"
     },
     {
@@ -9921,27 +10656,27 @@
     {
      "title": "Miraculous World Paris: Geschichten von Shadybug und Claw Noir",
      "start": "2026-12-31T16:50:00+00:00",
-     "stop": "2026-12-31T17:40:00+00:00"
+     "stop": "2026-12-31T17:35:00+00:00"
     },
     {
      "title": "Robin Hood",
-     "start": "2026-12-31T17:40:00+00:00",
+     "start": "2026-12-31T17:35:00+00:00",
      "stop": "2026-12-31T19:15:00+00:00"
     },
     {
      "title": "Ein Königreich für ein Lama",
      "start": "2026-12-31T19:15:00+00:00",
-     "stop": "2026-12-31T20:45:00+00:00"
+     "stop": "2026-12-31T20:50:00+00:00"
     },
     {
      "title": "Ein Königreich für ein Lama 2 – Kronks großes Abenteuer",
-     "start": "2026-12-31T20:45:00+00:00",
-     "stop": "2026-12-31T22:05:00+00:00"
+     "start": "2026-12-31T20:50:00+00:00",
+     "stop": "2026-12-31T22:10:00+00:00"
     },
     {
      "title": "Der unglaubliche Dr. Pol",
-     "start": "2026-12-31T22:05:00+00:00",
-     "stop": "2026-12-31T23:00:00+00:00"
+     "start": "2026-12-31T22:10:00+00:00",
+     "stop": "2026-12-31T23:10:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/330px-2022_Disney_Channel_logo.svg.png"
@@ -9953,234 +10688,259 @@
    "category": "kids",
    "programmes": [
     {
-     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "title": "Süper Kediler",
      "start": "2026-12-30T23:15:00+00:00",
-     "stop": "2026-12-30T23:45:00+00:00"
+     "stop": "2026-12-30T23:30:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2026-12-30T23:30:00+00:00",
+     "stop": "2026-12-30T23:50:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2026-12-30T23:50:00+00:00",
+     "stop": "2026-12-31T00:15:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2026-12-31T00:15:00+00:00",
+     "stop": "2026-12-31T00:45:00+00:00"
     },
     {
      "title": "Robogobo",
-     "start": "2026-12-30T23:45:00+00:00",
-     "stop": "2026-12-31T00:05:00+00:00"
-    },
-    {
-     "title": "Robogobo",
-     "start": "2026-12-31T00:05:00+00:00",
-     "stop": "2026-12-31T00:30:00+00:00"
-    },
-    {
-     "title": "Robogobo",
-     "start": "2026-12-31T00:30:00+00:00",
-     "stop": "2026-12-31T00:55:00+00:00"
-    },
-    {
-     "title": "Bluey",
-     "start": "2026-12-31T00:55:00+00:00",
+     "start": "2026-12-31T00:45:00+00:00",
      "stop": "2026-12-31T01:05:00+00:00"
     },
     {
-     "title": "Bluey",
-     "start": "2026-12-31T01:15:00+00:00",
-     "stop": "2026-12-31T01:25:00+00:00"
+     "title": "Robogobo",
+     "start": "2026-12-31T01:05:00+00:00",
+     "stop": "2026-12-31T01:30:00+00:00"
     },
     {
-     "title": "Bluey",
+     "title": "Robogobo",
      "start": "2026-12-31T01:30:00+00:00",
-     "stop": "2026-12-31T01:40:00+00:00"
+     "stop": "2026-12-31T01:55:00+00:00"
     },
     {
      "title": "Bluey",
-     "start": "2026-12-31T01:40:00+00:00",
-     "stop": "2026-12-31T01:50:00+00:00"
+     "start": "2026-12-31T02:00:00+00:00",
+     "stop": "2026-12-31T02:10:00+00:00"
     },
     {
-     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
-     "start": "2026-12-31T02:10:00+00:00",
+     "title": "Bluey",
+     "start": "2026-12-31T02:25:00+00:00",
      "stop": "2026-12-31T02:35:00+00:00"
     },
     {
-     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
-     "start": "2026-12-31T02:35:00+00:00",
-     "stop": "2026-12-31T03:00:00+00:00"
+     "title": "Bluey",
+     "start": "2026-12-31T02:45:00+00:00",
+     "stop": "2026-12-31T02:55:00+00:00"
     },
     {
-     "title": "Mickey Fare'nin Kulüp Evi",
+     "title": "Bluey",
      "start": "2026-12-31T03:00:00+00:00",
-     "stop": "2026-12-31T03:43:00+00:00"
+     "stop": "2026-12-31T03:10:00+00:00"
     },
     {
-     "title": "Mickey'nin İki Cadı Hikayesi",
-     "start": "2026-12-31T03:43:00+00:00",
-     "stop": "2026-12-31T04:29:00+00:00"
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2026-12-31T03:10:00+00:00",
+     "stop": "2026-12-31T03:35:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2026-12-31T03:35:00+00:00",
+     "stop": "2026-12-31T04:00:00+00:00"
     },
     {
      "title": "Mickey'nin Kulüp Evi+",
-     "start": "2026-12-31T05:09:00+00:00",
-     "stop": "2026-12-31T05:34:00+00:00"
-    },
-    {
-     "title": "Spidey ve Avengers!",
-     "start": "2026-12-31T05:34:00+00:00",
-     "stop": "2026-12-31T05:58:00+00:00"
+     "start": "2026-12-31T04:00:00+00:00",
+     "stop": "2026-12-31T04:25:00+00:00"
     },
     {
      "title": "Prenses Sofia: Sihirli Arkadaşlar",
-     "start": "2026-12-31T05:58:00+00:00",
+     "start": "2026-12-31T04:25:00+00:00",
+     "stop": "2026-12-31T04:50:00+00:00"
+    },
+    {
+     "title": "Süper Kediler",
+     "start": "2026-12-31T04:50:00+00:00",
+     "stop": "2026-12-31T05:15:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-31T05:15:00+00:00",
+     "stop": "2026-12-31T05:25:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-31T05:30:00+00:00",
+     "stop": "2026-12-31T05:40:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-31T05:45:00+00:00",
+     "stop": "2026-12-31T05:55:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-31T06:00:00+00:00",
      "stop": "2026-12-31T06:10:00+00:00"
     },
     {
-     "title": "Prenses Sofia: Sihirli Arkadaşlar",
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
      "start": "2026-12-31T06:10:00+00:00",
-     "stop": "2026-12-31T06:23:00+00:00"
+     "stop": "2026-12-31T06:35:00+00:00"
+    },
+    {
+     "title": "Prenses Sofia: Sihirli Arkadaşlar",
+     "start": "2026-12-31T06:35:00+00:00",
+     "stop": "2026-12-31T07:00:00+00:00"
     },
     {
      "title": "Mickey'nin Kulüp Evi+",
-     "start": "2026-12-31T06:23:00+00:00",
-     "stop": "2026-12-31T06:48:00+00:00"
-    },
-    {
-     "title": "Mickey'nin İki Cadı Hikayesi",
-     "start": "2026-12-31T06:48:00+00:00",
-     "stop": "2026-12-31T07:33:00+00:00"
-    },
-    {
-     "title": "Prenses Sofia: Sihirli Arkadaşlar",
-     "start": "2026-12-31T07:36:00+00:00",
-     "stop": "2026-12-31T07:48:00+00:00"
-    },
-    {
-     "title": "Prenses Sofia: Sihirli Arkadaşlar",
-     "start": "2026-12-31T07:48:00+00:00",
-     "stop": "2026-12-31T08:01:00+00:00"
-    },
-    {
-     "title": "Süper Kediler",
-     "start": "2026-12-31T08:01:00+00:00",
-     "stop": "2026-12-31T08:31:00+00:00"
-    },
-    {
-     "title": "Prenses Sofia: Sihirli Arkadaşlar",
-     "start": "2026-12-31T08:31:00+00:00",
-     "stop": "2026-12-31T08:55:00+00:00"
-    },
-    {
-     "title": "Spidey ve Avengers!",
-     "start": "2026-12-31T08:55:00+00:00",
-     "stop": "2026-12-31T09:17:00+00:00"
-    },
-    {
-     "title": "Patinşaat",
-     "start": "2026-12-31T09:17:00+00:00",
-     "stop": "2026-12-31T09:29:00+00:00"
-    },
-    {
-     "title": "Patinşaat",
-     "start": "2026-12-31T09:29:00+00:00",
-     "stop": "2026-12-31T09:41:00+00:00"
-    },
-    {
-     "title": "Robogobo",
-     "start": "2026-12-31T09:41:00+00:00",
-     "stop": "2026-12-31T09:53:00+00:00"
-    },
-    {
-     "title": "Robogobo",
-     "start": "2026-12-31T09:53:00+00:00",
-     "stop": "2026-12-31T10:06:00+00:00"
-    },
-    {
-     "title": "Süper Kediler",
-     "start": "2026-12-31T10:06:00+00:00",
-     "stop": "2026-12-31T10:36:00+00:00"
+     "start": "2026-12-31T07:00:00+00:00",
+     "stop": "2026-12-31T07:25:00+00:00"
     },
     {
      "title": "Mickey'nin Kulüp Evi+",
-     "start": "2026-12-31T10:36:00+00:00",
-     "stop": "2026-12-31T11:00:00+00:00"
+     "start": "2026-12-31T07:25:00+00:00",
+     "stop": "2026-12-31T07:50:00+00:00"
     },
     {
-     "title": "Spidey ve Avengers!",
-     "start": "2026-12-31T11:00:00+00:00",
-     "stop": "2026-12-31T11:23:00+00:00"
+     "title": "Bluey",
+     "start": "2026-12-31T07:55:00+00:00",
+     "stop": "2026-12-31T08:05:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-31T08:10:00+00:00",
+     "stop": "2026-12-31T08:20:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-31T08:30:00+00:00",
+     "stop": "2026-12-31T08:40:00+00:00"
     },
     {
      "title": "Prenses Sofia: Sihirli Arkadaşlar",
-     "start": "2026-12-31T11:23:00+00:00",
-     "stop": "2026-12-31T11:46:00+00:00"
+     "start": "2026-12-31T08:45:00+00:00",
+     "stop": "2026-12-31T09:10:00+00:00"
     },
     {
-     "title": "Prenses Sofia: Sihirli Arkadaşlar",
-     "start": "2026-12-31T11:46:00+00:00",
-     "stop": "2026-12-31T12:09:00+00:00"
+     "title": "Süper Kediler",
+     "start": "2026-12-31T09:10:00+00:00",
+     "stop": "2026-12-31T09:25:00+00:00"
     },
     {
-     "title": "Mickey'nin İki Cadı Hikayesi",
-     "start": "2026-12-31T12:13:00+00:00",
-     "stop": "2026-12-31T12:58:00+00:00"
+     "title": "Süper Kediler",
+     "start": "2026-12-31T09:25:00+00:00",
+     "stop": "2026-12-31T09:35:00+00:00"
     },
     {
-     "title": "Mickey Fare'nin Kulüp Evi",
-     "start": "2026-12-31T12:58:00+00:00",
-     "stop": "2026-12-31T13:46:00+00:00"
-    },
-    {
-     "title": "Spidey ve Avengers!",
-     "start": "2026-12-31T13:46:00+00:00",
-     "stop": "2026-12-31T14:11:00+00:00"
+     "title": "Patinşaat",
+     "start": "2026-12-31T09:35:00+00:00",
+     "stop": "2026-12-31T10:00:00+00:00"
     },
     {
      "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
-     "start": "2026-12-31T14:11:00+00:00",
-     "stop": "2026-12-31T14:35:00+00:00"
+     "start": "2026-12-31T10:00:00+00:00",
+     "stop": "2026-12-31T10:25:00+00:00"
     },
     {
-     "title": "Prenses Sofia: Sihirli Arkadaşlar",
-     "start": "2026-12-31T14:35:00+00:00",
-     "stop": "2026-12-31T15:00:00+00:00"
+     "title": "Bluey",
+     "start": "2026-12-31T10:25:00+00:00",
+     "stop": "2026-12-31T10:35:00+00:00"
     },
     {
-     "title": "Prenses Sofia: Sihirli Arkadaşlar",
-     "start": "2026-12-31T15:00:00+00:00",
-     "stop": "2026-12-31T15:25:00+00:00"
+     "title": "Bluey",
+     "start": "2026-12-31T10:40:00+00:00",
+     "stop": "2026-12-31T10:50:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-31T10:55:00+00:00",
+     "stop": "2026-12-31T11:05:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-31T11:10:00+00:00",
+     "stop": "2026-12-31T11:20:00+00:00"
     },
     {
      "title": "Mickey'nin Kulüp Evi+",
-     "start": "2026-12-31T15:25:00+00:00",
-     "stop": "2026-12-31T15:48:00+00:00"
-    },
-    {
-     "title": "Mickey Fare'nin Kulüp Evi",
-     "start": "2026-12-31T15:55:00+00:00",
-     "stop": "2026-12-31T16:40:00+00:00"
-    },
-    {
-     "title": "Mickey'nin İki Cadı Hikayesi",
-     "start": "2026-12-31T16:40:00+00:00",
-     "stop": "2026-12-31T17:26:00+00:00"
-    },
-    {
-     "title": "Spidey ve Avengers!",
-     "start": "2026-12-31T17:26:00+00:00",
-     "stop": "2026-12-31T17:50:00+00:00"
-    },
-    {
-     "title": "Prenses Sofia: Sihirli Arkadaşlar",
-     "start": "2026-12-31T17:50:00+00:00",
-     "stop": "2026-12-31T18:15:00+00:00"
-    },
-    {
-     "title": "Prenses Sofia: Sihirli Arkadaşlar",
-     "start": "2026-12-31T18:15:00+00:00",
-     "stop": "2026-12-31T18:40:00+00:00"
+     "start": "2026-12-31T11:25:00+00:00",
+     "stop": "2026-12-31T11:50:00+00:00"
     },
     {
      "title": "Süper Kediler",
-     "start": "2026-12-31T18:40:00+00:00",
-     "stop": "2026-12-31T19:06:00+00:00"
+     "start": "2026-12-31T11:50:00+00:00",
+     "stop": "2026-12-31T12:15:00+00:00"
     },
     {
-     "title": "Patinşaat",
-     "start": "2026-12-31T19:06:00+00:00",
-     "stop": "2026-12-31T19:30:00+00:00"
+     "title": "Prenses Sofia: Sihirli Arkadaşlar",
+     "start": "2026-12-31T12:15:00+00:00",
+     "stop": "2026-12-31T12:40:00+00:00"
+    },
+    {
+     "title": "Marvel Iron Man ve Muhteşem Arkadaşları",
+     "start": "2026-12-31T12:40:00+00:00",
+     "stop": "2026-12-31T13:05:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2026-12-31T13:05:00+00:00",
+     "stop": "2026-12-31T13:30:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2026-12-31T13:30:00+00:00",
+     "stop": "2026-12-31T13:45:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-31T13:45:00+00:00",
+     "stop": "2026-12-31T13:55:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-31T14:00:00+00:00",
+     "stop": "2026-12-31T14:10:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-31T14:15:00+00:00",
+     "stop": "2026-12-31T14:25:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2026-12-31T14:30:00+00:00",
+     "stop": "2026-12-31T14:40:00+00:00"
+    },
+    {
+     "title": "Mickey'nin Kulüp Evi+",
+     "start": "2026-12-31T14:40:00+00:00",
+     "stop": "2026-12-31T15:05:00+00:00"
+    },
+    {
+     "title": "Mickey'nin Kulüp Evi+",
+     "start": "2026-12-31T15:05:00+00:00",
+     "stop": "2026-12-31T15:30:00+00:00"
+    },
+    {
+     "title": "Prenses Sofia: Sihirli Arkadaşlar",
+     "start": "2026-12-31T15:30:00+00:00",
+     "stop": "2026-12-31T15:55:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2026-12-31T15:55:00+00:00",
+     "stop": "2026-12-31T16:20:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2026-12-31T16:20:00+00:00",
+     "stop": "2026-12-31T16:35:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/330px-2022_Disney_Channel_logo.svg.png"
@@ -12277,7 +13037,7 @@
      "stop": "2026-12-31T02:00:00+00:00"
     },
     {
-     "title": "Ősharag - Oh-Mah legendája",
+     "title": "Ősharag - Oh-Mah legendája<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T02:00:00+00:00",
      "stop": "2026-12-31T03:40:00+00:00"
     },
@@ -12342,7 +13102,7 @@
      "stop": "2026-12-31T21:50:00+00:00"
     },
     {
-     "title": "Madarak",
+     "title": "Madarak<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T21:50:00+00:00",
      "stop": "2027-01-01T00:15:00+00:00"
     }
@@ -12660,62 +13420,62 @@
      "stop": "2026-12-31T03:05:00+00:00"
     },
     {
-     "title": "Kéjutazás",
+     "title": "Kéjutazás<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T03:05:00+00:00",
      "stop": "2026-12-31T04:40:00+00:00"
     },
     {
-     "title": "Zoom In",
+     "title": "Zoom In<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T04:45:00+00:00",
      "stop": "2026-12-31T04:55:00+00:00"
     },
     {
-     "title": "Zoom In",
+     "title": "Zoom In<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T05:05:00+00:00",
      "stop": "2026-12-31T05:15:00+00:00"
     },
     {
-     "title": "Zoom In",
+     "title": "Zoom In<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
      "start": "2026-12-31T05:15:00+00:00",
      "stop": "2026-12-31T05:25:00+00:00"
     },
     {
-     "title": "Close Up",
+     "title": "Close Up<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T05:25:00+00:00",
      "stop": "2026-12-31T05:55:00+00:00"
     },
     {
-     "title": "Fletch 2. - Szenzációs ajánlat",
+     "title": "Fletch 2. - Szenzációs ajánlat<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T05:55:00+00:00",
      "stop": "2026-12-31T07:45:00+00:00"
     },
     {
-     "title": "Serenity",
+     "title": "Serenity<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
      "start": "2026-12-31T07:45:00+00:00",
      "stop": "2026-12-31T09:55:00+00:00"
     },
     {
-     "title": "A nagy balhé 2",
+     "title": "A nagy balhé 2<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
      "start": "2026-12-31T09:55:00+00:00",
      "stop": "2026-12-31T11:55:00+00:00"
     },
     {
-     "title": "Kitaszítva",
+     "title": "Kitaszítva<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T11:55:00+00:00",
      "stop": "2026-12-31T13:40:00+00:00"
     },
     {
-     "title": "Pókember",
+     "title": "Pókember<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T13:40:00+00:00",
      "stop": "2026-12-31T16:00:00+00:00"
     },
     {
-     "title": "Támad a Mars!",
+     "title": "Támad a Mars!<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T16:00:00+00:00",
      "stop": "2026-12-31T18:00:00+00:00"
     },
     {
-     "title": "Szárnyát vagy combját?",
+     "title": "Szárnyát vagy combját?<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T18:00:00+00:00",
      "stop": "2026-12-31T20:00:00+00:00"
     },
@@ -12837,47 +13597,47 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "Ha/Ver 2.",
+     "title": "Ha/Ver 2.<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T00:45:00+00:00",
      "stop": "2026-12-31T04:00:00+00:00"
     },
     {
-     "title": "Megy a gőzös",
+     "title": "Megy a gőzös<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T04:00:00+00:00",
      "stop": "2026-12-31T05:25:00+00:00"
     },
     {
-     "title": "Féltesók",
+     "title": "Féltesók<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T05:25:00+00:00",
      "stop": "2026-12-31T07:30:00+00:00"
     },
     {
-     "title": "Elnökök",
+     "title": "Elnökök<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T07:30:00+00:00",
      "stop": "2026-12-31T09:30:00+00:00"
     },
     {
-     "title": "Halálos iramban 6.",
+     "title": "Halálos iramban 6.<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T09:30:00+00:00",
      "stop": "2026-12-31T12:00:00+00:00"
     },
     {
-     "title": "Halálos iramban 7.",
+     "title": "Halálos iramban 7.<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T12:00:00+00:00",
      "stop": "2026-12-31T14:50:00+00:00"
     },
     {
-     "title": "Halálos iramban 8.",
+     "title": "Halálos iramban 8.<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T14:50:00+00:00",
      "stop": "2026-12-31T17:30:00+00:00"
     },
     {
-     "title": "Halálos iramban 9.",
+     "title": "Halálos iramban 9.<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T17:30:00+00:00",
      "stop": "2026-12-31T20:20:00+00:00"
     },
     {
-     "title": "Halálos iramban: Hobbs & Shaw",
+     "title": "Halálos iramban: Hobbs & Shaw<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T20:20:00+00:00",
      "stop": "2026-12-31T23:00:00+00:00"
     }
@@ -13318,7 +14078,7 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "Mindent Milesról",
+     "title": "Mindent Milesról<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T00:15:00+00:00",
      "stop": "2026-12-31T04:15:00+00:00"
     },
@@ -13373,7 +14133,7 @@
      "stop": "2026-12-31T20:45:00+00:00"
     },
     {
-     "title": "Mr. és Mrs. Smith",
+     "title": "Mr. és Mrs. Smith<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T20:45:00+00:00",
      "stop": "2026-12-31T22:55:00+00:00"
     },
@@ -13662,6 +14422,16 @@
      "title": "Магистралата на крадците",
      "start": "2026-12-31T19:00:00+00:00",
      "stop": "2026-12-31T20:25:00+00:00"
+    },
+    {
+     "title": "Истинската история на Бандата на Кели",
+     "start": "2026-12-31T20:25:00+00:00",
+     "stop": "2026-12-31T22:25:00+00:00"
+    },
+    {
+     "title": "Вътрешен кръг",
+     "start": "2026-12-31T22:25:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/VyaslIY.png"
@@ -14107,6 +14877,16 @@
      "title": "Отдел Издирване",
      "start": "2026-12-31T20:00:00+00:00",
      "stop": "2026-12-31T20:45:00+00:00"
+    },
+    {
+     "title": "Добър човек",
+     "start": "2026-12-31T20:45:00+00:00",
+     "stop": "2026-12-31T22:50:00+00:00"
+    },
+    {
+     "title": "Земя на слепци",
+     "start": "2026-12-31T22:50:00+00:00",
+     "stop": "2027-01-01T00:30:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/ML7SlIW.png"
@@ -14286,17 +15066,17 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "Csúnyán szép az élet",
+     "title": "Csúnyán szép az élet<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
      "start": "2026-12-30T23:35:00+00:00",
      "stop": "2026-12-31T01:10:00+00:00"
     },
     {
-     "title": "Night Board - Night Board",
+     "title": "Night Board - Night Board<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T01:10:00+00:00",
      "stop": "2026-12-31T05:10:00+00:00"
     },
     {
-     "title": "A cowboy és az úrilány",
+     "title": "A cowboy és az úrilány<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T05:10:00+00:00",
      "stop": "2026-12-31T06:40:00+00:00"
     },
@@ -14306,22 +15086,22 @@
      "stop": "2026-12-31T08:15:00+00:00"
     },
     {
-     "title": "Misztikus játék",
+     "title": "Misztikus játék<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T08:15:00+00:00",
      "stop": "2026-12-31T09:40:00+00:00"
     },
     {
-     "title": "Az öldöklés istene",
+     "title": "Az öldöklés istene<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T09:40:00+00:00",
      "stop": "2026-12-31T11:00:00+00:00"
     },
     {
-     "title": "Panda projekt",
+     "title": "Panda projekt<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T11:00:00+00:00",
      "stop": "2026-12-31T12:35:00+00:00"
     },
     {
-     "title": "Marmalade",
+     "title": "Marmalade<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T12:35:00+00:00",
      "stop": "2026-12-31T14:15:00+00:00"
     },
@@ -14331,42 +15111,42 @@
      "stop": "2026-12-31T15:50:00+00:00"
     },
     {
-     "title": "Egyél müzlit!",
+     "title": "Egyél müzlit!<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T15:50:00+00:00",
      "stop": "2026-12-31T17:20:00+00:00"
     },
     {
-     "title": "The Goldbergs - 5. évad - Goldbergék visszavágnak",
+     "title": "The Goldbergs - 5. évad - Goldbergék visszavágnak<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T17:20:00+00:00",
      "stop": "2026-12-31T17:45:00+00:00"
     },
     {
-     "title": "The Goldbergs - 5. évad - Jackie a Star Treket szereti",
+     "title": "The Goldbergs - 5. évad - Jackie a Star Treket szereti<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T17:45:00+00:00",
      "stop": "2026-12-31T18:10:00+00:00"
     },
     {
-     "title": "The Goldbergs - 5. évad - A csajhaver",
+     "title": "The Goldbergs - 5. évad - A csajhaver<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T18:10:00+00:00",
      "stop": "2026-12-31T18:35:00+00:00"
     },
     {
-     "title": "The Goldbergs - 5. évad - Wall Street-i hálaadás",
+     "title": "The Goldbergs - 5. évad - Wall Street-i hálaadás<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T18:35:00+00:00",
      "stop": "2026-12-31T19:00:00+00:00"
     },
     {
-     "title": "Gyűlölök és szeretek",
+     "title": "Gyűlölök és szeretek<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T19:00:00+00:00",
      "stop": "2026-12-31T20:40:00+00:00"
     },
     {
-     "title": "Minden azzal kezdődött",
+     "title": "Minden azzal kezdődött<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
      "start": "2026-12-31T20:40:00+00:00",
      "stop": "2026-12-31T22:20:00+00:00"
     },
     {
-     "title": "Bérgyilkos a szeretőm",
+     "title": "Bérgyilkos a szeretőm<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
      "start": "2026-12-31T22:20:00+00:00",
      "stop": "2026-12-31T23:50:00+00:00"
     }
@@ -14588,14 +15368,69 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "İstila Altında",
-     "start": "2026-12-31T21:00:00+00:00",
-     "stop": "2026-12-31T22:50:00+00:00"
+     "title": "Yuva",
+     "start": "2026-12-30T23:45:00+00:00",
+     "stop": "2026-12-31T01:30:00+00:00"
     },
     {
-     "title": "Spiral: Testere Devam Ediyor",
-     "start": "2026-12-31T22:50:00+00:00",
-     "stop": "2027-01-01T00:25:00+00:00"
+     "title": "Firari",
+     "start": "2026-12-31T01:30:00+00:00",
+     "stop": "2026-12-31T03:00:00+00:00"
+    },
+    {
+     "title": "Bir Numaralı Kız",
+     "start": "2026-12-31T03:00:00+00:00",
+     "stop": "2026-12-31T04:25:00+00:00"
+    },
+    {
+     "title": "Robot Köpek",
+     "start": "2026-12-31T04:25:00+00:00",
+     "stop": "2026-12-31T05:55:00+00:00"
+    },
+    {
+     "title": "Barfi! Aşkın Dile İhtiyacı Yoktur",
+     "start": "2026-12-31T05:55:00+00:00",
+     "stop": "2026-12-31T08:20:00+00:00"
+    },
+    {
+     "title": "Çılgın Joe",
+     "start": "2026-12-31T08:20:00+00:00",
+     "stop": "2026-12-31T10:00:00+00:00"
+    },
+    {
+     "title": "Arif V 216",
+     "start": "2026-12-31T10:00:00+00:00",
+     "stop": "2026-12-31T12:05:00+00:00"
+    },
+    {
+     "title": "New York'ta Sonbahar",
+     "start": "2026-12-31T12:05:00+00:00",
+     "stop": "2026-12-31T13:45:00+00:00"
+    },
+    {
+     "title": "Kaybolan",
+     "start": "2026-12-31T13:45:00+00:00",
+     "stop": "2026-12-31T15:40:00+00:00"
+    },
+    {
+     "title": "Guido Süperstar",
+     "start": "2026-12-31T15:40:00+00:00",
+     "stop": "2026-12-31T17:05:00+00:00"
+    },
+    {
+     "title": "Yılbaşı Sürprizi",
+     "start": "2026-12-31T17:05:00+00:00",
+     "stop": "2026-12-31T18:30:00+00:00"
+    },
+    {
+     "title": "Aşk Olsun Baba!",
+     "start": "2026-12-31T18:30:00+00:00",
+     "stop": "2026-12-31T20:00:00+00:00"
+    },
+    {
+     "title": "Yılbaşı Postası",
+     "start": "2026-12-31T20:00:00+00:00",
+     "stop": "2026-12-31T21:30:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/VyaslIY.png"
@@ -14926,6 +15761,26 @@
      "title": "Hard Ball",
      "start": "2026-12-31T11:35:00+00:00",
      "stop": "2026-12-31T13:20:00+00:00"
+    },
+    {
+     "title": "Udaj se za mene",
+     "start": "2026-12-31T13:20:00+00:00",
+     "stop": "2026-12-31T16:45:00+00:00"
+    },
+    {
+     "title": "Noje",
+     "start": "2026-12-31T16:45:00+00:00",
+     "stop": "2026-12-31T19:00:00+00:00"
+    },
+    {
+     "title": "Loši momci",
+     "start": "2026-12-31T19:00:00+00:00",
+     "stop": "2026-12-31T20:55:00+00:00"
+    },
+    {
+     "title": "Zločesti dečki II",
+     "start": "2026-12-31T20:55:00+00:00",
+     "stop": "2026-12-31T23:20:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/RydfsE9.png"
@@ -14937,27 +15792,27 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "Agyas és agyatlan",
+     "title": "Agyas és agyatlan<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T00:20:00+00:00",
      "stop": "2026-12-31T01:40:00+00:00"
     },
     {
-     "title": "A szabadság hangja",
+     "title": "A szabadság hangja<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
      "start": "2026-12-31T01:40:00+00:00",
      "stop": "2026-12-31T03:50:00+00:00"
     },
     {
-     "title": "Night Board - Night Board",
+     "title": "Night Board - Night Board<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T03:50:00+00:00",
      "stop": "2026-12-31T04:55:00+00:00"
     },
     {
-     "title": "Nim szigete",
+     "title": "Nim szigete<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T04:55:00+00:00",
      "stop": "2026-12-31T06:30:00+00:00"
     },
     {
-     "title": "Nők",
+     "title": "Nők<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T06:30:00+00:00",
      "stop": "2026-12-31T08:20:00+00:00"
     },
@@ -14967,37 +15822,37 @@
      "stop": "2026-12-31T09:45:00+00:00"
     },
     {
-     "title": "80 nap alatt a Föld körül",
+     "title": "80 nap alatt a Föld körül<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T09:45:00+00:00",
      "stop": "2026-12-31T11:45:00+00:00"
     },
     {
-     "title": "A gondozoo",
+     "title": "A gondozoo<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T11:45:00+00:00",
      "stop": "2026-12-31T13:25:00+00:00"
     },
     {
-     "title": "Nászút szólóban",
+     "title": "Nászút szólóban<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T13:25:00+00:00",
      "stop": "2026-12-31T15:05:00+00:00"
     },
     {
-     "title": "A maflás",
+     "title": "A maflás<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T15:05:00+00:00",
      "stop": "2026-12-31T16:50:00+00:00"
     },
     {
-     "title": "A Producerek",
+     "title": "A Producerek<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T16:50:00+00:00",
      "stop": "2026-12-31T19:00:00+00:00"
     },
     {
-     "title": "Kaliforniai álom",
+     "title": "Kaliforniai álom<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T19:00:00+00:00",
      "stop": "2026-12-31T21:05:00+00:00"
     },
     {
-     "title": "Élősködők",
+     "title": "Élősködők<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
      "start": "2026-12-31T21:05:00+00:00",
      "stop": "2026-12-31T23:15:00+00:00"
     }
@@ -15079,6 +15934,11 @@
      "title": "Звездна Коледа",
      "start": "2026-12-31T18:35:00+00:00",
      "stop": "2026-12-31T21:30:00+00:00"
+    },
+    {
+     "title": "Разправа",
+     "start": "2026-12-31T21:30:00+00:00",
+     "stop": "2026-12-31T23:05:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/eZFdHbR.png"
@@ -15090,27 +15950,27 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "Plusz 1 fő",
+     "title": "Plusz 1 fő<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
      "start": "2026-12-30T23:10:00+00:00",
      "stop": "2026-12-31T00:45:00+00:00"
     },
     {
-     "title": "Pray for Rain",
+     "title": "Pray for Rain<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
      "start": "2026-12-31T00:45:00+00:00",
      "stop": "2026-12-31T02:15:00+00:00"
     },
     {
-     "title": "A tengeri farkas hadművelet",
+     "title": "A tengeri farkas hadművelet<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T02:15:00+00:00",
      "stop": "2026-12-31T03:40:00+00:00"
     },
     {
-     "title": "Night Board - Night Board",
+     "title": "Night Board - Night Board<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T03:40:00+00:00",
      "stop": "2026-12-31T04:15:00+00:00"
     },
     {
-     "title": "Rémségek kicsiny boltja",
+     "title": "Rémségek kicsiny boltja<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T04:15:00+00:00",
      "stop": "2026-12-31T05:25:00+00:00"
     },
@@ -15120,32 +15980,32 @@
      "stop": "2026-12-31T07:00:00+00:00"
     },
     {
-     "title": "Járulékos veszteség",
+     "title": "Járulékos veszteség<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T07:00:00+00:00",
      "stop": "2026-12-31T08:40:00+00:00"
     },
     {
-     "title": "Mindvégig ott volt",
+     "title": "Mindvégig ott volt<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T08:40:00+00:00",
      "stop": "2026-12-31T10:10:00+00:00"
     },
     {
-     "title": "Jobb idők",
+     "title": "Jobb idők<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T10:10:00+00:00",
      "stop": "2026-12-31T12:00:00+00:00"
     },
     {
-     "title": "Az utolsó embervadászat",
+     "title": "Az utolsó embervadászat<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T12:00:00+00:00",
      "stop": "2026-12-31T13:40:00+00:00"
     },
     {
-     "title": "Kém a szomszédban",
+     "title": "Kém a szomszédban<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T13:40:00+00:00",
      "stop": "2026-12-31T15:15:00+00:00"
     },
     {
-     "title": "Totál beépülve",
+     "title": "Totál beépülve<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T15:15:00+00:00",
      "stop": "2026-12-31T16:45:00+00:00"
     },
@@ -15155,17 +16015,17 @@
      "stop": "2026-12-31T18:15:00+00:00"
     },
     {
-     "title": "Kerozin cowboyok",
+     "title": "Kerozin cowboyok<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T18:15:00+00:00",
      "stop": "2026-12-31T20:00:00+00:00"
     },
     {
-     "title": "Végállomás",
+     "title": "Végállomás<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
      "start": "2026-12-31T20:00:00+00:00",
      "stop": "2026-12-31T21:35:00+00:00"
     },
     {
-     "title": "Mister Mayfair - 1. évad - 5. epizód",
+     "title": "Mister Mayfair - 1. évad - 5. epizód<span class=\"age-circle age-16 ms-2\" title=\"16 éven aluliak számára nem ajánlott\">16</span>",
      "start": "2026-12-31T21:35:00+00:00",
      "stop": "2026-12-31T23:10:00+00:00"
     }
@@ -16766,6 +17626,11 @@
      "title": "Mortal Kombat: Филмът",
      "start": "2026-12-31T19:25:00+00:00",
      "stop": "2026-12-31T21:15:00+00:00"
+    },
+    {
+     "title": "Mortal Kombat II: Филмът",
+     "start": "2026-12-31T21:15:00+00:00",
+     "stop": "2026-12-31T23:10:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png"
@@ -16777,37 +17642,37 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "A rend",
+     "title": "A rend<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-30T23:25:00+00:00",
      "stop": "2026-12-31T01:21:00+00:00"
     },
     {
-     "title": "A bérgyilkos",
+     "title": "A bérgyilkos<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T01:21:00+00:00",
      "stop": "2026-12-31T03:25:00+00:00"
     },
     {
-     "title": "Gonosz halott - Az ébredés",
+     "title": "Gonosz halott - Az ébredés<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T03:25:00+00:00",
      "stop": "2026-12-31T05:00:00+00:00"
     },
     {
-     "title": "Királyi karácsonyi balett",
+     "title": "Királyi karácsonyi balett<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T05:00:00+00:00",
      "stop": "2026-12-31T06:26:00+00:00"
     },
     {
-     "title": "Pókember: Idegenben",
+     "title": "Pókember: Idegenben<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T06:26:00+00:00",
      "stop": "2026-12-31T08:36:00+00:00"
     },
     {
-     "title": "A megoldóember",
+     "title": "A megoldóember<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T08:36:00+00:00",
      "stop": "2026-12-31T10:20:00+00:00"
     },
     {
-     "title": "Az Oak Street vége",
+     "title": "Az Oak Street vége<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T10:20:00+00:00",
      "stop": "2026-12-31T11:56:00+00:00"
     },
@@ -16822,22 +17687,22 @@
      "stop": "2026-12-31T16:05:00+00:00"
     },
     {
-     "title": "Thelma",
+     "title": "Thelma<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T16:05:00+00:00",
      "stop": "2026-12-31T17:41:00+00:00"
     },
     {
-     "title": "Anakonda",
+     "title": "Anakonda<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T17:41:00+00:00",
      "stop": "2026-12-31T19:20:00+00:00"
     },
     {
-     "title": "Mortal Kombat",
+     "title": "Mortal Kombat<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T19:20:00+00:00",
      "stop": "2026-12-31T21:08:00+00:00"
     },
     {
-     "title": "Mortal Kombat II",
+     "title": "Mortal Kombat II<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T21:08:00+00:00",
      "stop": "2026-12-31T23:10:00+00:00"
     }
@@ -17088,12 +17953,12 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "M3GAN",
+     "title": "M3GAN<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T00:52:00+00:00",
      "stop": "2026-12-31T02:32:00+00:00"
     },
     {
-     "title": "A tűzben edzett férfi",
+     "title": "A tűzben edzett férfi<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T02:32:00+00:00",
      "stop": "2026-12-31T05:00:00+00:00"
     },
@@ -17108,57 +17973,57 @@
      "stop": "2026-12-31T08:05:00+00:00"
     },
     {
-     "title": "Tűzben edzett lélek",
+     "title": "Tűzben edzett lélek<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T08:05:00+00:00",
      "stop": "2026-12-31T09:55:00+00:00"
     },
     {
-     "title": "Social Network - A közösségi háló",
+     "title": "Social Network - A közösségi háló<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T09:55:00+00:00",
      "stop": "2026-12-31T11:52:00+00:00"
     },
     {
-     "title": "Agymenők",
+     "title": "Agymenők<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T11:52:00+00:00",
      "stop": "2026-12-31T12:12:00+00:00"
     },
     {
-     "title": "Agymenők",
+     "title": "Agymenők<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T12:12:00+00:00",
      "stop": "2026-12-31T12:32:00+00:00"
     },
     {
-     "title": "Agymenők",
+     "title": "Agymenők<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T12:32:00+00:00",
      "stop": "2026-12-31T12:53:00+00:00"
     },
     {
-     "title": "Nagy Hal",
+     "title": "Nagy Hal<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T12:53:00+00:00",
      "stop": "2026-12-31T14:53:00+00:00"
     },
     {
-     "title": "Marley meg én",
+     "title": "Marley meg én<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T14:53:00+00:00",
      "stop": "2026-12-31T16:44:00+00:00"
     },
     {
-     "title": "Családi üzelmek",
+     "title": "Családi üzelmek<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T16:44:00+00:00",
      "stop": "2026-12-31T18:31:00+00:00"
     },
     {
-     "title": "Motorosok",
+     "title": "Motorosok<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T18:31:00+00:00",
      "stop": "2026-12-31T20:24:00+00:00"
     },
     {
-     "title": "A bennem élő szörnyeteg",
+     "title": "A bennem élő szörnyeteg<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T20:24:00+00:00",
      "stop": "2026-12-31T21:58:00+00:00"
     },
     {
-     "title": "Medve a Jurában",
+     "title": "Medve a Jurában<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T21:58:00+00:00",
      "stop": "2026-12-31T23:48:00+00:00"
     }
@@ -17457,6 +18322,36 @@
      "title": "Teorija velikog praska",
      "start": "2026-12-31T12:32:00+00:00",
      "stop": "2026-12-31T12:53:00+00:00"
+    },
+    {
+     "title": "Krupna riba",
+     "start": "2026-12-31T12:53:00+00:00",
+     "stop": "2026-12-31T14:53:00+00:00"
+    },
+    {
+     "title": "Marli i ja",
+     "start": "2026-12-31T14:53:00+00:00",
+     "stop": "2026-12-31T16:44:00+00:00"
+    },
+    {
+     "title": "Obitelj Miller",
+     "start": "2026-12-31T16:44:00+00:00",
+     "stop": "2026-12-31T18:31:00+00:00"
+    },
+    {
+     "title": "Bajkeri",
+     "start": "2026-12-31T18:31:00+00:00",
+     "stop": "2026-12-31T20:24:00+00:00"
+    },
+    {
+     "title": "Zvijer iznutra",
+     "start": "2026-12-31T20:24:00+00:00",
+     "stop": "2026-12-31T21:58:00+00:00"
+    },
+    {
+     "title": "Kako se obogatiti",
+     "start": "2026-12-31T21:58:00+00:00",
+     "stop": "2026-12-31T23:48:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png"
@@ -17606,6 +18501,16 @@
      "title": "Страстно съперничество, сез.1, еп.2",
      "start": "2026-12-31T20:50:00+00:00",
      "stop": "2026-12-31T21:30:00+00:00"
+    },
+    {
+     "title": "Страстно съперничество, сез.1, еп.3",
+     "start": "2026-12-31T21:30:00+00:00",
+     "stop": "2026-12-31T22:20:00+00:00"
+    },
+    {
+     "title": "Страстно съперничество, сез.1, еп.4",
+     "start": "2026-12-31T22:20:00+00:00",
+     "stop": "2026-12-31T23:05:00+00:00"
     }
    ],
    "logo": "https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202"
@@ -17617,77 +18522,77 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "Amerikai túsz",
+     "title": "Amerikai túsz<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-30T23:05:00+00:00",
      "stop": "2026-12-30T23:51:00+00:00"
     },
     {
-     "title": "Amerikai túsz",
+     "title": "Amerikai túsz<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-30T23:51:00+00:00",
      "stop": "2026-12-31T00:36:00+00:00"
     },
     {
-     "title": "Amerikai túsz",
+     "title": "Amerikai túsz<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T00:36:00+00:00",
      "stop": "2026-12-31T01:21:00+00:00"
     },
     {
-     "title": "Amerikai túsz",
+     "title": "Amerikai túsz<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T01:21:00+00:00",
      "stop": "2026-12-31T02:21:00+00:00"
     },
     {
-     "title": "Assassin's Creed",
+     "title": "Assassin's Creed<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T02:21:00+00:00",
      "stop": "2026-12-31T05:00:00+00:00"
     },
     {
-     "title": "Bohém rapszódia",
+     "title": "Bohém rapszódia<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T05:00:00+00:00",
      "stop": "2026-12-31T07:15:00+00:00"
     },
     {
-     "title": "Elmondhatok valamit?",
+     "title": "Elmondhatok valamit?<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T07:15:00+00:00",
      "stop": "2026-12-31T08:55:00+00:00"
     },
     {
-     "title": "A turné II.",
+     "title": "A turné II.<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T08:55:00+00:00",
      "stop": "2026-12-31T10:21:00+00:00"
     },
     {
-     "title": "Az élet, Larry és a boldogtalanság hajszolása",
+     "title": "Az élet, Larry és a boldogtalanság hajszolása<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T10:21:00+00:00",
      "stop": "2026-12-31T10:52:00+00:00"
     },
     {
-     "title": "Az élet, Larry és a boldogtalanság hajszolása",
+     "title": "Az élet, Larry és a boldogtalanság hajszolása<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T10:52:00+00:00",
      "stop": "2026-12-31T11:22:00+00:00"
     },
     {
-     "title": "Az élet, Larry és a boldogtalanság hajszolása",
+     "title": "Az élet, Larry és a boldogtalanság hajszolása<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T11:22:00+00:00",
      "stop": "2026-12-31T11:55:00+00:00"
     },
     {
-     "title": "Az élet, Larry és a boldogtalanság hajszolása",
+     "title": "Az élet, Larry és a boldogtalanság hajszolása<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T11:55:00+00:00",
      "stop": "2026-12-31T12:29:00+00:00"
     },
     {
-     "title": "Az élet, Larry és a boldogtalanság hajszolása",
+     "title": "Az élet, Larry és a boldogtalanság hajszolása<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T12:29:00+00:00",
      "stop": "2026-12-31T13:01:00+00:00"
     },
     {
-     "title": "Az élet, Larry és a boldogtalanság hajszolása",
+     "title": "Az élet, Larry és a boldogtalanság hajszolása<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T13:01:00+00:00",
      "stop": "2026-12-31T13:35:00+00:00"
     },
     {
-     "title": "Az élet, Larry és a boldogtalanság hajszolása",
+     "title": "Az élet, Larry és a boldogtalanság hajszolása<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T13:35:00+00:00",
      "stop": "2026-12-31T14:10:00+00:00"
     },
@@ -17702,62 +18607,62 @@
      "stop": "2026-12-31T16:15:00+00:00"
     },
     {
-     "title": "Ifjúság újratöltve",
+     "title": "Ifjúság újratöltve<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T16:15:00+00:00",
      "stop": "2026-12-31T16:42:00+00:00"
     },
     {
-     "title": "Ifjúság újratöltve",
+     "title": "Ifjúság újratöltve<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T16:42:00+00:00",
      "stop": "2026-12-31T17:09:00+00:00"
     },
     {
-     "title": "Ifjúság újratöltve",
+     "title": "Ifjúság újratöltve<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T17:09:00+00:00",
      "stop": "2026-12-31T17:37:00+00:00"
     },
     {
-     "title": "Ifjúság újratöltve",
+     "title": "Ifjúság újratöltve<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T17:37:00+00:00",
      "stop": "2026-12-31T18:04:00+00:00"
     },
     {
-     "title": "Ifjúság újratöltve",
+     "title": "Ifjúság újratöltve<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T18:04:00+00:00",
      "stop": "2026-12-31T18:32:00+00:00"
     },
     {
-     "title": "Ifjúság újratöltve",
+     "title": "Ifjúság újratöltve<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T18:32:00+00:00",
      "stop": "2026-12-31T19:00:00+00:00"
     },
     {
-     "title": "Ifjúság újratöltve",
+     "title": "Ifjúság újratöltve<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T19:00:00+00:00",
      "stop": "2026-12-31T19:28:00+00:00"
     },
     {
-     "title": "Ifjúság újratöltve",
+     "title": "Ifjúság újratöltve<span class=\"age-circle age-15 ms-2\" title=\"15 éven aluliak számára nem ajánlott\">15</span>",
      "start": "2026-12-31T19:28:00+00:00",
      "stop": "2026-12-31T20:01:00+00:00"
     },
     {
-     "title": "Heated Rivalry - Forró viszály",
+     "title": "Heated Rivalry - Forró viszály<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T20:01:00+00:00",
      "stop": "2026-12-31T20:50:00+00:00"
     },
     {
-     "title": "Heated Rivalry - Forró viszály",
+     "title": "Heated Rivalry - Forró viszály<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T20:50:00+00:00",
      "stop": "2026-12-31T21:32:00+00:00"
     },
     {
-     "title": "Heated Rivalry - Forró viszály",
+     "title": "Heated Rivalry - Forró viszály<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T21:32:00+00:00",
      "stop": "2026-12-31T22:21:00+00:00"
     },
     {
-     "title": "Heated Rivalry - Forró viszály",
+     "title": "Heated Rivalry - Forró viszály<span class=\"age-circle age-18 ms-2\" title=\"18 éven aluliak számára nem ajánlott\">18</span>",
      "start": "2026-12-31T22:21:00+00:00",
      "stop": "2026-12-31T23:03:00+00:00"
     }
@@ -18162,6 +19067,81 @@
      "title": "Život, Larry i potraga za nesrećom",
      "start": "2026-12-31T13:01:00+00:00",
      "stop": "2026-12-31T13:35:00+00:00"
+    },
+    {
+     "title": "Život, Larry i potraga za nesrećom",
+     "start": "2026-12-31T13:35:00+00:00",
+     "stop": "2026-12-31T14:10:00+00:00"
+    },
+    {
+     "title": "Harry Potter i kamen mudraca",
+     "start": "2026-12-31T14:10:00+00:00",
+     "stop": "2026-12-31T15:11:00+00:00"
+    },
+    {
+     "title": "Harry Potter i kamen mudraca",
+     "start": "2026-12-31T15:11:00+00:00",
+     "stop": "2026-12-31T16:15:00+00:00"
+    },
+    {
+     "title": "Mladost",
+     "start": "2026-12-31T16:15:00+00:00",
+     "stop": "2026-12-31T16:42:00+00:00"
+    },
+    {
+     "title": "Mladost",
+     "start": "2026-12-31T16:42:00+00:00",
+     "stop": "2026-12-31T17:09:00+00:00"
+    },
+    {
+     "title": "Mladost",
+     "start": "2026-12-31T17:09:00+00:00",
+     "stop": "2026-12-31T17:37:00+00:00"
+    },
+    {
+     "title": "Mladost",
+     "start": "2026-12-31T17:37:00+00:00",
+     "stop": "2026-12-31T18:04:00+00:00"
+    },
+    {
+     "title": "Mladost",
+     "start": "2026-12-31T18:04:00+00:00",
+     "stop": "2026-12-31T18:32:00+00:00"
+    },
+    {
+     "title": "Mladost",
+     "start": "2026-12-31T18:32:00+00:00",
+     "stop": "2026-12-31T19:00:00+00:00"
+    },
+    {
+     "title": "Mladost",
+     "start": "2026-12-31T19:00:00+00:00",
+     "stop": "2026-12-31T19:28:00+00:00"
+    },
+    {
+     "title": "Mladost",
+     "start": "2026-12-31T19:28:00+00:00",
+     "stop": "2026-12-31T20:01:00+00:00"
+    },
+    {
+     "title": "Vruće suparništvo",
+     "start": "2026-12-31T20:01:00+00:00",
+     "stop": "2026-12-31T20:50:00+00:00"
+    },
+    {
+     "title": "Vruće suparništvo",
+     "start": "2026-12-31T20:50:00+00:00",
+     "stop": "2026-12-31T21:32:00+00:00"
+    },
+    {
+     "title": "Vruće suparništvo",
+     "start": "2026-12-31T21:32:00+00:00",
+     "stop": "2026-12-31T22:21:00+00:00"
+    },
+    {
+     "title": "Vruće suparništvo",
+     "start": "2026-12-31T22:21:00+00:00",
+     "stop": "2026-12-31T23:03:00+00:00"
     }
    ],
    "logo": "https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202"
@@ -19531,6 +20511,36 @@
      "title": "Gospodar Prstenova: Povratak Kralja",
      "start": "2026-12-31T08:30:00+00:00",
      "stop": "2026-12-31T11:46:00+00:00"
+    },
+    {
+     "title": "Igre gladi: Balada pjevica i zmija",
+     "start": "2026-12-31T11:46:00+00:00",
+     "stop": "2026-12-31T14:20:00+00:00"
+    },
+    {
+     "title": "Supergirl",
+     "start": "2026-12-31T14:20:00+00:00",
+     "stop": "2026-12-31T16:07:00+00:00"
+    },
+    {
+     "title": "Kraj Hrastove ulice",
+     "start": "2026-12-31T16:07:00+00:00",
+     "stop": "2026-12-31T17:45:00+00:00"
+    },
+    {
+     "title": "Anakonda",
+     "start": "2026-12-31T17:45:00+00:00",
+     "stop": "2026-12-31T19:27:00+00:00"
+    },
+    {
+     "title": "Mortal Kombat",
+     "start": "2026-12-31T19:27:00+00:00",
+     "stop": "2026-12-31T21:17:00+00:00"
+    },
+    {
+     "title": "Mortal Kombat II",
+     "start": "2026-12-31T21:17:00+00:00",
+     "stop": "2026-12-31T23:10:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png"
@@ -21142,49 +22152,59 @@
    "category": "movie",
    "programmes": [
     {
+     "title": "Gelinim Mutfakta",
+     "start": "2026-12-31T00:15:00+00:00",
+     "stop": "2026-12-31T02:15:00+00:00"
+    },
+    {
      "title": "Üç Kız Kardeş",
-     "start": "2026-12-31T00:45:00+00:00",
+     "start": "2026-12-31T02:15:00+00:00",
      "stop": "2026-12-31T04:00:00+00:00"
     },
     {
      "title": "Küçük Ağa",
      "start": "2026-12-31T04:00:00+00:00",
-     "stop": "2026-12-31T05:30:00+00:00"
+     "stop": "2026-12-31T06:00:00+00:00"
     },
     {
-     "title": "Konuştukça",
-     "start": "2026-12-31T05:30:00+00:00",
-     "stop": "2026-12-31T06:45:00+00:00"
+     "title": "Neler Oluyor Hayatta?",
+     "start": "2026-12-31T06:00:00+00:00",
+     "stop": "2026-12-31T08:00:00+00:00"
     },
     {
-     "title": "Magazin D Cumartesi",
-     "start": "2026-12-31T06:45:00+00:00",
-     "stop": "2026-12-31T10:00:00+00:00"
+     "title": "Yaprak Dökümü",
+     "start": "2026-12-31T08:00:00+00:00",
+     "stop": "2026-12-31T10:45:00+00:00"
     },
     {
-     "title": "Arda'nın Mutfağı",
-     "start": "2026-12-31T10:00:00+00:00",
-     "stop": "2026-12-31T11:00:00+00:00"
+     "title": "Gelinim Mutfakta",
+     "start": "2026-12-31T10:45:00+00:00",
+     "stop": "2026-12-31T13:45:00+00:00"
     },
     {
-     "title": "Daha 17",
-     "start": "2026-12-31T11:00:00+00:00",
-     "stop": "2026-12-31T13:00:00+00:00"
-    },
-    {
-     "title": "Haysiyet",
-     "start": "2026-12-31T13:00:00+00:00",
+     "title": "Karakuyu",
+     "start": "2026-12-31T13:45:00+00:00",
      "stop": "2026-12-31T16:00:00+00:00"
     },
     {
-     "title": "Kanal D Haber Hafta Sonu",
+     "title": "Kanal D Ana Haber",
      "start": "2026-12-31T16:00:00+00:00",
      "stop": "2026-12-31T17:00:00+00:00"
     },
     {
-     "title": "Güller Ve Günahlar",
+     "title": "Karakuyu",
      "start": "2026-12-31T17:00:00+00:00",
-     "stop": "2026-12-31T21:15:00+00:00"
+     "stop": "2026-12-31T20:15:00+00:00"
+    },
+    {
+     "title": "Milli Piyango",
+     "start": "2026-12-31T20:15:00+00:00",
+     "stop": "2026-12-31T20:30:00+00:00"
+    },
+    {
+     "title": "Yüz Numaralı Adam",
+     "start": "2026-12-31T20:30:00+00:00",
+     "stop": "2026-12-31T22:15:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/15ILp0P.png"
@@ -22154,6 +23174,46 @@
      "title": "LUMI & FRIENDS\"ARABIC LANGUAGE\"",
      "start": "2026-12-31T09:00:00+00:00",
      "stop": "2026-12-31T09:30:00+00:00"
+    },
+    {
+     "title": "The secrets of Honey Hills",
+     "start": "2026-12-31T09:30:00+00:00",
+     "stop": "2026-12-31T09:40:00+00:00"
+    },
+    {
+     "title": "The secrets of Honey Hills",
+     "start": "2026-12-31T09:40:00+00:00",
+     "stop": "2026-12-31T09:50:00+00:00"
+    },
+    {
+     "title": "The secrets of Honey Hills",
+     "start": "2026-12-31T09:50:00+00:00",
+     "stop": "2026-12-31T10:00:00+00:00"
+    },
+    {
+     "title": "BAY BLADE BRUST",
+     "start": "2026-12-31T10:00:00+00:00",
+     "stop": "2026-12-31T10:30:00+00:00"
+    },
+    {
+     "title": "DETECTIVE FINNICK",
+     "start": "2026-12-31T10:30:00+00:00",
+     "stop": "2026-12-31T10:45:00+00:00"
+    },
+    {
+     "title": "DETECTIVE FINNICK",
+     "start": "2026-12-31T10:45:00+00:00",
+     "stop": "2026-12-31T11:00:00+00:00"
+    },
+    {
+     "title": "Ella, Oscar & Hoo",
+     "start": "2026-12-31T11:00:00+00:00",
+     "stop": "2026-12-31T11:15:00+00:00"
+    },
+    {
+     "title": "Ella, Oscar & Hoo",
+     "start": "2026-12-31T11:15:00+00:00",
+     "stop": "2026-12-31T11:30:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/TzOKMMy.png"
@@ -25839,6 +26899,16 @@
      "title": "Paw Patrol: Helfer auf vier Pfoten",
      "start": "2026-12-31T18:15:00+00:00",
      "stop": "2026-12-31T18:30:00+00:00"
+    },
+    {
+     "title": "Sharkdog",
+     "start": "2026-12-31T19:55:00+00:00",
+     "stop": "2026-12-31T20:05:00+00:00"
+    },
+    {
+     "title": "Sharkdog",
+     "start": "2026-12-31T20:10:00+00:00",
+     "stop": "2026-12-31T20:20:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png"
@@ -26018,6 +27088,106 @@
      "title": "The Adventures of Paddington",
      "start": "2026-12-31T10:00:00+00:00",
      "stop": "2026-12-31T10:31:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2026-12-31T10:31:00+00:00",
+     "stop": "2026-12-31T11:00:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2026-12-31T11:00:00+00:00",
+     "stop": "2026-12-31T11:31:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2026-12-31T11:31:00+00:00",
+     "stop": "2026-12-31T12:00:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2026-12-31T12:00:00+00:00",
+     "stop": "2026-12-31T12:31:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2026-12-31T12:31:00+00:00",
+     "stop": "2026-12-31T13:00:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2026-12-31T13:00:00+00:00",
+     "stop": "2026-12-31T13:31:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2026-12-31T13:31:00+00:00",
+     "stop": "2026-12-31T14:00:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2026-12-31T14:00:00+00:00",
+     "stop": "2026-12-31T14:31:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2026-12-31T14:31:00+00:00",
+     "stop": "2026-12-31T15:00:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2026-12-31T15:00:00+00:00",
+     "stop": "2026-12-31T15:31:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2026-12-31T15:31:00+00:00",
+     "stop": "2026-12-31T16:00:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2026-12-31T16:00:00+00:00",
+     "stop": "2026-12-31T16:31:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2026-12-31T16:31:00+00:00",
+     "stop": "2026-12-31T17:00:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2026-12-31T17:00:00+00:00",
+     "stop": "2026-12-31T17:31:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2026-12-31T17:31:00+00:00",
+     "stop": "2026-12-31T18:00:00+00:00"
+    },
+    {
+     "title": "Gabby's Dollhouse",
+     "start": "2026-12-31T18:00:00+00:00",
+     "stop": "2026-12-31T18:30:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-31T18:35:00+00:00",
+     "stop": "2026-12-31T18:45:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-31T18:50:00+00:00",
+     "stop": "2026-12-31T19:00:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-31T19:05:00+00:00",
+     "stop": "2026-12-31T19:15:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-31T19:20:00+00:00",
+     "stop": "2026-12-31T19:30:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png"
@@ -27054,6 +28224,81 @@
      "title": "Blaze et les Monster Machines",
      "start": "2026-12-31T07:13:00+00:00",
      "stop": "2026-12-31T07:36:00+00:00"
+    },
+    {
+     "title": "Blaze et les Monster Machines",
+     "start": "2026-12-31T07:36:00+00:00",
+     "stop": "2026-12-31T08:01:00+00:00"
+    },
+    {
+     "title": "Blaze et les Monster Machines",
+     "start": "2026-12-31T08:01:00+00:00",
+     "stop": "2026-12-31T08:21:00+00:00"
+    },
+    {
+     "title": "Les véto-sorciers et les animaux magiques",
+     "start": "2026-12-31T08:21:00+00:00",
+     "stop": "2026-12-31T08:44:00+00:00"
+    },
+    {
+     "title": "Les véto-sorciers et les animaux magiques",
+     "start": "2026-12-31T08:44:00+00:00",
+     "stop": "2026-12-31T09:06:00+00:00"
+    },
+    {
+     "title": "Les véto-sorciers et les animaux magiques",
+     "start": "2026-12-31T09:06:00+00:00",
+     "stop": "2026-12-31T09:28:00+00:00"
+    },
+    {
+     "title": "Barbapapa en famille",
+     "start": "2026-12-31T09:28:00+00:00",
+     "stop": "2026-12-31T09:51:00+00:00"
+    },
+    {
+     "title": "Barbapapa en famille",
+     "start": "2026-12-31T09:51:00+00:00",
+     "stop": "2026-12-31T10:13:00+00:00"
+    },
+    {
+     "title": "Barbapapa en famille",
+     "start": "2026-12-31T10:13:00+00:00",
+     "stop": "2026-12-31T10:35:00+00:00"
+    },
+    {
+     "title": "Ruben & Cie",
+     "start": "2026-12-31T10:35:00+00:00",
+     "stop": "2026-12-31T10:57:00+00:00"
+    },
+    {
+     "title": "Ruben & Cie",
+     "start": "2026-12-31T10:57:00+00:00",
+     "stop": "2026-12-31T11:19:00+00:00"
+    },
+    {
+     "title": "Ruben & Cie",
+     "start": "2026-12-31T11:19:00+00:00",
+     "stop": "2026-12-31T11:40:00+00:00"
+    },
+    {
+     "title": "Paw Patrol, la Pat'Patrouille",
+     "start": "2026-12-31T11:40:00+00:00",
+     "stop": "2026-12-31T12:01:00+00:00"
+    },
+    {
+     "title": "Paw Patrol, la Pat'Patrouille",
+     "start": "2026-12-31T12:01:00+00:00",
+     "stop": "2026-12-31T12:12:00+00:00"
+    },
+    {
+     "title": "Paw Patrol, la Pat'Patrouille",
+     "start": "2026-12-31T12:12:00+00:00",
+     "stop": "2026-12-31T12:36:00+00:00"
+    },
+    {
+     "title": "Blaze et les Monster Machines",
+     "start": "2026-12-31T12:36:00+00:00",
+     "stop": "2026-12-31T12:56:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nickelodeon_Junior.png/960px-Nickelodeon_Junior.png"
@@ -29374,6 +30619,36 @@
      "title": "Doba Dunđerskih",
      "start": "2026-12-31T11:30:00+00:00",
      "stop": "2026-12-31T13:00:00+00:00"
+    },
+    {
+     "title": "Kad ljubav zakasni",
+     "start": "2026-12-31T13:00:00+00:00",
+     "stop": "2026-12-31T14:45:00+00:00"
+    },
+    {
+     "title": "Ne igraj na Engleze",
+     "start": "2026-12-31T14:45:00+00:00",
+     "stop": "2026-12-31T17:00:00+00:00"
+    },
+    {
+     "title": "Stvar srca",
+     "start": "2026-12-31T17:00:00+00:00",
+     "stop": "2026-12-31T18:30:00+00:00"
+    },
+    {
+     "title": "Ona voli zvezdu",
+     "start": "2026-12-31T18:30:00+00:00",
+     "stop": "2026-12-31T20:15:00+00:00"
+    },
+    {
+     "title": "Dohvati nebo",
+     "start": "2026-12-31T20:15:00+00:00",
+     "stop": "2026-12-31T21:45:00+00:00"
+    },
+    {
+     "title": "Usta puna zemlje",
+     "start": "2026-12-31T21:45:00+00:00",
+     "stop": "2026-12-31T23:30:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/i6Il48Y.png"
@@ -29413,6 +30688,36 @@
      "title": "Raj postoji",
      "start": "2026-12-31T10:00:00+00:00",
      "stop": "2026-12-31T12:00:00+00:00"
+    },
+    {
+     "title": "Dobro došli u Božić",
+     "start": "2026-12-31T12:00:00+00:00",
+     "stop": "2026-12-31T14:00:00+00:00"
+    },
+    {
+     "title": "Norbit",
+     "start": "2026-12-31T14:00:00+00:00",
+     "stop": "2026-12-31T16:00:00+00:00"
+    },
+    {
+     "title": "Vejnov svet 2",
+     "start": "2026-12-31T16:00:00+00:00",
+     "stop": "2026-12-31T18:00:00+00:00"
+    },
+    {
+     "title": "Šalica puna ljubavi",
+     "start": "2026-12-31T18:00:00+00:00",
+     "stop": "2026-12-31T20:00:00+00:00"
+    },
+    {
+     "title": "Viski, tango, fokstrot",
+     "start": "2026-12-31T20:00:00+00:00",
+     "stop": "2026-12-31T22:00:00+00:00"
+    },
+    {
+     "title": "Kad mačo zaplače",
+     "start": "2026-12-31T22:00:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/QQvLaqf.png"
@@ -29452,6 +30757,36 @@
      "title": "Akcija u Bangkoku",
      "start": "2026-12-31T10:00:00+00:00",
      "stop": "2026-12-31T12:00:00+00:00"
+    },
+    {
+     "title": "Zauvek",
+     "start": "2026-12-31T12:00:00+00:00",
+     "stop": "2026-12-31T14:00:00+00:00"
+    },
+    {
+     "title": "L.627",
+     "start": "2026-12-31T14:00:00+00:00",
+     "stop": "2026-12-31T16:00:00+00:00"
+    },
+    {
+     "title": "Privatno preduzetništvo",
+     "start": "2026-12-31T16:00:00+00:00",
+     "stop": "2026-12-31T18:00:00+00:00"
+    },
+    {
+     "title": "Živeti svoj život",
+     "start": "2026-12-31T18:00:00+00:00",
+     "stop": "2026-12-31T20:00:00+00:00"
+    },
+    {
+     "title": "Anarhistice",
+     "start": "2026-12-31T20:00:00+00:00",
+     "stop": "2026-12-31T22:00:00+00:00"
+    },
+    {
+     "title": "Razjareni Feniks",
+     "start": "2026-12-31T22:00:00+00:00",
+     "stop": "2027-01-01T00:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/bhSrZiK.png"
@@ -35320,17 +36655,22 @@
    "programmes": [
     {
      "title": "Bliskost",
-     "start": "2026-12-30T23:20:00+00:00",
-     "stop": "2026-12-31T01:35:00+00:00"
+     "start": "2026-12-30T23:10:00+00:00",
+     "stop": "2026-12-31T01:10:00+00:00"
     },
     {
      "title": "Posljednji samuraj",
-     "start": "2026-12-31T01:35:00+00:00",
-     "stop": "2026-12-31T04:10:00+00:00"
+     "start": "2026-12-31T01:10:00+00:00",
+     "stop": "2026-12-31T03:45:00+00:00"
+    },
+    {
+     "title": "Bijes pod kontrolom",
+     "start": "2026-12-31T03:45:00+00:00",
+     "stop": "2026-12-31T04:20:00+00:00"
     },
     {
      "title": "Izgubljen",
-     "start": "2026-12-31T04:10:00+00:00",
+     "start": "2026-12-31T04:20:00+00:00",
      "stop": "2026-12-31T05:00:00+00:00"
     },
     {
@@ -35352,6 +36692,31 @@
      "title": "Shrek Treći",
      "start": "2026-12-31T10:40:00+00:00",
      "stop": "2026-12-31T12:40:00+00:00"
+    },
+    {
+     "title": "Matilda",
+     "start": "2026-12-31T12:40:00+00:00",
+     "stop": "2026-12-31T14:40:00+00:00"
+    },
+    {
+     "title": "Pokajničko putovanje",
+     "start": "2026-12-31T14:40:00+00:00",
+     "stop": "2026-12-31T16:40:00+00:00"
+    },
+    {
+     "title": "Kako izgubiti muškarca za 10 dana",
+     "start": "2026-12-31T16:40:00+00:00",
+     "stop": "2026-12-31T19:00:00+00:00"
+    },
+    {
+     "title": "Sretna Nova godina",
+     "start": "2026-12-31T19:00:00+00:00",
+     "stop": "2026-12-31T21:25:00+00:00"
+    },
+    {
+     "title": "Putnici — nastavak",
+     "start": "2026-12-31T21:25:00+00:00",
+     "stop": "2026-12-31T23:50:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/STAR_Movies_logo.svg/960px-STAR_Movies_logo.svg.png"
@@ -38293,7 +39658,7 @@
      "stop": "2026-12-31T00:45:00+00:00"
     },
     {
-     "title": "Bőröndgyilkosságok",
+     "title": "Bőröndgyilkosságok<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T00:45:00+00:00",
      "stop": "2026-12-31T01:30:00+00:00"
     },
@@ -38308,7 +39673,7 @@
      "stop": "2026-12-31T05:10:00+00:00"
     },
     {
-     "title": "Gyilkos a családban",
+     "title": "Gyilkos a családban<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T05:10:00+00:00",
      "stop": "2026-12-31T05:55:00+00:00"
     },
@@ -38328,7 +39693,7 @@
      "stop": "2026-12-31T08:45:00+00:00"
     },
     {
-     "title": "Bőröndgyilkosságok",
+     "title": "Bőröndgyilkosságok<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T08:45:00+00:00",
      "stop": "2026-12-31T09:40:00+00:00"
     },
@@ -38378,7 +39743,7 @@
      "stop": "2026-12-31T16:20:00+00:00"
     },
     {
-     "title": "Bőröndgyilkosságok",
+     "title": "Bőröndgyilkosságok<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T16:20:00+00:00",
      "stop": "2026-12-31T17:10:00+00:00"
     },
@@ -38408,7 +39773,7 @@
      "stop": "2026-12-31T20:50:00+00:00"
     },
     {
-     "title": "21 Jump Street - A kopasz osztag",
+     "title": "21 Jump Street - A kopasz osztag<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
      "start": "2026-12-31T20:50:00+00:00",
      "stop": "2026-12-31T23:05:00+00:00"
     }
