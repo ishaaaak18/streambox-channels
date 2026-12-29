@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-29T13:31:28.770422+00:00",
+ "source_generated_at": "2026-12-29T16:31:28.399666+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -4612,6 +4612,21 @@
      "title": "Mr. Bean",
      "start": "2026-12-30T21:45:00+00:00",
      "stop": "2026-12-30T21:55:00+00:00"
+    },
+    {
+     "title": "Grizzy e i Lemming",
+     "start": "2026-12-30T22:05:00+00:00",
+     "stop": "2026-12-30T22:15:00+00:00"
+    },
+    {
+     "title": "Grizzy e i Lemming",
+     "start": "2026-12-30T22:35:00+00:00",
+     "stop": "2026-12-30T22:45:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2026-12-30T22:55:00+00:00",
+     "stop": "2026-12-30T23:20:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -5026,6 +5041,36 @@
      "title": "Tom et Jerry Show",
      "start": "2026-12-30T20:50:00+00:00",
      "stop": "2026-12-30T21:00:00+00:00"
+    },
+    {
+     "title": "Tom et Jerry Show",
+     "start": "2026-12-30T21:05:00+00:00",
+     "stop": "2026-12-30T21:20:00+00:00"
+    },
+    {
+     "title": "Tom et Jerry Show",
+     "start": "2026-12-30T21:20:00+00:00",
+     "stop": "2026-12-30T21:35:00+00:00"
+    },
+    {
+     "title": "Scooby-Doo, Mystères Associés",
+     "start": "2026-12-30T21:35:00+00:00",
+     "stop": "2026-12-30T21:55:00+00:00"
+    },
+    {
+     "title": "Scooby-Doo, Mystères Associés",
+     "start": "2026-12-30T21:55:00+00:00",
+     "stop": "2026-12-30T22:15:00+00:00"
+    },
+    {
+     "title": "Scooby-Doo et compagnie",
+     "start": "2026-12-30T22:15:00+00:00",
+     "stop": "2026-12-30T22:40:00+00:00"
+    },
+    {
+     "title": "Scooby-Doo et compagnie",
+     "start": "2026-12-30T22:40:00+00:00",
+     "stop": "2026-12-30T23:00:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -11067,6 +11112,51 @@
      "title": "Drôles de dimanches",
      "start": "2026-12-30T21:10:00+00:00",
      "stop": "2026-12-30T21:20:00+00:00"
+    },
+    {
+     "title": "Bugs Bunny Constructeurs",
+     "start": "2026-12-30T21:25:00+00:00",
+     "stop": "2026-12-30T21:35:00+00:00"
+    },
+    {
+     "title": "Bugs Bunny Constructeurs",
+     "start": "2026-12-30T21:35:00+00:00",
+     "stop": "2026-12-30T21:45:00+00:00"
+    },
+    {
+     "title": "Bugs Bunny Constructeurs",
+     "start": "2026-12-30T21:45:00+00:00",
+     "stop": "2026-12-30T21:55:00+00:00"
+    },
+    {
+     "title": "Bugs Bunny Constructeurs",
+     "start": "2026-12-30T21:55:00+00:00",
+     "stop": "2026-12-30T22:10:00+00:00"
+    },
+    {
+     "title": "Thomas et ses amis : Tous en avant !",
+     "start": "2026-12-30T22:10:00+00:00",
+     "stop": "2026-12-30T22:20:00+00:00"
+    },
+    {
+     "title": "Thomas et ses amis : Tous en avant !",
+     "start": "2026-12-30T22:20:00+00:00",
+     "stop": "2026-12-30T22:30:00+00:00"
+    },
+    {
+     "title": "Thomas et ses amis : Tous en avant !",
+     "start": "2026-12-30T22:30:00+00:00",
+     "stop": "2026-12-30T22:40:00+00:00"
+    },
+    {
+     "title": "Thomas et ses amis : Tous en avant !",
+     "start": "2026-12-30T22:40:00+00:00",
+     "stop": "2026-12-30T22:50:00+00:00"
+    },
+    {
+     "title": "Thomas et ses amis : Tous en avant !",
+     "start": "2026-12-30T22:50:00+00:00",
+     "stop": "2026-12-30T23:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6vYWCD0.png"
@@ -32016,6 +32106,41 @@
      "title": "Peppa Pig",
      "start": "2026-12-30T18:05:00+00:00",
      "stop": "2026-12-30T18:15:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-30T18:20:00+00:00",
+     "stop": "2026-12-30T18:30:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-30T18:35:00+00:00",
+     "stop": "2026-12-30T18:45:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-30T18:50:00+00:00",
+     "stop": "2026-12-30T19:00:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-30T19:05:00+00:00",
+     "stop": "2026-12-30T19:15:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-30T19:20:00+00:00",
+     "stop": "2026-12-30T19:30:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-30T19:35:00+00:00",
+     "stop": "2026-12-30T19:45:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-30T19:50:00+00:00",
+     "stop": "2026-12-30T20:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/Fa9Nqt9.png"
