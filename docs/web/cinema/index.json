@@ -1,24 +1,23 @@
 {
- "generated_at": "2026-12-28T22:31:32.656303+00:00",
- "source_generated_at": "2026-12-28T22:31:13.075521+00:00",
+ "generated_at": "2026-12-29T01:31:35.428328+00:00",
+ "source_generated_at": "2026-12-29T01:31:15.843559+00:00",
  "timezone": "Africa/Algiers",
  "goal_days": 7,
- "available_days": 5,
+ "available_days": 6,
  "days": [
   {
    "date": "2026-12-28",
    "file": "cinema-2026-12-28.json",
-   "channels": 470,
-   "first_start": "2026-12-28T19:35:00+00:00",
-   "last_stop": "2026-12-29T04:30:00+00:00",
-   "arabic_channels": 66,
+   "channels": 109,
+   "first_start": "2026-12-28T22:32:00+00:00",
+   "last_stop": "2026-12-29T02:40:00+00:00",
+   "arabic_channels": 7,
    "categories": {
-    "movie": 390,
-    "kids": 36,
-    "series": 38,
-    "anime": 6
+    "movie": 79,
+    "series": 5,
+    "kids": 25
    },
-   "programmes": 1276
+   "programmes": 124
   },
   {
    "date": "2026-12-29",
@@ -33,63 +32,76 @@
     "series": 27,
     "anime": 6
    },
-   "programmes": 8488
+   "programmes": 8525
   },
   {
    "date": "2026-12-30",
    "file": "cinema-2026-12-30.json",
-   "channels": 424,
+   "channels": 426,
    "first_start": "2026-12-29T23:00:00+00:00",
    "last_stop": "2026-12-31T05:00:00+00:00",
    "arabic_channels": 55,
    "categories": {
-    "movie": 356,
+    "movie": 358,
     "kids": 36,
     "series": 26,
     "anime": 6
    },
-   "programmes": 7865
+   "programmes": 8064
   },
   {
    "date": "2026-12-31",
    "file": "cinema-2026-12-31.json",
-   "channels": 387,
+   "channels": 401,
    "first_start": "2026-12-30T23:00:00+00:00",
    "last_stop": "2027-01-01T02:50:00+00:00",
    "arabic_channels": 50,
    "categories": {
-    "movie": 335,
-    "kids": 22,
+    "movie": 347,
+    "kids": 23,
     "series": 25,
-    "anime": 5
+    "anime": 6
    },
-   "programmes": 3943
+   "programmes": 6064
   },
   {
    "date": "2027-01-01",
    "file": "cinema-2027-01-01.json",
-   "channels": 65,
+   "channels": 237,
    "first_start": "2026-12-31T23:00:00+00:00",
-   "last_stop": "2027-01-01T02:28:00+00:00",
-   "arabic_channels": 36,
+   "last_stop": "2027-01-02T02:30:00+00:00",
+   "arabic_channels": 38,
    "categories": {
-    "movie": 46,
-    "series": 16,
-    "kids": 3
+    "movie": 201,
+    "kids": 16,
+    "series": 19,
+    "anime": 1
    },
-   "programmes": 72
+   "programmes": 1073
+  },
+  {
+   "date": "2027-01-02",
+   "file": "cinema-2027-01-02.json",
+   "channels": 9,
+   "first_start": "2027-01-01T23:05:00+00:00",
+   "last_stop": "2027-01-02T02:18:00+00:00",
+   "arabic_channels": 0,
+   "categories": {
+    "movie": 9
+   },
+   "programmes": 9
   }
  ],
  "sections": {
-  "generated_at": "2026-12-28T22:33:00.100696+00:00",
+  "generated_at": "2026-12-29T01:36:43.198709+00:00",
   "counts": {
-   "all": 383,
-   "action": 163,
-   "comedy": 143,
-   "drama": 141,
-   "horror": 101,
-   "anime": 42
+   "all": 382,
+   "action": 152,
+   "comedy": 138,
+   "drama": 156,
+   "horror": 81,
+   "anime": 43
   },
-  "tonight_count": 2409
+  "tonight_count": 2471
  }
 }
