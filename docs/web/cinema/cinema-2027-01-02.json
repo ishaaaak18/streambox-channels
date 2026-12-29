@@ -1,8 +1,36 @@
 {
  "date": "2027-01-02",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-29T04:31:27.837030+00:00",
+ "source_generated_at": "2026-12-29T07:31:55.909426+00:00",
  "channels": [
+  {
+   "sbx_id": "sbx_fmacthd_v_film_action",
+   "name": "[FMACTHD] V Film Action HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Hunter Killer",
+     "start": "2027-01-01T23:00:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/So0mOF8.png"
+  },
+  {
+   "sbx_id": "sbx_viahthd_v_film_hits",
+   "name": "[VIAHTHD] V Film Hits HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Equalizer 3",
+     "start": "2027-01-01T23:00:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ga6EOsb.png"
+  },
   {
    "sbx_id": "sbx_canal_hbo_argentina",
    "name": "Canal HBO (Argentina)",
@@ -60,18 +88,219 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png"
   },
   {
-   "sbx_id": "sbx_moviesphere",
-   "name": "Moviesphere",
+   "sbx_id": "sbx_film1_action",
+   "name": "Film1 Action",
    "arabic": false,
    "category": "movie",
    "programmes": [
     {
-     "title": "Moviesphere",
-     "start": "2027-01-01T23:59:00+00:00",
-     "stop": "2027-01-02T01:59:00+00:00"
+     "title": "A Touch Of Lust",
+     "start": "2027-01-01T23:35:00+00:00",
+     "stop": "2027-01-02T00:05:00+00:00"
     }
    ],
-   "logo": "https://i.imgur.com/0sfk3yp.png"
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Film1_Action_SVG.svg/960px-Film1_Action_SVG.svg.png"
+  },
+  {
+   "sbx_id": "sbx_film1_drama",
+   "name": "Film1 Drama",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Astolfo",
+     "start": "2027-01-01T23:45:00+00:00",
+     "stop": "2027-01-02T01:15:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/oqrnvib.png"
+  },
+  {
+   "sbx_id": "sbx_film1_family",
+   "name": "Film1 Family",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Chosen Family",
+     "start": "2027-01-01T23:40:00+00:00",
+     "stop": "2027-01-02T01:05:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/8XRfXIa.png"
+  },
+  {
+   "sbx_id": "sbx_film1_premiere",
+   "name": "Film1 Premiere",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Rental",
+     "start": "2027-01-01T23:35:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/Kn9LX8i.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_4k_ultra",
+   "name": "Foxtel Movies 4K Ultra",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Shrek Forever After (?)",
+     "start": "2027-01-01T23:40:00+00:00",
+     "stop": "2027-01-02T01:20:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/8Awkohf.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_comedy",
+   "name": "Foxtel Movies Comedy",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Hangover Part III (?)",
+     "start": "2027-01-01T23:15:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/SvRRv8w.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_drama",
+   "name": "Foxtel Movies Drama",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Blood Work (?)",
+     "start": "2027-01-01T23:25:00+00:00",
+     "stop": "2027-01-02T01:20:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ZGq81ca.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_family_2",
+   "name": "Foxtel Movies Family +2",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Despicable Me 2 (?)",
+     "start": "2027-01-01T23:10:00+00:00",
+     "stop": "2027-01-02T00:50:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/iAs7Ohx.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_greats",
+   "name": "Foxtel Movies Greats",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "First Blood (?)",
+     "start": "2027-01-01T23:15:00+00:00",
+     "stop": "2027-01-02T00:50:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/JLbJ8A8.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_hits",
+   "name": "Foxtel Movies Hits",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Fast & Furious 7 (?)",
+     "start": "2027-01-01T23:20:00+00:00",
+     "stop": "2027-01-02T01:40:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/Y7kIL1O.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_premiere",
+   "name": "Foxtel Movies Premiere",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Michael (?)",
+     "start": "2027-01-01T23:50:00+00:00",
+     "stop": "2027-01-02T02:05:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/AGYvJWi.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_romance",
+   "name": "Foxtel Movies Romance",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Trainwreck (?)",
+     "start": "2027-01-01T23:00:00+00:00",
+     "stop": "2027-01-02T01:05:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/MPR2R3p.png"
+  },
+  {
+   "sbx_id": "sbx_en_mbc_action",
+   "name": "MBC Action",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "LEGO Masters",
+     "start": "2027-01-01T23:30:00+00:00",
+     "stop": "2027-01-01T23:59:59+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/OWZAghw.png"
+  },
+  {
+   "sbx_id": "sbx_en_mbc_masr_2",
+   "name": "MBC Masr 2",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Saherat Al Janoub",
+     "start": "2027-01-01T23:10:00+00:00",
+     "stop": "2027-01-01T23:45:00+00:00"
+    },
+    {
+     "title": "Saherat Al Janoub",
+     "start": "2027-01-01T23:45:00+00:00",
+     "stop": "2027-01-01T23:59:59+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/KHo7Gtn.png"
+  },
+  {
+   "sbx_id": "sbx_en_movies_action",
+   "name": "Movies Action",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "One Shot",
+     "start": "2027-01-01T23:38:08+00:00",
+     "stop": "2027-01-01T23:59:59+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/NIVhISa.png"
   },
   {
    "sbx_id": "sbx_sbs_world_movies_adelaide",
@@ -128,6 +357,89 @@
     }
    ],
    "logo": "https://i.imgur.com/9JH6JSc.png"
+  },
+  {
+   "sbx_id": "sbx_sky_movies_action",
+   "name": "Sky Movies Action",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Blade Of The Immortal",
+     "start": "2027-01-01T23:45:00+00:00",
+     "stop": "2027-01-02T02:05:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/SvL4uca.png"
+  },
+  {
+   "sbx_id": "sbx_sky_movies_classics",
+   "name": "Sky Movies Classics",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Cadillac Man",
+     "start": "2027-01-01T23:55:00+00:00",
+     "stop": "2027-01-02T01:35:00+00:00"
+    }
+   ]
+  },
+  {
+   "sbx_id": "sbx_sky_movies_comedy",
+   "name": "Sky Movies Comedy",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Baby Done",
+     "start": "2027-01-01T23:30:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/9osPAY0.png"
+  },
+  {
+   "sbx_id": "sbx_sky_movies_premiere",
+   "name": "Sky Movies Premiere",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Death of Robin Hood",
+     "start": "2027-01-01T23:00:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ia6m44Q.png"
+  },
+  {
+   "sbx_id": "sbx_v_film_action",
+   "name": "V film action",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Hunter Killer",
+     "start": "2027-01-01T23:00:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/So0mOF8.png"
+  },
+  {
+   "sbx_id": "sbx_v_film_hits",
+   "name": "V film hits",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Equalizer 3",
+     "start": "2027-01-01T23:00:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ga6EOsb.png"
   }
  ]
 }
