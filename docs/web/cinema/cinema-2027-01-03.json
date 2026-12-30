@@ -1,8 +1,63 @@
 {
  "date": "2027-01-03",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-30T04:31:22.806842+00:00",
+ "source_generated_at": "2026-12-30T07:31:19.694421+00:00",
  "channels": [
+  {
+   "sbx_id": "sbx_fmacthd_v_film_action",
+   "name": "[FMACTHD] V Film Action HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Mission: Impossible",
+     "start": "2027-01-02T23:10:00+00:00",
+     "stop": "2027-01-03T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/So0mOF8.png"
+  },
+  {
+   "sbx_id": "sbx_viahthd_v_film_hits",
+   "name": "[VIAHTHD] V Film Hits HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Lock, Stock and Two Smoking Barrels",
+     "start": "2027-01-02T23:20:00+00:00",
+     "stop": "2027-01-03T01:10:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ga6EOsb.png"
+  },
+  {
+   "sbx_id": "sbx_en_aflam",
+   "name": "Aflam",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Mohami Khola'",
+     "start": "2027-01-02T23:33:09+00:00",
+     "stop": "2027-01-02T23:59:59+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/cTLj7Yt.png"
+  },
+  {
+   "sbx_id": "sbx_british_cinema",
+   "name": "British Cinema",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "What We Did On Our Holiday (?)",
+     "start": "2027-01-02T23:05:00+00:00",
+     "stop": "2027-01-03T00:45:00+00:00"
+    }
+   ]
+  },
   {
    "sbx_id": "sbx_canal_hbo_family_latinoamerica_2",
    "name": "Canal HBO Family Latinoamérica",
@@ -58,6 +113,142 @@
     }
    ],
    "logo": "https://www.vertvcable.com/wp-content/uploads/2022/02/hboextreme.jpg"
+  },
+  {
+   "sbx_id": "sbx_film1_action",
+   "name": "Film1 Action",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Sinful Detective",
+     "start": "2027-01-02T23:15:00+00:00",
+     "stop": "2027-01-03T00:55:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Film1_Action_SVG.svg/960px-Film1_Action_SVG.svg.png"
+  },
+  {
+   "sbx_id": "sbx_film1_drama",
+   "name": "Film1 Drama",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Quality Time",
+     "start": "2027-01-02T23:30:00+00:00",
+     "stop": "2027-01-03T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/oqrnvib.png"
+  },
+  {
+   "sbx_id": "sbx_film1_premiere",
+   "name": "Film1 Premiere",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "L'envol",
+     "start": "2027-01-02T23:00:00+00:00",
+     "stop": "2027-01-03T00:45:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/Kn9LX8i.png"
+  },
+  {
+   "sbx_id": "sbx_filmbox_2",
+   "name": "FilmBox",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Dirt",
+     "start": "2027-01-02T23:05:00+00:00",
+     "stop": "2027-01-03T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/VyaslIY.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_action",
+   "name": "Foxtel Movies Action",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Punisher (?)",
+     "start": "2027-01-02T23:15:00+00:00",
+     "stop": "2027-01-03T01:20:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/qQiGc63.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_action_2",
+   "name": "Foxtel Movies Action +2",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Men In Black II (?)",
+     "start": "2027-01-02T23:40:00+00:00",
+     "stop": "2027-01-03T01:15:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/qQiGc63.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_greats",
+   "name": "Foxtel Movies Greats",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Patriot Games (?)",
+     "start": "2027-01-02T23:30:00+00:00",
+     "stop": "2027-01-03T01:30:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/JLbJ8A8.png"
+  },
+  {
+   "sbx_id": "sbx_en_mbc_action",
+   "name": "MBC Action",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Sports Gone Wild",
+     "start": "2027-01-02T23:00:00+00:00",
+     "stop": "2027-01-02T23:30:00+00:00"
+    },
+    {
+     "title": "Ridiculousness",
+     "start": "2027-01-02T23:30:00+00:00",
+     "stop": "2027-01-02T23:54:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/OWZAghw.png"
+  },
+  {
+   "sbx_id": "sbx_en_mbc_masr_2",
+   "name": "MBC Masr 2",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Al Thaman",
+     "start": "2027-01-02T23:10:00+00:00",
+     "stop": "2027-01-02T23:48:00+00:00"
+    },
+    {
+     "title": "Al Thaman",
+     "start": "2027-01-02T23:48:00+00:00",
+     "stop": "2027-01-02T23:59:59+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/KHo7Gtn.png"
   },
   {
    "sbx_id": "sbx_moviesphere",
@@ -142,6 +333,62 @@
     }
    ],
    "logo": "https://i.imgur.com/9JH6JSc.png"
+  },
+  {
+   "sbx_id": "sbx_sky_movies_comedy",
+   "name": "Sky Movies Comedy",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Plan B",
+     "start": "2027-01-02T23:05:00+00:00",
+     "stop": "2027-01-03T00:35:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/9osPAY0.png"
+  },
+  {
+   "sbx_id": "sbx_sky_movies_premiere",
+   "name": "Sky Movies Premiere",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Cold Storage",
+     "start": "2027-01-02T23:00:00+00:00",
+     "stop": "2027-01-03T00:40:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ia6m44Q.png"
+  },
+  {
+   "sbx_id": "sbx_v_film_action",
+   "name": "V film action",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Mission: Impossible",
+     "start": "2027-01-02T23:10:00+00:00",
+     "stop": "2027-01-03T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/So0mOF8.png"
+  },
+  {
+   "sbx_id": "sbx_v_film_hits",
+   "name": "V film hits",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Rub, stub & to rygende geværer",
+     "start": "2027-01-02T23:20:00+00:00",
+     "stop": "2027-01-03T01:10:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ga6EOsb.png"
   }
  ]
 }
