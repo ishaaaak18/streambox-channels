@@ -1,7 +1,7 @@
 {
  "date": "2027-01-01",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-30T01:31:10.099395+00:00",
+ "source_generated_at": "2026-12-30T04:31:22.806842+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -3066,6 +3066,76 @@
      "title": "Tom & Jerry",
      "start": "2027-01-01T05:30:00+00:00",
      "stop": "2027-01-01T05:40:00+00:00"
+    },
+    {
+     "title": "Tom & Jerry",
+     "start": "2027-01-01T05:40:00+00:00",
+     "stop": "2027-01-01T05:50:00+00:00"
+    },
+    {
+     "title": "Tom & Jerry",
+     "start": "2027-01-01T05:50:00+00:00",
+     "stop": "2027-01-01T06:00:00+00:00"
+    },
+    {
+     "title": "Tom & Jerry",
+     "start": "2027-01-01T06:00:00+00:00",
+     "stop": "2027-01-01T06:10:00+00:00"
+    },
+    {
+     "title": "Tom & Jerry",
+     "start": "2027-01-01T06:10:00+00:00",
+     "stop": "2027-01-01T06:20:00+00:00"
+    },
+    {
+     "title": "Tom & Jerry",
+     "start": "2027-01-01T06:20:00+00:00",
+     "stop": "2027-01-01T06:30:00+00:00"
+    },
+    {
+     "title": "The New Adventures of Captain Planet",
+     "start": "2027-01-01T06:30:00+00:00",
+     "stop": "2027-01-01T07:00:00+00:00"
+    },
+    {
+     "title": "The New Adventures of Captain Planet",
+     "start": "2027-01-01T07:00:00+00:00",
+     "stop": "2027-01-01T07:30:00+00:00"
+    },
+    {
+     "title": "What's New Scooby-Doo?",
+     "start": "2027-01-01T07:30:00+00:00",
+     "stop": "2027-01-01T08:00:00+00:00"
+    },
+    {
+     "title": "The Marvelous Misadventures of Flapjack",
+     "start": "2027-01-01T08:00:00+00:00",
+     "stop": "2027-01-01T08:30:00+00:00"
+    },
+    {
+     "title": "The Marvelous Misadventures of Flapjack",
+     "start": "2027-01-01T08:30:00+00:00",
+     "stop": "2027-01-01T09:00:00+00:00"
+    },
+    {
+     "title": "Ben 10",
+     "start": "2027-01-01T09:00:00+00:00",
+     "stop": "2027-01-01T09:30:00+00:00"
+    },
+    {
+     "title": "Ben 10",
+     "start": "2027-01-01T09:30:00+00:00",
+     "stop": "2027-01-01T10:00:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2027-01-01T10:00:00+00:00",
+     "stop": "2027-01-01T10:10:00+00:00"
+    },
+    {
+     "title": "Looney Tunes",
+     "start": "2027-01-01T10:10:00+00:00",
+     "stop": "2027-01-01T10:20:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -4385,6 +4455,56 @@
      "title": "Ben 10: Ultimate Challenge",
      "start": "2027-01-01T00:00:00+00:00",
      "stop": "2027-01-01T00:25:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2027-01-01T00:25:00+00:00",
+     "stop": "2027-01-01T00:45:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2027-01-01T00:45:00+00:00",
+     "stop": "2027-01-01T01:10:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2027-01-01T01:10:00+00:00",
+     "stop": "2027-01-01T01:30:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2027-01-01T01:30:00+00:00",
+     "stop": "2027-01-01T01:50:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2027-01-01T01:50:00+00:00",
+     "stop": "2027-01-01T02:15:00+00:00"
+    },
+    {
+     "title": "Gigi: Vita da capra",
+     "start": "2027-01-01T02:15:00+00:00",
+     "stop": "2027-01-01T02:25:00+00:00"
+    },
+    {
+     "title": "Gigi: Vita da capra",
+     "start": "2027-01-01T02:25:00+00:00",
+     "stop": "2027-01-01T02:45:00+00:00"
+    },
+    {
+     "title": "Gigi: Vita da capra",
+     "start": "2027-01-01T02:45:00+00:00",
+     "stop": "2027-01-01T02:55:00+00:00"
+    },
+    {
+     "title": "Gigi: Vita da capra",
+     "start": "2027-01-01T02:55:00+00:00",
+     "stop": "2027-01-01T03:05:00+00:00"
+    },
+    {
+     "title": "Gigi: Vita da capra",
+     "start": "2027-01-01T03:05:00+00:00",
+     "stop": "2027-01-01T03:20:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -4649,6 +4769,36 @@
      "title": "Steven Universe",
      "start": "2027-01-01T17:00:00+00:00",
      "stop": "2027-01-01T17:15:00+00:00"
+    },
+    {
+     "title": "Steven Universe",
+     "start": "2027-01-01T17:15:00+00:00",
+     "stop": "2027-01-01T17:30:00+00:00"
+    },
+    {
+     "title": "Steven Universe",
+     "start": "2027-01-01T17:30:00+00:00",
+     "stop": "2027-01-01T17:45:00+00:00"
+    },
+    {
+     "title": "Steven Universe",
+     "start": "2027-01-01T17:45:00+00:00",
+     "stop": "2027-01-01T18:00:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2027-01-01T18:00:00+00:00",
+     "stop": "2027-01-01T18:15:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2027-01-01T18:15:00+00:00",
+     "stop": "2027-01-01T18:30:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2027-01-01T18:30:00+00:00",
+     "stop": "2027-01-01T18:45:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -20887,6 +21037,41 @@
      "title": "HexVets & die magischen Tiere",
      "start": "2027-01-01T02:25:00+00:00",
      "stop": "2027-01-01T02:45:00+00:00"
+    },
+    {
+     "title": "HexVets & die magischen Tiere",
+     "start": "2027-01-01T02:45:00+00:00",
+     "stop": "2027-01-01T03:10:00+00:00"
+    },
+    {
+     "title": "Blues Clues und Du",
+     "start": "2027-01-01T03:10:00+00:00",
+     "stop": "2027-01-01T03:30:00+00:00"
+    },
+    {
+     "title": "Blues Clues und Du",
+     "start": "2027-01-01T03:30:00+00:00",
+     "stop": "2027-01-01T03:55:00+00:00"
+    },
+    {
+     "title": "Blues Clues und Du",
+     "start": "2027-01-01T03:55:00+00:00",
+     "stop": "2027-01-01T04:15:00+00:00"
+    },
+    {
+     "title": "Blues Clues und Du",
+     "start": "2027-01-01T04:15:00+00:00",
+     "stop": "2027-01-01T04:40:00+00:00"
+    },
+    {
+     "title": "Blues Clues und Du",
+     "start": "2027-01-01T04:40:00+00:00",
+     "stop": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "title": "Rubble & Crew",
+     "start": "2027-01-01T05:00:00+00:00",
+     "stop": "2027-01-01T05:25:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png"
@@ -20946,6 +21131,86 @@
      "title": "Thomas & Friends: All Engines Go!",
      "start": "2027-01-01T01:15:00+00:00",
      "stop": "2027-01-01T01:30:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2027-01-01T01:30:00+00:00",
+     "stop": "2027-01-01T02:00:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2027-01-01T02:00:00+00:00",
+     "stop": "2027-01-01T02:30:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2027-01-01T02:30:00+00:00",
+     "stop": "2027-01-01T03:00:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2027-01-01T03:00:00+00:00",
+     "stop": "2027-01-01T03:30:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-01T03:35:00+00:00",
+     "stop": "2027-01-01T03:45:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-01T03:50:00+00:00",
+     "stop": "2027-01-01T04:00:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-01T04:05:00+00:00",
+     "stop": "2027-01-01T04:15:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-01T04:20:00+00:00",
+     "stop": "2027-01-01T04:30:00+00:00"
+    },
+    {
+     "title": "Paw Patrol",
+     "start": "2027-01-01T04:30:00+00:00",
+     "stop": "2027-01-01T04:45:00+00:00"
+    },
+    {
+     "title": "Paw Patrol",
+     "start": "2027-01-01T04:45:00+00:00",
+     "stop": "2027-01-01T05:00:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2027-01-01T05:00:00+00:00",
+     "stop": "2027-01-01T05:30:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2027-01-01T05:30:00+00:00",
+     "stop": "2027-01-01T06:00:00+00:00"
+    },
+    {
+     "title": "The Adventures of Paddington",
+     "start": "2027-01-01T06:00:00+00:00",
+     "stop": "2027-01-01T06:31:00+00:00"
+    },
+    {
+     "title": "Ben & Holly's Little Kingdom",
+     "start": "2027-01-01T06:31:00+00:00",
+     "stop": "2027-01-01T06:45:00+00:00"
+    },
+    {
+     "title": "Ben & Holly's Little Kingdom",
+     "start": "2027-01-01T06:45:00+00:00",
+     "stop": "2027-01-01T07:00:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-01T07:05:00+00:00",
+     "stop": "2027-01-01T07:15:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png"
@@ -21125,6 +21390,86 @@
      "title": "Alvinnn!!! And the Chipmunks",
      "start": "2027-01-01T05:00:00+00:00",
      "stop": "2027-01-01T05:25:00+00:00"
+    },
+    {
+     "title": "Alvinnn!!! And the Chipmunks",
+     "start": "2027-01-01T05:25:00+00:00",
+     "stop": "2027-01-01T05:50:00+00:00"
+    },
+    {
+     "title": "Alvinnn!!! And the Chipmunks",
+     "start": "2027-01-01T05:50:00+00:00",
+     "stop": "2027-01-01T06:15:00+00:00"
+    },
+    {
+     "title": "Alvinnn!!! And the Chipmunks",
+     "start": "2027-01-01T06:15:00+00:00",
+     "stop": "2027-01-01T06:30:00+00:00"
+    },
+    {
+     "title": "Alvinnn!!! And the Chipmunks",
+     "start": "2027-01-01T06:30:00+00:00",
+     "stop": "2027-01-01T06:55:00+00:00"
+    },
+    {
+     "title": "Henry Danger",
+     "start": "2027-01-01T06:55:00+00:00",
+     "stop": "2027-01-01T07:20:00+00:00"
+    },
+    {
+     "title": "Henry Danger",
+     "start": "2027-01-01T07:20:00+00:00",
+     "stop": "2027-01-01T07:40:00+00:00"
+    },
+    {
+     "title": "Henry Danger",
+     "start": "2027-01-01T07:40:00+00:00",
+     "stop": "2027-01-01T08:05:00+00:00"
+    },
+    {
+     "title": "Henry Danger",
+     "start": "2027-01-01T08:05:00+00:00",
+     "stop": "2027-01-01T08:30:00+00:00"
+    },
+    {
+     "title": "Henry Danger",
+     "start": "2027-01-01T08:30:00+00:00",
+     "stop": "2027-01-01T08:55:00+00:00"
+    },
+    {
+     "title": "SpongeBob",
+     "start": "2027-01-01T08:55:00+00:00",
+     "stop": "2027-01-01T09:20:00+00:00"
+    },
+    {
+     "title": "SpongeBob",
+     "start": "2027-01-01T09:20:00+00:00",
+     "stop": "2027-01-01T09:45:00+00:00"
+    },
+    {
+     "title": "SpongeBob",
+     "start": "2027-01-01T09:45:00+00:00",
+     "stop": "2027-01-01T10:05:00+00:00"
+    },
+    {
+     "title": "SpongeBob",
+     "start": "2027-01-01T10:05:00+00:00",
+     "stop": "2027-01-01T10:20:00+00:00"
+    },
+    {
+     "title": "SpongeBob",
+     "start": "2027-01-01T10:20:00+00:00",
+     "stop": "2027-01-01T10:45:00+00:00"
+    },
+    {
+     "title": "Alvinnn!!! and the Chipmunks",
+     "start": "2027-01-01T10:45:00+00:00",
+     "stop": "2027-01-01T11:10:00+00:00"
+    },
+    {
+     "title": "Alvinnn!!! and the Chipmunks",
+     "start": "2027-01-01T11:10:00+00:00",
+     "stop": "2027-01-01T11:35:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/E84jnP8.png"
@@ -21914,6 +22259,46 @@
      "title": "SpongeBob Schwammkopf",
      "start": "2027-01-01T17:55:00+00:00",
      "stop": "2027-01-01T18:15:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2027-01-01T18:15:00+00:00",
+     "stop": "2027-01-01T18:30:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2027-01-01T18:30:00+00:00",
+     "stop": "2027-01-01T18:50:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2027-01-01T18:50:00+00:00",
+     "stop": "2027-01-01T19:05:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2027-01-01T19:05:00+00:00",
+     "stop": "2027-01-01T19:25:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2027-01-01T19:25:00+00:00",
+     "stop": "2027-01-01T19:50:00+00:00"
+    },
+    {
+     "title": "Die Abenteuer von Kid Danger",
+     "start": "2027-01-01T19:50:00+00:00",
+     "stop": "2027-01-01T20:10:00+00:00"
+    },
+    {
+     "title": "Die Abenteuer von Kid Danger",
+     "start": "2027-01-01T20:10:00+00:00",
+     "stop": "2027-01-01T20:35:00+00:00"
+    },
+    {
+     "title": "Die Abenteuer von Kid Danger",
+     "start": "2027-01-01T20:35:00+00:00",
+     "stop": "2027-01-01T20:55:00+00:00"
     }
    ],
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png"
@@ -28573,6 +28958,36 @@
      "title": "Last Exile",
      "start": "2027-01-01T19:30:00+00:00",
      "stop": "2027-01-01T19:52:00+00:00"
+    },
+    {
+     "title": "Last Exile",
+     "start": "2027-01-01T19:52:00+00:00",
+     "stop": "2027-01-01T20:15:00+00:00"
+    },
+    {
+     "title": "Bunny Drop",
+     "start": "2027-01-01T20:15:00+00:00",
+     "stop": "2027-01-01T20:37:00+00:00"
+    },
+    {
+     "title": "Bunny Drop",
+     "start": "2027-01-01T20:37:00+00:00",
+     "stop": "2027-01-01T21:00:00+00:00"
+    },
+    {
+     "title": "Digimon Adventure",
+     "start": "2027-01-01T21:00:00+00:00",
+     "stop": "2027-01-01T21:30:00+00:00"
+    },
+    {
+     "title": "Al Mohaqqeqq Conan",
+     "start": "2027-01-01T21:30:00+00:00",
+     "stop": "2027-01-01T22:00:00+00:00"
+    },
+    {
+     "title": "The Prince of Tennis",
+     "start": "2027-01-01T22:00:00+00:00",
+     "stop": "2027-01-01T22:30:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/N64TBqj.png"
