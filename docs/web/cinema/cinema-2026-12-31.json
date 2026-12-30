@@ -1,7 +1,7 @@
 {
  "date": "2026-12-31",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-30T07:31:19.694421+00:00",
+ "source_generated_at": "2026-12-30T10:32:14.131730+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -4367,6 +4367,51 @@
      "title": "Grizzy e i Lemming",
      "start": "2026-12-31T15:20:00+00:00",
      "stop": "2026-12-31T15:30:00+00:00"
+    },
+    {
+     "title": "Grizzy e i Lemming",
+     "start": "2026-12-31T15:35:00+00:00",
+     "stop": "2026-12-31T15:45:00+00:00"
+    },
+    {
+     "title": "Grizzy e i Lemming",
+     "start": "2026-12-31T16:00:00+00:00",
+     "stop": "2026-12-31T16:10:00+00:00"
+    },
+    {
+     "title": "La casa delle bambole di Gabby",
+     "start": "2026-12-31T16:10:00+00:00",
+     "stop": "2026-12-31T16:35:00+00:00"
+    },
+    {
+     "title": "Batwheels - Stag. 2 Ep. 3 - Il pigiama party",
+     "start": "2026-12-31T16:35:00+00:00",
+     "stop": "2026-12-31T16:45:00+00:00"
+    },
+    {
+     "title": "Batwheels - Stag. 2 Ep. 4 - Il peluche smarrito",
+     "start": "2026-12-31T16:45:00+00:00",
+     "stop": "2026-12-31T17:00:00+00:00"
+    },
+    {
+     "title": "Batwheels - Stag. 2 Ep. 5 - Sfida all'ultimo salto",
+     "start": "2026-12-31T17:00:00+00:00",
+     "stop": "2026-12-31T17:10:00+00:00"
+    },
+    {
+     "title": "Batwheels - Stag. 2 Ep. 7 - Il dilemma di Batwing",
+     "start": "2026-12-31T17:15:00+00:00",
+     "stop": "2026-12-31T17:25:00+00:00"
+    },
+    {
+     "title": "Karters",
+     "start": "2026-12-31T17:25:00+00:00",
+     "stop": "2026-12-31T17:40:00+00:00"
+    },
+    {
+     "title": "Karters",
+     "start": "2026-12-31T17:40:00+00:00",
+     "stop": "2026-12-31T17:50:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -4641,6 +4686,81 @@
      "title": "Tom et Jerry Show",
      "start": "2026-12-31T13:35:00+00:00",
      "stop": "2026-12-31T13:45:00+00:00"
+    },
+    {
+     "title": "Tom et Jerry Show",
+     "start": "2026-12-31T13:50:00+00:00",
+     "stop": "2026-12-31T14:00:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2026-12-31T14:00:00+00:00",
+     "stop": "2026-12-31T14:10:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2026-12-31T14:10:00+00:00",
+     "stop": "2026-12-31T14:20:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2026-12-31T14:20:00+00:00",
+     "stop": "2026-12-31T14:35:00+00:00"
+    },
+    {
+     "title": "Scooby-Doo et compagnie",
+     "start": "2026-12-31T14:35:00+00:00",
+     "stop": "2026-12-31T15:00:00+00:00"
+    },
+    {
+     "title": "Quoi de neuf, Scooby-Doo ?",
+     "start": "2026-12-31T15:00:00+00:00",
+     "stop": "2026-12-31T15:30:00+00:00"
+    },
+    {
+     "title": "Lamput",
+     "start": "2026-12-31T15:35:00+00:00",
+     "stop": "2026-12-31T15:45:00+00:00"
+    },
+    {
+     "title": "Lamput",
+     "start": "2026-12-31T15:50:00+00:00",
+     "stop": "2026-12-31T16:00:00+00:00"
+    },
+    {
+     "title": "Mr Bean *2002",
+     "start": "2026-12-31T16:00:00+00:00",
+     "stop": "2026-12-31T16:10:00+00:00"
+    },
+    {
+     "title": "Mr Bean *2002",
+     "start": "2026-12-31T16:10:00+00:00",
+     "stop": "2026-12-31T16:20:00+00:00"
+    },
+    {
+     "title": "Mr Bean *2002",
+     "start": "2026-12-31T16:20:00+00:00",
+     "stop": "2026-12-31T16:30:00+00:00"
+    },
+    {
+     "title": "Mr Bean *2002",
+     "start": "2026-12-31T16:30:00+00:00",
+     "stop": "2026-12-31T16:40:00+00:00"
+    },
+    {
+     "title": "Grizzy et les lemmings",
+     "start": "2026-12-31T16:40:00+00:00",
+     "stop": "2026-12-31T16:50:00+00:00"
+    },
+    {
+     "title": "Grizzy et les lemmings",
+     "start": "2026-12-31T16:55:00+00:00",
+     "stop": "2026-12-31T17:05:00+00:00"
+    },
+    {
+     "title": "Grizzy et les lemmings",
+     "start": "2026-12-31T17:10:00+00:00",
+     "stop": "2026-12-31T17:20:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -7331,6 +7451,86 @@
      "title": "Lana Longbeard",
      "start": "2026-12-31T19:15:00+00:00",
      "stop": "2026-12-31T19:30:00+00:00"
+    },
+    {
+     "title": "Lana Longbeard",
+     "start": "2026-12-31T19:30:00+00:00",
+     "stop": "2026-12-31T19:40:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2026-12-31T19:40:00+00:00",
+     "stop": "2026-12-31T19:50:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2026-12-31T19:50:00+00:00",
+     "stop": "2026-12-31T20:00:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2026-12-31T20:00:00+00:00",
+     "stop": "2026-12-31T20:10:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2026-12-31T20:10:00+00:00",
+     "stop": "2026-12-31T20:20:00+00:00"
+    },
+    {
+     "title": "Die wunderbar schräge Welt von Gumball",
+     "start": "2026-12-31T20:20:00+00:00",
+     "stop": "2026-12-31T20:30:00+00:00"
+    },
+    {
+     "title": "Die wunderbar schräge Welt von Gumball",
+     "start": "2026-12-31T20:30:00+00:00",
+     "stop": "2026-12-31T20:45:00+00:00"
+    },
+    {
+     "title": "Regular Show: Die verlorenen Videos",
+     "start": "2026-12-31T20:45:00+00:00",
+     "stop": "2026-12-31T20:55:00+00:00"
+    },
+    {
+     "title": "Regular Show: Die verlorenen Videos",
+     "start": "2026-12-31T20:55:00+00:00",
+     "stop": "2026-12-31T21:05:00+00:00"
+    },
+    {
+     "title": "Regular Show: Die verlorenen Videos",
+     "start": "2026-12-31T21:05:00+00:00",
+     "stop": "2026-12-31T21:20:00+00:00"
+    },
+    {
+     "title": "Regular Show: Die verlorenen Videos",
+     "start": "2026-12-31T21:20:00+00:00",
+     "stop": "2026-12-31T21:30:00+00:00"
+    },
+    {
+     "title": "Adventure Time: Side Quests",
+     "start": "2026-12-31T21:30:00+00:00",
+     "stop": "2026-12-31T21:40:00+00:00"
+    },
+    {
+     "title": "Adventure Time: Side Quests",
+     "start": "2026-12-31T21:40:00+00:00",
+     "stop": "2026-12-31T21:50:00+00:00"
+    },
+    {
+     "title": "Adventure Time: Side Quests",
+     "start": "2026-12-31T21:50:00+00:00",
+     "stop": "2026-12-31T22:00:00+00:00"
+    },
+    {
+     "title": "Adventure Time: Side Quests",
+     "start": "2026-12-31T22:00:00+00:00",
+     "stop": "2026-12-31T22:20:00+00:00"
+    },
+    {
+     "title": "Regular Show – Völlig abgedreht",
+     "start": "2026-12-31T22:20:00+00:00",
+     "stop": "2026-12-31T22:30:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -7865,6 +8065,81 @@
      "title": "Lana Longuebarbe",
      "start": "2026-12-31T19:25:00+00:00",
      "stop": "2026-12-31T19:35:00+00:00"
+    },
+    {
+     "title": "Lana Longuebarbe",
+     "start": "2026-12-31T19:35:00+00:00",
+     "stop": "2026-12-31T19:45:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go !",
+     "start": "2026-12-31T19:45:00+00:00",
+     "stop": "2026-12-31T20:00:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go !",
+     "start": "2026-12-31T20:05:00+00:00",
+     "stop": "2026-12-31T20:15:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go !",
+     "start": "2026-12-31T20:15:00+00:00",
+     "stop": "2026-12-31T20:25:00+00:00"
+    },
+    {
+     "title": "Le monde merveilleusement bizarre de Gumball",
+     "start": "2026-12-31T20:25:00+00:00",
+     "stop": "2026-12-31T20:40:00+00:00"
+    },
+    {
+     "title": "Le monde merveilleusement bizarre de Gumball",
+     "start": "2026-12-31T20:40:00+00:00",
+     "stop": "2026-12-31T20:50:00+00:00"
+    },
+    {
+     "title": "Regular Show : Les cassettes oubliées",
+     "start": "2026-12-31T20:50:00+00:00",
+     "stop": "2026-12-31T21:05:00+00:00"
+    },
+    {
+     "title": "Regular Show : Les cassettes oubliées",
+     "start": "2026-12-31T21:05:00+00:00",
+     "stop": "2026-12-31T21:15:00+00:00"
+    },
+    {
+     "title": "Regular Show : Les cassettes oubliées",
+     "start": "2026-12-31T21:15:00+00:00",
+     "stop": "2026-12-31T21:25:00+00:00"
+    },
+    {
+     "title": "Regular Show : Les cassettes oubliées",
+     "start": "2026-12-31T21:25:00+00:00",
+     "stop": "2026-12-31T21:40:00+00:00"
+    },
+    {
+     "title": "Adventure Time : Les quêtes bonus",
+     "start": "2026-12-31T21:40:00+00:00",
+     "stop": "2026-12-31T21:50:00+00:00"
+    },
+    {
+     "title": "Adventure Time : Les quêtes bonus",
+     "start": "2026-12-31T21:50:00+00:00",
+     "stop": "2026-12-31T22:00:00+00:00"
+    },
+    {
+     "title": "Adventure Time : Les quêtes bonus",
+     "start": "2026-12-31T22:00:00+00:00",
+     "stop": "2026-12-31T22:10:00+00:00"
+    },
+    {
+     "title": "Adventure Time : Les quêtes bonus",
+     "start": "2026-12-31T22:10:00+00:00",
+     "stop": "2026-12-31T22:20:00+00:00"
+    },
+    {
+     "title": "Regular Show",
+     "start": "2026-12-31T22:20:00+00:00",
+     "stop": "2026-12-31T22:35:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -8877,6 +9152,51 @@
      "title": "Simone",
      "start": "2026-12-31T20:40:00+00:00",
      "stop": "2026-12-31T20:50:00+00:00"
+    },
+    {
+     "title": "Hey Duggee",
+     "start": "2026-12-31T21:10:00+00:00",
+     "stop": "2026-12-31T21:20:00+00:00"
+    },
+    {
+     "title": "Hey Duggee",
+     "start": "2026-12-31T21:25:00+00:00",
+     "stop": "2026-12-31T21:35:00+00:00"
+    },
+    {
+     "title": "Hey Duggee",
+     "start": "2026-12-31T21:35:00+00:00",
+     "stop": "2026-12-31T21:45:00+00:00"
+    },
+    {
+     "title": "Dino Ranch: L'isola Degli Esploratori",
+     "start": "2026-12-31T21:45:00+00:00",
+     "stop": "2026-12-31T21:55:00+00:00"
+    },
+    {
+     "title": "Dino Ranch: L'isola Degli Esploratori",
+     "start": "2026-12-31T21:55:00+00:00",
+     "stop": "2026-12-31T22:10:00+00:00"
+    },
+    {
+     "title": "Dino Ranch",
+     "start": "2026-12-31T22:10:00+00:00",
+     "stop": "2026-12-31T22:20:00+00:00"
+    },
+    {
+     "title": "Dino Ranch",
+     "start": "2026-12-31T22:20:00+00:00",
+     "stop": "2026-12-31T22:35:00+00:00"
+    },
+    {
+     "title": "Dino Ranch",
+     "start": "2026-12-31T22:35:00+00:00",
+     "stop": "2026-12-31T22:45:00+00:00"
+    },
+    {
+     "title": "Dino Ranch",
+     "start": "2026-12-31T22:45:00+00:00",
+     "stop": "2026-12-31T23:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6vYWCD0.png"
@@ -9939,6 +10259,76 @@
      "title": "Karters",
      "start": "2026-12-31T15:00:00+00:00",
      "stop": "2026-12-31T15:15:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2026-12-31T15:15:00+00:00",
+     "stop": "2026-12-31T15:25:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2026-12-31T15:25:00+00:00",
+     "stop": "2026-12-31T15:35:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2026-12-31T15:35:00+00:00",
+     "stop": "2026-12-31T15:50:00+00:00"
+    },
+    {
+     "title": "Dino Ranch : L'île des explorateurs",
+     "start": "2026-12-31T15:50:00+00:00",
+     "stop": "2026-12-31T16:00:00+00:00"
+    },
+    {
+     "title": "Le Monde de Barney",
+     "start": "2026-12-31T16:00:00+00:00",
+     "stop": "2026-12-31T16:10:00+00:00"
+    },
+    {
+     "title": "Le Monde de Barney",
+     "start": "2026-12-31T16:10:00+00:00",
+     "stop": "2026-12-31T16:20:00+00:00"
+    },
+    {
+     "title": "Le Monde de Barney",
+     "start": "2026-12-31T16:20:00+00:00",
+     "stop": "2026-12-31T16:35:00+00:00"
+    },
+    {
+     "title": "Bugs Bunny Constructeurs",
+     "start": "2026-12-31T16:35:00+00:00",
+     "stop": "2026-12-31T16:45:00+00:00"
+    },
+    {
+     "title": "Bugs Bunny Constructeurs",
+     "start": "2026-12-31T16:45:00+00:00",
+     "stop": "2026-12-31T16:55:00+00:00"
+    },
+    {
+     "title": "Baby Looney Tunes",
+     "start": "2026-12-31T16:55:00+00:00",
+     "stop": "2026-12-31T17:10:00+00:00"
+    },
+    {
+     "title": "Baby Looney Tunes",
+     "start": "2026-12-31T17:10:00+00:00",
+     "stop": "2026-12-31T17:25:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2026-12-31T17:30:00+00:00",
+     "stop": "2026-12-31T17:45:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2026-12-31T17:45:00+00:00",
+     "stop": "2026-12-31T17:55:00+00:00"
+    },
+    {
+     "title": "Thomas et ses amis : Tous en avant !",
+     "start": "2026-12-31T17:55:00+00:00",
+     "stop": "2026-12-31T18:05:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6vYWCD0.png"
@@ -30051,6 +30441,41 @@
      "title": "Peppa Pig",
      "start": "2026-12-31T04:15:00+00:00",
      "stop": "2026-12-31T04:25:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-31T04:50:00+00:00",
+     "stop": "2026-12-31T05:00:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-31T05:15:00+00:00",
+     "stop": "2026-12-31T05:25:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-31T05:50:00+00:00",
+     "stop": "2026-12-31T06:00:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-31T06:05:00+00:00",
+     "stop": "2026-12-31T06:15:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-31T06:20:00+00:00",
+     "stop": "2026-12-31T06:30:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-31T06:35:00+00:00",
+     "stop": "2026-12-31T06:45:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2026-12-31T06:50:00+00:00",
+     "stop": "2026-12-31T07:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/Fa9Nqt9.png"
