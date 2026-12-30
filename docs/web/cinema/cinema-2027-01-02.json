@@ -1,7 +1,7 @@
 {
  "date": "2027-01-02",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-30T10:32:14.131730+00:00",
+ "source_generated_at": "2026-12-30T13:31:12.829114+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -589,6 +589,135 @@
    "logo": "https://i.imgur.com/cTLj7Yt.png"
   },
   {
+   "sbx_id": "sbx_al_nahar_drama",
+   "name": "Al Nahar Drama",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "Baron",
+     "start": "2027-01-01T23:00:00+00:00",
+     "stop": "2027-01-02T00:00:00+00:00"
+    },
+    {
+     "title": "Baron",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "My Daughter, The Bride",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "title": "Hearts",
+     "start": "2027-01-02T02:00:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "Hearts",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "Hadf Bahr",
+     "start": "2027-01-02T04:00:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "Journey To The Million",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "MR. Exlance",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Baron",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Baron",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "My Daughter, The Bride",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Hearts",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "Hearts",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Journey To The Million",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "MR. Exlance",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Hadf Bahr",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Baron",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Baron",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Hearts",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "Hearts",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "My Daughter, The Bride",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Journey To The Million",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "MR. Exlance",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "Hadf Bahr",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ieckdoE.png"
+  },
+  {
    "sbx_id": "sbx_al_nahar_noor",
    "name": "Al Nahar Noor",
    "arabic": true,
@@ -603,6 +732,191 @@
      "title": "Fiqh",
      "start": "2027-01-01T23:35:00+00:00",
      "stop": "2027-01-02T00:00:00+00:00"
+    },
+    {
+     "title": "Imam Nafea Reading",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T00:20:00+00:00"
+    },
+    {
+     "title": "We Learned From His Morals",
+     "start": "2027-01-02T00:20:00+00:00",
+     "stop": "2027-01-02T00:40:00+00:00"
+    },
+    {
+     "title": "Quintuples",
+     "start": "2027-01-02T00:40:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "Allah Perfected Me",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T01:25:00+00:00"
+    },
+    {
+     "title": "Topics Of Interest To You",
+     "start": "2027-01-02T01:25:00+00:00",
+     "stop": "2027-01-02T01:52:00+00:00"
+    },
+    {
+     "title": "Dawn Prayer",
+     "start": "2027-01-02T01:52:00+00:00",
+     "stop": "2027-01-02T02:45:00+00:00"
+    },
+    {
+     "title": "Quintuples",
+     "start": "2027-01-02T02:45:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "Windows",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T04:20:00+00:00"
+    },
+    {
+     "title": "Ask Zad",
+     "start": "2027-01-02T04:20:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "The Holy Quran",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "The Biography",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T06:40:00+00:00"
+    },
+    {
+     "title": "The Explanation",
+     "start": "2027-01-02T06:40:00+00:00",
+     "stop": "2027-01-02T07:20:00+00:00"
+    },
+    {
+     "title": "Zad Academy",
+     "start": "2027-01-02T07:20:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "The Biography",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T09:10:00+00:00"
+    },
+    {
+     "title": "Hebron School",
+     "start": "2027-01-02T09:10:00+00:00",
+     "stop": "2027-01-02T09:40:00+00:00"
+    },
+    {
+     "title": "Foundations Of Education",
+     "start": "2027-01-02T09:40:00+00:00",
+     "stop": "2027-01-02T10:20:00+00:00"
+    },
+    {
+     "title": "Fiqh",
+     "start": "2027-01-02T10:20:00+00:00",
+     "stop": "2027-01-02T12:20:00+00:00"
+    },
+    {
+     "title": "We Learned From His Morals",
+     "start": "2027-01-02T12:20:00+00:00",
+     "stop": "2027-01-02T12:40:00+00:00"
+    },
+    {
+     "title": "Topics Of Interest To You",
+     "start": "2027-01-02T12:40:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Ask Zad",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "The Biography",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T14:50:00+00:00"
+    },
+    {
+     "title": "Quintuples",
+     "start": "2027-01-02T14:50:00+00:00",
+     "stop": "2027-01-02T15:10:00+00:00"
+    },
+    {
+     "title": "Allah Perfected Me",
+     "start": "2027-01-02T15:10:00+00:00",
+     "stop": "2027-01-02T15:22:00+00:00"
+    },
+    {
+     "title": "Al Maghreb Prayer",
+     "start": "2027-01-02T15:22:00+00:00",
+     "stop": "2027-01-02T15:52:00+00:00"
+    },
+    {
+     "title": "Ask Zad",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T16:52:00+00:00"
+    },
+    {
+     "title": "The Evening Prayer",
+     "start": "2027-01-02T16:52:00+00:00",
+     "stop": "2027-01-02T17:45:00+00:00"
+    },
+    {
+     "title": "Faith",
+     "start": "2027-01-02T17:45:00+00:00",
+     "stop": "2027-01-02T18:30:00+00:00"
+    },
+    {
+     "title": "Discover And Develop Yourself",
+     "start": "2027-01-02T18:30:00+00:00",
+     "stop": "2027-01-02T19:20:00+00:00"
+    },
+    {
+     "title": "Meeting Our Loved Ones",
+     "start": "2027-01-02T19:20:00+00:00",
+     "stop": "2027-01-02T19:30:00+00:00"
+    },
+    {
+     "title": "Family Jurisprudence",
+     "start": "2027-01-02T19:30:00+00:00",
+     "stop": "2027-01-02T19:45:00+00:00"
+    },
+    {
+     "title": "Imam Nafea Reading",
+     "start": "2027-01-02T19:45:00+00:00",
+     "stop": "2027-01-02T20:45:00+00:00"
+    },
+    {
+     "title": "Topics Of Interest To You",
+     "start": "2027-01-02T20:45:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "The Holy Quran",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T21:30:00+00:00"
+    },
+    {
+     "title": "My Family",
+     "start": "2027-01-02T21:30:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "Imam Nafea Reading",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T22:15:00+00:00"
+    },
+    {
+     "title": "The Biography",
+     "start": "2027-01-02T22:15:00+00:00",
+     "stop": "2027-01-02T22:45:00+00:00"
+    },
+    {
+     "title": "Healthy Life",
+     "start": "2027-01-02T22:45:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/rTnL8EE.png"
@@ -617,9 +931,262 @@
      "title": "TV Program",
      "start": "2027-01-01T23:00:00+00:00",
      "stop": "2027-01-02T00:30:00+00:00"
+    },
+    {
+     "title": "The Observer",
+     "start": "2027-01-02T00:30:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "TV Program",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "title": "Accelerate",
+     "start": "2027-01-02T02:00:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "TV Program",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "He Is Near",
+     "start": "2027-01-02T04:00:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "TV Program",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T05:30:00+00:00"
+    },
+    {
+     "title": "The Picture",
+     "start": "2027-01-02T05:30:00+00:00",
+     "stop": "2027-01-02T06:30:00+00:00"
+    },
+    {
+     "title": "Five To Five",
+     "start": "2027-01-02T06:30:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Property Story",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T07:30:00+00:00"
+    },
+    {
+     "title": "TV Program",
+     "start": "2027-01-02T07:30:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Scale",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T08:30:00+00:00"
+    },
+    {
+     "title": "Decor Plan",
+     "start": "2027-01-02T08:30:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "Spices And Tales",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T09:30:00+00:00"
+    },
+    {
+     "title": "Karim's Guest",
+     "start": "2027-01-02T09:30:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Journey To The Million",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T10:30:00+00:00"
+    },
+    {
+     "title": "Stories Of The Prophet",
+     "start": "2027-01-02T10:30:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "Homemade Food",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T11:30:00+00:00"
+    },
+    {
+     "title": "Stories Of The Prophet",
+     "start": "2027-01-02T11:30:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Ask With Doaa",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T12:30:00+00:00"
+    },
+    {
+     "title": "Word Between Us",
+     "start": "2027-01-02T12:30:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "The Women",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T13:30:00+00:00"
+    },
+    {
+     "title": "First Touch",
+     "start": "2027-01-02T13:30:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "The Power Of Light",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "The Experience",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "The Opportunity",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T15:30:00+00:00"
+    },
+    {
+     "title": "Journey To The Million",
+     "start": "2027-01-02T15:30:00+00:00",
+     "stop": "2027-01-02T16:30:00+00:00"
+    },
+    {
+     "title": "End Of The Day",
+     "start": "2027-01-02T16:30:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "The Picture",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T19:30:00+00:00"
+    },
+    {
+     "title": "Dressing Room",
+     "start": "2027-01-02T19:30:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "Black Lipstick",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "End Of The Day",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ],
    "logo": "https://i.ibb.co/WN6bh6mq/alnahar.png"
+  },
+  {
+   "sbx_id": "sbx_al_shasha_alwan",
+   "name": "Al Shasha Alwan",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "Coast Guard",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "The Childern Of Divorce",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "Home",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "Baran Tone",
+     "start": "2027-01-02T04:00:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "Cave Owners",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "Coast Guard",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "The Childern Of Divorce",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "Home",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Baran Tone",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "Cave Owners",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Coast Guard",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "The Childern Of Divorce",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Home",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Baran Tone",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Cave Owners",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "Coast Guard",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "The Morning Of The Last Day",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Warish",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-03T00:00:00+00:00"
+    }
+   ]
   },
   {
    "sbx_id": "sbx_amazon_movies",
@@ -867,6 +1434,190 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Animax.png/960px-Animax.png"
   },
   {
+   "sbx_id": "sbx_animax_4",
+   "name": "Animax",
+   "arabic": false,
+   "category": "anime",
+   "programmes": [
+    {
+     "title": "My Love Story With Yamada-Kun At LV999",
+     "start": "2027-01-01T23:00:00+00:00",
+     "stop": "2027-01-01T23:30:00+00:00"
+    },
+    {
+     "title": "My Love Story With Yamada-Kun At LV999",
+     "start": "2027-01-01T23:30:00+00:00",
+     "stop": "2027-01-02T00:00:00+00:00"
+    },
+    {
+     "title": "My Love Story With Yamada-Kun At LV999",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T00:30:00+00:00"
+    },
+    {
+     "title": "Nyaight Of The Living Cat",
+     "start": "2027-01-02T00:30:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "Nyaight Of The Living Cat",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T01:30:00+00:00"
+    },
+    {
+     "title": "Nyaight Of The Living Cat",
+     "start": "2027-01-02T01:30:00+00:00",
+     "stop": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "title": "Nyaight Of The Living Cat",
+     "start": "2027-01-02T02:00:00+00:00",
+     "stop": "2027-01-02T02:30:00+00:00"
+    },
+    {
+     "title": "The Red Ranger Becomes An Adventurer In Another World",
+     "start": "2027-01-02T02:30:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "The Red Ranger Becomes An Adventurer In Another World",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T03:30:00+00:00"
+    },
+    {
+     "title": "The Red Ranger Becomes An Adventurer In Another World",
+     "start": "2027-01-02T03:30:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "My Deer Friend Nokotan",
+     "start": "2027-01-02T04:00:00+00:00",
+     "stop": "2027-01-02T04:30:00+00:00"
+    },
+    {
+     "title": "My Deer Friend Nokotan",
+     "start": "2027-01-02T04:30:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "My Deer Friend Nokotan",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T05:30:00+00:00"
+    },
+    {
+     "title": "One Piece: Marineford Arc S1E462 -The Force That Could Destroy The World! The Power Of The Tremor-Tremor Frui",
+     "start": "2027-01-02T05:30:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "One Piece: Marineford Arc S1E463 -An All-Encompassing Inferno!! Admiral Akainu's Power",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T06:30:00+00:00"
+    },
+    {
+     "title": "The Red Ranger Becomes An Adventurer In Another World",
+     "start": "2027-01-02T06:30:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "The Red Ranger Becomes An Adventurer In Another World",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T07:30:00+00:00"
+    },
+    {
+     "title": "The Red Ranger Becomes An Adventurer In Another World",
+     "start": "2027-01-02T07:30:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "My Love Story With Yamada-Kun At LV999",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T08:30:00+00:00"
+    },
+    {
+     "title": "My Love Story With Yamada-Kun At LV999",
+     "start": "2027-01-02T08:30:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "My Love Story With Yamada-Kun At LV999",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T09:30:00+00:00"
+    },
+    {
+     "title": "My Love Story With Yamada-Kun At LV999",
+     "start": "2027-01-02T09:30:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "My Love Story With Yamada-Kun At LV999",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T10:30:00+00:00"
+    },
+    {
+     "title": "My Deer Friend Nokotan",
+     "start": "2027-01-02T10:30:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "My Deer Friend Nokotan",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T11:30:00+00:00"
+    },
+    {
+     "title": "My Deer Friend Nokotan",
+     "start": "2027-01-02T11:30:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Nyaight Of The Living Cat",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T12:30:00+00:00"
+    },
+    {
+     "title": "Nyaight Of The Living Cat",
+     "start": "2027-01-02T12:30:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Nyaight Of The Living Cat",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T13:30:00+00:00"
+    },
+    {
+     "title": "Nyaight Of The Living Cat",
+     "start": "2027-01-02T13:30:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "One Piece: Marineford Arc S1E462 -The Force That Could Destroy The World! The Power Of The Tremor-Tremor Frui",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "One Piece: Marineford Arc S1E463 -An All-Encompassing Inferno!! Admiral Akainu's Power",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "My Love Story With Yamada-Kun At LV999",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T15:30:00+00:00"
+    },
+    {
+     "title": "My Love Story With Yamada-Kun At LV999",
+     "start": "2027-01-02T15:30:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "My Love Story With Yamada-Kun At LV999",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T16:30:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Animax.png/960px-Animax.png"
+  },
+  {
    "sbx_id": "sbx_asianet_movies",
    "name": "Asianet Movies",
    "arabic": false,
@@ -905,6 +1656,31 @@
      "title": "Aye Auto",
      "start": "2027-01-02T07:30:00+00:00",
      "stop": "2027-01-02T10:30:00+00:00"
+    },
+    {
+     "title": "June",
+     "start": "2027-01-02T10:30:00+00:00",
+     "stop": "2027-01-02T13:30:00+00:00"
+    },
+    {
+     "title": "Spadikam",
+     "start": "2027-01-02T13:30:00+00:00",
+     "stop": "2027-01-02T16:30:00+00:00"
+    },
+    {
+     "title": "Avihitham",
+     "start": "2027-01-02T16:30:00+00:00",
+     "stop": "2027-01-02T19:30:00+00:00"
+    },
+    {
+     "title": "Poomaram",
+     "start": "2027-01-02T19:30:00+00:00",
+     "stop": "2027-01-02T21:30:00+00:00"
+    },
+    {
+     "title": "Bhaagamathie",
+     "start": "2027-01-02T21:30:00+00:00",
+     "stop": "2027-01-02T23:30:00+00:00"
     }
    ],
    "logo": "https://dtil.tmsimg.com/assets/s142677_ld_h15_aa.png?lock=720x540"
@@ -1089,6 +1865,154 @@
      "title": "G.O.R.A.",
      "start": "2027-01-01T23:30:00+00:00",
      "stop": "2027-01-02T01:35:00+00:00"
+    }
+   ]
+  },
+  {
+   "sbx_id": "sbx_beirut_aflam",
+   "name": "Beirut Aflam",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Rabia Returns",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "The Know-It-All",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T01:30:00+00:00"
+    },
+    {
+     "title": "One Thousand And One Nights",
+     "start": "2027-01-02T01:30:00+00:00",
+     "stop": "2027-01-02T02:30:00+00:00"
+    },
+    {
+     "title": "Islamic Library",
+     "start": "2027-01-02T02:30:00+00:00",
+     "stop": "2027-01-02T04:15:00+00:00"
+    },
+    {
+     "title": "Wanis's Diaries",
+     "start": "2027-01-02T04:15:00+00:00",
+     "stop": "2027-01-02T04:30:00+00:00"
+    },
+    {
+     "title": "The Shadow",
+     "start": "2027-01-02T04:30:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Adam's Sons",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Good Times",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T08:30:00+00:00"
+    },
+    {
+     "title": "The Shadow",
+     "start": "2027-01-02T08:30:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "The Separated House",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Still Remember",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T10:30:00+00:00"
+    },
+    {
+     "title": "In The Host Of God",
+     "start": "2027-01-02T10:30:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "Rabia Returns",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Once Upon A Time",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Wanis's Diaries",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "The Know-It-All",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "One Thousand And One Nights",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "In The Light Of Holy Quran",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T15:15:00+00:00"
+    },
+    {
+     "title": "Rabia Returns",
+     "start": "2027-01-02T15:15:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "The Know-It-All",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "The Separated House",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "The Know-It-All",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T18:30:00+00:00"
+    },
+    {
+     "title": "One Thousand And One Nights",
+     "start": "2027-01-02T18:30:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Life Situations",
+     "start": "2027-01-02T19:05:00+00:00",
+     "stop": "2027-01-02T19:15:00+00:00"
+    },
+    {
+     "title": "Wanis's Diaries",
+     "start": "2027-01-02T19:15:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Cultural Night",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "Adam's Sons",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "This Evening",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-03T00:00:00+00:00"
     }
    ]
   },
@@ -2372,6 +3296,115 @@
      "title": "Maşa ile Koca Ayı",
      "start": "2027-01-02T11:20:00+00:00",
      "stop": "2027-01-02T11:30:00+00:00"
+    },
+    {
+     "title": "Tom ve Jerry Şov",
+     "start": "2027-01-02T11:40:00+00:00",
+     "stop": "2027-01-02T11:50:00+00:00"
+    },
+    {
+     "title": "Tom ve Jerry Şov",
+     "start": "2027-01-02T11:50:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Tom ve Jerry Şov",
+     "start": "2027-01-02T12:10:00+00:00",
+     "stop": "2027-01-02T12:20:00+00:00"
+    },
+    {
+     "title": "Tom ve Jerry Şov",
+     "start": "2027-01-02T12:20:00+00:00",
+     "stop": "2027-01-02T12:30:00+00:00"
+    },
+    {
+     "title": "Kucho Süper Sıradan Köpek",
+     "start": "2027-01-02T12:30:00+00:00",
+     "stop": "2027-01-02T12:45:00+00:00"
+    },
+    {
+     "title": "Kucho Süper Sıradan Köpek",
+     "start": "2027-01-02T12:45:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Kucho Süper Sıradan Köpek",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T13:15:00+00:00"
+    },
+    {
+     "title": "Kucho Süper Sıradan Köpek",
+     "start": "2027-01-02T13:15:00+00:00",
+     "stop": "2027-01-02T13:30:00+00:00"
+    },
+    {
+     "title": "WinX Club: Sihir Geri Dönüyor",
+     "start": "2027-01-02T13:30:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Mr. Bean",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T14:15:00+00:00"
+    },
+    {
+     "title": "Mr. Bean",
+     "start": "2027-01-02T14:15:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "Parton Bebek: Beşiğe Dönüş",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Kucho Süper Sıradan Köpek",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T15:15:00+00:00"
+    }
+   ],
+   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
+  },
+  {
+   "sbx_id": "sbx_cartoon_network",
+   "name": "Cartoon Network HD",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Bob's Burgers",
+     "start": "2027-01-01T23:00:00+00:00",
+     "stop": "2027-01-01T23:30:00+00:00"
+    },
+    {
+     "title": "Bob's Burgers",
+     "start": "2027-01-01T23:30:00+00:00",
+     "stop": "2027-01-02T00:00:00+00:00"
+    },
+    {
+     "title": "Bob's Burgers",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T00:30:00+00:00"
+    },
+    {
+     "title": "Bob's Burgers",
+     "start": "2027-01-02T00:30:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "Bob's Burgers",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T01:30:00+00:00"
+    },
+    {
+     "title": "Family Guy",
+     "start": "2027-01-02T01:30:00+00:00",
+     "stop": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "title": "Family Guy",
+     "start": "2027-01-02T02:00:00+00:00",
+     "stop": "2027-01-02T02:30:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -2389,6 +3422,130 @@
     }
    ],
    "logo": "https://i.imgur.com/6vYWCD0.png"
+  },
+  {
+   "sbx_id": "sbx_cbc_drama",
+   "name": "CBC Drama",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "I'm Shahira.. I'm The Traitor",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "Zilzal",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "title": "A Long Vacation",
+     "start": "2027-01-02T02:00:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "Between The Lines",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "Al Nos Again",
+     "start": "2027-01-02T04:00:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "I'm Shahira.. I'm The Traitor",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "Link",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Girls' Tales",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Zilzal",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "A Long Vacation",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Between The Lines",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "Al Nos Again",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "I'm Shahira.. I'm The Traitor",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Link",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Girls' Tales",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "I'm Shahira.. I'm The Traitor",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Link",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Girls' Tales",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "Zilzal",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "A Long Vacation",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Between The Lines",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "Al Nos Again",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "Link",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/I8YdakH.png"
   },
   {
    "sbx_id": "sbx_celestial_classic_movies",
@@ -2633,6 +3790,65 @@
      "title": "O Livro de Eli",
      "start": "2027-01-02T01:30:00+00:00",
      "stop": "2027-01-02T03:21:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/cZWoJWD.png"
+  },
+  {
+   "sbx_id": "sbx_cinemax_12",
+   "name": "CINEMAX",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Maximum Ride",
+     "start": "2027-01-01T23:55:00+00:00",
+     "stop": "2027-01-02T01:25:00+00:00"
+    },
+    {
+     "title": "Allied",
+     "start": "2027-01-02T01:25:00+00:00",
+     "stop": "2027-01-02T03:25:00+00:00"
+    },
+    {
+     "title": "Jurassic World Rebirth",
+     "start": "2027-01-02T03:25:00+00:00",
+     "stop": "2027-01-02T05:40:00+00:00"
+    },
+    {
+     "title": "Jungleland",
+     "start": "2027-01-02T05:40:00+00:00",
+     "stop": "2027-01-02T07:10:00+00:00"
+    },
+    {
+     "title": "Everyday People",
+     "start": "2027-01-02T07:10:00+00:00",
+     "stop": "2027-01-02T08:40:00+00:00"
+    },
+    {
+     "title": "Into The Storm",
+     "start": "2027-01-02T08:40:00+00:00",
+     "stop": "2027-01-02T10:20:00+00:00"
+    },
+    {
+     "title": "The Truman Show",
+     "start": "2027-01-02T10:20:00+00:00",
+     "stop": "2027-01-02T12:05:00+00:00"
+    },
+    {
+     "title": "Eagle Eye",
+     "start": "2027-01-02T12:05:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Mad Max: Fury Road",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T15:55:00+00:00"
+    },
+    {
+     "title": "13 Hours: The Secret Soldiers Of Benghazi",
+     "start": "2027-01-02T15:55:00+00:00",
+     "stop": "2027-01-02T18:15:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/cZWoJWD.png"
@@ -3631,6 +4847,115 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/330px-2015_Disney_XD_logo.svg.png"
   },
   {
+   "sbx_id": "sbx_dmc_drama_2",
+   "name": "DMC Drama",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "Wanis's Diaries",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "Despite The Law",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "title": "Al Rifaei's House",
+     "start": "2027-01-02T02:00:00+00:00",
+     "stop": "2027-01-02T03:30:00+00:00"
+    },
+    {
+     "title": "Wanis's Diaries",
+     "start": "2027-01-02T03:30:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "Despite The Law",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "Al Rifaei's House",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T07:30:00+00:00"
+    },
+    {
+     "title": "Sharbat Louz",
+     "start": "2027-01-02T07:30:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "Wanis's Diaries",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Al Kabir Awi",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "Despite The Law",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Al Rifaei's House",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "6 Months",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "6 Months",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Sharbat Louz",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Wanis's Diaries",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "Despite The Law",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Al Rifaei's House",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Two Other People",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "Gawdar (One Thousand And One Nights)",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "Al Kabir Awi",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/OOXylJI.png"
+  },
+  {
    "sbx_id": "sbx_el_fadjrdrama_dz",
    "name": "EL FadjrDrama DZ HD",
    "arabic": false,
@@ -3640,6 +4965,71 @@
      "title": "Kingdom's Voice",
      "start": "2027-01-01T23:00:00+00:00",
      "stop": "2027-01-02T00:00:00+00:00"
+    },
+    {
+     "title": "Documentaries",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "Documentaries",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T01:30:00+00:00"
+    },
+    {
+     "title": "Fiqh Of Life",
+     "start": "2027-01-02T01:30:00+00:00",
+     "stop": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "title": "Kingdom's Voice",
+     "start": "2027-01-02T02:00:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "Documentaries",
+     "start": "2027-01-02T04:00:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "Traveler",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Kingdoms Morning",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Documentaries",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Weekend Morning In The Kingdom",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Kingdom's Voice",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Economic Sunday",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "The 10th With Tarek",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "Documentaries",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ]
   },
@@ -6400,6 +7790,65 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png"
   },
   {
+   "sbx_id": "sbx_hbo_14",
+   "name": "HBO",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Paranormal Activity 3",
+     "start": "2027-01-01T23:00:00+00:00",
+     "stop": "2027-01-02T00:30:00+00:00"
+    },
+    {
+     "title": "Pacific Rim",
+     "start": "2027-01-02T00:30:00+00:00",
+     "stop": "2027-01-02T02:40:00+00:00"
+    },
+    {
+     "title": "Harry Potter And The Chamber Of Secrets: Extended Version",
+     "start": "2027-01-02T02:40:00+00:00",
+     "stop": "2027-01-02T05:35:00+00:00"
+    },
+    {
+     "title": "Hollywood On Set",
+     "start": "2027-01-02T05:35:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "Wonder Woman",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T08:20:00+00:00"
+    },
+    {
+     "title": "One Battle After Another",
+     "start": "2027-01-02T08:20:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "Harry Potter And The Philosopher's Stone",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Harry Potter And The Philosopher's Stone",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Tad And The Magic Lamp",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T14:35:00+00:00"
+    },
+    {
+     "title": "The Running Man",
+     "start": "2027-01-02T14:35:00+00:00",
+     "stop": "2027-01-02T16:45:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png"
+  },
+  {
    "sbx_id": "sbx_hbo_2_4",
    "name": "HBO 2",
    "arabic": false,
@@ -6705,6 +8154,125 @@
      "title": "Shazam! Fúria dos Deuses",
      "start": "2027-01-02T01:35:00+00:00",
      "stop": "2027-01-02T03:48:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png"
+  },
+  {
+   "sbx_id": "sbx_hbo_family_4",
+   "name": "HBO Family",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Ben 10: Ultimate Alien",
+     "start": "2027-01-01T23:15:00+00:00",
+     "stop": "2027-01-01T23:37:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Alien",
+     "start": "2027-01-01T23:37:00+00:00",
+     "stop": "2027-01-01T23:59:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Alien",
+     "start": "2027-01-01T23:59:00+00:00",
+     "stop": "2027-01-02T00:21:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Alien",
+     "start": "2027-01-02T00:21:00+00:00",
+     "stop": "2027-01-02T00:43:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Alien",
+     "start": "2027-01-02T00:43:00+00:00",
+     "stop": "2027-01-02T01:05:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Alien",
+     "start": "2027-01-02T01:05:00+00:00",
+     "stop": "2027-01-02T01:26:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Alien",
+     "start": "2027-01-02T01:26:00+00:00",
+     "stop": "2027-01-02T01:48:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Alien",
+     "start": "2027-01-02T01:48:00+00:00",
+     "stop": "2027-01-02T02:09:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Alien",
+     "start": "2027-01-02T02:09:00+00:00",
+     "stop": "2027-01-02T02:31:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Alien",
+     "start": "2027-01-02T02:31:00+00:00",
+     "stop": "2027-01-02T02:53:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Alien",
+     "start": "2027-01-02T02:53:00+00:00",
+     "stop": "2027-01-02T03:15:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Alien",
+     "start": "2027-01-02T03:15:00+00:00",
+     "stop": "2027-01-02T03:37:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Alien",
+     "start": "2027-01-02T03:37:00+00:00",
+     "stop": "2027-01-02T03:59:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Alien",
+     "start": "2027-01-02T03:59:00+00:00",
+     "stop": "2027-01-02T04:20:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Alien",
+     "start": "2027-01-02T04:20:00+00:00",
+     "stop": "2027-01-02T04:55:00+00:00"
+    },
+    {
+     "title": "The Bad Guys 2",
+     "start": "2027-01-02T04:55:00+00:00",
+     "stop": "2027-01-02T06:40:00+00:00"
+    },
+    {
+     "title": "Transformers",
+     "start": "2027-01-02T06:40:00+00:00",
+     "stop": "2027-01-02T09:05:00+00:00"
+    },
+    {
+     "title": "Space Jam",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T12:30:00+00:00"
+    },
+    {
+     "title": "Transformers: Revenge Of The Fallen",
+     "start": "2027-01-02T12:30:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Ruby And The Well",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T15:41:00+00:00"
+    },
+    {
+     "title": "Ruby And The Well",
+     "start": "2027-01-02T15:41:00+00:00",
+     "stop": "2027-01-02T16:22:00+00:00"
+    },
+    {
+     "title": "Ruby And The Well",
+     "start": "2027-01-02T16:22:00+00:00",
+     "stop": "2027-01-02T17:03:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png"
@@ -7029,6 +8597,75 @@
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/HBO_Hits_Logo.svg/960px-HBO_Hits_Logo.svg.png"
   },
   {
+   "sbx_id": "sbx_hbo_hits_4",
+   "name": "HBO Hits",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Immortal Life Of Henrietta Lacks",
+     "start": "2027-01-01T23:20:00+00:00",
+     "stop": "2027-01-02T00:50:00+00:00"
+    },
+    {
+     "title": "Rugrats Go Wild",
+     "start": "2027-01-02T00:50:00+00:00",
+     "stop": "2027-01-02T02:10:00+00:00"
+    },
+    {
+     "title": "Mountainhead",
+     "start": "2027-01-02T02:10:00+00:00",
+     "stop": "2027-01-02T03:55:00+00:00"
+    },
+    {
+     "title": "London Calling",
+     "start": "2027-01-02T03:55:00+00:00",
+     "stop": "2027-01-02T05:45:00+00:00"
+    },
+    {
+     "title": "Friendship",
+     "start": "2027-01-02T05:45:00+00:00",
+     "stop": "2027-01-02T07:25:00+00:00"
+    },
+    {
+     "title": "Hollywood On Set",
+     "start": "2027-01-02T07:25:00+00:00",
+     "stop": "2027-01-02T07:50:00+00:00"
+    },
+    {
+     "title": "How To Train Your Dragon",
+     "start": "2027-01-02T07:50:00+00:00",
+     "stop": "2027-01-02T09:50:00+00:00"
+    },
+    {
+     "title": "Rugrats Go Wild",
+     "start": "2027-01-02T09:50:00+00:00",
+     "stop": "2027-01-02T11:10:00+00:00"
+    },
+    {
+     "title": "Anemone",
+     "start": "2027-01-02T11:10:00+00:00",
+     "stop": "2027-01-02T13:10:00+00:00"
+    },
+    {
+     "title": "London Calling",
+     "start": "2027-01-02T13:10:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "All The Devils Are Here",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T16:25:00+00:00"
+    },
+    {
+     "title": "The Immortal Life Of Henrietta Lacks",
+     "start": "2027-01-02T16:25:00+00:00",
+     "stop": "2027-01-02T17:55:00+00:00"
+    }
+   ],
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/HBO_Hits_Logo.svg/960px-HBO_Hits_Logo.svg.png"
+  },
+  {
    "sbx_id": "sbx_hbo_hits_3",
    "name": "HBO Hits (HD)",
    "arabic": false,
@@ -7167,6 +8804,65 @@
      "title": "HBO Movies",
      "start": "2027-01-02T01:50:00+00:00",
      "stop": "2027-01-02T03:00:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png"
+  },
+  {
+   "sbx_id": "sbx_hbo_signature_4",
+   "name": "HBO Signature",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Adrienne",
+     "start": "2027-01-01T23:15:00+00:00",
+     "stop": "2027-01-02T00:55:00+00:00"
+    },
+    {
+     "title": "My Mom Jayne: A Film By Mariska Hargitay",
+     "start": "2027-01-02T00:55:00+00:00",
+     "stop": "2027-01-02T02:45:00+00:00"
+    },
+    {
+     "title": "Aka Mr. Chow",
+     "start": "2027-01-02T02:45:00+00:00",
+     "stop": "2027-01-02T04:10:00+00:00"
+    },
+    {
+     "title": "London Fields",
+     "start": "2027-01-02T04:10:00+00:00",
+     "stop": "2027-01-02T05:55:00+00:00"
+    },
+    {
+     "title": "Hamnet",
+     "start": "2027-01-02T05:55:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Taking Chance",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T09:20:00+00:00"
+    },
+    {
+     "title": "In The Heights",
+     "start": "2027-01-02T09:20:00+00:00",
+     "stop": "2027-01-02T11:40:00+00:00"
+    },
+    {
+     "title": "Forrest Gump",
+     "start": "2027-01-02T11:40:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "A Star Is Born",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T16:15:00+00:00"
+    },
+    {
+     "title": "Splitsville",
+     "start": "2027-01-02T16:15:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png"
@@ -7550,6 +9246,55 @@
    "logo": "https://i.imgur.com/FC7pmb1.png"
   },
   {
+   "sbx_id": "sbx_hits_movies_4",
+   "name": "HITS MOVIES",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Evan Almighty",
+     "start": "2027-01-01T23:30:00+00:00",
+     "stop": "2027-01-02T01:30:00+00:00"
+    },
+    {
+     "title": "Rear Window",
+     "start": "2027-01-02T01:30:00+00:00",
+     "stop": "2027-01-02T03:30:00+00:00"
+    },
+    {
+     "title": "Xanadu",
+     "start": "2027-01-02T03:30:00+00:00",
+     "stop": "2027-01-02T05:30:00+00:00"
+    },
+    {
+     "title": "Happy Feet",
+     "start": "2027-01-02T05:30:00+00:00",
+     "stop": "2027-01-02T07:30:00+00:00"
+    },
+    {
+     "title": "Evan Almighty",
+     "start": "2027-01-02T07:30:00+00:00",
+     "stop": "2027-01-02T09:30:00+00:00"
+    },
+    {
+     "title": "Coach Carter",
+     "start": "2027-01-02T09:30:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Mission: Impossible",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "300",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T16:45:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/kyE3vXf.png"
+  },
+  {
    "sbx_id": "sbx_hits_movies_2",
    "name": "HITS Movies HD",
    "arabic": false,
@@ -7781,6 +9526,81 @@
      "title": "Family Secrets",
      "start": "2027-01-02T07:30:00+00:00",
      "stop": "2027-01-02T08:30:00+00:00"
+    },
+    {
+     "title": "Fatemah",
+     "start": "2027-01-02T08:30:00+00:00",
+     "stop": "2027-01-02T09:30:00+00:00"
+    },
+    {
+     "title": "Fatemah",
+     "start": "2027-01-02T09:30:00+00:00",
+     "stop": "2027-01-02T10:30:00+00:00"
+    },
+    {
+     "title": "Fatemah",
+     "start": "2027-01-02T10:30:00+00:00",
+     "stop": "2027-01-02T11:30:00+00:00"
+    },
+    {
+     "title": "Istanbul Al Dhaleemah",
+     "start": "2027-01-02T11:30:00+00:00",
+     "stop": "2027-01-02T12:30:00+00:00"
+    },
+    {
+     "title": "Istanbul Al Dhaleemah",
+     "start": "2027-01-02T12:30:00+00:00",
+     "stop": "2027-01-02T13:30:00+00:00"
+    },
+    {
+     "title": "Telk Al Fatah",
+     "start": "2027-01-02T13:30:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "Telk Al Fatah",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T15:30:00+00:00"
+    },
+    {
+     "title": "Telk Al Fatah",
+     "start": "2027-01-02T15:30:00+00:00",
+     "stop": "2027-01-02T16:30:00+00:00"
+    },
+    {
+     "title": "Fatemah",
+     "start": "2027-01-02T16:30:00+00:00",
+     "stop": "2027-01-02T17:30:00+00:00"
+    },
+    {
+     "title": "Hekayat Bodrum",
+     "start": "2027-01-02T17:30:00+00:00",
+     "stop": "2027-01-02T18:30:00+00:00"
+    },
+    {
+     "title": "Istanbul Al Dhaleemah",
+     "start": "2027-01-02T18:30:00+00:00",
+     "stop": "2027-01-02T19:30:00+00:00"
+    },
+    {
+     "title": "Kayıp Şehir",
+     "start": "2027-01-02T19:30:00+00:00",
+     "stop": "2027-01-02T20:30:00+00:00"
+    },
+    {
+     "title": "Hekayat Bodrum",
+     "start": "2027-01-02T20:30:00+00:00",
+     "stop": "2027-01-02T21:30:00+00:00"
+    },
+    {
+     "title": "Family Secrets",
+     "start": "2027-01-02T21:30:00+00:00",
+     "stop": "2027-01-02T22:30:00+00:00"
+    },
+    {
+     "title": "Istanbul Al Dhaleemah",
+     "start": "2027-01-02T22:30:00+00:00",
+     "stop": "2027-01-02T23:30:00+00:00"
     }
    ],
    "logo": "https://i.ibb.co/7ykfjhL/unnamed-removebg.png"
@@ -8063,6 +9883,161 @@
      "title": "Scooby-Doo And Guess Who?",
      "start": "2027-01-01T23:20:00+00:00",
      "stop": "2027-01-02T00:05:00+00:00"
+    },
+    {
+     "title": "The Powerpuff Girls",
+     "start": "2027-01-02T00:05:00+00:00",
+     "stop": "2027-01-02T00:50:00+00:00"
+    },
+    {
+     "title": "Ben 10",
+     "start": "2027-01-02T00:50:00+00:00",
+     "stop": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "title": "Laith The King",
+     "start": "2027-01-02T02:00:00+00:00",
+     "stop": "2027-01-02T03:30:00+00:00"
+    },
+    {
+     "title": "Grizzy And The Lemmings",
+     "start": "2027-01-02T03:30:00+00:00",
+     "stop": "2027-01-02T04:15:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2027-01-02T04:15:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "Craig Of The Creek",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T05:20:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go",
+     "start": "2027-01-02T05:20:00+00:00",
+     "stop": "2027-01-02T06:05:00+00:00"
+    },
+    {
+     "title": "Lana Longbeard",
+     "start": "2027-01-02T06:05:00+00:00",
+     "stop": "2027-01-02T06:50:00+00:00"
+    },
+    {
+     "title": "The Tom And Jerry Show",
+     "start": "2027-01-02T06:50:00+00:00",
+     "stop": "2027-01-02T07:35:00+00:00"
+    },
+    {
+     "title": "Regular Show",
+     "start": "2027-01-02T07:35:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Regular Show",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T08:20:00+00:00"
+    },
+    {
+     "title": "The Wonderfully Weird World Of Gumball",
+     "start": "2027-01-02T08:20:00+00:00",
+     "stop": "2027-01-02T09:05:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go",
+     "start": "2027-01-02T09:05:00+00:00",
+     "stop": "2027-01-02T09:50:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-02T09:50:00+00:00",
+     "stop": "2027-01-02T10:10:00+00:00"
+    },
+    {
+     "title": "Lana Longbeard",
+     "start": "2027-01-02T10:10:00+00:00",
+     "stop": "2027-01-02T10:50:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go",
+     "start": "2027-01-02T10:50:00+00:00",
+     "stop": "2027-01-02T11:10:00+00:00"
+    },
+    {
+     "title": "LEGO DreamZzz",
+     "start": "2027-01-02T11:10:00+00:00",
+     "stop": "2027-01-02T11:30:00+00:00"
+    },
+    {
+     "title": "Ninjago Dragons Rising",
+     "start": "2027-01-02T11:30:00+00:00",
+     "stop": "2027-01-02T11:50:00+00:00"
+    },
+    {
+     "title": "Jade Armor",
+     "start": "2027-01-02T11:50:00+00:00",
+     "stop": "2027-01-02T12:15:00+00:00"
+    },
+    {
+     "title": "Totally Spies!",
+     "start": "2027-01-02T12:15:00+00:00",
+     "stop": "2027-01-02T12:35:00+00:00"
+    },
+    {
+     "title": "Ben 10",
+     "start": "2027-01-02T12:35:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Craig Of The Creek",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T13:45:00+00:00"
+    },
+    {
+     "title": "The Heroic Quest Of The Valiant Prince Ivandoe",
+     "start": "2027-01-02T13:45:00+00:00",
+     "stop": "2027-01-02T15:05:00+00:00"
+    },
+    {
+     "title": "Regular Show",
+     "start": "2027-01-02T15:05:00+00:00",
+     "stop": "2027-01-02T16:15:00+00:00"
+    },
+    {
+     "title": "Lana Longbeard",
+     "start": "2027-01-02T16:15:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "The Amazing World Of Gumball",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T17:45:00+00:00"
+    },
+    {
+     "title": "Regular Show",
+     "start": "2027-01-02T17:45:00+00:00",
+     "stop": "2027-01-02T18:10:00+00:00"
+    },
+    {
+     "title": "Regular Show",
+     "start": "2027-01-02T18:10:00+00:00",
+     "stop": "2027-01-02T18:30:00+00:00"
+    },
+    {
+     "title": "Lana Longbeard",
+     "start": "2027-01-02T18:30:00+00:00",
+     "stop": "2027-01-02T19:15:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-02T19:15:00+00:00",
+     "stop": "2027-01-02T19:55:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go",
+     "start": "2027-01-02T19:55:00+00:00",
+     "stop": "2027-01-03T00:05:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/TzOKMMy.png"
@@ -8077,23 +10052,99 @@
      "title": "Films And Stars",
      "start": "2027-01-01T23:30:00+00:00",
      "stop": "2027-01-02T00:00:00+00:00"
+    },
+    {
+     "title": "Get Hard",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T01:30:00+00:00"
+    },
+    {
+     "title": "Celebrity Scoop",
+     "start": "2027-01-02T01:30:00+00:00",
+     "stop": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "title": "Last Christmas",
+     "start": "2027-01-02T02:00:00+00:00",
+     "stop": "2027-01-02T03:35:00+00:00"
+    },
+    {
+     "title": "Action Zone",
+     "start": "2027-01-02T03:35:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "Analyze That",
+     "start": "2027-01-02T04:00:00+00:00",
+     "stop": "2027-01-02T05:30:00+00:00"
+    },
+    {
+     "title": "Undisputed",
+     "start": "2027-01-02T05:30:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Films And Stars",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T07:30:00+00:00"
+    },
+    {
+     "title": "You've Got Mail",
+     "start": "2027-01-02T07:30:00+00:00",
+     "stop": "2027-01-02T09:30:00+00:00"
+    },
+    {
+     "title": "Celebrity Scoop",
+     "start": "2027-01-02T09:30:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "The Intern",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Going The Distance",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T13:30:00+00:00"
+    },
+    {
+     "title": "Action Zone",
+     "start": "2027-01-02T13:30:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Arthur",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Overboard",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "The Hangover",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "The Hangover Part II",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T21:45:00+00:00"
+    },
+    {
+     "title": "Scoop With Raya",
+     "start": "2027-01-02T21:45:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "The Hangover Part III",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T23:35:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/n9mSHuP.png"
-  },
-  {
-   "sbx_id": "sbx_mbc_3",
-   "name": "MBC 3",
-   "arabic": true,
-   "category": "kids",
-   "programmes": [
-    {
-     "title": "Scooby-Doo And Guess Who?",
-     "start": "2027-01-01T23:20:00+00:00",
-     "stop": "2027-01-02T00:05:00+00:00"
-    }
-   ],
-   "logo": "https://i.imgur.com/PVt8OPN.png"
   },
   {
    "sbx_id": "sbx_mbc_4",
@@ -8105,6 +10156,196 @@
      "title": "Wild Heart",
      "start": "2027-01-01T23:55:00+00:00",
      "stop": "2027-01-02T00:21:00+00:00"
+    },
+    {
+     "title": "Wild Heart",
+     "start": "2027-01-02T00:21:00+00:00",
+     "stop": "2027-01-02T00:50:00+00:00"
+    },
+    {
+     "title": "Wild Heart",
+     "start": "2027-01-02T00:50:00+00:00",
+     "stop": "2027-01-02T01:20:00+00:00"
+    },
+    {
+     "title": "Wild Heart",
+     "start": "2027-01-02T01:20:00+00:00",
+     "stop": "2027-01-02T01:46:00+00:00"
+    },
+    {
+     "title": "Wild Heart",
+     "start": "2027-01-02T01:46:00+00:00",
+     "stop": "2027-01-02T02:15:00+00:00"
+    },
+    {
+     "title": "Mystery Lady",
+     "start": "2027-01-02T02:15:00+00:00",
+     "stop": "2027-01-02T02:59:00+00:00"
+    },
+    {
+     "title": "Crystal",
+     "start": "2027-01-02T02:59:00+00:00",
+     "stop": "2027-01-02T03:42:00+00:00"
+    },
+    {
+     "title": "Crystal",
+     "start": "2027-01-02T03:42:00+00:00",
+     "stop": "2027-01-02T04:28:00+00:00"
+    },
+    {
+     "title": "Crystal",
+     "start": "2027-01-02T04:28:00+00:00",
+     "stop": "2027-01-02T05:15:00+00:00"
+    },
+    {
+     "title": "Complex 75",
+     "start": "2027-01-02T05:15:00+00:00",
+     "stop": "2027-01-02T05:40:00+00:00"
+    },
+    {
+     "title": "Complex 75",
+     "start": "2027-01-02T05:40:00+00:00",
+     "stop": "2027-01-02T06:05:00+00:00"
+    },
+    {
+     "title": "Mystery Lady",
+     "start": "2027-01-02T06:05:00+00:00",
+     "stop": "2027-01-02T06:55:00+00:00"
+    },
+    {
+     "title": "Still 17",
+     "start": "2027-01-02T06:55:00+00:00",
+     "stop": "2027-01-02T07:30:00+00:00"
+    },
+    {
+     "title": "Still 17",
+     "start": "2027-01-02T07:30:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Still 17",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T08:30:00+00:00"
+    },
+    {
+     "title": "Still 17",
+     "start": "2027-01-02T08:30:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "Still 17",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T09:30:00+00:00"
+    },
+    {
+     "title": "Films And Stars",
+     "start": "2027-01-02T09:30:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Complex 75",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T10:30:00+00:00"
+    },
+    {
+     "title": "Complex 75",
+     "start": "2027-01-02T10:30:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "When Love Strikes",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T11:43:00+00:00"
+    },
+    {
+     "title": "When Love Strikes",
+     "start": "2027-01-02T11:43:00+00:00",
+     "stop": "2027-01-02T12:20:00+00:00"
+    },
+    {
+     "title": "When Love Strikes",
+     "start": "2027-01-02T12:20:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "When Love Strikes",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T13:40:00+00:00"
+    },
+    {
+     "title": "When Love Strikes",
+     "start": "2027-01-02T13:40:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "My Bias, My Boss",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Mystery Lady",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T16:55:00+00:00"
+    },
+    {
+     "title": "Still 17",
+     "start": "2027-01-02T16:55:00+00:00",
+     "stop": "2027-01-02T17:30:00+00:00"
+    },
+    {
+     "title": "Still 17",
+     "start": "2027-01-02T17:30:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "Still 17",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T18:30:00+00:00"
+    },
+    {
+     "title": "Still 17",
+     "start": "2027-01-02T18:30:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Still 17",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T19:30:00+00:00"
+    },
+    {
+     "title": "The One I Loved",
+     "start": "2027-01-02T19:30:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "The One I Loved",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T20:30:00+00:00"
+    },
+    {
+     "title": "The One I Loved",
+     "start": "2027-01-02T20:30:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "The One I Loved",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T21:30:00+00:00"
+    },
+    {
+     "title": "The One I Loved",
+     "start": "2027-01-02T21:30:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "Mystery Lady",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T22:45:00+00:00"
+    },
+    {
+     "title": "My Bias, My Boss",
+     "start": "2027-01-02T22:45:00+00:00",
+     "stop": "2027-01-03T00:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/BcXASJp.png"
@@ -8119,6 +10360,126 @@
      "title": "Lego Masters JR.",
      "start": "2027-01-01T23:30:00+00:00",
      "stop": "2027-01-02T00:31:00+00:00"
+    },
+    {
+     "title": "Copshop",
+     "start": "2027-01-02T00:31:00+00:00",
+     "stop": "2027-01-02T02:30:00+00:00"
+    },
+    {
+     "title": "Pandora Hearts",
+     "start": "2027-01-02T02:30:00+00:00",
+     "stop": "2027-01-02T03:02:00+00:00"
+    },
+    {
+     "title": "Pandora Hearts",
+     "start": "2027-01-02T03:02:00+00:00",
+     "stop": "2027-01-02T03:31:00+00:00"
+    },
+    {
+     "title": "Fifth Gear Recharged",
+     "start": "2027-01-02T03:31:00+00:00",
+     "stop": "2027-01-02T04:20:00+00:00"
+    },
+    {
+     "title": "The Goal: Saeed Al Owairan",
+     "start": "2027-01-02T04:20:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Motorway: Hell On The Highway",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Pure Outdoor",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T08:30:00+00:00"
+    },
+    {
+     "title": "Pure Outdoor",
+     "start": "2027-01-02T08:30:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "The Inside Line",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T09:30:00+00:00"
+    },
+    {
+     "title": "The Six",
+     "start": "2027-01-02T09:30:00+00:00",
+     "stop": "2027-01-02T11:30:00+00:00"
+    },
+    {
+     "title": "Heroines",
+     "start": "2027-01-02T11:30:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Pandora Hearts",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T12:30:00+00:00"
+    },
+    {
+     "title": "Pandora Hearts",
+     "start": "2027-01-02T12:30:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "The Football Review",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T13:30:00+00:00"
+    },
+    {
+     "title": "Sports Gone Wild",
+     "start": "2027-01-02T13:30:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Sports Gone Wild",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "Ridiculousness",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Ridiculousness",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T15:30:00+00:00"
+    },
+    {
+     "title": "Pandora Hearts",
+     "start": "2027-01-02T15:30:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Pandora Hearts",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T16:30:00+00:00"
+    },
+    {
+     "title": "The Six",
+     "start": "2027-01-02T16:30:00+00:00",
+     "stop": "2027-01-02T18:30:00+00:00"
+    },
+    {
+     "title": "The Six",
+     "start": "2027-01-02T18:30:00+00:00",
+     "stop": "2027-01-02T20:35:00+00:00"
+    },
+    {
+     "title": "Keanu",
+     "start": "2027-01-02T20:35:00+00:00",
+     "stop": "2027-01-02T22:30:00+00:00"
+    },
+    {
+     "title": "Sports Gone Wild",
+     "start": "2027-01-02T22:30:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/OWZAghw.png"
@@ -8312,6 +10673,111 @@
      "title": "Mannat",
      "start": "2027-01-01T23:45:00+00:00",
      "stop": "2027-01-02T00:00:00+00:00"
+    },
+    {
+     "title": "Mannat",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T00:49:00+00:00"
+    },
+    {
+     "title": "Mannat",
+     "start": "2027-01-02T00:49:00+00:00",
+     "stop": "2027-01-02T01:33:00+00:00"
+    },
+    {
+     "title": "Mannat",
+     "start": "2027-01-02T01:33:00+00:00",
+     "stop": "2027-01-02T02:20:00+00:00"
+    },
+    {
+     "title": "Mannat",
+     "start": "2027-01-02T02:20:00+00:00",
+     "stop": "2027-01-02T03:30:00+00:00"
+    },
+    {
+     "title": "Hamara Dil Aapke Paas Hai",
+     "start": "2027-01-02T03:30:00+00:00",
+     "stop": "2027-01-02T06:20:00+00:00"
+    },
+    {
+     "title": "Love By Force",
+     "start": "2027-01-02T06:20:00+00:00",
+     "stop": "2027-01-02T06:55:00+00:00"
+    },
+    {
+     "title": "Love By Force",
+     "start": "2027-01-02T06:55:00+00:00",
+     "stop": "2027-01-02T07:25:00+00:00"
+    },
+    {
+     "title": "Love By Force",
+     "start": "2027-01-02T07:25:00+00:00",
+     "stop": "2027-01-02T07:47:00+00:00"
+    },
+    {
+     "title": "Love By Force",
+     "start": "2027-01-02T07:47:00+00:00",
+     "stop": "2027-01-02T08:20:00+00:00"
+    },
+    {
+     "title": "Love By Force",
+     "start": "2027-01-02T08:20:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "Melodies Of The Heart",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T09:35:00+00:00"
+    },
+    {
+     "title": "Melodies Of The Heart",
+     "start": "2027-01-02T09:35:00+00:00",
+     "stop": "2027-01-02T10:10:00+00:00"
+    },
+    {
+     "title": "Melodies Of The Heart",
+     "start": "2027-01-02T10:10:00+00:00",
+     "stop": "2027-01-02T10:45:00+00:00"
+    },
+    {
+     "title": "Melodies Of The Heart",
+     "start": "2027-01-02T10:45:00+00:00",
+     "stop": "2027-01-02T11:20:00+00:00"
+    },
+    {
+     "title": "Melodies Of The Heart",
+     "start": "2027-01-02T11:20:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Total Dhamaal",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T14:10:00+00:00"
+    },
+    {
+     "title": "Jabariya Jodi",
+     "start": "2027-01-02T14:10:00+00:00",
+     "stop": "2027-01-02T16:35:00+00:00"
+    },
+    {
+     "title": "Stars In Style",
+     "start": "2027-01-02T16:35:00+00:00",
+     "stop": "2027-01-02T19:20:00+00:00"
+    },
+    {
+     "title": "Nazar Andaaz",
+     "start": "2027-01-02T19:20:00+00:00",
+     "stop": "2027-01-02T21:15:00+00:00"
+    },
+    {
+     "title": "Mom",
+     "start": "2027-01-02T21:15:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "Mom",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T23:45:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/TTAGFHG.png"
@@ -8323,9 +10789,124 @@
    "category": "series",
    "programmes": [
     {
-     "title": "Gharib's Home",
-     "start": "2027-01-01T23:00:00+00:00",
-     "stop": "2027-01-02T00:04:00+00:00"
+     "title": "A Completed Moon",
+     "start": "2027-01-01T23:10:00+00:00",
+     "stop": "2027-01-02T00:10:00+00:00"
+    },
+    {
+     "title": "The Pit",
+     "start": "2027-01-02T00:10:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "The District Gate",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "title": "Omar's Law",
+     "start": "2027-01-02T02:00:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "Lost In Someone's Love",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "El Prince",
+     "start": "2027-01-02T04:00:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "The Soul And The Flag",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "The District Gate",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Omar's Law",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "The Pit",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "El Prince",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Wild Bees",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T11:15:00+00:00"
+    },
+    {
+     "title": "The Soul And The Flag",
+     "start": "2027-01-02T11:15:00+00:00",
+     "stop": "2027-01-02T12:10:00+00:00"
+    },
+    {
+     "title": "Lost In Someone's Love",
+     "start": "2027-01-02T12:10:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "A Completed Moon",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Wild Bees",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T15:05:00+00:00"
+    },
+    {
+     "title": "El Prince",
+     "start": "2027-01-02T15:05:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "The Soul And The Flag",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "The Pit",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "A Completed Moon",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Lost In Someone's Love",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Omar's Law",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "The District Gate",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "Wild Bees",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T23:05:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/g5PWnqp.png"
@@ -8559,6 +11140,136 @@
      "title": "The Witch Of The South",
      "start": "2027-01-01T23:43:00+00:00",
      "stop": "2027-01-02T00:16:00+00:00"
+    },
+    {
+     "title": "The Witch Of The South",
+     "start": "2027-01-02T00:16:00+00:00",
+     "stop": "2027-01-02T01:30:00+00:00"
+    },
+    {
+     "title": "Lama'e Al Ot",
+     "start": "2027-01-02T01:30:00+00:00",
+     "stop": "2027-01-02T02:08:00+00:00"
+    },
+    {
+     "title": "Lama'e Al Ot",
+     "start": "2027-01-02T02:08:00+00:00",
+     "stop": "2027-01-02T02:40:00+00:00"
+    },
+    {
+     "title": "Lama'e Al Ot",
+     "start": "2027-01-02T02:40:00+00:00",
+     "stop": "2027-01-02T03:45:00+00:00"
+    },
+    {
+     "title": "Katha Ankahee",
+     "start": "2027-01-02T03:45:00+00:00",
+     "stop": "2027-01-02T04:26:00+00:00"
+    },
+    {
+     "title": "Katha Ankahee",
+     "start": "2027-01-02T04:26:00+00:00",
+     "stop": "2027-01-02T05:07:00+00:00"
+    },
+    {
+     "title": "Katha Ankahee",
+     "start": "2027-01-02T05:07:00+00:00",
+     "stop": "2027-01-02T06:10:00+00:00"
+    },
+    {
+     "title": "The Price",
+     "start": "2027-01-02T06:10:00+00:00",
+     "stop": "2027-01-02T06:55:00+00:00"
+    },
+    {
+     "title": "The Price",
+     "start": "2027-01-02T06:55:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Your Egyptian Morning",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Katha Ankahee",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T10:41:00+00:00"
+    },
+    {
+     "title": "Katha Ankahee",
+     "start": "2027-01-02T10:41:00+00:00",
+     "stop": "2027-01-02T11:22:00+00:00"
+    },
+    {
+     "title": "Katha Ankahee",
+     "start": "2027-01-02T11:22:00+00:00",
+     "stop": "2027-01-02T12:30:00+00:00"
+    },
+    {
+     "title": "Me, My Father And My Mother",
+     "start": "2027-01-02T12:30:00+00:00",
+     "stop": "2027-01-02T13:15:00+00:00"
+    },
+    {
+     "title": "Football With Fayek",
+     "start": "2027-01-02T13:15:00+00:00",
+     "stop": "2027-01-02T14:45:00+00:00"
+    },
+    {
+     "title": "The Witch Of The South",
+     "start": "2027-01-02T14:45:00+00:00",
+     "stop": "2027-01-02T15:28:00+00:00"
+    },
+    {
+     "title": "The Witch Of The South",
+     "start": "2027-01-02T15:28:00+00:00",
+     "stop": "2027-01-02T16:29:00+00:00"
+    },
+    {
+     "title": "Katha Ankahee",
+     "start": "2027-01-02T16:29:00+00:00",
+     "stop": "2027-01-02T17:35:00+00:00"
+    },
+    {
+     "title": "Light Black",
+     "start": "2027-01-02T17:35:00+00:00",
+     "stop": "2027-01-02T18:03:00+00:00"
+    },
+    {
+     "title": "Light Black",
+     "start": "2027-01-02T18:03:00+00:00",
+     "stop": "2027-01-02T18:29:00+00:00"
+    },
+    {
+     "title": "Light Black",
+     "start": "2027-01-02T18:29:00+00:00",
+     "stop": "2027-01-02T18:57:00+00:00"
+    },
+    {
+     "title": "Light Black",
+     "start": "2027-01-02T18:57:00+00:00",
+     "stop": "2027-01-02T19:22:00+00:00"
+    },
+    {
+     "title": "Light Black",
+     "start": "2027-01-02T19:22:00+00:00",
+     "stop": "2027-01-02T20:25:00+00:00"
+    },
+    {
+     "title": "Me, My Father And My Mother",
+     "start": "2027-01-02T20:25:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "Football With Fayek",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T22:30:00+00:00"
+    },
+    {
+     "title": "Katha Ankahee",
+     "start": "2027-01-02T22:30:00+00:00",
+     "stop": "2027-01-02T23:11:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/KHo7Gtn.png"
@@ -8573,9 +11284,278 @@
      "title": "The Poor Teacher",
      "start": "2027-01-01T23:25:00+00:00",
      "stop": "2027-01-02T00:15:00+00:00"
+    },
+    {
+     "title": "The Black Horse",
+     "start": "2027-01-02T00:15:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "The Game Of Love and Revenge",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T01:45:00+00:00"
+    },
+    {
+     "title": "Younis, Fadda's Son",
+     "start": "2027-01-02T01:45:00+00:00",
+     "stop": "2027-01-02T02:30:00+00:00"
+    },
+    {
+     "title": "My Name Is Farah",
+     "start": "2027-01-02T02:30:00+00:00",
+     "stop": "2027-01-02T03:15:00+00:00"
+    },
+    {
+     "title": "The Game: Playing With Seniors",
+     "start": "2027-01-02T03:15:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "Stiletto",
+     "start": "2027-01-02T04:00:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "The Black Horse",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "Bahar",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T06:35:00+00:00"
+    },
+    {
+     "title": "The Game 2: Monster Level",
+     "start": "2027-01-02T06:35:00+00:00",
+     "stop": "2027-01-02T07:15:00+00:00"
+    },
+    {
+     "title": "Together In All Times",
+     "start": "2027-01-02T07:15:00+00:00",
+     "stop": "2027-01-02T08:15:00+00:00"
+    },
+    {
+     "title": "The Poor Teacher",
+     "start": "2027-01-02T08:15:00+00:00",
+     "stop": "2027-01-02T09:15:00+00:00"
+    },
+    {
+     "title": "Between The Lines",
+     "start": "2027-01-02T09:15:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Devil's Joy",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T10:45:00+00:00"
+    },
+    {
+     "title": "Bahar",
+     "start": "2027-01-02T10:45:00+00:00",
+     "stop": "2027-01-02T11:20:00+00:00"
+    },
+    {
+     "title": "The Game 2: Monster Level",
+     "start": "2027-01-02T11:20:00+00:00",
+     "stop": "2027-01-02T11:55:00+00:00"
+    },
+    {
+     "title": "Together In All Times",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T12:55:00+00:00"
+    },
+    {
+     "title": "The Poor Teacher",
+     "start": "2027-01-02T12:55:00+00:00",
+     "stop": "2027-01-02T13:45:00+00:00"
+    },
+    {
+     "title": "Between The Lines",
+     "start": "2027-01-02T13:45:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "Devil's Joy",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T15:15:00+00:00"
+    },
+    {
+     "title": "Bahar",
+     "start": "2027-01-02T15:15:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "The Game 2: Monster Level",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Together In All Times",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "The Poor Teacher",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Between The Lines",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Devil's Joy",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "Bahar",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T21:35:00+00:00"
+    },
+    {
+     "title": "The Game 2: Monster Level",
+     "start": "2027-01-02T21:35:00+00:00",
+     "stop": "2027-01-02T22:30:00+00:00"
+    },
+    {
+     "title": "Together In All Times",
+     "start": "2027-01-02T22:30:00+00:00",
+     "stop": "2027-01-02T23:25:00+00:00"
     }
    ],
    "logo": "https://media0070.elcinema.com/tvguide/1399_1.png"
+  },
+  {
+   "sbx_id": "sbx_mbc_masr",
+   "name": "MBC Masr HD",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Theater Of Egypt",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T01:30:00+00:00"
+    },
+    {
+     "title": "Housework",
+     "start": "2027-01-02T01:30:00+00:00",
+     "stop": "2027-01-02T02:24:00+00:00"
+    },
+    {
+     "title": "Housework",
+     "start": "2027-01-02T02:24:00+00:00",
+     "stop": "2027-01-02T03:20:00+00:00"
+    },
+    {
+     "title": "Ashraf's Dream",
+     "start": "2027-01-02T03:20:00+00:00",
+     "stop": "2027-01-02T03:30:00+00:00"
+    },
+    {
+     "title": "Ashraf's Dream",
+     "start": "2027-01-02T03:30:00+00:00",
+     "stop": "2027-01-02T03:49:00+00:00"
+    },
+    {
+     "title": "Ashraf's Dream",
+     "start": "2027-01-02T03:55:00+00:00",
+     "stop": "2027-01-02T04:25:00+00:00"
+    },
+    {
+     "title": "Ashraf's Dream",
+     "start": "2027-01-02T04:25:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "The Story",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "People Talks",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T08:50:00+00:00"
+    },
+    {
+     "title": "Theater Of Egypt",
+     "start": "2027-01-02T08:50:00+00:00",
+     "stop": "2027-01-02T10:10:00+00:00"
+    },
+    {
+     "title": "Housework",
+     "start": "2027-01-02T10:10:00+00:00",
+     "stop": "2027-01-02T10:55:00+00:00"
+    },
+    {
+     "title": "Housework",
+     "start": "2027-01-02T10:55:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "The Player",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Dad's House",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T13:30:00+00:00"
+    },
+    {
+     "title": "Dad's House",
+     "start": "2027-01-02T13:30:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Dad's House",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "Dad's House",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Dad's House",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T15:30:00+00:00"
+    },
+    {
+     "title": "Football, Tea And Friends",
+     "start": "2027-01-02T15:30:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "People Talks",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T17:30:00+00:00"
+    },
+    {
+     "title": "Microphone",
+     "start": "2027-01-02T17:30:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Premiere",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "The Story",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T22:30:00+00:00"
+    },
+    {
+     "title": "Football, Tea And Friends",
+     "start": "2027-01-02T22:30:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/o2elx0u.png"
   },
   {
    "sbx_id": "sbx_mgm_presents_horror",
@@ -8858,6 +11838,70 @@
      "stop": "2027-01-02T07:11:00+00:00"
     }
    ]
+  },
+  {
+   "sbx_id": "sbx_movie_movie",
+   "name": "MOVIE MOVIE",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Father Mother Sister Brother",
+     "start": "2027-01-01T23:40:00+00:00",
+     "stop": "2027-01-02T01:30:00+00:00"
+    },
+    {
+     "title": "Longlegs",
+     "start": "2027-01-02T01:30:00+00:00",
+     "stop": "2027-01-02T03:15:00+00:00"
+    },
+    {
+     "title": "Disco Boy",
+     "start": "2027-01-02T03:15:00+00:00",
+     "stop": "2027-01-02T04:50:00+00:00"
+    },
+    {
+     "title": "Flow",
+     "start": "2027-01-02T04:50:00+00:00",
+     "stop": "2027-01-02T06:15:00+00:00"
+    },
+    {
+     "title": "The Lost Prince",
+     "start": "2027-01-02T06:15:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Angel's Egg",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T09:15:00+00:00"
+    },
+    {
+     "title": "Wild Rose",
+     "start": "2027-01-02T09:15:00+00:00",
+     "stop": "2027-01-02T10:55:00+00:00"
+    },
+    {
+     "title": "I Am Martin Parr",
+     "start": "2027-01-02T10:55:00+00:00",
+     "stop": "2027-01-02T12:05:00+00:00"
+    },
+    {
+     "title": "Minari",
+     "start": "2027-01-02T12:05:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Saturday Blockbusters : Unwritten Lives: Dream Scenario",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T15:40:00+00:00"
+    },
+    {
+     "title": "OLDBOY",
+     "start": "2027-01-02T15:40:00+00:00",
+     "stop": "2027-01-02T17:35:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/hDXLpg7.png"
   },
   {
    "sbx_id": "sbx_movieplex",
@@ -9502,6 +12546,16 @@
      "title": "SpongeBob Schwammkopf",
      "start": "2027-01-02T02:55:00+00:00",
      "stop": "2027-01-02T03:15:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2027-01-02T03:15:00+00:00",
+     "stop": "2027-01-02T03:35:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2027-01-02T03:35:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
     }
    ],
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png"
@@ -9535,6 +12589,66 @@
      "title": "A Woman Of Glass",
      "start": "2027-01-01T23:00:00+00:00",
      "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "An Announcement To The Public",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "The Egyptian Cinema",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "The Egyptian Cinema",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "My Wife's Groom",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "Master Seen",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T09:30:00+00:00"
+    },
+    {
+     "title": "The Regret",
+     "start": "2027-01-02T09:30:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "A Woman Made Of Fire",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Flower Girl",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Strawberry War",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Overwhelming Love",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Love On The Pyramids",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "Indian Movie",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/SCpizej.png"
@@ -9549,9 +12663,218 @@
      "title": "On A Low Fire",
      "start": "2027-01-01T23:00:00+00:00",
      "stop": "2027-01-02T00:00:00+00:00"
+    },
+    {
+     "title": "Ghawayesh",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "Al Tayyeb Alley",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T01:45:00+00:00"
+    },
+    {
+     "title": "Flash",
+     "start": "2027-01-02T01:45:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "The Egyptians: In The Country Side",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "Ramadan Kareem",
+     "start": "2027-01-02T04:00:00+00:00",
+     "stop": "2027-01-02T04:45:00+00:00"
+    },
+    {
+     "title": "Flash",
+     "start": "2027-01-02T04:45:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "Lahfah",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "On A Low Fire",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Ghawayesh",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T07:45:00+00:00"
+    },
+    {
+     "title": "Flash",
+     "start": "2027-01-02T07:45:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Al Tayyeb Alley",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Al Hassan Al Basry",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T10:45:00+00:00"
+    },
+    {
+     "title": "Flash",
+     "start": "2027-01-02T10:45:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "The Egyptians: In The Country Side",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Ramadan Kareem",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Lahfah",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T13:45:00+00:00"
+    },
+    {
+     "title": "Flash",
+     "start": "2027-01-02T13:45:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "On A Low Fire",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Al Hassan Al Basry",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Ghawayesh",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T16:45:00+00:00"
+    },
+    {
+     "title": "Flash",
+     "start": "2027-01-02T16:45:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Al Tayyeb Alley",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T18:30:00+00:00"
+    },
+    {
+     "title": "Arts Evening",
+     "start": "2027-01-02T18:30:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "The Egyptians: In The Country Side",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T20:45:00+00:00"
+    },
+    {
+     "title": "Flash",
+     "start": "2027-01-02T20:45:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "Ramadan Kareem",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "Lahfah",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/FasJFMM.png"
+  },
+  {
+   "sbx_id": "sbx_now_baogu_movies",
+   "name": "Now Baogu Movies",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Breaking Ice",
+     "start": "2027-01-02T00:40:00+00:00",
+     "stop": "2027-01-02T02:20:00+00:00"
+    },
+    {
+     "title": "Baogu At the Movie",
+     "start": "2027-01-02T02:20:00+00:00",
+     "stop": "2027-01-02T02:35:00+00:00"
+    },
+    {
+     "title": "Rob N Roll",
+     "start": "2027-01-02T02:35:00+00:00",
+     "stop": "2027-01-02T04:15:00+00:00"
+    },
+    {
+     "title": "I Swear",
+     "start": "2027-01-02T04:15:00+00:00",
+     "stop": "2027-01-02T06:20:00+00:00"
+    },
+    {
+     "title": "Escape",
+     "start": "2027-01-02T06:20:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "One Second",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T09:50:00+00:00"
+    },
+    {
+     "title": "Baogu Produces",
+     "start": "2027-01-02T09:50:00+00:00",
+     "stop": "2027-01-02T10:10:00+00:00"
+    },
+    {
+     "title": "An Abandoned Team",
+     "start": "2027-01-02T10:10:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Baogu Produces",
+     "start": "2027-01-02T13:35:00+00:00",
+     "stop": "2027-01-02T13:45:00+00:00"
+    },
+    {
+     "title": "Baogu At the Movie",
+     "start": "2027-01-02T13:45:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Exclusive Premiere: Tokyo Taxi",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T15:50:00+00:00"
+    },
+    {
+     "title": "The Rising Star",
+     "start": "2027-01-02T15:50:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Truth or Dare : 6th Floor Rear Flat",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T17:45:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/3BnztrM.png"
   },
   {
    "sbx_id": "sbx_ocn_movies",
@@ -9640,6 +12963,110 @@
     }
    ],
    "logo": "https://i.imgur.com/VwPHXfi.png"
+  },
+  {
+   "sbx_id": "sbx_on_drama",
+   "name": "On Drama",
+   "arabic": true,
+   "category": "series",
+   "programmes": [
+    {
+     "title": "Silk Thread",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "Grandma Zozo",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "title": "Daddy Is Here",
+     "start": "2027-01-02T02:00:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "Sharaf Fath El Bab",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "Beyond Love",
+     "start": "2027-01-02T04:00:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "Why Do We Love Again?",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Sharaf Fath El Bab",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Silk Thread",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "Beyond Love",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "Why Do We Love Again?",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Grandma Zozo",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Daddy Is Here",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Beyond Love",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Sharaf Fath El Bab",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Silk Thread",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "Grandma Zozo",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Daddy Is Here",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Zienhom",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "Why Do We Love Again?",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/qpaKDtL.png"
   },
   {
    "sbx_id": "sbx_paramount_with_showtime",
@@ -9822,6 +13249,66 @@
      "title": "Hala Show",
      "start": "2027-01-01T23:00:00+00:00",
      "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "The False Millionaire",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "One Second",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "Kheir And Baraka",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Salem: His Sister's Father",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "Agent Sefr",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "The Humans And The Mongoose",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "A Man Who Lost His Mind",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "The Magic Lantern",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Watch Out!",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Unrated",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Savage Raghda",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "A Wannabe Courageous",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/dGlKoLW.png"
@@ -9856,6 +13343,46 @@
      "title": "Ghosh Al Zawjeyah",
      "start": "2027-01-02T08:00:00+00:00",
      "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Ibn El Hajj Ahmad",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Antar Shayel Saifoh",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Omm Al Aa'roosah",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Andaleeb Al Doqqi",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "On The Road",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Khair wa Barakah",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "Mohamed Hussain",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "Antar Shayel Saifoh",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-03T00:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/dGlKoLW.png"
@@ -9870,6 +13397,66 @@
      "title": "A Criminal With Honors",
      "start": "2027-01-01T23:00:00+00:00",
      "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "Love Rumor",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "A Wannabe Courageous",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "Muhammad Husain",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "What A Coincidence!",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "Barefoot On The Gold Bridge",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "Away From Evil",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Life's Speed Bump",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Hold And Ban",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "We're Not Heading Into Trouble",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Unrated",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "The Enshrined Saint",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "Dreams Of A Reckless Boy",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/pGgp38I.png"
@@ -9904,6 +13491,46 @@
      "title": "Si Omar",
      "start": "2027-01-02T07:00:00+00:00",
      "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "Jari Al Wohoosh",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "Hamlat Freezer",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Mohtaram Ela 1/4",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "Al Bahth A'n Fadhehah",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "El Badla",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "On The Road",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Sabe'e Al Boromba",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "Ma Teji Norqos",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/pGgp38I.png"
@@ -9918,6 +13545,65 @@
      "title": "Le plus grand label musical du Moyen-Orient",
      "start": "2027-01-01T23:00:00+00:00",
      "stop": "2027-01-02T05:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/pMMUvkt.png"
+  },
+  {
+   "sbx_id": "sbx_rotana_classic_2",
+   "name": "Rotana Classic",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Recital: Umm Kulthum",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "For The Sake Of Your Eyes",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "Snakes' Passion",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "A Letter From An Unknown Woman",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "They Are Stealing Millions",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Eve's Daughters",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "The Garage",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T17:30:00+00:00"
+    },
+    {
+     "title": "7 Days In Heaven",
+     "start": "2027-01-02T17:30:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Recital: Umm Kulthum",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "The Suspect",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-03T00:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/pMMUvkt.png"
@@ -9962,6 +13648,51 @@
      "title": "Al Zawjah 13",
      "start": "2027-01-02T08:00:00+00:00",
      "stop": "2027-01-02T10:30:00+00:00"
+    },
+    {
+     "title": "Sahra Tarbeyyah Men Aghani Al Aflam",
+     "start": "2027-01-02T10:30:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "Wakalat Al Balah",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "El motamareda",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Haret Barjawan",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "E'ste'radhaat A'lwan",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T17:30:00+00:00"
+    },
+    {
+     "title": "Ismail Yassine Fi Mostashfa Al Majaneen",
+     "start": "2027-01-02T17:30:00+00:00",
+     "stop": "2027-01-02T19:30:00+00:00"
+    },
+    {
+     "title": "Sahra Tarbeyyah Men Aghani Al Aflam",
+     "start": "2027-01-02T19:30:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Haflat Umm Kulthum",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "Al Modmen",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T23:30:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/pMMUvkt.png"
@@ -9991,6 +13722,36 @@
      "title": "Lokandet El Fardous",
      "start": "2027-01-02T07:00:00+00:00",
      "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "Etla'ooli Barra",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Khataf Merati",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Waheda Bewaheda",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Yabani Asli",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Mr. X",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "Khataf Merati",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/IlT8U6S.png"
@@ -10005,6 +13766,101 @@
      "title": "The Gallant Woman",
      "start": "2027-01-01T23:00:00+00:00",
      "stop": "2027-01-02T00:00:00+00:00"
+    },
+    {
+     "title": "The Golden Path",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "Vein Tear",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "title": "Before And After",
+     "start": "2027-01-02T02:00:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "A Woman's Youth",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "The Trap",
+     "start": "2027-01-02T04:00:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "Vein Tear",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "The Golden Path",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "The Gallant Woman",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "Before And After",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "A Woman's Youth",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "The Golden Path",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Vein Tear",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "The Trap",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "The Gallant Woman",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Before And After",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "Vein Tear",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "The Golden Path",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "A Woman's Youth",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "The Trap",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/btnhPjZ.png"
@@ -10064,6 +13920,76 @@
      "title": "Kohol Abyadh",
      "start": "2027-01-02T08:00:00+00:00",
      "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "Donya Tanyah",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Al Kateebah 101",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "Al Hob Jonoon",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Kohol Abyadh",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Donya Tanyah",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Saqqaar",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Al Kateebah 101",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Al Hob Jonoon",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Kohol Abyadh",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "Donya Tanyah",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Al Kateebah 101",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Saqqaar",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "Al Hob Jonoon",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "Donya Tanyah",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/btnhPjZ.png"
@@ -10098,6 +14024,51 @@
      "title": "Sayidaty",
      "start": "2027-01-02T07:00:00+00:00",
      "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "Neran Al E'sheq",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Haflat Rotana",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Al Khaliya",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Sayidaty",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Neran Al E'sheq",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Ya Hala",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T18:30:00+00:00"
+    },
+    {
+     "title": "Haflat Rotana",
+     "start": "2027-01-02T18:30:00+00:00",
+     "stop": "2027-01-02T20:30:00+00:00"
+    },
+    {
+     "title": "Sameer Wa Shaheer Wa Baheer",
+     "start": "2027-01-02T20:30:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "Ya Hala",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T23:30:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6HMluzv.png"
@@ -10112,6 +14083,116 @@
      "title": "Maze",
      "start": "2027-01-01T23:00:00+00:00",
      "stop": "2027-01-02T00:00:00+00:00"
+    },
+    {
+     "title": "Rotana Sport",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T01:30:00+00:00"
+    },
+    {
+     "title": "Comedy Tana",
+     "start": "2027-01-02T01:30:00+00:00",
+     "stop": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "title": "Small Steps",
+     "start": "2027-01-02T02:00:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "Family Matters",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "Around The Kingdom",
+     "start": "2027-01-02T04:00:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "The Orphan",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "Maze",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Rotana Concerts",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Small Steps",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "The Orphan",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Family Matters",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "Around The Kingdom",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Rotana Sport",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T13:30:00+00:00"
+    },
+    {
+     "title": "Comedy Tana",
+     "start": "2027-01-02T13:30:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Maze",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "The Orphan",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Small Steps",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Rotana Concerts",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "An Unimportant Mission",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Rotana Sport",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T21:30:00+00:00"
+    },
+    {
+     "title": "Comedy Tana",
+     "start": "2027-01-02T21:30:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "Rotana Concerts",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6HMluzv.png"
@@ -10153,6 +14234,86 @@
      "title": "The Shame",
      "start": "2027-01-01T23:00:00+00:00",
      "stop": "2027-01-02T00:00:00+00:00"
+    },
+    {
+     "title": "TV Program",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "TV Program",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "title": "TV Program",
+     "start": "2027-01-02T02:00:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "TV Program",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "TV Program",
+     "start": "2027-01-02T04:00:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "TV Program",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "The Country's Morning",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Over My Responsibility",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "Qalaa Al Hajar",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "The Gallant Woman",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Me, He And She",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Dr Health",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Women Have A Share",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T16:30:00+00:00"
+    },
+    {
+     "title": "Al Balad's Trending",
+     "start": "2027-01-02T16:30:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Qalaa Al Hajar",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "Over My Responsibility",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T19:30:00+00:00"
     }
    ]
   },
@@ -10166,6 +14327,131 @@
      "title": "TV Program",
      "start": "2027-01-01T23:00:00+00:00",
      "stop": "2027-01-02T00:00:00+00:00"
+    },
+    {
+     "title": "TV Program",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "TV Program",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "title": "TV Program",
+     "start": "2027-01-02T02:00:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "TV Program",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "TV Program",
+     "start": "2027-01-02T04:00:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "TV Program",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "TV Program",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Over My Responsibility",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Details",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "The Country's Morning",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Details",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "Facts And Secrets",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Al Balad Arena",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "The Match",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T13:50:00+00:00"
+    },
+    {
+     "title": "Concert",
+     "start": "2027-01-02T13:50:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Wellness And Health Tips",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "Teach Me God",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Me, He And She",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T15:30:00+00:00"
+    },
+    {
+     "title": "Qalaa Al Hajar: Sakhra Tribes",
+     "start": "2027-01-02T15:30:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Trend +",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Trend +",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "Business",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "TV Program",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Over My Responsibility",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T21:30:00+00:00"
+    },
+    {
+     "title": "Watch Out Your Neighbors",
+     "start": "2027-01-02T21:30:00+00:00",
+     "stop": "2027-01-03T02:30:00+00:00"
     }
    ]
   },
@@ -10179,6 +14465,121 @@
      "title": "The Gallant Woman",
      "start": "2027-01-01T23:00:00+00:00",
      "stop": "2027-01-02T00:00:00+00:00"
+    },
+    {
+     "title": "Faces",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "Ramadan Kareem",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "title": "Ramadan Kareem",
+     "start": "2027-01-02T02:00:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "Last Benchers",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "The Orphan",
+     "start": "2027-01-02T04:00:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "The Orphan",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "Last Benchers",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Red Lines",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Ramadan Kareem",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "Last Benchers",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "The Orphan",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "My Guilty Father",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Red Lines",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Faces",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Ramadan Kareem",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Last Benchers",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "The Orphan",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "My Guilty Father",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "Faces",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Red Lines",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Ramadan Kareem",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "The Orphan",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "My Guilty Father",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ]
   },
@@ -11707,6 +16108,101 @@
      "title": "The President's Path",
      "start": "2027-01-01T23:30:00+00:00",
      "stop": "2027-01-02T00:00:00+00:00"
+    },
+    {
+     "title": "Tech Now",
+     "start": "2027-01-02T00:30:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "Clive Myrie's African Adventure",
+     "start": "2027-01-02T01:30:00+00:00",
+     "stop": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "title": "What Happened?",
+     "start": "2027-01-02T02:30:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "Fighting For Freedom: Bilal Fawaz",
+     "start": "2027-01-02T03:30:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "The Travel Show",
+     "start": "2027-01-02T04:30:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "The Climate Question",
+     "start": "2027-01-02T05:30:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "Tech Now",
+     "start": "2027-01-02T06:30:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Clive Myrie's African Adventure",
+     "start": "2027-01-02T07:30:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "The President's Path",
+     "start": "2027-01-02T08:30:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "Talking Business",
+     "start": "2027-01-02T10:30:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "The Engineers",
+     "start": "2027-01-02T11:30:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "TechXplore",
+     "start": "2027-01-02T12:30:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "The Climate Question",
+     "start": "2027-01-02T13:30:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Fighting For Freedom: Bilal Fawaz",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "What Happened?",
+     "start": "2027-01-02T15:30:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "The Engineers",
+     "start": "2027-01-02T16:30:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Tech Now",
+     "start": "2027-01-02T18:30:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "The Travel Show",
+     "start": "2027-01-02T19:30:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "The Climate Question",
+     "start": "2027-01-02T20:30:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/N64TBqj.png"
@@ -11796,6 +16292,46 @@
      "title": "Bluey",
      "start": "2027-01-02T06:00:00+00:00",
      "stop": "2027-01-02T06:15:00+00:00"
+    },
+    {
+     "title": "Anesah Alef",
+     "start": "2027-01-02T06:45:00+00:00",
+     "stop": "2027-01-02T07:15:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-02T07:30:00+00:00",
+     "stop": "2027-01-02T07:45:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-02T07:45:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Hassan Wa Ekhwano",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T08:15:00+00:00"
+    },
+    {
+     "title": "Strawberry Shortcake: Berry in the Big City",
+     "start": "2027-01-02T08:15:00+00:00",
+     "stop": "2027-01-02T08:45:00+00:00"
+    },
+    {
+     "title": "Amam",
+     "start": "2027-01-02T08:45:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "Doraemon The Cosmic Cat",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T09:30:00+00:00"
+    },
+    {
+     "title": "Ice Hockey in the USA - The Z Team",
+     "start": "2027-01-02T09:30:00+00:00",
+     "stop": "2027-01-02T09:45:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/N64TBqj.png"
@@ -12920,6 +17456,60 @@
    "logo": "https://i.imgur.com/U3PCFFJ.png"
   },
   {
+   "sbx_id": "sbx_zee_aflam",
+   "name": "Zee Aflam",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Tadka",
+     "start": "2027-01-02T02:00:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "Vanvaas",
+     "start": "2027-01-02T04:00:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Phata Poster Nikhla Hero",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Tadka",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Mumbai's Bride",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T15:30:00+00:00"
+    },
+    {
+     "title": "Zee Connect In Arabic",
+     "start": "2027-01-02T15:30:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Raksha Bandhan",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Rashtra Kavach Om",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "100 Days",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-03T02:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ZxknutA.png"
+  },
+  {
    "sbx_id": "sbx_en_zee_aflam_live",
    "name": "Zee Aflam - Live",
    "arabic": true,
@@ -12944,6 +17534,31 @@
      "title": "Beyond The Clouds",
      "start": "2027-01-02T07:15:00+00:00",
      "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Hai Jawani Toh Ishq Hona Hai",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T12:45:00+00:00"
+    },
+    {
+     "title": "Love Hostel",
+     "start": "2027-01-02T12:45:00+00:00",
+     "stop": "2027-01-02T15:30:00+00:00"
+    },
+    {
+     "title": "Mr. X",
+     "start": "2027-01-02T15:30:00+00:00",
+     "stop": "2027-01-02T18:15:00+00:00"
+    },
+    {
+     "title": "Tarla",
+     "start": "2027-01-02T18:15:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "Silence",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T23:45:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/ZxknutA.png"
@@ -12955,9 +17570,244 @@
    "category": "series",
    "programmes": [
     {
-     "title": "Governorate 15",
+     "title": "Lakhmi's Voyage",
      "start": "2027-01-01T23:00:00+00:00",
+     "stop": "2027-01-01T23:30:00+00:00"
+    },
+    {
+     "title": "Lakhmi's Voyage",
+     "start": "2027-01-01T23:30:00+00:00",
      "stop": "2027-01-02T00:00:00+00:00"
+    },
+    {
+     "title": "Lakhmi's Voyage",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T00:30:00+00:00"
+    },
+    {
+     "title": "Lakhmi's Voyage",
+     "start": "2027-01-02T00:30:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "Lakhmi's Voyage",
+     "start": "2027-01-02T01:00:00+00:00",
+     "stop": "2027-01-02T01:30:00+00:00"
+    },
+    {
+     "title": "Lakhmi's Voyage",
+     "start": "2027-01-02T01:30:00+00:00",
+     "stop": "2027-01-02T02:00:00+00:00"
+    },
+    {
+     "title": "Woman Behind Walls",
+     "start": "2027-01-02T02:00:00+00:00",
+     "stop": "2027-01-02T02:30:00+00:00"
+    },
+    {
+     "title": "Woman Behind Walls",
+     "start": "2027-01-02T02:30:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "Woman Behind Walls",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T03:30:00+00:00"
+    },
+    {
+     "title": "Woman Behind Walls",
+     "start": "2027-01-02T03:30:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "Woman Behind Walls",
+     "start": "2027-01-02T04:00:00+00:00",
+     "stop": "2027-01-02T04:30:00+00:00"
+    },
+    {
+     "title": "Woman Behind Walls",
+     "start": "2027-01-02T04:30:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "Woman Behind Walls",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T05:30:00+00:00"
+    },
+    {
+     "title": "Woman Behind Walls",
+     "start": "2027-01-02T05:30:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "Aisi Deewangi Dekhi Nahi Kahi",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T06:30:00+00:00"
+    },
+    {
+     "title": "Aisi Deewangi Dekhi Nahi Kahi",
+     "start": "2027-01-02T06:30:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Aisi Deewangi Dekhi Nahi Kahi",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T07:30:00+00:00"
+    },
+    {
+     "title": "Aisi Deewangi Dekhi Nahi Kahi",
+     "start": "2027-01-02T07:30:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Aisi Deewangi Dekhi Nahi Kahi",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T08:30:00+00:00"
+    },
+    {
+     "title": "Aisi Deewangi Dekhi Nahi Kahi",
+     "start": "2027-01-02T08:30:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "Falcons Of Majlis",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T09:30:00+00:00"
+    },
+    {
+     "title": "Falcons Of Majlis",
+     "start": "2027-01-02T09:30:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Highway Dreams",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T10:30:00+00:00"
+    },
+    {
+     "title": "Crazxy",
+     "start": "2027-01-02T10:30:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "Crazxy",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T11:30:00+00:00"
+    },
+    {
+     "title": "Crazxy",
+     "start": "2027-01-02T11:30:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Crazxy",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T12:30:00+00:00"
+    },
+    {
+     "title": "Zee Connect Bil Arabi",
+     "start": "2027-01-02T12:30:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Sikandar",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T13:30:00+00:00"
+    },
+    {
+     "title": "Sikandar",
+     "start": "2027-01-02T13:30:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Sikandar",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "Sikandar",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Destiny",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T15:30:00+00:00"
+    },
+    {
+     "title": "Destiny",
+     "start": "2027-01-02T15:30:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Lakhmi's Voyage",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T16:30:00+00:00"
+    },
+    {
+     "title": "Lakhmi's Voyage",
+     "start": "2027-01-02T16:30:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Miss Farah",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T17:30:00+00:00"
+    },
+    {
+     "title": "Miss Farah",
+     "start": "2027-01-02T17:30:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "Deebo",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T18:30:00+00:00"
+    },
+    {
+     "title": "Deebo",
+     "start": "2027-01-02T18:30:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Woman Behind Walls",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T19:30:00+00:00"
+    },
+    {
+     "title": "Woman Behind Walls",
+     "start": "2027-01-02T19:30:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Aisi Deewangi Dekhi Nahi Kahi",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T20:30:00+00:00"
+    },
+    {
+     "title": "Aisi Deewangi Dekhi Nahi Kahi",
+     "start": "2027-01-02T20:30:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "Future Bride",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T21:30:00+00:00"
+    },
+    {
+     "title": "Future Bride",
+     "start": "2027-01-02T21:30:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "Destiny",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T22:30:00+00:00"
+    },
+    {
+     "title": "Destiny",
+     "start": "2027-01-02T22:30:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/OLuCox7.png"
@@ -13017,6 +17867,86 @@
      "title": "Darr Sabko Lagta Hai",
      "start": "2027-01-02T08:10:00+00:00",
      "stop": "2027-01-02T09:05:00+00:00"
+    },
+    {
+     "title": "Darr Sabko Lagta Hai",
+     "start": "2027-01-02T09:05:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Darr Sabko Lagta Hai",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T10:55:00+00:00"
+    },
+    {
+     "title": "Darr Sabko Lagta Hai",
+     "start": "2027-01-02T10:55:00+00:00",
+     "stop": "2027-01-02T11:50:00+00:00"
+    },
+    {
+     "title": "Darr Sabko Lagta Hai",
+     "start": "2027-01-02T11:50:00+00:00",
+     "stop": "2027-01-02T12:45:00+00:00"
+    },
+    {
+     "title": "Darr Sabko Lagta Hai",
+     "start": "2027-01-02T12:45:00+00:00",
+     "stop": "2027-01-02T13:40:00+00:00"
+    },
+    {
+     "title": "Darr Sabko Lagta Hai",
+     "start": "2027-01-02T13:40:00+00:00",
+     "stop": "2027-01-02T14:35:00+00:00"
+    },
+    {
+     "title": "Darr Sabko Lagta Hai",
+     "start": "2027-01-02T14:35:00+00:00",
+     "stop": "2027-01-02T15:30:00+00:00"
+    },
+    {
+     "title": "Qadari bela Lawn S3",
+     "start": "2027-01-02T15:30:00+00:00",
+     "stop": "2027-01-02T16:25:00+00:00"
+    },
+    {
+     "title": "Qoloub Ananiah S2",
+     "start": "2027-01-02T16:25:00+00:00",
+     "stop": "2027-01-02T17:20:00+00:00"
+    },
+    {
+     "title": "Asmaytouha Guddan S3",
+     "start": "2027-01-02T17:20:00+00:00",
+     "stop": "2027-01-02T18:15:00+00:00"
+    },
+    {
+     "title": "Makanak fel Qalb Hwa Alqalb Kolo S8",
+     "start": "2027-01-02T18:15:00+00:00",
+     "stop": "2027-01-02T19:10:00+00:00"
+    },
+    {
+     "title": "Ebn Alosoul",
+     "start": "2027-01-02T19:10:00+00:00",
+     "stop": "2027-01-02T20:05:00+00:00"
+    },
+    {
+     "title": "Khafaya Alqoloub S1",
+     "start": "2027-01-02T20:05:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "Qadari bela Lawn S3",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T21:55:00+00:00"
+    },
+    {
+     "title": "Qoloub Ananiah S2",
+     "start": "2027-01-02T21:55:00+00:00",
+     "stop": "2027-01-02T22:50:00+00:00"
+    },
+    {
+     "title": "Asmaytouha Guddan S3",
+     "start": "2027-01-02T22:50:00+00:00",
+     "stop": "2027-01-02T23:45:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/OLuCox7.png"
@@ -13031,6 +17961,156 @@
      "title": "Most Haunted",
      "start": "2027-01-01T23:39:00+00:00",
      "stop": "2027-01-02T00:49:00+00:00"
+    },
+    {
+     "title": "Most Haunted",
+     "start": "2027-01-02T00:49:00+00:00",
+     "stop": "2027-01-02T01:51:00+00:00"
+    },
+    {
+     "title": "Most Haunted",
+     "start": "2027-01-02T01:51:00+00:00",
+     "stop": "2027-01-02T03:51:00+00:00"
+    },
+    {
+     "title": "Royal Documentaries",
+     "start": "2027-01-02T03:51:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "Royal Documentaries",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "Royal Documentaries",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T06:59:00+00:00"
+    },
+    {
+     "title": "Dropped",
+     "start": "2027-01-02T06:59:00+00:00",
+     "stop": "2027-01-02T07:25:00+00:00"
+    },
+    {
+     "title": "Dropped",
+     "start": "2027-01-02T07:25:00+00:00",
+     "stop": "2027-01-02T07:54:00+00:00"
+    },
+    {
+     "title": "Wardens",
+     "start": "2027-01-02T07:54:00+00:00",
+     "stop": "2027-01-02T08:51:00+00:00"
+    },
+    {
+     "title": "The Luxury Travel Show",
+     "start": "2027-01-02T08:51:00+00:00",
+     "stop": "2027-01-02T09:17:00+00:00"
+    },
+    {
+     "title": "The Luxury Travel Show",
+     "start": "2027-01-02T09:17:00+00:00",
+     "stop": "2027-01-02T09:48:00+00:00"
+    },
+    {
+     "title": "Alaska's Ultimate Bush Pilots",
+     "start": "2027-01-02T09:48:00+00:00",
+     "stop": "2027-01-02T10:13:00+00:00"
+    },
+    {
+     "title": "Alaska's Ultimate Bush Pilots",
+     "start": "2027-01-02T10:13:00+00:00",
+     "stop": "2027-01-02T10:43:00+00:00"
+    },
+    {
+     "title": "Royal Documentaries",
+     "start": "2027-01-02T10:43:00+00:00",
+     "stop": "2027-01-02T11:44:00+00:00"
+    },
+    {
+     "title": "Royal Documentaries",
+     "start": "2027-01-02T11:44:00+00:00",
+     "stop": "2027-01-02T12:45:00+00:00"
+    },
+    {
+     "title": "Royal Documentaries",
+     "start": "2027-01-02T12:45:00+00:00",
+     "stop": "2027-01-02T13:46:00+00:00"
+    },
+    {
+     "title": "Dropped",
+     "start": "2027-01-02T13:46:00+00:00",
+     "stop": "2027-01-02T14:11:00+00:00"
+    },
+    {
+     "title": "Dropped",
+     "start": "2027-01-02T14:11:00+00:00",
+     "stop": "2027-01-02T14:37:00+00:00"
+    },
+    {
+     "title": "Wardens",
+     "start": "2027-01-02T14:37:00+00:00",
+     "stop": "2027-01-02T15:32:00+00:00"
+    },
+    {
+     "title": "The Luxury Travel Show",
+     "start": "2027-01-02T15:32:00+00:00",
+     "stop": "2027-01-02T15:58:00+00:00"
+    },
+    {
+     "title": "The Luxury Travel Show",
+     "start": "2027-01-02T15:58:00+00:00",
+     "stop": "2027-01-02T16:25:00+00:00"
+    },
+    {
+     "title": "Alaska's Ultimate Bush Pilots",
+     "start": "2027-01-02T16:25:00+00:00",
+     "stop": "2027-01-02T16:55:00+00:00"
+    },
+    {
+     "title": "Alaska's Ultimate Bush Pilots",
+     "start": "2027-01-02T16:55:00+00:00",
+     "stop": "2027-01-02T17:21:00+00:00"
+    },
+    {
+     "title": "Royal Documentaries",
+     "start": "2027-01-02T17:21:00+00:00",
+     "stop": "2027-01-02T18:22:00+00:00"
+    },
+    {
+     "title": "Royal Documentaries",
+     "start": "2027-01-02T18:22:00+00:00",
+     "stop": "2027-01-02T19:22:00+00:00"
+    },
+    {
+     "title": "Royal Documentaries",
+     "start": "2027-01-02T19:22:00+00:00",
+     "stop": "2027-01-02T20:23:00+00:00"
+    },
+    {
+     "title": "Most Haunted Unseen",
+     "start": "2027-01-02T20:23:00+00:00",
+     "stop": "2027-01-02T20:55:00+00:00"
+    },
+    {
+     "title": "Most Haunted Unseen",
+     "start": "2027-01-02T20:55:00+00:00",
+     "stop": "2027-01-02T21:24:00+00:00"
+    },
+    {
+     "title": "Dropped",
+     "start": "2027-01-02T21:24:00+00:00",
+     "stop": "2027-01-02T21:54:00+00:00"
+    },
+    {
+     "title": "Dropped",
+     "start": "2027-01-02T21:54:00+00:00",
+     "stop": "2027-01-02T22:23:00+00:00"
+    },
+    {
+     "title": "Wardens",
+     "start": "2027-01-02T22:23:00+00:00",
+     "stop": "2027-01-02T23:16:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/OLuCox7.png"
@@ -13074,6 +18154,36 @@
      "title": "Jeena Sirf Merre Liye",
      "start": "2027-01-02T08:00:00+00:00",
      "stop": "2027-01-02T10:30:00+00:00"
+    },
+    {
+     "title": "Zee Connect",
+     "start": "2027-01-02T10:30:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "Mr. & Mrs. Mahi",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Uunchai",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T16:30:00+00:00"
+    },
+    {
+     "title": "Just Talk Sneakers",
+     "start": "2027-01-02T16:30:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Haq",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Sankat City",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Zee_Cinema_2025.svg/960px-Zee_Cinema_2025.svg.png"
@@ -13126,6 +18236,140 @@
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Zee_Cinema_2025.svg/960px-Zee_Cinema_2025.svg.png"
+  },
+  {
+   "sbx_id": "sbx_zee_cinema_international",
+   "name": "Zee Cinema International",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Annapoorani : The Goddess Of Food",
+     "start": "2027-01-02T00:00:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "Judaai",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "Salaam Venky",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "De De Pyaar De 2",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Tezaab",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Aparichit",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Zee_Cinema_2025.svg/960px-Zee_Cinema_2025.svg.png"
+  },
+  {
+   "sbx_id": "sbx_action_movies",
+   "name": "סלקום ACTION MOVIES",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "בלש ניו יורקי: התיקון",
+     "start": "2027-01-02T00:29:00+00:00",
+     "stop": "2027-01-02T02:02:00+00:00"
+    },
+    {
+     "title": "בלש ניו יורקי: המשימה האחרונה",
+     "start": "2027-01-02T02:02:00+00:00",
+     "stop": "2027-01-02T03:33:00+00:00"
+    },
+    {
+     "title": "אפולו 13",
+     "start": "2027-01-02T03:33:00+00:00",
+     "stop": "2027-01-02T05:53:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/VmnsUpd.png"
+  },
+  {
+   "sbx_id": "sbx_comedy_movies",
+   "name": "סלקום COMEDY MOVIES",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "האיש מהחלומות",
+     "start": "2027-01-01T23:54:00+00:00",
+     "stop": "2027-01-02T01:32:00+00:00"
+    },
+    {
+     "title": "הדייט שתקע אותי",
+     "start": "2027-01-02T01:32:00+00:00",
+     "stop": "2027-01-02T03:40:00+00:00"
+    },
+    {
+     "title": "שוברות הלבבות",
+     "start": "2027-01-02T03:40:00+00:00",
+     "stop": "2027-01-02T05:44:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/BpsDY37.png"
+  },
+  {
+   "sbx_id": "sbx_drama_movies",
+   "name": "סלקום DRAMA MOVIES",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "אמיליה פרז",
+     "start": "2027-01-01T23:33:00+00:00",
+     "stop": "2027-01-02T01:40:00+00:00"
+    },
+    {
+     "title": "פיג",
+     "start": "2027-01-02T01:40:00+00:00",
+     "stop": "2027-01-02T03:07:00+00:00"
+    },
+    {
+     "title": "ארי ודנטה מגלים את סודות היקום",
+     "start": "2027-01-02T03:07:00+00:00",
+     "stop": "2027-01-02T04:41:00+00:00"
+    }
+   ]
+  },
+  {
+   "sbx_id": "sbx_family_movies",
+   "name": "סלקום FAMILY MOVIES",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "תפוס את הכלה",
+     "start": "2027-01-02T00:22:00+00:00",
+     "stop": "2027-01-02T02:13:00+00:00"
+    },
+    {
+     "title": "פלא",
+     "start": "2027-01-02T02:13:00+00:00",
+     "stop": "2027-01-02T04:02:00+00:00"
+    },
+    {
+     "title": "המבוך של פאן",
+     "start": "2027-01-02T04:02:00+00:00",
+     "stop": "2027-01-02T05:56:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/hboiinD.jpg"
   },
   {
    "sbx_id": "sbx_ar_41",
@@ -13182,6 +18426,76 @@
      "title": "كحل أبيض",
      "start": "2027-01-02T08:00:00+00:00",
      "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "دنيا تانية",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "الكتيبة ۱۰۱",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "الحب جنون",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "كحل أبيض",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "دنيا تانية",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "صقار",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "الكتيبة ۱۰۱",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "الحب جنون",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "كحل أبيض",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "دنيا تانية",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "الكتيبة ۱۰۱",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "صقار",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "الحب جنون",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "دنيا تانية",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/btnhPjZ.png"
@@ -13221,6 +18535,41 @@
      "title": "جري الوحوش",
      "start": "2027-01-02T09:00:00+00:00",
      "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "حملة فريزر",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "محترم إلا ٤/١",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "البحث عن فضيحة",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "البدلة",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "أون ذا روود",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "سبع البرمبة",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "ما تيجي نرقص",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/pGgp38I.png"
@@ -13255,37 +18604,49 @@
      "title": "غش الزوجية",
      "start": "2027-01-02T08:00:00+00:00",
      "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "ابن الحج احمد",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "عنتر شايل سيفه",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "أم العروسة",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "عندليب الدقي",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "أون ذا روود",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "خير وبركه",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "محمد حسين",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "عنتر شايل سيفه",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-03T00:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/dGlKoLW.png"
-  },
-  {
-   "sbx_id": "sbx_ar_84",
-   "name": "زي أفلام - مباشر",
-   "arabic": true,
-   "category": "movie",
-   "programmes": [
-    {
-     "title": "Article 15",
-     "start": "2027-01-01T23:45:00+00:00",
-     "stop": "2027-01-02T02:15:00+00:00"
-    },
-    {
-     "title": "Second Hand Husband",
-     "start": "2027-01-02T02:15:00+00:00",
-     "stop": "2027-01-02T04:45:00+00:00"
-    },
-    {
-     "title": "Fryday",
-     "start": "2027-01-02T04:45:00+00:00",
-     "stop": "2027-01-02T07:15:00+00:00"
-    },
-    {
-     "title": "Beyond The Clouds",
-     "start": "2027-01-02T07:15:00+00:00",
-     "stop": "2027-01-02T10:00:00+00:00"
-    }
-   ]
   },
   {
    "sbx_id": "sbx_ar_65",
@@ -13312,6 +18673,36 @@
      "title": "جينا سرف ميري ليه",
      "start": "2027-01-02T08:00:00+00:00",
      "stop": "2027-01-02T10:30:00+00:00"
+    },
+    {
+     "title": "زي كونكت",
+     "start": "2027-01-02T10:30:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
+    },
+    {
+     "title": "مستر. آند مسز.ماهي",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "أونتشي",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T16:30:00+00:00"
+    },
+    {
+     "title": "جست توك سنيكرز",
+     "start": "2027-01-02T16:30:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "حق",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "سانكات ستي",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Zee_Cinema_2025.svg/960px-Zee_Cinema_2025.svg.png"
@@ -13371,6 +18762,76 @@
      "title": "فاطمة",
      "start": "2027-01-02T08:30:00+00:00",
      "stop": "2027-01-02T09:30:00+00:00"
+    },
+    {
+     "title": "فاطمة",
+     "start": "2027-01-02T09:30:00+00:00",
+     "stop": "2027-01-02T10:30:00+00:00"
+    },
+    {
+     "title": "فاطمة",
+     "start": "2027-01-02T10:30:00+00:00",
+     "stop": "2027-01-02T11:30:00+00:00"
+    },
+    {
+     "title": "اسطنبول الظالمة",
+     "start": "2027-01-02T11:30:00+00:00",
+     "stop": "2027-01-02T12:30:00+00:00"
+    },
+    {
+     "title": "اسطنبول الظالمة",
+     "start": "2027-01-02T12:30:00+00:00",
+     "stop": "2027-01-02T13:30:00+00:00"
+    },
+    {
+     "title": "تلك الفتاة",
+     "start": "2027-01-02T13:30:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "تلك الفتاة",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T15:30:00+00:00"
+    },
+    {
+     "title": "تلك الفتاة",
+     "start": "2027-01-02T15:30:00+00:00",
+     "stop": "2027-01-02T16:30:00+00:00"
+    },
+    {
+     "title": "فاطمة",
+     "start": "2027-01-02T16:30:00+00:00",
+     "stop": "2027-01-02T17:30:00+00:00"
+    },
+    {
+     "title": "حكاية بودروم",
+     "start": "2027-01-02T17:30:00+00:00",
+     "stop": "2027-01-02T18:30:00+00:00"
+    },
+    {
+     "title": "اسطنبول الظالمة",
+     "start": "2027-01-02T18:30:00+00:00",
+     "stop": "2027-01-02T19:30:00+00:00"
+    },
+    {
+     "title": "المدينة المفقودة",
+     "start": "2027-01-02T19:30:00+00:00",
+     "stop": "2027-01-02T20:30:00+00:00"
+    },
+    {
+     "title": "حكاية بودروم",
+     "start": "2027-01-02T20:30:00+00:00",
+     "stop": "2027-01-02T21:30:00+00:00"
+    },
+    {
+     "title": "المفقود",
+     "start": "2027-01-02T21:30:00+00:00",
+     "stop": "2027-01-02T22:30:00+00:00"
+    },
+    {
+     "title": "اسطنبول الظالمة",
+     "start": "2027-01-02T22:30:00+00:00",
+     "stop": "2027-01-02T23:30:00+00:00"
     }
    ],
    "logo": "https://i.ibb.co/7ykfjhL/unnamed-removebg.png"
