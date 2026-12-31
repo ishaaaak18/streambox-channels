@@ -1,8 +1,35 @@
 {
  "date": "2027-01-04",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-31T04:31:18.886422+00:00",
+ "source_generated_at": "2026-12-31T07:31:21.931732+00:00",
  "channels": [
+  {
+   "sbx_id": "sbx_en_aflam",
+   "name": "Aflam",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Shagee' El Cima",
+     "start": "2027-01-03T23:07:09+00:00",
+     "stop": "2027-01-03T23:59:59+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/cTLj7Yt.png"
+  },
+  {
+   "sbx_id": "sbx_british_cinema",
+   "name": "British Cinema",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "44 Inch Chest (?)",
+     "start": "2027-01-03T23:15:00+00:00",
+     "stop": "2027-01-04T01:00:00+00:00"
+    }
+   ]
+  },
   {
    "sbx_id": "sbx_canal_hbo_family_latinoamerica_2",
    "name": "Canal HBO Family Latinoamérica",
@@ -60,6 +87,188 @@
    "logo": "https://www.vertvcable.com/wp-content/uploads/2022/02/hboextreme.jpg"
   },
   {
+   "sbx_id": "sbx_film1_action",
+   "name": "Film1 Action",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Black Obsession",
+     "start": "2027-01-03T23:30:00+00:00",
+     "stop": "2027-01-04T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Film1_Action_SVG.svg/960px-Film1_Action_SVG.svg.png"
+  },
+  {
+   "sbx_id": "sbx_film1_drama",
+   "name": "Film1 Drama",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Un p'tit truc en plus",
+     "start": "2027-01-03T23:30:00+00:00",
+     "stop": "2027-01-04T01:10:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/oqrnvib.png"
+  },
+  {
+   "sbx_id": "sbx_film1_premiere",
+   "name": "Film1 Premiere",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Demon Disorder",
+     "start": "2027-01-03T23:20:00+00:00",
+     "stop": "2027-01-04T00:45:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/Kn9LX8i.png"
+  },
+  {
+   "sbx_id": "sbx_filmbox_2",
+   "name": "FilmBox",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Hex",
+     "start": "2027-01-03T23:35:00+00:00",
+     "stop": "2027-01-04T01:20:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/VyaslIY.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_4k_ultra",
+   "name": "Foxtel Movies 4K Ultra",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "War of the Worlds (?)",
+     "start": "2027-01-03T23:35:00+00:00",
+     "stop": "2027-01-04T01:35:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/8Awkohf.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_action",
+   "name": "Foxtel Movies Action",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "War of the Worlds (?)",
+     "start": "2027-01-03T23:00:00+00:00",
+     "stop": "2027-01-04T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/qQiGc63.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_comedy",
+   "name": "Foxtel Movies Comedy",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Old School (?)",
+     "start": "2027-01-03T23:10:00+00:00",
+     "stop": "2027-01-04T00:45:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/SvRRv8w.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_drama",
+   "name": "Foxtel Movies Drama",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Donnie Brasco (?)",
+     "start": "2027-01-03T23:05:00+00:00",
+     "stop": "2027-01-04T01:15:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/ZGq81ca.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_family_2",
+   "name": "Foxtel Movies Family +2",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Minions (?)",
+     "start": "2027-01-03T23:00:00+00:00",
+     "stop": "2027-01-04T00:35:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/iAs7Ohx.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_hits",
+   "name": "Foxtel Movies Hits",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Jurassic Park III (?)",
+     "start": "2027-01-03T23:45:00+00:00",
+     "stop": "2027-01-04T01:20:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/Y7kIL1O.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_premiere",
+   "name": "Foxtel Movies Premiere",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "How to Make Gravy (?)",
+     "start": "2027-01-03T23:15:00+00:00",
+     "stop": "2027-01-04T01:20:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/AGYvJWi.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_premiere_2",
+   "name": "Foxtel Movies Premiere +2",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Downton Abbey: The Grand Finale (?)",
+     "start": "2027-01-03T23:05:00+00:00",
+     "stop": "2027-01-04T01:15:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/AGYvJWi.png"
+  },
+  {
+   "sbx_id": "sbx_foxtel_movies_romance",
+   "name": "Foxtel Movies Romance",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Sense And Sensibility (?)",
+     "start": "2027-01-03T23:25:00+00:00",
+     "stop": "2027-01-04T01:45:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/MPR2R3p.png"
+  },
+  {
    "sbx_id": "sbx_moviesphere",
    "name": "Moviesphere",
    "arabic": false,
@@ -105,6 +314,20 @@
     }
    ],
    "logo": "https://i.imgur.com/9JH6JSc.png"
+  },
+  {
+   "sbx_id": "sbx_sky_movies_family",
+   "name": "Sky Movies Family",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Small Foot",
+     "start": "2027-01-03T23:41:00+00:00",
+     "stop": "2027-01-04T01:14:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/OJET50R.png"
   }
  ]
 }

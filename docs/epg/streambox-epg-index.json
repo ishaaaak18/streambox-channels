@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-31T04:30:11.316328+00:00",
- "total_channels": 3978,
- "total_programmes": 348014,
+ "generated_at": "2026-12-31T07:30:13.597721+00:00",
+ "total_channels": 4007,
+ "total_programmes": 346058,
  "channels": {
   "FX.HD.us2": {
    "name": "FX HD",
@@ -18113,6 +18113,16 @@
    "category": "movies_hu1",
    "source": ""
   },
+  "[ALJZ].Al.Jazeera.(Arabic).se": {
+   "name": "[ALJZ] Al Jazeera (Arabic)",
+   "category": "movies_se1",
+   "source": ""
+  },
+  "[ALJAZEN].Al.Jazeera.English.se": {
+   "name": "[ALJAZEN] Al Jazeera English",
+   "category": "movies_se1",
+   "source": ""
+  },
   "[TV4FILM].TV4.Film.se": {
    "name": "[TV4FILM] TV4 Film",
    "category": "movies_se1",
@@ -18123,8 +18133,8 @@
    "category": "movies_se1",
    "source": ""
   },
-  "[ALJAZEN].Al.Jazeera.English.se": {
-   "name": "[ALJAZEN] Al Jazeera English",
+  "[VIAFAMI].V.Film.Family.se": {
+   "name": "[VIAFAMI] V Film Family",
    "category": "movies_se1",
    "source": ""
   },
@@ -18133,18 +18143,8 @@
    "category": "movies_se1",
    "source": ""
   },
-  "[ALJZ].Al.Jazeera.(Arabic).se": {
-   "name": "[ALJZ] Al Jazeera (Arabic)",
-   "category": "movies_se1",
-   "source": ""
-  },
   "[VIAHTHD].V.Film.Hits.HD.se": {
    "name": "[VIAHTHD] V Film Hits HD",
-   "category": "movies_se1",
-   "source": ""
-  },
-  "[VIAFAMI].V.Film.Family.se": {
-   "name": "[VIAFAMI] V Film Family",
    "category": "movies_se1",
    "source": ""
   },
@@ -19188,6 +19188,16 @@
    "category": "movies_nz1",
    "source": ""
   },
+  "Movies.Now.HD.in": {
+   "name": "Movies Now HD",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Sony.SAB.in": {
+   "name": "Sony SAB",
+   "category": "movies_in1",
+   "source": ""
+  },
   "Sony.Ten.5.HD.in": {
    "name": "Sony Ten 5 HD",
    "category": "movies_in1",
@@ -19198,8 +19208,18 @@
    "category": "movies_in1",
    "source": ""
   },
+  "B4U.Movies.in": {
+   "name": "B4U Movies",
+   "category": "movies_in1",
+   "source": ""
+  },
   "B4U.Music.in": {
    "name": "B4U Music",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "ETV.Cinema.in": {
+   "name": "ETV Cinema",
    "category": "movies_in1",
    "source": ""
   },
@@ -19208,13 +19228,48 @@
    "category": "movies_in1",
    "source": ""
   },
+  "J.Movies.in": {
+   "name": "J Movies",
+   "category": "movies_in1",
+   "source": ""
+  },
   "Zee.24.Taas.in": {
    "name": "Zee 24 Taas",
    "category": "movies_in1",
    "source": ""
   },
+  "Jalsha.Movies.HD.in": {
+   "name": "Jalsha Movies HD",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Asianet.Movies.HD.in": {
+   "name": "Asianet Movies HD",
+   "category": "movies_in1",
+   "source": ""
+  },
   "Zee.24.Ghanta.in": {
    "name": "Zee 24 Ghanta",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Sony.SAB.HD.in": {
+   "name": "Sony SAB HD",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Sony.Pal.in": {
+   "name": "Sony Pal",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Sony.Max.HD.in": {
+   "name": "Sony Max HD",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Colors.Cineplex.in": {
+   "name": "Colors Cineplex",
    "category": "movies_in1",
    "source": ""
   },
@@ -19225,6 +19280,11 @@
   },
   "AL.Jazeera.in": {
    "name": "AL Jazeera",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Zee.News.in": {
+   "name": "Zee News",
    "category": "movies_in1",
    "source": ""
   },
@@ -19258,6 +19318,11 @@
    "category": "movies_in1",
    "source": ""
   },
+  "Zee.Business.in": {
+   "name": "Zee Business",
+   "category": "movies_in1",
+   "source": ""
+  },
   "Zee.MP.Chattisgarh.in": {
    "name": "Zee MP Chattisgarh",
    "category": "movies_in1",
@@ -19273,6 +19338,11 @@
    "category": "movies_in1",
    "source": ""
   },
+  "Sun.Udaya.Movies.in": {
+   "name": "Sun Udaya Movies",
+   "category": "movies_in1",
+   "source": ""
+  },
   "Sony.aath.in": {
    "name": "Sony aath",
    "category": "movies_in1",
@@ -19283,13 +19353,23 @@
    "category": "movies_in1",
    "source": ""
   },
-  "Zee.Salaam.in": {
-   "name": "Zee Salaam",
+  "Maa.Movies.HD.in": {
+   "name": "Maa Movies HD",
    "category": "movies_in1",
    "source": ""
   },
-  "Maha.Movies.in": {
-   "name": "Maha Movies",
+  "Sony.Pix.HD.in": {
+   "name": "Sony Pix HD",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Sony.BBC.Earth.SD.in": {
+   "name": "Sony BBC Earth SD",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Sony.BBC.Earth.HD.English.in": {
+   "name": "Sony BBC Earth HD English",
    "category": "movies_in1",
    "source": ""
   },
@@ -19323,13 +19403,28 @@
    "category": "movies_in1",
    "source": ""
   },
-  "Gemini.Movies.HD.in": {
-   "name": "Gemini Movies HD",
+  "Sun.Gemini.Movies.HD.in": {
+   "name": "Sun Gemini Movies HD",
    "category": "movies_in1",
    "source": ""
   },
   "Zee.24.Kalak.in": {
    "name": "Zee 24 Kalak",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Star.Movies.HD.in": {
+   "name": "Star Movies HD",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Star.Movies.Select.HD.in": {
+   "name": "Star Movies Select HD",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Star.Utsav.Movies.in": {
+   "name": "Star Utsav Movies",
    "category": "movies_in1",
    "source": ""
   },
@@ -19343,18 +19438,33 @@
    "category": "movies_in1",
    "source": ""
   },
+  "B4U.Kadak.in": {
+   "name": "B4U Kadak",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "B4U.Bhojpuri.in": {
+   "name": "B4U Bhojpuri",
+   "category": "movies_in1",
+   "source": ""
+  },
   "Colors.Gujarati.Cinema.in": {
    "name": "Colors Gujarati Cinema",
    "category": "movies_in1",
    "source": ""
   },
-  "Wow.Cinema.One.in": {
-   "name": "Wow Cinema One",
+  "Sony.Wah.in": {
+   "name": "Sony Wah",
    "category": "movies_in1",
    "source": ""
   },
   "Colors.Cineplex.Superhit.in": {
    "name": "Colors Cineplex Superhit",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Colors.Cineplex.HD.in": {
+   "name": "Colors Cineplex HD",
    "category": "movies_in1",
    "source": ""
   },
@@ -19373,13 +19483,18 @@
    "category": "movies_in1",
    "source": ""
   },
-  "Sony.Ten.4.HD.Tamil.in": {
-   "name": "Sony Ten 4 HD Tamil",
+  "ETV.Cinema.HD..in": {
+   "name": "ETV Cinema HD ",
    "category": "movies_in1",
    "source": ""
   },
-  "Sony.Ten.4.HD.Telugu.in": {
-   "name": "Sony Ten 4 HD Telugu",
+  "Sun.Surya.Movies.in": {
+   "name": "Sun Surya Movies",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Colors.Cineplex.Bollywood.in": {
+   "name": "Colors Cineplex Bollywood",
    "category": "movies_in1",
    "source": ""
   },
@@ -19390,11 +19505,6 @@
   },
   "Sony.Ten.4.Telugu.in": {
    "name": "Sony Ten 4 Telugu",
-   "category": "movies_in1",
-   "source": ""
-  },
-  "Ekamra.Cinema.in": {
-   "name": "Ekamra Cinema",
    "category": "movies_in1",
    "source": ""
   },
@@ -19418,16 +19528,6 @@
    "category": "movies_in1",
    "source": ""
   },
-  "RDC.Movies.in": {
-   "name": "RDC Movies",
-   "category": "movies_in1",
-   "source": ""
-  },
-  "Hiff.Movies.in": {
-   "name": "Hiff Movies",
-   "category": "movies_in1",
-   "source": ""
-  },
   "Shemaroo.Filmy.Gaane.in": {
    "name": "Shemaroo Filmy Gaane",
    "category": "movies_in1",
@@ -19438,8 +19538,53 @@
    "category": "movies_in1",
    "source": ""
   },
-  "Colors.Cineplex.Bollywood.in": {
-   "name": "Colors Cineplex Bollywood",
+  "Movie.Music.by.Stingray.in": {
+   "name": "Movie Music by Stingray",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "ZB.Cinema..in": {
+   "name": "ZB Cinema ",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Superfine.Films.in": {
+   "name": "Superfine Films",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Sony.LIV.Sports.1.in": {
+   "name": "Sony LIV Sports 1",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Roja.Movies.in": {
+   "name": "Roja Movies",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Cine.Jomjomat.in": {
+   "name": "Cine Jomjomat",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Eros.Universe.Bollywood.Cinema.in": {
+   "name": "Eros Universe Bollywood Cinema",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Sony.Sports.Ten.4.Kannada.in": {
+   "name": "Sony Sports Ten 4 Kannada",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Sony.Vizha.in": {
+   "name": "Sony Vizha",
+   "category": "movies_in1",
+   "source": ""
+  },
+  "Venus.Movies.in": {
+   "name": "Venus Movies",
    "category": "movies_in1",
    "source": ""
   },
@@ -19793,8 +19938,13 @@
    "category": "movies_ph2",
    "source": ""
   },
-  "OCN.Movies2.kr": {
-   "name": "OCN Movies2",
+  "OCN.Movies.kr": {
+   "name": "OCN Movies",
+   "category": "movies_kr1",
+   "source": ""
+  },
+  "CINEF.kr": {
+   "name": "CINEF",
    "category": "movies_kr1",
    "source": ""
   },
@@ -19803,13 +19953,8 @@
    "category": "movies_kr1",
    "source": ""
   },
-  "OCN.Movies.kr": {
-   "name": "OCN Movies",
-   "category": "movies_kr1",
-   "source": ""
-  },
-  "CINEF.kr": {
-   "name": "CINEF",
+  "OCN.Movies2.kr": {
+   "name": "OCN Movies2",
    "category": "movies_kr1",
    "source": ""
   },
@@ -19899,6 +20044,6 @@
   "sources_failed": [],
   "arab_region_channels": 1023,
   "arabic_named_channels": 115,
-  "arab_region_programmes": 97111
+  "arab_region_programmes": 96260
  }
 }
