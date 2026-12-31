@@ -1,0 +1,110 @@
+{
+ "date": "2027-01-04",
+ "timezone": "Africa/Algiers",
+ "source_generated_at": "2026-12-31T01:31:24.270705+00:00",
+ "channels": [
+  {
+   "sbx_id": "sbx_canal_hbo_family_latinoamerica_2",
+   "name": "Canal HBO Family Latinoamérica",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Madagascar 2Escape de África",
+     "start": "2027-01-03T23:28:00+00:00",
+     "stop": "2027-01-04T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/960px-HBO_Family.svg.png"
+  },
+  {
+   "sbx_id": "sbx_canal_hbo_pop_2",
+   "name": "Canal HBO Pop",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Quiero matar a mi jefe 2",
+     "start": "2027-01-03T23:10:00+00:00",
+     "stop": "2027-01-04T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png"
+  },
+  {
+   "sbx_id": "sbx_canal_hbo_signature_latinoamerica_2",
+   "name": "Canal HBO Signature Latinoamérica",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "HBO Movies",
+     "start": "2027-01-03T23:40:00+00:00",
+     "stop": "2027-01-04T01:00:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png"
+  },
+  {
+   "sbx_id": "sbx_canal_hbo_xtreme_2",
+   "name": "Canal HBO Xtreme",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Barry Seal: Solo en América",
+     "start": "2027-01-03T23:15:00+00:00",
+     "stop": "2027-01-04T01:13:00+00:00"
+    }
+   ],
+   "logo": "https://www.vertvcable.com/wp-content/uploads/2022/02/hboextreme.jpg"
+  },
+  {
+   "sbx_id": "sbx_moviesphere",
+   "name": "Moviesphere",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Madea's Witness Protection",
+     "start": "2027-01-03T23:35:00+00:00",
+     "stop": "2027-01-03T23:59:00+00:00"
+    },
+    {
+     "title": "Moviesphere",
+     "start": "2027-01-03T23:59:00+00:00",
+     "stop": "2027-01-04T01:59:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/0sfk3yp.png"
+  },
+  {
+   "sbx_id": "sbx_sbs_world_movies_brisbane",
+   "name": "SBS World Movies Brisbane",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Widows' Peak",
+     "start": "2027-01-03T23:10:00+00:00",
+     "stop": "2027-01-04T01:05:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/9JH6JSc.png"
+  },
+  {
+   "sbx_id": "sbx_sbs_world_movies_perth",
+   "name": "SBS World Movies Perth",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Nausicaa Of The Valley Of The Wind",
+     "start": "2027-01-03T23:00:00+00:00",
+     "stop": "2027-01-04T01:10:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/9JH6JSc.png"
+  }
+ ]
+}
