@@ -1,7 +1,7 @@
 {
  "date": "2027-01-02",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-31T16:31:25.737863+00:00",
+ "source_generated_at": "2026-12-31T19:31:12.348188+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -4028,6 +4028,91 @@
      "title": "Ben 10: La Sfida",
      "start": "2027-01-02T01:00:00+00:00",
      "stop": "2027-01-02T01:25:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2027-01-02T01:25:00+00:00",
+     "stop": "2027-01-02T01:50:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2027-01-02T01:50:00+00:00",
+     "stop": "2027-01-02T02:10:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2027-01-02T02:10:00+00:00",
+     "stop": "2027-01-02T02:35:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2027-01-02T02:35:00+00:00",
+     "stop": "2027-01-02T02:55:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2027-01-02T02:55:00+00:00",
+     "stop": "2027-01-02T03:15:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2027-01-02T03:15:00+00:00",
+     "stop": "2027-01-02T03:35:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2027-01-02T03:35:00+00:00",
+     "stop": "2027-01-02T04:05:00+00:00"
+    },
+    {
+     "title": "Grizzy e i Lemming",
+     "start": "2027-01-02T04:05:00+00:00",
+     "stop": "2027-01-02T04:15:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2027-01-02T04:15:00+00:00",
+     "stop": "2027-01-02T04:35:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2027-01-02T04:35:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "Grizzy e i Lemming",
+     "start": "2027-01-02T05:10:00+00:00",
+     "stop": "2027-01-02T05:20:00+00:00"
+    },
+    {
+     "title": "Grizzy e i Lemming",
+     "start": "2027-01-02T05:30:00+00:00",
+     "stop": "2027-01-02T05:40:00+00:00"
+    },
+    {
+     "title": "La casa delle bambole di Gabby",
+     "start": "2027-01-02T05:40:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "La casa delle bambole di Gabby",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T06:20:00+00:00"
+    },
+    {
+     "title": "La casa delle bambole di Gabby",
+     "start": "2027-01-02T06:20:00+00:00",
+     "stop": "2027-01-02T06:45:00+00:00"
+    },
+    {
+     "title": "Karters",
+     "start": "2027-01-02T06:45:00+00:00",
+     "stop": "2027-01-02T06:55:00+00:00"
+    },
+    {
+     "title": "Karters",
+     "start": "2027-01-02T06:55:00+00:00",
+     "stop": "2027-01-02T07:10:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -4348,6 +4433,11 @@
      "title": "От местопрестъплението",
      "start": "2027-01-02T18:00:00+00:00",
      "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Borderlands: Тайната реликва",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-03T01:45:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/uV81rS4.png"
@@ -5309,16 +5399,16 @@
     {
      "title": "L'être aimé",
      "start": "2027-01-02T06:46:00+00:00",
-     "stop": "2027-01-02T08:57:00+00:00"
+     "stop": "2027-01-02T08:58:00+00:00"
     },
     {
      "title": "Aucun autre choix",
-     "start": "2027-01-02T08:57:00+00:00",
-     "stop": "2027-01-02T11:12:00+00:00"
+     "start": "2027-01-02T08:58:00+00:00",
+     "stop": "2027-01-02T11:13:00+00:00"
     },
     {
      "title": "Opération Kaboul",
-     "start": "2027-01-02T11:12:00+00:00",
+     "start": "2027-01-02T11:13:00+00:00",
      "stop": "2027-01-02T12:47:00+00:00"
     },
     {
@@ -5727,6 +5817,76 @@
      "title": "Adventure Time: Missioni Leggendarie",
      "start": "2027-01-02T14:55:00+00:00",
      "stop": "2027-01-02T15:05:00+00:00"
+    },
+    {
+     "title": "Adventure Time: Missioni Leggendarie",
+     "start": "2027-01-02T15:05:00+00:00",
+     "stop": "2027-01-02T15:20:00+00:00"
+    },
+    {
+     "title": "Adventure Time: Missioni Leggendarie",
+     "start": "2027-01-02T15:20:00+00:00",
+     "stop": "2027-01-02T15:30:00+00:00"
+    },
+    {
+     "title": "Adventure Time: Missioni Leggendarie",
+     "start": "2027-01-02T15:30:00+00:00",
+     "stop": "2027-01-02T15:40:00+00:00"
+    },
+    {
+     "title": "Adventure Time: Missioni Leggendarie",
+     "start": "2027-01-02T15:40:00+00:00",
+     "stop": "2027-01-02T15:50:00+00:00"
+    },
+    {
+     "title": "Adventure Time: Missioni Leggendarie",
+     "start": "2027-01-02T15:50:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T16:25:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-02T16:25:00+00:00",
+     "stop": "2027-01-02T16:45:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-02T16:45:00+00:00",
+     "stop": "2027-01-02T17:10:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-02T17:10:00+00:00",
+     "stop": "2027-01-02T17:30:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-02T17:30:00+00:00",
+     "stop": "2027-01-02T17:45:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-02T17:45:00+00:00",
+     "stop": "2027-01-02T18:10:00+00:00"
+    },
+    {
+     "title": "Regular Show: Il Film",
+     "start": "2027-01-02T18:10:00+00:00",
+     "stop": "2027-01-02T19:25:00+00:00"
+    },
+    {
+     "title": "Regular Show: Le cassette perdute",
+     "start": "2027-01-02T19:25:00+00:00",
+     "stop": "2027-01-02T19:35:00+00:00"
+    },
+    {
+     "title": "Regular Show: Le cassette perdute",
+     "start": "2027-01-02T19:35:00+00:00",
+     "stop": "2027-01-02T19:50:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -5871,6 +6031,81 @@
      "title": "Die fantastische Welt von Gumball",
      "start": "2027-01-02T04:35:00+00:00",
      "stop": "2027-01-02T04:45:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-02T04:45:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T05:10:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-02T05:10:00+00:00",
+     "stop": "2027-01-02T05:20:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-02T05:20:00+00:00",
+     "stop": "2027-01-02T05:35:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-02T05:35:00+00:00",
+     "stop": "2027-01-02T05:45:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-02T05:45:00+00:00",
+     "stop": "2027-01-02T05:55:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-02T05:55:00+00:00",
+     "stop": "2027-01-02T06:05:00+00:00"
+    },
+    {
+     "title": "Die wunderbar schräge Welt von Gumball",
+     "start": "2027-01-02T06:05:00+00:00",
+     "stop": "2027-01-02T06:20:00+00:00"
+    },
+    {
+     "title": "Die wunderbar schräge Welt von Gumball",
+     "start": "2027-01-02T06:20:00+00:00",
+     "stop": "2027-01-02T06:30:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-02T06:30:00+00:00",
+     "stop": "2027-01-02T06:40:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-02T06:40:00+00:00",
+     "stop": "2027-01-02T06:50:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-02T06:50:00+00:00",
+     "stop": "2027-01-02T07:05:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-02T07:05:00+00:00",
+     "stop": "2027-01-02T07:15:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-02T07:15:00+00:00",
+     "stop": "2027-01-02T07:25:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2027-01-02T07:25:00+00:00",
+     "stop": "2027-01-02T07:35:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -5921,49 +6156,289 @@
    "category": "kids",
    "programmes": [
     {
-     "title": "Gumball'un Muhteşem Dünyası",
-     "start": "2027-01-02T21:10:00+00:00",
-     "stop": "2027-01-02T21:20:00+00:00"
+     "title": "Uncle Grandpa",
+     "start": "2027-01-01T23:00:00+00:00",
+     "stop": "2027-01-01T23:15:00+00:00"
     },
     {
-     "title": "Gumball'un Muhteşem Dünyası",
-     "start": "2027-01-02T21:25:00+00:00",
-     "stop": "2027-01-02T21:35:00+00:00"
+     "title": "Ben 10",
+     "start": "2027-01-01T23:15:00+00:00",
+     "stop": "2027-01-01T23:25:00+00:00"
     },
     {
-     "title": "Sürekli Dizi",
-     "start": "2027-01-02T21:35:00+00:00",
-     "stop": "2027-01-02T21:45:00+00:00"
+     "title": "Ben 10",
+     "start": "2027-01-01T23:25:00+00:00",
+     "stop": "2027-01-01T23:40:00+00:00"
     },
     {
-     "title": "Sürekli Dizi",
-     "start": "2027-01-02T21:45:00+00:00",
-     "stop": "2027-01-02T22:00:00+00:00"
+     "title": "Ben 10",
+     "start": "2027-01-01T23:40:00+00:00",
+     "stop": "2027-01-01T23:50:00+00:00"
     },
     {
-     "title": "Clarence",
-     "start": "2027-01-02T22:00:00+00:00",
-     "stop": "2027-01-02T22:10:00+00:00"
+     "title": "Ben 10",
+     "start": "2027-01-01T23:50:00+00:00",
+     "stop": "2027-01-02T00:05:00+00:00"
     },
     {
-     "title": "Clarence",
-     "start": "2027-01-02T22:10:00+00:00",
-     "stop": "2027-01-02T22:25:00+00:00"
+     "title": "Kral Şakir",
+     "start": "2027-01-02T00:05:00+00:00",
+     "stop": "2027-01-02T00:15:00+00:00"
     },
     {
-     "title": "Clarence",
-     "start": "2027-01-02T22:25:00+00:00",
-     "stop": "2027-01-02T22:35:00+00:00"
+     "title": "Kral Şakir",
+     "start": "2027-01-02T00:15:00+00:00",
+     "stop": "2027-01-02T00:30:00+00:00"
     },
     {
-     "title": "Clarence",
-     "start": "2027-01-02T22:35:00+00:00",
-     "stop": "2027-01-02T22:50:00+00:00"
+     "title": "Kral Şakir",
+     "start": "2027-01-02T00:30:00+00:00",
+     "stop": "2027-01-02T00:40:00+00:00"
+    },
+    {
+     "title": "Kral Şakir",
+     "start": "2027-01-02T00:40:00+00:00",
+     "stop": "2027-01-02T00:55:00+00:00"
+    },
+    {
+     "title": "Kral Şakir",
+     "start": "2027-01-02T00:55:00+00:00",
+     "stop": "2027-01-02T01:05:00+00:00"
+    },
+    {
+     "title": "Kral Şakir",
+     "start": "2027-01-02T01:05:00+00:00",
+     "stop": "2027-01-02T01:20:00+00:00"
+    },
+    {
+     "title": "Kral Şakir",
+     "start": "2027-01-02T01:20:00+00:00",
+     "stop": "2027-01-02T01:30:00+00:00"
+    },
+    {
+     "title": "Kral Şakir",
+     "start": "2027-01-02T01:30:00+00:00",
+     "stop": "2027-01-02T01:45:00+00:00"
+    },
+    {
+     "title": "Kral Şakir",
+     "start": "2027-01-02T01:45:00+00:00",
+     "stop": "2027-01-02T02:10:00+00:00"
+    },
+    {
+     "title": "Kral Şakir",
+     "start": "2027-01-02T02:10:00+00:00",
+     "stop": "2027-01-02T02:20:00+00:00"
+    },
+    {
+     "title": "Kral Şakir",
+     "start": "2027-01-02T02:20:00+00:00",
+     "stop": "2027-01-02T02:35:00+00:00"
+    },
+    {
+     "title": "Kral Şakir",
+     "start": "2027-01-02T02:35:00+00:00",
+     "stop": "2027-01-02T02:45:00+00:00"
+    },
+    {
+     "title": "Kral Şakir",
+     "start": "2027-01-02T02:45:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T03:15:00+00:00"
+    },
+    {
+     "title": "Craig'in Krallığı",
+     "start": "2027-01-02T03:15:00+00:00",
+     "stop": "2027-01-02T03:25:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2027-01-02T03:25:00+00:00",
+     "stop": "2027-01-02T03:45:00+00:00"
     },
     {
      "title": "Uncle Grandpa",
-     "start": "2027-01-02T22:50:00+00:00",
-     "stop": "2027-01-02T23:00:00+00:00"
+     "start": "2027-01-02T03:45:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "Kafadar Ayılar",
+     "start": "2027-01-02T04:00:00+00:00",
+     "stop": "2027-01-02T04:15:00+00:00"
+    },
+    {
+     "title": "Minik Kahramanlar...",
+     "start": "2027-01-02T04:15:00+00:00",
+     "stop": "2027-01-02T04:30:00+00:00"
+    },
+    {
+     "title": "Mr. Bean",
+     "start": "2027-01-02T04:30:00+00:00",
+     "stop": "2027-01-02T04:40:00+00:00"
+    },
+    {
+     "title": "Mr. Bean",
+     "start": "2027-01-02T04:40:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "Scooby-Doo! Macerası: Gizemli Harita",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T06:15:00+00:00"
+    },
+    {
+     "title": "Mr. Bean",
+     "start": "2027-01-02T06:15:00+00:00",
+     "stop": "2027-01-02T06:30:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2027-01-02T06:30:00+00:00",
+     "stop": "2027-01-02T06:45:00+00:00"
+    },
+    {
+     "title": "Gumball'ın Muhteşem Tuhaf Dünyası",
+     "start": "2027-01-02T06:45:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Tom ve Jerry: Oz Büyücüsü",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Tom ve Jerry Şov",
+     "start": "2027-01-02T08:00:00+00:00",
+     "stop": "2027-01-02T08:30:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2027-01-02T08:30:00+00:00",
+     "stop": "2027-01-02T08:45:00+00:00"
+    },
+    {
+     "title": "Tom ve Jerry Şov",
+     "start": "2027-01-02T08:45:00+00:00",
+     "stop": "2027-01-02T09:00:00+00:00"
+    },
+    {
+     "title": "Scooby Doo ve Uzaylı İstilacılar",
+     "start": "2027-01-02T09:00:00+00:00",
+     "stop": "2027-01-02T10:15:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2027-01-02T10:15:00+00:00",
+     "stop": "2027-01-02T10:30:00+00:00"
+    },
+    {
+     "title": "Minik Kahramanlar...",
+     "start": "2027-01-02T10:30:00+00:00",
+     "stop": "2027-01-02T11:30:00+00:00"
+    },
+    {
+     "title": "Craig'in Krallığı",
+     "start": "2027-01-02T11:30:00+00:00",
+     "stop": "2027-01-02T11:45:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-02T11:45:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Tom ve Jerry Sihirli Yüzük",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Tom ve Jerry Şov",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T13:30:00+00:00"
+    },
+    {
+     "title": "Gumball'ın Muhteşem Tuhaf Dünyası",
+     "start": "2027-01-02T13:30:00+00:00",
+     "stop": "2027-01-02T13:45:00+00:00"
+    },
+    {
+     "title": "Sürekli Dizi",
+     "start": "2027-01-02T13:45:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Scooby-Doo!: Abracadabra-Doo",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T15:15:00+00:00"
+    },
+    {
+     "title": "Elma ve Soğan",
+     "start": "2027-01-02T15:15:00+00:00",
+     "stop": "2027-01-02T15:30:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-02T15:30:00+00:00",
+     "stop": "2027-01-02T15:45:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-02T15:45:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Tom ve Jerry:Cesaretini Topla!",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T17:30:00+00:00"
+    },
+    {
+     "title": "Gumball'ın Muhteşem Tuhaf Dünyası",
+     "start": "2027-01-02T17:30:00+00:00",
+     "stop": "2027-01-02T17:45:00+00:00"
+    },
+    {
+     "title": "Gumball'un Muhteşem Dünyası",
+     "start": "2027-01-02T17:45:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T18:15:00+00:00"
+    },
+    {
+     "title": "Tom ve Jerry Şov",
+     "start": "2027-01-02T18:15:00+00:00",
+     "stop": "2027-01-02T18:30:00+00:00"
+    },
+    {
+     "title": "Minik Kahramanlar...",
+     "start": "2027-01-02T18:30:00+00:00",
+     "stop": "2027-01-02T18:45:00+00:00"
+    },
+    {
+     "title": "Kafadar Ayılar",
+     "start": "2027-01-02T18:45:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Scooby-Doo! ve Cadı Okulu",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T20:30:00+00:00"
+    },
+    {
+     "title": "Tom ve Jerry: Casusluk Görevi",
+     "start": "2027-01-02T20:30:00+00:00",
+     "stop": "2027-01-02T21:45:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -6417,6 +6892,36 @@
      "title": "Simone",
      "start": "2027-01-02T02:10:00+00:00",
      "stop": "2027-01-02T02:20:00+00:00"
+    },
+    {
+     "title": "C'erano Una Volta...gli Oggetti",
+     "start": "2027-01-02T02:50:00+00:00",
+     "stop": "2027-01-02T03:00:00+00:00"
+    },
+    {
+     "title": "C'erano Una Volta...gli Oggetti",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T03:10:00+00:00"
+    },
+    {
+     "title": "C'erano Una Volta...gli Oggetti",
+     "start": "2027-01-02T03:15:00+00:00",
+     "stop": "2027-01-02T03:25:00+00:00"
+    },
+    {
+     "title": "C'erano Una Volta...gli Oggetti",
+     "start": "2027-01-02T03:30:00+00:00",
+     "stop": "2027-01-02T03:40:00+00:00"
+    },
+    {
+     "title": "C'erano Una Volta...gli Oggetti",
+     "start": "2027-01-02T03:40:00+00:00",
+     "stop": "2027-01-02T03:50:00+00:00"
+    },
+    {
+     "title": "C'erano Una Volta...gli Oggetti",
+     "start": "2027-01-02T03:55:00+00:00",
+     "stop": "2027-01-02T04:05:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6vYWCD0.png"
@@ -6561,6 +7066,51 @@
      "title": "Karters - Helden auf vier Rädern",
      "start": "2027-01-02T05:30:00+00:00",
      "stop": "2027-01-02T05:40:00+00:00"
+    },
+    {
+     "title": "Karters - Helden auf vier Rädern",
+     "start": "2027-01-02T05:40:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T06:10:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2027-01-02T06:10:00+00:00",
+     "stop": "2027-01-02T06:25:00+00:00"
+    },
+    {
+     "title": "Dino Ranch: Die Inselentdecker",
+     "start": "2027-01-02T06:25:00+00:00",
+     "stop": "2027-01-02T06:35:00+00:00"
+    },
+    {
+     "title": "Dino Ranch: Die Inselentdecker",
+     "start": "2027-01-02T06:35:00+00:00",
+     "stop": "2027-01-02T06:45:00+00:00"
+    },
+    {
+     "title": "Tom und Jerry",
+     "start": "2027-01-02T06:45:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T07:10:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2027-01-02T07:10:00+00:00",
+     "stop": "2027-01-02T07:25:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2027-01-02T07:25:00+00:00",
+     "stop": "2027-01-02T07:35:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6vYWCD0.png"
@@ -7415,6 +7965,36 @@
      "title": "Dječak sa zlatnim hlačama",
      "start": "2027-01-02T11:30:00+00:00",
      "stop": "2027-01-02T13:05:00+00:00"
+    },
+    {
+     "title": "1864 - Ljubav i izdaja u doba rata",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T15:30:00+00:00"
+    },
+    {
+     "title": "1864 - Ljubav i izdaja u doba rata",
+     "start": "2027-01-02T15:30:00+00:00",
+     "stop": "2027-01-02T16:30:00+00:00"
+    },
+    {
+     "title": "1864 - Ljubav i izdaja u doba rata",
+     "start": "2027-01-02T16:30:00+00:00",
+     "stop": "2027-01-02T17:30:00+00:00"
+    },
+    {
+     "title": "Sevdah za Karima",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T20:40:00+00:00"
+    },
+    {
+     "title": "Kralj New Yorka",
+     "start": "2027-01-02T20:40:00+00:00",
+     "stop": "2027-01-02T22:20:00+00:00"
+    },
+    {
+     "title": "Mama Roma",
+     "start": "2027-01-02T22:20:00+00:00",
+     "stop": "2027-01-02T23:10:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/brnGBxu.png"
@@ -7947,6 +8527,31 @@
      "title": "2012",
      "start": "2027-01-02T10:20:00+00:00",
      "stop": "2027-01-02T12:55:00+00:00"
+    },
+    {
+     "title": "Interstellar",
+     "start": "2027-01-02T12:55:00+00:00",
+     "stop": "2027-01-02T15:40:00+00:00"
+    },
+    {
+     "title": "Pripravnici",
+     "start": "2027-01-02T15:40:00+00:00",
+     "stop": "2027-01-02T17:40:00+00:00"
+    },
+    {
+     "title": "Čovjek iz Rima",
+     "start": "2027-01-02T17:40:00+00:00",
+     "stop": "2027-01-02T19:30:00+00:00"
+    },
+    {
+     "title": "Vukovi",
+     "start": "2027-01-02T19:30:00+00:00",
+     "stop": "2027-01-02T21:10:00+00:00"
+    },
+    {
+     "title": "Dva tužitelja",
+     "start": "2027-01-02T21:10:00+00:00",
+     "stop": "2027-01-02T23:10:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png"
@@ -8381,6 +8986,36 @@
      "title": "Od ožujka do svibnja",
      "start": "2027-01-02T12:15:00+00:00",
      "stop": "2027-01-02T13:45:00+00:00"
+    },
+    {
+     "title": "Solo mama",
+     "start": "2027-01-02T13:45:00+00:00",
+     "stop": "2027-01-02T15:25:00+00:00"
+    },
+    {
+     "title": "Aloha",
+     "start": "2027-01-02T15:25:00+00:00",
+     "stop": "2027-01-02T17:10:00+00:00"
+    },
+    {
+     "title": "Arabellina otmica",
+     "start": "2027-01-02T17:10:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Indiana Jones: Otimači izgubljenog kovčega",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T20:55:00+00:00"
+    },
+    {
+     "title": "Mariachi",
+     "start": "2027-01-02T20:55:00+00:00",
+     "stop": "2027-01-02T22:15:00+00:00"
+    },
+    {
+     "title": "King's Man: Početak",
+     "start": "2027-01-02T22:15:00+00:00",
+     "stop": "2027-01-03T00:25:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/cZWoJWD.png"
@@ -9083,249 +9718,309 @@
    "category": "kids",
    "programmes": [
     {
-     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "title": "Süper Kediler",
      "start": "2027-01-01T23:15:00+00:00",
-     "stop": "2027-01-01T23:45:00+00:00"
+     "stop": "2027-01-01T23:30:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2027-01-01T23:30:00+00:00",
+     "stop": "2027-01-01T23:50:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2027-01-01T23:50:00+00:00",
+     "stop": "2027-01-02T00:15:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2027-01-02T00:15:00+00:00",
+     "stop": "2027-01-02T00:45:00+00:00"
     },
     {
      "title": "Robogobo",
-     "start": "2027-01-01T23:45:00+00:00",
-     "stop": "2027-01-02T00:05:00+00:00"
+     "start": "2027-01-02T00:45:00+00:00",
+     "stop": "2027-01-02T01:05:00+00:00"
     },
     {
      "title": "Robogobo",
-     "start": "2027-01-02T00:05:00+00:00",
-     "stop": "2027-01-02T00:30:00+00:00"
+     "start": "2027-01-02T01:05:00+00:00",
+     "stop": "2027-01-02T01:30:00+00:00"
     },
     {
      "title": "Robogobo",
-     "start": "2027-01-02T00:30:00+00:00",
-     "stop": "2027-01-02T00:55:00+00:00"
-    },
-    {
-     "title": "Bluey",
-     "start": "2027-01-02T01:00:00+00:00",
-     "stop": "2027-01-02T01:10:00+00:00"
-    },
-    {
-     "title": "Bluey",
-     "start": "2027-01-02T01:25:00+00:00",
-     "stop": "2027-01-02T01:35:00+00:00"
-    },
-    {
-     "title": "Bluey",
-     "start": "2027-01-02T01:45:00+00:00",
+     "start": "2027-01-02T01:30:00+00:00",
      "stop": "2027-01-02T01:55:00+00:00"
     },
     {
      "title": "Bluey",
-     "start": "2027-01-02T02:00:00+00:00",
-     "stop": "2027-01-02T02:10:00+00:00"
-    },
-    {
-     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
      "start": "2027-01-02T02:10:00+00:00",
-     "stop": "2027-01-02T02:35:00+00:00"
-    },
-    {
-     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
-     "start": "2027-01-02T02:35:00+00:00",
-     "stop": "2027-01-02T03:00:00+00:00"
-    },
-    {
-     "title": "Mickey'nin Kulüp Evi+",
-     "start": "2027-01-02T03:00:00+00:00",
-     "stop": "2027-01-02T03:25:00+00:00"
-    },
-    {
-     "title": "Prenses Sofia: Sihirli Arkadaşlar",
-     "start": "2027-01-02T03:25:00+00:00",
-     "stop": "2027-01-02T03:50:00+00:00"
-    },
-    {
-     "title": "Süper Kediler",
-     "start": "2027-01-02T03:50:00+00:00",
-     "stop": "2027-01-02T04:15:00+00:00"
+     "stop": "2027-01-02T02:20:00+00:00"
     },
     {
      "title": "Bluey",
-     "start": "2027-01-02T04:15:00+00:00",
+     "start": "2027-01-02T02:30:00+00:00",
+     "stop": "2027-01-02T02:40:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-02T02:45:00+00:00",
+     "stop": "2027-01-02T02:55:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-02T03:00:00+00:00",
+     "stop": "2027-01-02T03:10:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2027-01-02T03:10:00+00:00",
+     "stop": "2027-01-02T03:35:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2027-01-02T03:35:00+00:00",
+     "stop": "2027-01-02T04:00:00+00:00"
+    },
+    {
+     "title": "Mickey'nin Kulüp Evi+",
+     "start": "2027-01-02T04:00:00+00:00",
      "stop": "2027-01-02T04:25:00+00:00"
     },
     {
-     "title": "Bluey",
-     "start": "2027-01-02T04:30:00+00:00",
-     "stop": "2027-01-02T04:40:00+00:00"
-    },
-    {
-     "title": "Bluey",
-     "start": "2027-01-02T04:45:00+00:00",
-     "stop": "2027-01-02T04:55:00+00:00"
-    },
-    {
-     "title": "Bluey",
-     "start": "2027-01-02T05:00:00+00:00",
-     "stop": "2027-01-02T05:10:00+00:00"
-    },
-    {
-     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
-     "start": "2027-01-02T05:10:00+00:00",
-     "stop": "2027-01-02T05:35:00+00:00"
-    },
-    {
      "title": "Prenses Sofia: Sihirli Arkadaşlar",
-     "start": "2027-01-02T05:35:00+00:00",
-     "stop": "2027-01-02T06:00:00+00:00"
-    },
-    {
-     "title": "Mickey'nin Kulüp Evi+",
-     "start": "2027-01-02T06:00:00+00:00",
-     "stop": "2027-01-02T06:25:00+00:00"
-    },
-    {
-     "title": "Mickey'nin Kulüp Evi+",
-     "start": "2027-01-02T06:25:00+00:00",
-     "stop": "2027-01-02T06:50:00+00:00"
-    },
-    {
-     "title": "Bluey",
-     "start": "2027-01-02T06:55:00+00:00",
-     "stop": "2027-01-02T07:05:00+00:00"
-    },
-    {
-     "title": "Bluey",
-     "start": "2027-01-02T07:10:00+00:00",
-     "stop": "2027-01-02T07:20:00+00:00"
-    },
-    {
-     "title": "Bluey",
-     "start": "2027-01-02T07:30:00+00:00",
-     "stop": "2027-01-02T07:40:00+00:00"
-    },
-    {
-     "title": "Prenses Sofia: Sihirli Arkadaşlar",
-     "start": "2027-01-02T07:45:00+00:00",
-     "stop": "2027-01-02T08:10:00+00:00"
+     "start": "2027-01-02T04:25:00+00:00",
+     "stop": "2027-01-02T04:50:00+00:00"
     },
     {
      "title": "Süper Kediler",
-     "start": "2027-01-02T08:10:00+00:00",
-     "stop": "2027-01-02T08:35:00+00:00"
-    },
-    {
-     "title": "Patinşaat",
-     "start": "2027-01-02T08:35:00+00:00",
-     "stop": "2027-01-02T09:00:00+00:00"
-    },
-    {
-     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
-     "start": "2027-01-02T09:00:00+00:00",
-     "stop": "2027-01-02T09:25:00+00:00"
+     "start": "2027-01-02T04:50:00+00:00",
+     "stop": "2027-01-02T05:15:00+00:00"
     },
     {
      "title": "Bluey",
-     "start": "2027-01-02T09:25:00+00:00",
-     "stop": "2027-01-02T09:35:00+00:00"
+     "start": "2027-01-02T05:15:00+00:00",
+     "stop": "2027-01-02T05:25:00+00:00"
     },
     {
      "title": "Bluey",
-     "start": "2027-01-02T09:40:00+00:00",
-     "stop": "2027-01-02T09:50:00+00:00"
+     "start": "2027-01-02T05:30:00+00:00",
+     "stop": "2027-01-02T05:40:00+00:00"
     },
     {
      "title": "Bluey",
-     "start": "2027-01-02T09:55:00+00:00",
-     "stop": "2027-01-02T10:05:00+00:00"
+     "start": "2027-01-02T05:45:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
     },
     {
      "title": "Bluey",
-     "start": "2027-01-02T10:10:00+00:00",
-     "stop": "2027-01-02T10:20:00+00:00"
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T06:10:00+00:00"
     },
     {
      "title": "Mickey'nin Kulüp Evi+",
+     "start": "2027-01-02T06:10:00+00:00",
+     "stop": "2027-01-02T06:35:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2027-01-02T06:35:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "Prenses Sofia: Sihirli Arkadaşlar",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T07:25:00+00:00"
+    },
+    {
+     "title": "Mickey'nin Kulüp Evi+",
+     "start": "2027-01-02T07:25:00+00:00",
+     "stop": "2027-01-02T07:50:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-02T07:50:00+00:00",
+     "stop": "2027-01-02T08:00:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-02T08:05:00+00:00",
+     "stop": "2027-01-02T08:20:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-02T08:20:00+00:00",
+     "stop": "2027-01-02T08:30:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-02T08:35:00+00:00",
+     "stop": "2027-01-02T08:45:00+00:00"
+    },
+    {
+     "title": "Prenses Sofia: Sihirli Arkadaşlar",
+     "start": "2027-01-02T08:45:00+00:00",
+     "stop": "2027-01-02T09:10:00+00:00"
+    },
+    {
+     "title": "Süper Kediler",
+     "start": "2027-01-02T09:10:00+00:00",
+     "stop": "2027-01-02T09:35:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2027-01-02T09:35:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Marvel Iron Man ve Muhteşem Arkadaşları",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T10:25:00+00:00"
+    },
+    {
+     "title": "Robogobo",
      "start": "2027-01-02T10:25:00+00:00",
      "stop": "2027-01-02T10:50:00+00:00"
     },
     {
-     "title": "Süper Kediler",
+     "title": "Robogobo",
      "start": "2027-01-02T10:50:00+00:00",
      "stop": "2027-01-02T11:15:00+00:00"
     },
     {
-     "title": "Prenses Sofia: Sihirli Arkadaşlar",
+     "title": "Robogobo",
      "start": "2027-01-02T11:15:00+00:00",
-     "stop": "2027-01-02T11:40:00+00:00"
+     "stop": "2027-01-02T11:25:00+00:00"
     },
     {
-     "title": "Marvel Iron Man ve Muhteşem Arkadaşları",
-     "start": "2027-01-02T11:40:00+00:00",
+     "title": "Mickey'nin Kulüp Evi+",
+     "start": "2027-01-02T11:25:00+00:00",
+     "stop": "2027-01-02T11:50:00+00:00"
+    },
+    {
+     "title": "Disney Jr. Ariel Küçük Deniz Kızı",
+     "start": "2027-01-02T11:50:00+00:00",
      "stop": "2027-01-02T12:05:00+00:00"
     },
     {
-     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "title": "Disney Jr. Ariel Küçük Deniz Kızı",
      "start": "2027-01-02T12:05:00+00:00",
-     "stop": "2027-01-02T12:30:00+00:00"
-    },
-    {
-     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
-     "start": "2027-01-02T12:30:00+00:00",
-     "stop": "2027-01-02T12:45:00+00:00"
-    },
-    {
-     "title": "Bluey",
-     "start": "2027-01-02T12:45:00+00:00",
-     "stop": "2027-01-02T12:55:00+00:00"
-    },
-    {
-     "title": "Bluey",
-     "start": "2027-01-02T13:00:00+00:00",
-     "stop": "2027-01-02T13:10:00+00:00"
-    },
-    {
-     "title": "Bluey",
-     "start": "2027-01-02T13:15:00+00:00",
-     "stop": "2027-01-02T13:25:00+00:00"
-    },
-    {
-     "title": "Bluey",
-     "start": "2027-01-02T13:30:00+00:00",
-     "stop": "2027-01-02T13:40:00+00:00"
-    },
-    {
-     "title": "Mickey'nin Kulüp Evi+",
-     "start": "2027-01-02T13:40:00+00:00",
-     "stop": "2027-01-02T14:05:00+00:00"
-    },
-    {
-     "title": "Mickey'nin Kulüp Evi+",
-     "start": "2027-01-02T14:05:00+00:00",
-     "stop": "2027-01-02T14:30:00+00:00"
+     "stop": "2027-01-02T12:15:00+00:00"
     },
     {
      "title": "Prenses Sofia: Sihirli Arkadaşlar",
-     "start": "2027-01-02T14:30:00+00:00",
-     "stop": "2027-01-02T14:55:00+00:00"
+     "start": "2027-01-02T12:15:00+00:00",
+     "stop": "2027-01-02T12:40:00+00:00"
+    },
+    {
+     "title": "Prenses Sofia: Sihirli Arkadaşlar",
+     "start": "2027-01-02T12:40:00+00:00",
+     "stop": "2027-01-02T13:05:00+00:00"
+    },
+    {
+     "title": "Mickey Fare'nin Kulüp Evi",
+     "start": "2027-01-02T13:05:00+00:00",
+     "stop": "2027-01-02T13:45:00+00:00"
     },
     {
      "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
-     "start": "2027-01-02T14:55:00+00:00",
-     "stop": "2027-01-02T15:20:00+00:00"
+     "start": "2027-01-02T13:45:00+00:00",
+     "stop": "2027-01-02T14:10:00+00:00"
     },
     {
      "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
-     "start": "2027-01-02T15:20:00+00:00",
-     "stop": "2027-01-02T15:35:00+00:00"
+     "start": "2027-01-02T14:10:00+00:00",
+     "stop": "2027-01-02T14:35:00+00:00"
     },
     {
-     "title": "Süper Kediler",
-     "start": "2027-01-02T15:35:00+00:00",
-     "stop": "2027-01-02T16:00:00+00:00"
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2027-01-02T14:35:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T15:30:00+00:00"
+    },
+    {
+     "title": "Prenses Sofia: Sihirli Arkadaşlar",
+     "start": "2027-01-02T15:30:00+00:00",
+     "stop": "2027-01-02T15:55:00+00:00"
+    },
+    {
+     "title": "Prenses Sofia: Sihirli Arkadaşlar",
+     "start": "2027-01-02T15:55:00+00:00",
+     "stop": "2027-01-02T16:20:00+00:00"
     },
     {
      "title": "Mickey'nin Kulüp Evi+",
-     "start": "2027-01-02T16:00:00+00:00",
-     "stop": "2027-01-02T16:25:00+00:00"
+     "start": "2027-01-02T16:20:00+00:00",
+     "stop": "2027-01-02T16:45:00+00:00"
+    },
+    {
+     "title": "Mickey'nin Kulüp Evi+",
+     "start": "2027-01-02T16:45:00+00:00",
+     "stop": "2027-01-02T17:10:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-02T17:10:00+00:00",
+     "stop": "2027-01-02T17:20:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-02T17:25:00+00:00",
+     "stop": "2027-01-02T17:35:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-02T17:40:00+00:00",
+     "stop": "2027-01-02T17:55:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-02T17:55:00+00:00",
+     "stop": "2027-01-02T18:05:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-02T18:10:00+00:00",
+     "stop": "2027-01-02T18:25:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2027-01-02T18:25:00+00:00",
+     "stop": "2027-01-02T18:50:00+00:00"
+    },
+    {
+     "title": "Prenses Sofia: Sihirli Arkadaşlar",
+     "start": "2027-01-02T18:50:00+00:00",
+     "stop": "2027-01-02T19:15:00+00:00"
+    },
+    {
+     "title": "Süper Kediler",
+     "start": "2027-01-02T19:15:00+00:00",
+     "stop": "2027-01-02T19:40:00+00:00"
+    },
+    {
+     "title": "Süper Kediler",
+     "start": "2027-01-02T19:40:00+00:00",
+     "stop": "2027-01-02T20:05:00+00:00"
+    },
+    {
+     "title": "Patinşaat",
+     "start": "2027-01-02T20:05:00+00:00",
+     "stop": "2027-01-02T20:30:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-02T20:30:00+00:00",
+     "stop": "2027-01-02T20:40:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-02T20:45:00+00:00",
+     "stop": "2027-01-02T20:55:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/330px-2022_Disney_Channel_logo.svg.png"
@@ -13188,9 +13883,69 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "Uzak Çığlık",
-     "start": "2027-01-02T22:00:00+00:00",
-     "stop": "2027-01-02T23:35:00+00:00"
+     "title": "Sanal Ölüm",
+     "start": "2027-01-02T00:50:00+00:00",
+     "stop": "2027-01-02T02:15:00+00:00"
+    },
+    {
+     "title": "Tabana Kuvvet",
+     "start": "2027-01-02T02:15:00+00:00",
+     "stop": "2027-01-02T04:10:00+00:00"
+    },
+    {
+     "title": "Sarı Kuşlar",
+     "start": "2027-01-02T04:10:00+00:00",
+     "stop": "2027-01-02T05:40:00+00:00"
+    },
+    {
+     "title": "Ormana Hoşgeldin",
+     "start": "2027-01-02T05:40:00+00:00",
+     "stop": "2027-01-02T07:15:00+00:00"
+    },
+    {
+     "title": "Yeniden",
+     "start": "2027-01-02T07:15:00+00:00",
+     "stop": "2027-01-02T08:45:00+00:00"
+    },
+    {
+     "title": "Panama",
+     "start": "2027-01-02T08:45:00+00:00",
+     "stop": "2027-01-02T10:15:00+00:00"
+    },
+    {
+     "title": "Kaybolan",
+     "start": "2027-01-02T10:15:00+00:00",
+     "stop": "2027-01-02T12:15:00+00:00"
+    },
+    {
+     "title": "Brooklyn Silahları",
+     "start": "2027-01-02T12:15:00+00:00",
+     "stop": "2027-01-02T13:45:00+00:00"
+    },
+    {
+     "title": "Kör Topraklar",
+     "start": "2027-01-02T13:45:00+00:00",
+     "stop": "2027-01-02T15:25:00+00:00"
+    },
+    {
+     "title": "Kayıp 10 Dakika",
+     "start": "2027-01-02T15:25:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Ölü Kız",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T18:30:00+00:00"
+    },
+    {
+     "title": "Soldato",
+     "start": "2027-01-02T18:30:00+00:00",
+     "stop": "2027-01-02T20:30:00+00:00"
+    },
+    {
+     "title": "Öldür.com",
+     "start": "2027-01-02T20:30:00+00:00",
+     "stop": "2027-01-02T22:10:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/VyaslIY.png"
@@ -13521,6 +14276,31 @@
      "title": "Slava",
      "start": "2027-01-02T12:10:00+00:00",
      "stop": "2027-01-02T13:55:00+00:00"
+    },
+    {
+     "title": "Otac",
+     "start": "2027-01-02T13:55:00+00:00",
+     "stop": "2027-01-02T15:30:00+00:00"
+    },
+    {
+     "title": "Ponovo pisati",
+     "start": "2027-01-02T15:30:00+00:00",
+     "stop": "2027-01-02T17:15:00+00:00"
+    },
+    {
+     "title": "Bože, jesi li tu? Ja sam, Margaret",
+     "start": "2027-01-02T17:15:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Povratnik",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T21:30:00+00:00"
+    },
+    {
+     "title": "Sjevernjak",
+     "start": "2027-01-02T21:30:00+00:00",
+     "stop": "2027-01-02T23:45:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/RydfsE9.png"
@@ -15773,6 +16553,46 @@
      "title": "Audreyna djeca",
      "start": "2027-01-02T11:11:00+00:00",
      "stop": "2027-01-02T13:03:00+00:00"
+    },
+    {
+     "title": "Polarna ljubav",
+     "start": "2027-01-02T13:03:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "Pingvini s Madagaskara: Božićna pustolovina",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T14:41:00+00:00"
+    },
+    {
+     "title": "Spider-Man: Novi svijet",
+     "start": "2027-01-02T14:41:00+00:00",
+     "stop": "2027-01-02T16:36:00+00:00"
+    },
+    {
+     "title": "Barbie",
+     "start": "2027-01-02T16:36:00+00:00",
+     "stop": "2027-01-02T18:30:00+00:00"
+    },
+    {
+     "title": "Harry Potter i kamen mudraca",
+     "start": "2027-01-02T18:30:00+00:00",
+     "stop": "2027-01-02T19:30:00+00:00"
+    },
+    {
+     "title": "Harry Potter i kamen mudraca",
+     "start": "2027-01-02T19:30:00+00:00",
+     "stop": "2027-01-02T20:32:00+00:00"
+    },
+    {
+     "title": "Tvoje čudovište",
+     "start": "2027-01-02T20:32:00+00:00",
+     "stop": "2027-01-02T22:12:00+00:00"
+    },
+    {
+     "title": "Moja greška: London",
+     "start": "2027-01-02T22:12:00+00:00",
+     "stop": "2027-01-03T00:08:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png"
@@ -16173,6 +16993,66 @@
      "title": "Druga sestra Bennet",
      "start": "2027-01-02T13:03:00+00:00",
      "stop": "2027-01-02T13:32:00+00:00"
+    },
+    {
+     "title": "Druga sestra Bennet",
+     "start": "2027-01-02T13:32:00+00:00",
+     "stop": "2027-01-02T14:02:00+00:00"
+    },
+    {
+     "title": "Druga sestra Bennet",
+     "start": "2027-01-02T14:02:00+00:00",
+     "stop": "2027-01-02T14:31:00+00:00"
+    },
+    {
+     "title": "Druga sestra Bennet",
+     "start": "2027-01-02T14:31:00+00:00",
+     "stop": "2027-01-02T15:01:00+00:00"
+    },
+    {
+     "title": "Druga sestra Bennet",
+     "start": "2027-01-02T15:01:00+00:00",
+     "stop": "2027-01-02T15:28:00+00:00"
+    },
+    {
+     "title": "Druga sestra Bennet",
+     "start": "2027-01-02T15:28:00+00:00",
+     "stop": "2027-01-02T15:55:00+00:00"
+    },
+    {
+     "title": "Druga sestra Bennet",
+     "start": "2027-01-02T15:55:00+00:00",
+     "stop": "2027-01-02T16:30:00+00:00"
+    },
+    {
+     "title": "Plavi Mjesec",
+     "start": "2027-01-02T16:30:00+00:00",
+     "stop": "2027-01-02T18:10:00+00:00"
+    },
+    {
+     "title": "Scott Pilgrim protiv svijeta",
+     "start": "2027-01-02T18:10:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Euforija",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T20:59:00+00:00"
+    },
+    {
+     "title": "Euforija",
+     "start": "2027-01-02T20:59:00+00:00",
+     "stop": "2027-01-02T21:54:00+00:00"
+    },
+    {
+     "title": "Euforija",
+     "start": "2027-01-02T21:54:00+00:00",
+     "stop": "2027-01-02T22:53:00+00:00"
+    },
+    {
+     "title": "Euforija",
+     "start": "2027-01-02T22:53:00+00:00",
+     "stop": "2027-01-02T23:53:00+00:00"
     }
    ],
    "logo": "https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202"
@@ -17222,6 +18102,41 @@
      "title": "Fokus",
      "start": "2027-01-02T10:15:00+00:00",
      "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Vitez tame",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "Obitelj Miller",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T16:20:00+00:00"
+    },
+    {
+     "title": "Nova božićna priča",
+     "start": "2027-01-02T16:20:00+00:00",
+     "stop": "2027-01-02T17:30:00+00:00"
+    },
+    {
+     "title": "Madagaskar",
+     "start": "2027-01-02T17:30:00+00:00",
+     "stop": "2027-01-02T19:02:00+00:00"
+    },
+    {
+     "title": "Gospođa Harris ide u Pariz",
+     "start": "2027-01-02T19:02:00+00:00",
+     "stop": "2027-01-02T20:55:00+00:00"
+    },
+    {
+     "title": "Kraj Hrastove ulice",
+     "start": "2027-01-02T20:55:00+00:00",
+     "stop": "2027-01-02T22:32:00+00:00"
+    },
+    {
+     "title": "Klaun u kukuruzištu",
+     "start": "2027-01-02T22:32:00+00:00",
+     "stop": "2027-01-03T00:06:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png"
@@ -18976,48 +19891,58 @@
    "programmes": [
     {
      "title": "Gelinim Mutfakta",
-     "start": "2027-01-02T01:00:00+00:00",
+     "start": "2027-01-02T00:30:00+00:00",
+     "stop": "2027-01-02T02:30:00+00:00"
+    },
+    {
+     "title": "Üç Kız Kardeş",
+     "start": "2027-01-02T02:30:00+00:00",
      "stop": "2027-01-02T04:00:00+00:00"
     },
     {
-     "title": "Susuz Yaz",
+     "title": "Küçük Ağa",
      "start": "2027-01-02T04:00:00+00:00",
-     "stop": "2027-01-02T06:00:00+00:00"
+     "stop": "2027-01-02T05:30:00+00:00"
     },
     {
-     "title": "Neler Oluyor Hayatta?",
-     "start": "2027-01-02T06:00:00+00:00",
-     "stop": "2027-01-02T08:00:00+00:00"
+     "title": "Konuştukça",
+     "start": "2027-01-02T05:30:00+00:00",
+     "stop": "2027-01-02T06:45:00+00:00"
     },
     {
-     "title": "Yaprak Dökümü",
-     "start": "2027-01-02T08:00:00+00:00",
-     "stop": "2027-01-02T10:45:00+00:00"
+     "title": "Magazin D Cumartesi",
+     "start": "2027-01-02T06:45:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
     },
     {
-     "title": "Gelinim Mutfakta",
-     "start": "2027-01-02T10:45:00+00:00",
-     "stop": "2027-01-02T13:45:00+00:00"
+     "title": "Arda'nın Mutfağı",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T11:00:00+00:00"
     },
     {
      "title": "Susuz Yaz",
-     "start": "2027-01-02T13:45:00+00:00",
+     "start": "2027-01-02T11:00:00+00:00",
+     "stop": "2027-01-02T13:30:00+00:00"
+    },
+    {
+     "title": "Karakuyu",
+     "start": "2027-01-02T13:30:00+00:00",
      "stop": "2027-01-02T16:00:00+00:00"
     },
     {
-     "title": "Kanal D Ana Haber",
+     "title": "Kanal D Haber Hafta Sonu",
      "start": "2027-01-02T16:00:00+00:00",
      "stop": "2027-01-02T17:00:00+00:00"
     },
     {
-     "title": "Susuz Yaz",
+     "title": "Güller Ve Günahlar",
      "start": "2027-01-02T17:00:00+00:00",
      "stop": "2027-01-02T20:15:00+00:00"
     },
     {
-     "title": "Susuz Yaz",
+     "title": "Venom: Zehirli Öfke 2",
      "start": "2027-01-02T20:15:00+00:00",
-     "stop": "2027-01-02T23:00:00+00:00"
+     "stop": "2027-01-02T22:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/15ILp0P.png"
@@ -19961,6 +20886,66 @@
      "title": "Tuiga",
      "start": "2027-01-02T05:00:00+00:00",
      "stop": "2027-01-02T05:10:00+00:00"
+    },
+    {
+     "title": "Tuiga",
+     "start": "2027-01-02T05:10:00+00:00",
+     "stop": "2027-01-02T05:20:00+00:00"
+    },
+    {
+     "title": "Tuiga",
+     "start": "2027-01-02T05:20:00+00:00",
+     "stop": "2027-01-02T05:30:00+00:00"
+    },
+    {
+     "title": "Tuiga",
+     "start": "2027-01-02T05:30:00+00:00",
+     "stop": "2027-01-02T05:40:00+00:00"
+    },
+    {
+     "title": "Tuiga",
+     "start": "2027-01-02T05:40:00+00:00",
+     "stop": "2027-01-02T05:50:00+00:00"
+    },
+    {
+     "title": "Tuiga",
+     "start": "2027-01-02T05:50:00+00:00",
+     "stop": "2027-01-02T06:00:00+00:00"
+    },
+    {
+     "title": "Tuiga",
+     "start": "2027-01-02T06:00:00+00:00",
+     "stop": "2027-01-02T06:10:00+00:00"
+    },
+    {
+     "title": "Tuiga",
+     "start": "2027-01-02T06:10:00+00:00",
+     "stop": "2027-01-02T06:20:00+00:00"
+    },
+    {
+     "title": "Tuiga",
+     "start": "2027-01-02T06:20:00+00:00",
+     "stop": "2027-01-02T06:30:00+00:00"
+    },
+    {
+     "title": "Tuiga",
+     "start": "2027-01-02T06:30:00+00:00",
+     "stop": "2027-01-02T06:40:00+00:00"
+    },
+    {
+     "title": "Tuiga",
+     "start": "2027-01-02T06:40:00+00:00",
+     "stop": "2027-01-02T06:50:00+00:00"
+    },
+    {
+     "title": "Tuiga",
+     "start": "2027-01-02T06:50:00+00:00",
+     "stop": "2027-01-02T07:00:00+00:00"
+    },
+    {
+     "title": "CAPTAIN PENGU SERIES",
+     "start": "2027-01-02T07:00:00+00:00",
+     "stop": "2027-01-02T07:15:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/TzOKMMy.png"
@@ -23531,6 +24516,91 @@
      "title": "HexVets & die magischen Tiere",
      "start": "2027-01-02T08:05:00+00:00",
      "stop": "2027-01-02T08:30:00+00:00"
+    },
+    {
+     "title": "Blues Clues und Du",
+     "start": "2027-01-02T08:30:00+00:00",
+     "stop": "2027-01-02T08:50:00+00:00"
+    },
+    {
+     "title": "Barbapapa und Familie",
+     "start": "2027-01-02T08:50:00+00:00",
+     "stop": "2027-01-02T09:15:00+00:00"
+    },
+    {
+     "title": "Barbapapa und Familie",
+     "start": "2027-01-02T09:15:00+00:00",
+     "stop": "2027-01-02T09:40:00+00:00"
+    },
+    {
+     "title": "Barbapapa und Familie",
+     "start": "2027-01-02T09:40:00+00:00",
+     "stop": "2027-01-02T10:00:00+00:00"
+    },
+    {
+     "title": "Tim Rex im All",
+     "start": "2027-01-02T10:00:00+00:00",
+     "stop": "2027-01-02T10:25:00+00:00"
+    },
+    {
+     "title": "Tim Rex im All",
+     "start": "2027-01-02T10:25:00+00:00",
+     "stop": "2027-01-02T10:35:00+00:00"
+    },
+    {
+     "title": "Tim Rex im All",
+     "start": "2027-01-02T10:35:00+00:00",
+     "stop": "2027-01-02T10:45:00+00:00"
+    },
+    {
+     "title": "Rubble & Crew",
+     "start": "2027-01-02T10:45:00+00:00",
+     "stop": "2027-01-02T11:05:00+00:00"
+    },
+    {
+     "title": "Rubble & Crew",
+     "start": "2027-01-02T11:05:00+00:00",
+     "stop": "2027-01-02T11:30:00+00:00"
+    },
+    {
+     "title": "Paw Patrol: Helfer auf vier Pfoten",
+     "start": "2027-01-02T11:30:00+00:00",
+     "stop": "2027-01-02T11:55:00+00:00"
+    },
+    {
+     "title": "Paw Patrol: Helfer auf vier Pfoten",
+     "start": "2027-01-02T11:55:00+00:00",
+     "stop": "2027-01-02T12:15:00+00:00"
+    },
+    {
+     "title": "Barbapapa und Familie",
+     "start": "2027-01-02T12:15:00+00:00",
+     "stop": "2027-01-02T12:40:00+00:00"
+    },
+    {
+     "title": "Barbapapa und Familie",
+     "start": "2027-01-02T12:40:00+00:00",
+     "stop": "2027-01-02T13:05:00+00:00"
+    },
+    {
+     "title": "Barbapapa und Familie",
+     "start": "2027-01-02T13:05:00+00:00",
+     "stop": "2027-01-02T13:25:00+00:00"
+    },
+    {
+     "title": "Santiago auf hoher See",
+     "start": "2027-01-02T13:25:00+00:00",
+     "stop": "2027-01-02T13:50:00+00:00"
+    },
+    {
+     "title": "Santiago auf hoher See",
+     "start": "2027-01-02T13:50:00+00:00",
+     "stop": "2027-01-02T14:15:00+00:00"
+    },
+    {
+     "title": "Blues Clues und Du",
+     "start": "2027-01-02T14:15:00+00:00",
+     "stop": "2027-01-02T14:35:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png"
@@ -23745,6 +24815,36 @@
      "title": "PAW Patrol",
      "start": "2027-01-02T14:30:00+00:00",
      "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Rocky's Cat-astrophe",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "PAW Patrol",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T16:30:00+00:00"
+    },
+    {
+     "title": "PAW Patrol",
+     "start": "2027-01-02T16:30:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Paw Patrol",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T17:30:00+00:00"
+    },
+    {
+     "title": "PAW Patrol",
+     "start": "2027-01-02T17:30:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "Gabby's Dollhouse",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T18:30:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png"
@@ -26444,6 +27544,36 @@
      "title": "Maratonci trče počasni krug",
      "start": "2027-01-02T11:30:00+00:00",
      "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Varljivo ljeto '68",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T14:45:00+00:00"
+    },
+    {
+     "title": "Beogradski fantom",
+     "start": "2027-01-02T14:45:00+00:00",
+     "stop": "2027-01-02T17:00:00+00:00"
+    },
+    {
+     "title": "Lude godine",
+     "start": "2027-01-02T17:00:00+00:00",
+     "stop": "2027-01-02T18:30:00+00:00"
+    },
+    {
+     "title": "Došlo doba da se ljubav proba",
+     "start": "2027-01-02T18:30:00+00:00",
+     "stop": "2027-01-02T20:15:00+00:00"
+    },
+    {
+     "title": "Ljubi, ljubi, al glavu ne gubi",
+     "start": "2027-01-02T20:15:00+00:00",
+     "stop": "2027-01-02T21:45:00+00:00"
+    },
+    {
+     "title": "Idi mi, dođi mi",
+     "start": "2027-01-02T21:45:00+00:00",
+     "stop": "2027-01-02T23:30:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/i6Il48Y.png"
@@ -26483,6 +27613,36 @@
      "title": "Policajac s Beverly Hillsa 2",
      "start": "2027-01-02T10:00:00+00:00",
      "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Božić u osamdesetima",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Gremlini",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Povratak u budućnost",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "San za životom J. M. Barrieja",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Meksikanac",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "Povratak u budućnost II",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-03T00:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/QQvLaqf.png"
@@ -26522,6 +27682,36 @@
      "title": "Otmica",
      "start": "2027-01-02T10:00:00+00:00",
      "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Čudan cirkus",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Rozeta",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "Probudi se i umri",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "Zombi Holokaust",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "I to je život",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "Hana",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-03T00:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/bhSrZiK.png"
@@ -32209,17 +33399,67 @@
     {
      "title": "Na putu do zvijezda",
      "start": "2027-01-02T05:25:00+00:00",
-     "stop": "2027-01-02T07:20:00+00:00"
+     "stop": "2027-01-02T07:15:00+00:00"
     },
     {
      "title": "Vjenčanje mog najboljeg prijatelja",
-     "start": "2027-01-02T07:20:00+00:00",
+     "start": "2027-01-02T07:15:00+00:00",
+     "stop": "2027-01-02T09:05:00+00:00"
+    },
+    {
+     "title": "Bijes pod kontrolom",
+     "start": "2027-01-02T09:05:00+00:00",
      "stop": "2027-01-02T09:25:00+00:00"
     },
     {
      "title": "Bridget Jones: Na rubu pameti",
      "start": "2027-01-02T09:25:00+00:00",
-     "stop": "2027-01-02T11:35:00+00:00"
+     "stop": "2027-01-02T11:15:00+00:00"
+    },
+    {
+     "title": "Bijes pod kontrolom",
+     "start": "2027-01-02T11:15:00+00:00",
+     "stop": "2027-01-02T11:40:00+00:00"
+    },
+    {
+     "title": "Čudesni Spajdermen",
+     "start": "2027-01-02T11:40:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Bijes pod kontrolom",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T14:20:00+00:00"
+    },
+    {
+     "title": "Potraga za srećom",
+     "start": "2027-01-02T14:20:00+00:00",
+     "stop": "2027-01-02T16:20:00+00:00"
+    },
+    {
+     "title": "Bijes pod kontrolom",
+     "start": "2027-01-02T16:20:00+00:00",
+     "stop": "2027-01-02T16:45:00+00:00"
+    },
+    {
+     "title": "Bridget Jones: Luda za njim",
+     "start": "2027-01-02T16:45:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "Spider-Man: Daleko od kuće",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T21:15:00+00:00"
+    },
+    {
+     "title": "Ferrari: Utrka do besmrtnosti",
+     "start": "2027-01-02T21:15:00+00:00",
+     "stop": "2027-01-02T22:50:00+00:00"
+    },
+    {
+     "title": "Pokajničko putovanje",
+     "start": "2027-01-02T22:50:00+00:00",
+     "stop": "2027-01-03T00:25:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/STAR_Movies_logo.svg/960px-STAR_Movies_logo.svg.png"
