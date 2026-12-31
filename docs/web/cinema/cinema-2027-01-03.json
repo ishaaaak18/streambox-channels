@@ -1,7 +1,7 @@
 {
  "date": "2027-01-03",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-31T01:31:24.270705+00:00",
+ "source_generated_at": "2026-12-31T04:31:18.886422+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -6072,6 +6072,30 @@
      "title": "Talking Business",
      "start": "2027-01-02T23:30:00+00:00",
      "stop": "2027-01-03T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/N64TBqj.png"
+  },
+  {
+   "sbx_id": "sbx_en_spacetoon",
+   "name": "Spacetoon",
+   "arabic": true,
+   "category": "anime",
+   "programmes": [
+    {
+     "title": "Monte Cristo",
+     "start": "2027-01-02T23:00:00+00:00",
+     "stop": "2027-01-02T23:30:00+00:00"
+    },
+    {
+     "title": "Sho'lat Recca",
+     "start": "2027-01-02T23:30:00+00:00",
+     "stop": "2027-01-03T00:00:00+00:00"
+    },
+    {
+     "title": "Bunny Drop",
+     "start": "2027-01-03T00:00:00+00:00",
+     "stop": "2027-01-03T00:30:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/N64TBqj.png"

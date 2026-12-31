@@ -1,7 +1,7 @@
 {
  "date": "2027-01-02",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-31T01:31:24.270705+00:00",
+ "source_generated_at": "2026-12-31T04:31:18.886422+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -3144,6 +3144,76 @@
      "title": "We Bare Bears",
      "start": "2027-01-02T11:00:00+00:00",
      "stop": "2027-01-02T11:15:00+00:00"
+    },
+    {
+     "title": "We Bare Bears",
+     "start": "2027-01-02T11:15:00+00:00",
+     "stop": "2027-01-02T11:30:00+00:00"
+    },
+    {
+     "title": "We Bare Bears",
+     "start": "2027-01-02T11:30:00+00:00",
+     "stop": "2027-01-02T11:45:00+00:00"
+    },
+    {
+     "title": "We Bare Bears",
+     "start": "2027-01-02T11:45:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "Foster's Home for Imaginary Friends",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T12:30:00+00:00"
+    },
+    {
+     "title": "Foster's Home for Imaginary Friends",
+     "start": "2027-01-02T12:30:00+00:00",
+     "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Craig of the Creek",
+     "start": "2027-01-02T13:00:00+00:00",
+     "stop": "2027-01-02T13:15:00+00:00"
+    },
+    {
+     "title": "Craig of the Creek",
+     "start": "2027-01-02T13:15:00+00:00",
+     "stop": "2027-01-02T13:30:00+00:00"
+    },
+    {
+     "title": "Craig of the Creek",
+     "start": "2027-01-02T13:30:00+00:00",
+     "stop": "2027-01-02T13:45:00+00:00"
+    },
+    {
+     "title": "Craig of the Creek",
+     "start": "2027-01-02T13:45:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Uncle Grandpa",
+     "start": "2027-01-02T14:00:00+00:00",
+     "stop": "2027-01-02T14:15:00+00:00"
+    },
+    {
+     "title": "Uncle Grandpa",
+     "start": "2027-01-02T14:15:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "Uncle Grandpa",
+     "start": "2027-01-02T14:30:00+00:00",
+     "stop": "2027-01-02T14:45:00+00:00"
+    },
+    {
+     "title": "Uncle Grandpa",
+     "start": "2027-01-02T14:45:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Chowder",
+     "start": "2027-01-02T15:00:00+00:00",
+     "stop": "2027-01-02T15:30:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -4418,6 +4488,56 @@
      "title": "Ben 10: Ultimate Challenge",
      "start": "2027-01-02T00:00:00+00:00",
      "stop": "2027-01-02T00:25:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2027-01-02T00:25:00+00:00",
+     "stop": "2027-01-02T00:45:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2027-01-02T00:45:00+00:00",
+     "stop": "2027-01-02T01:10:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2027-01-02T01:10:00+00:00",
+     "stop": "2027-01-02T01:30:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2027-01-02T01:30:00+00:00",
+     "stop": "2027-01-02T01:50:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2027-01-02T01:50:00+00:00",
+     "stop": "2027-01-02T02:15:00+00:00"
+    },
+    {
+     "title": "Gigi: Vita da capra",
+     "start": "2027-01-02T02:15:00+00:00",
+     "stop": "2027-01-02T02:25:00+00:00"
+    },
+    {
+     "title": "Gigi: Vita da capra",
+     "start": "2027-01-02T02:25:00+00:00",
+     "stop": "2027-01-02T02:45:00+00:00"
+    },
+    {
+     "title": "Gigi: Vita da capra",
+     "start": "2027-01-02T02:45:00+00:00",
+     "stop": "2027-01-02T02:55:00+00:00"
+    },
+    {
+     "title": "Gigi: Vita da capra",
+     "start": "2027-01-02T02:55:00+00:00",
+     "stop": "2027-01-02T03:05:00+00:00"
+    },
+    {
+     "title": "Gigi: Vita da capra",
+     "start": "2027-01-02T03:05:00+00:00",
+     "stop": "2027-01-02T03:20:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -4692,6 +4812,36 @@
      "title": "We Bare Bears",
      "start": "2027-01-02T17:45:00+00:00",
      "stop": "2027-01-02T18:00:00+00:00"
+    },
+    {
+     "title": "We Bare Bears",
+     "start": "2027-01-02T18:00:00+00:00",
+     "stop": "2027-01-02T18:15:00+00:00"
+    },
+    {
+     "title": "We Bare Bears",
+     "start": "2027-01-02T18:15:00+00:00",
+     "stop": "2027-01-02T18:30:00+00:00"
+    },
+    {
+     "title": "The Amazing World of Gumball",
+     "start": "2027-01-02T18:30:00+00:00",
+     "stop": "2027-01-02T18:45:00+00:00"
+    },
+    {
+     "title": "The Amazing World of Gumball",
+     "start": "2027-01-02T18:45:00+00:00",
+     "stop": "2027-01-02T19:00:00+00:00"
+    },
+    {
+     "title": "The Amazing World of Gumball",
+     "start": "2027-01-02T19:00:00+00:00",
+     "stop": "2027-01-02T19:15:00+00:00"
+    },
+    {
+     "title": "The Amazing World of Gumball",
+     "start": "2027-01-02T19:15:00+00:00",
+     "stop": "2027-01-02T19:30:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -20102,6 +20252,60 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png"
   },
   {
+   "sbx_id": "sbx_nick_jr_4",
+   "name": "Nick Jr. HD",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-01T23:05:00+00:00",
+     "stop": "2027-01-01T23:15:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-01T23:20:00+00:00",
+     "stop": "2027-01-01T23:30:00+00:00"
+    },
+    {
+     "title": "Ben & Holly's Little Kingdom",
+     "start": "2027-01-01T23:30:00+00:00",
+     "stop": "2027-01-01T23:45:00+00:00"
+    },
+    {
+     "title": "Ben & Holly's Little Kingdom",
+     "start": "2027-01-01T23:45:00+00:00",
+     "stop": "2027-01-02T00:00:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-02T00:05:00+00:00",
+     "stop": "2027-01-02T00:15:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-02T00:20:00+00:00",
+     "stop": "2027-01-02T00:30:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-02T00:35:00+00:00",
+     "stop": "2027-01-02T00:45:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-02T00:50:00+00:00",
+     "stop": "2027-01-02T01:00:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-02T01:05:00+00:00",
+     "stop": "2027-01-02T01:15:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png"
+  },
+  {
    "sbx_id": "sbx_nickelodeon_2",
    "name": "Nickelodeon",
    "arabic": false,
@@ -20216,6 +20420,86 @@
      "title": "Monster Loving Maniacs",
      "start": "2027-01-02T02:50:00+00:00",
      "stop": "2027-01-02T03:05:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-02T03:05:00+00:00",
+     "stop": "2027-01-02T03:15:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-02T03:15:00+00:00",
+     "stop": "2027-01-02T03:25:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-02T03:25:00+00:00",
+     "stop": "2027-01-02T03:35:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-02T03:35:00+00:00",
+     "stop": "2027-01-02T03:45:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-02T03:45:00+00:00",
+     "stop": "2027-01-02T03:55:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-02T03:55:00+00:00",
+     "stop": "2027-01-02T04:10:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-02T04:10:00+00:00",
+     "stop": "2027-01-02T04:20:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-02T04:20:00+00:00",
+     "stop": "2027-01-02T04:30:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-02T04:30:00+00:00",
+     "stop": "2027-01-02T04:40:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-02T04:40:00+00:00",
+     "stop": "2027-01-02T04:50:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-02T04:50:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T05:10:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-02T05:10:00+00:00",
+     "stop": "2027-01-02T05:20:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-02T05:20:00+00:00",
+     "stop": "2027-01-02T05:35:00+00:00"
+    },
+    {
+     "title": "Monster Loving Maniacs",
+     "start": "2027-01-02T05:35:00+00:00",
+     "stop": "2027-01-02T05:45:00+00:00"
+    },
+    {
+     "title": "Alvinnn!!! And the Chipmunks",
+     "start": "2027-01-02T05:45:00+00:00",
+     "stop": "2027-01-02T06:10:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/E84jnP8.png"
@@ -20397,6 +20681,30 @@
     }
    ],
    "logo": "https://i.imgur.com/E84jnP8.png"
+  },
+  {
+   "sbx_id": "sbx_nickelodeon_junior_2",
+   "name": "Nickelodeon Junior",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Deer Squad : Les Super-cerfs",
+     "start": "2027-01-01T23:11:00+00:00",
+     "stop": "2027-01-01T23:34:00+00:00"
+    },
+    {
+     "title": "Bubulle Guppies",
+     "start": "2027-01-01T23:34:00+00:00",
+     "stop": "2027-01-01T23:59:00+00:00"
+    },
+    {
+     "title": "Bubulle Guppies",
+     "start": "2027-01-01T23:59:00+00:00",
+     "stop": "2027-01-02T00:23:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nickelodeon_Junior.png/960px-Nickelodeon_Junior.png"
   },
   {
    "sbx_id": "sbx_nickelodeon_teen",
@@ -21235,6 +21543,46 @@
      "title": "Wylde Pak",
      "start": "2027-01-02T17:45:00+00:00",
      "stop": "2027-01-02T18:10:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2027-01-02T18:10:00+00:00",
+     "stop": "2027-01-02T18:30:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2027-01-02T18:30:00+00:00",
+     "stop": "2027-01-02T18:45:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2027-01-02T18:45:00+00:00",
+     "stop": "2027-01-02T19:05:00+00:00"
+    },
+    {
+     "title": "Die Patrick Star Show",
+     "start": "2027-01-02T19:05:00+00:00",
+     "stop": "2027-01-02T19:25:00+00:00"
+    },
+    {
+     "title": "Die Patrick Star Show",
+     "start": "2027-01-02T19:25:00+00:00",
+     "stop": "2027-01-02T19:50:00+00:00"
+    },
+    {
+     "title": "Pinky Malinky",
+     "start": "2027-01-02T19:50:00+00:00",
+     "stop": "2027-01-02T20:15:00+00:00"
+    },
+    {
+     "title": "Pinky Malinky",
+     "start": "2027-01-02T20:15:00+00:00",
+     "stop": "2027-01-02T20:35:00+00:00"
+    },
+    {
+     "title": "Die Abenteuer der Teenage Mutant Ninja Turtles",
+     "start": "2027-01-02T20:35:00+00:00",
+     "stop": "2027-01-02T20:55:00+00:00"
     }
    ],
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png"
@@ -27598,6 +27946,26 @@
      "title": "Monte Cristo",
      "start": "2027-01-02T20:37:00+00:00",
      "stop": "2027-01-02T21:00:00+00:00"
+    },
+    {
+     "title": "Digimon Adventure:",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T21:30:00+00:00"
+    },
+    {
+     "title": "Al Mohaqqeqq Conan",
+     "start": "2027-01-02T21:30:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "The Prince of Tennis",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T22:30:00+00:00"
+    },
+    {
+     "title": "LBX: Little Battlers Experience",
+     "start": "2027-01-02T22:30:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/N64TBqj.png"
