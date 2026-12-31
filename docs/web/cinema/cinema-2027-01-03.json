@@ -1,7 +1,7 @@
 {
  "date": "2027-01-03",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2026-12-31T07:31:21.931732+00:00",
+ "source_generated_at": "2026-12-31T10:31:15.846864+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -2705,6 +2705,55 @@
      "title": "Sürekli Dizi",
      "start": "2027-01-03T18:30:00+00:00",
      "stop": "2027-01-03T18:45:00+00:00"
+    },
+    {
+     "title": "Sürekli Dizi",
+     "start": "2027-01-03T18:45:00+00:00",
+     "stop": "2027-01-03T19:00:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2027-01-03T19:00:00+00:00",
+     "stop": "2027-01-03T19:10:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2027-01-03T19:10:00+00:00",
+     "stop": "2027-01-03T19:25:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2027-01-03T19:25:00+00:00",
+     "stop": "2027-01-03T19:35:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2027-01-03T19:35:00+00:00",
+     "stop": "2027-01-03T19:45:00+00:00"
+    }
+   ],
+   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
+  },
+  {
+   "sbx_id": "sbx_cartoon_network",
+   "name": "Cartoon Network HD",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Bob's Burgers",
+     "start": "2027-01-02T23:00:00+00:00",
+     "stop": "2027-01-02T23:30:00+00:00"
+    },
+    {
+     "title": "Bob's Burgers",
+     "start": "2027-01-02T23:30:00+00:00",
+     "stop": "2027-01-03T00:00:00+00:00"
+    },
+    {
+     "title": "Bob's Burgers",
+     "start": "2027-01-03T00:00:00+00:00",
+     "stop": "2027-01-03T00:30:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -9445,6 +9494,51 @@
      "title": "Die Pinguine aus Madagascar",
      "start": "2027-01-02T23:50:00+00:00",
      "stop": "2027-01-03T00:10:00+00:00"
+    },
+    {
+     "title": "ALVINNN!!! und die Chipmunks",
+     "start": "2027-01-03T00:10:00+00:00",
+     "stop": "2027-01-03T00:35:00+00:00"
+    },
+    {
+     "title": "ALVINNN!!! und die Chipmunks",
+     "start": "2027-01-03T00:35:00+00:00",
+     "stop": "2027-01-03T00:55:00+00:00"
+    },
+    {
+     "title": "ALVINNN!!! und die Chipmunks",
+     "start": "2027-01-03T00:55:00+00:00",
+     "stop": "2027-01-03T01:15:00+00:00"
+    },
+    {
+     "title": "ALVINNN!!! und die Chipmunks",
+     "start": "2027-01-03T01:15:00+00:00",
+     "stop": "2027-01-03T01:35:00+00:00"
+    },
+    {
+     "title": "Bubble Guppies",
+     "start": "2027-01-03T01:35:00+00:00",
+     "stop": "2027-01-03T02:00:00+00:00"
+    },
+    {
+     "title": "Die Brot-Piloten",
+     "start": "2027-01-03T02:00:00+00:00",
+     "stop": "2027-01-03T02:20:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2027-01-03T02:20:00+00:00",
+     "stop": "2027-01-03T02:40:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2027-01-03T02:40:00+00:00",
+     "stop": "2027-01-03T03:05:00+00:00"
+    },
+    {
+     "title": "SpongeBob Schwammkopf",
+     "start": "2027-01-03T03:05:00+00:00",
+     "stop": "2027-01-03T03:25:00+00:00"
     }
    ],
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png"
@@ -11716,6 +11810,41 @@
      "title": "Vegesaurs",
      "start": "2027-01-03T03:45:00+00:00",
      "stop": "2027-01-03T04:00:00+00:00"
+    },
+    {
+     "title": "Blippi's Fun Learning Adventures for Kids",
+     "start": "2027-01-03T04:45:00+00:00",
+     "stop": "2027-01-03T05:00:00+00:00"
+    },
+    {
+     "title": "Anesah Alef",
+     "start": "2027-01-03T05:00:00+00:00",
+     "stop": "2027-01-03T05:30:00+00:00"
+    },
+    {
+     "title": "Guess How Much I Love You",
+     "start": "2027-01-03T05:30:00+00:00",
+     "stop": "2027-01-03T05:45:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T05:45:00+00:00",
+     "stop": "2027-01-03T06:00:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T06:00:00+00:00",
+     "stop": "2027-01-03T06:15:00+00:00"
+    },
+    {
+     "title": "Anesah Alef",
+     "start": "2027-01-03T06:45:00+00:00",
+     "stop": "2027-01-03T07:15:00+00:00"
+    },
+    {
+     "title": "Guess How Much I Love You",
+     "start": "2027-01-03T07:15:00+00:00",
+     "stop": "2027-01-03T07:30:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/N64TBqj.png"

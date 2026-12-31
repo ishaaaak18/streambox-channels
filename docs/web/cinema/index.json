@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-31T07:31:41.256615+00:00",
- "source_generated_at": "2026-12-31T07:31:21.931732+00:00",
+ "generated_at": "2026-12-31T10:31:34.977277+00:00",
+ "source_generated_at": "2026-12-31T10:31:15.846864+00:00",
  "timezone": "Africa/Algiers",
  "goal_days": 7,
  "available_days": 5,
@@ -8,17 +8,17 @@
   {
    "date": "2026-12-31",
    "file": "cinema-2026-12-31.json",
-   "channels": 457,
-   "first_start": "2026-12-31T04:33:00+00:00",
+   "channels": 455,
+   "first_start": "2026-12-31T07:32:00+00:00",
    "last_stop": "2027-01-01T04:59:59+00:00",
    "arabic_channels": 62,
    "categories": {
-    "movie": 386,
+    "movie": 384,
     "kids": 38,
     "series": 26,
     "anime": 7
    },
-   "programmes": 6679
+   "programmes": 5557
   },
   {
    "date": "2027-01-01",
@@ -33,37 +33,37 @@
     "series": 27,
     "anime": 6
    },
-   "programmes": 8081
+   "programmes": 8176
   },
   {
    "date": "2027-01-02",
    "file": "cinema-2027-01-02.json",
-   "channels": 406,
+   "channels": 408,
    "first_start": "2027-01-01T23:00:00+00:00",
    "last_stop": "2027-01-03T02:59:00+00:00",
-   "arabic_channels": 54,
+   "arabic_channels": 55,
    "categories": {
     "movie": 347,
-    "kids": 28,
+    "kids": 30,
     "series": 25,
     "anime": 6
    },
-   "programmes": 6230
+   "programmes": 6297
   },
   {
    "date": "2027-01-03",
    "file": "cinema-2027-01-03.json",
-   "channels": 307,
+   "channels": 308,
    "first_start": "2027-01-02T23:00:00+00:00",
    "last_stop": "2027-01-04T02:25:00+00:00",
    "arabic_channels": 41,
    "categories": {
     "movie": 266,
-    "kids": 16,
+    "kids": 17,
     "series": 21,
     "anime": 4
    },
-   "programmes": 2166
+   "programmes": 2190
   },
   {
    "date": "2027-01-04",
@@ -79,15 +79,15 @@
   }
  ],
  "sections": {
-  "generated_at": "2026-12-31T07:36:14.927275+00:00",
+  "generated_at": "2026-12-31T10:34:02.843528+00:00",
   "counts": {
-   "all": 402,
-   "action": 148,
-   "comedy": 154,
-   "drama": 130,
-   "horror": 68,
-   "anime": 49
+   "all": 404,
+   "action": 139,
+   "comedy": 159,
+   "drama": 156,
+   "horror": 62,
+   "anime": 46
   },
-  "tonight_count": 2493
+  "tonight_count": 2469
  }
 }
