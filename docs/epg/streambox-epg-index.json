@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-01T04:30:05.071225+00:00",
+ "generated_at": "2027-01-01T07:30:02.054244+00:00",
  "total_channels": 4007,
- "total_programmes": 336267,
+ "total_programmes": 332423,
  "channels": {
   "Movie.Hub.Action.us2": {
    "name": "Movie Hub Action",
@@ -18113,18 +18113,8 @@
    "category": "movies_hu1",
    "source": ""
   },
-  "[ALJZ].Al.Jazeera.(Arabic).se": {
-   "name": "[ALJZ] Al Jazeera (Arabic)",
-   "category": "movies_se1",
-   "source": ""
-  },
-  "[ALJAZEN].Al.Jazeera.English.se": {
-   "name": "[ALJAZEN] Al Jazeera English",
-   "category": "movies_se1",
-   "source": ""
-  },
-  "[TV4FILM].TV4.Film.se": {
-   "name": "[TV4FILM] TV4 Film",
+  "[FMACTHD].V.Film.Action.HD.se": {
+   "name": "[FMACTHD] V Film Action HD",
    "category": "movies_se1",
    "source": ""
   },
@@ -18133,13 +18123,23 @@
    "category": "movies_se1",
    "source": ""
   },
+  "[ALJZ].Al.Jazeera.(Arabic).se": {
+   "name": "[ALJZ] Al Jazeera (Arabic)",
+   "category": "movies_se1",
+   "source": ""
+  },
   "[VIAFAMI].V.Film.Family.se": {
    "name": "[VIAFAMI] V Film Family",
    "category": "movies_se1",
    "source": ""
   },
-  "[FMACTHD].V.Film.Action.HD.se": {
-   "name": "[FMACTHD] V Film Action HD",
+  "[TV4FILM].TV4.Film.se": {
+   "name": "[TV4FILM] TV4 Film",
+   "category": "movies_se1",
+   "source": ""
+  },
+  "[ALJAZEN].Al.Jazeera.English.se": {
+   "name": "[ALJAZEN] Al Jazeera English",
    "category": "movies_se1",
    "source": ""
   },
@@ -19938,16 +19938,6 @@
    "category": "movies_ph2",
    "source": ""
   },
-  "OCN.Movies.kr": {
-   "name": "OCN Movies",
-   "category": "movies_kr1",
-   "source": ""
-  },
-  "CINEF.kr": {
-   "name": "CINEF",
-   "category": "movies_kr1",
-   "source": ""
-  },
   "CINETREE.kr": {
    "name": "CINETREE",
    "category": "movies_kr1",
@@ -19955,6 +19945,16 @@
   },
   "OCN.Movies2.kr": {
    "name": "OCN Movies2",
+   "category": "movies_kr1",
+   "source": ""
+  },
+  "OCN.Movies.kr": {
+   "name": "OCN Movies",
+   "category": "movies_kr1",
+   "source": ""
+  },
+  "CINEF.kr": {
+   "name": "CINEF",
    "category": "movies_kr1",
    "source": ""
   },
@@ -20044,6 +20044,6 @@
   "sources_failed": [],
   "arab_region_channels": 1023,
   "arabic_named_channels": 115,
-  "arab_region_programmes": 96390
+  "arab_region_programmes": 95753
  }
 }
