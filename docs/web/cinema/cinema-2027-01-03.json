@@ -1,7 +1,7 @@
 {
  "date": "2027-01-03",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2027-01-01T13:31:30.345921+00:00",
+ "source_generated_at": "2027-01-01T16:31:54.693321+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -4015,6 +4015,66 @@
      "title": "Ben 10: Ultimate Challenge",
      "start": "2027-01-02T23:45:00+00:00",
      "stop": "2027-01-03T00:10:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2027-01-03T00:10:00+00:00",
+     "stop": "2027-01-03T00:35:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2027-01-03T00:35:00+00:00",
+     "stop": "2027-01-03T01:00:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2027-01-03T01:00:00+00:00",
+     "stop": "2027-01-03T01:25:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2027-01-03T01:25:00+00:00",
+     "stop": "2027-01-03T01:50:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2027-01-03T01:50:00+00:00",
+     "stop": "2027-01-03T02:10:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2027-01-03T02:10:00+00:00",
+     "stop": "2027-01-03T02:35:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2027-01-03T02:35:00+00:00",
+     "stop": "2027-01-03T02:55:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2027-01-03T02:55:00+00:00",
+     "stop": "2027-01-03T03:15:00+00:00"
+    },
+    {
+     "title": "Ben 10: Ultimate Challenge",
+     "start": "2027-01-03T03:15:00+00:00",
+     "stop": "2027-01-03T03:35:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2027-01-03T03:35:00+00:00",
+     "stop": "2027-01-03T04:05:00+00:00"
+    },
+    {
+     "title": "Grizzy e i Lemming",
+     "start": "2027-01-03T04:05:00+00:00",
+     "stop": "2027-01-03T04:15:00+00:00"
+    },
+    {
+     "title": "Ben 10: La Sfida",
+     "start": "2027-01-03T04:15:00+00:00",
+     "stop": "2027-01-03T04:35:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -5640,6 +5700,71 @@
      "title": "Lo strano e meraviglioso mondo di...",
      "start": "2027-01-03T11:50:00+00:00",
      "stop": "2027-01-03T12:10:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-03T12:10:00+00:00",
+     "stop": "2027-01-03T12:20:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-03T12:20:00+00:00",
+     "stop": "2027-01-03T12:35:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-03T12:35:00+00:00",
+     "stop": "2027-01-03T12:45:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-03T12:45:00+00:00",
+     "stop": "2027-01-03T13:00:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-03T13:00:00+00:00",
+     "stop": "2027-01-03T13:15:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-03T13:15:00+00:00",
+     "stop": "2027-01-03T13:25:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-03T13:25:00+00:00",
+     "stop": "2027-01-03T13:40:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-03T13:40:00+00:00",
+     "stop": "2027-01-03T13:55:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-03T13:55:00+00:00",
+     "stop": "2027-01-03T14:05:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-03T14:05:00+00:00",
+     "stop": "2027-01-03T14:15:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-03T14:15:00+00:00",
+     "stop": "2027-01-03T14:25:00+00:00"
+    },
+    {
+     "title": "Adventure Time",
+     "start": "2027-01-03T14:25:00+00:00",
+     "stop": "2027-01-03T14:40:00+00:00"
+    },
+    {
+     "title": "Adventure Time: Missioni Leggendarie",
+     "start": "2027-01-03T14:40:00+00:00",
+     "stop": "2027-01-03T14:55:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -5709,6 +5834,86 @@
      "title": "Die fantastische Welt von Gumball",
      "start": "2027-01-03T01:45:00+00:00",
      "stop": "2027-01-03T01:55:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-03T01:55:00+00:00",
+     "stop": "2027-01-03T02:05:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-03T02:05:00+00:00",
+     "stop": "2027-01-03T02:20:00+00:00"
+    },
+    {
+     "title": "Lana Longbeard",
+     "start": "2027-01-03T02:20:00+00:00",
+     "stop": "2027-01-03T02:30:00+00:00"
+    },
+    {
+     "title": "Lana Longbeard",
+     "start": "2027-01-03T02:30:00+00:00",
+     "stop": "2027-01-03T02:40:00+00:00"
+    },
+    {
+     "title": "Die heldenhafte Reise des tapferen Prinz Ivandoe",
+     "start": "2027-01-03T02:40:00+00:00",
+     "stop": "2027-01-03T02:50:00+00:00"
+    },
+    {
+     "title": "Die heldenhafte Reise des tapferen Prinz Ivandoe",
+     "start": "2027-01-03T02:50:00+00:00",
+     "stop": "2027-01-03T03:05:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-03T03:05:00+00:00",
+     "stop": "2027-01-03T03:15:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-03T03:15:00+00:00",
+     "stop": "2027-01-03T03:25:00+00:00"
+    },
+    {
+     "title": "Die wunderbar schräge Welt von Gumball",
+     "start": "2027-01-03T03:25:00+00:00",
+     "stop": "2027-01-03T03:40:00+00:00"
+    },
+    {
+     "title": "Die wunderbar schräge Welt von Gumball",
+     "start": "2027-01-03T03:40:00+00:00",
+     "stop": "2027-01-03T03:50:00+00:00"
+    },
+    {
+     "title": "Totally Spies!",
+     "start": "2027-01-03T03:50:00+00:00",
+     "stop": "2027-01-03T04:15:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-03T04:15:00+00:00",
+     "stop": "2027-01-03T04:25:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-03T04:25:00+00:00",
+     "stop": "2027-01-03T04:35:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-03T04:35:00+00:00",
+     "stop": "2027-01-03T04:45:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-03T04:45:00+00:00",
+     "stop": "2027-01-03T05:00:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-03T05:00:00+00:00",
+     "stop": "2027-01-03T05:10:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -6161,6 +6366,31 @@
      "title": "Sam Il Pompiere",
      "start": "2027-01-03T00:55:00+00:00",
      "stop": "2027-01-03T01:05:00+00:00"
+    },
+    {
+     "title": "Sam Il Pompiere",
+     "start": "2027-01-03T01:05:00+00:00",
+     "stop": "2027-01-03T01:15:00+00:00"
+    },
+    {
+     "title": "Sam Il Pompiere",
+     "start": "2027-01-03T01:15:00+00:00",
+     "stop": "2027-01-03T01:25:00+00:00"
+    },
+    {
+     "title": "Sam Il Pompiere",
+     "start": "2027-01-03T01:25:00+00:00",
+     "stop": "2027-01-03T01:35:00+00:00"
+    },
+    {
+     "title": "Sam Il Pompiere",
+     "start": "2027-01-03T01:35:00+00:00",
+     "stop": "2027-01-03T01:45:00+00:00"
+    },
+    {
+     "title": "Simone",
+     "start": "2027-01-03T02:05:00+00:00",
+     "stop": "2027-01-03T02:15:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6vYWCD0.png"
@@ -6195,6 +6425,51 @@
      "title": "Grizzy und die Lemminge",
      "start": "2027-01-03T00:15:00+00:00",
      "stop": "2027-01-03T00:25:00+00:00"
+    },
+    {
+     "title": "Grizzy und die Lemminge",
+     "start": "2027-01-03T00:30:00+00:00",
+     "stop": "2027-01-03T00:45:00+00:00"
+    },
+    {
+     "title": "Grizzy und die Lemminge",
+     "start": "2027-01-03T00:55:00+00:00",
+     "stop": "2027-01-03T01:10:00+00:00"
+    },
+    {
+     "title": "Grizzy und die Lemminge",
+     "start": "2027-01-03T01:20:00+00:00",
+     "stop": "2027-01-03T01:30:00+00:00"
+    },
+    {
+     "title": "Grizzy und die Lemminge",
+     "start": "2027-01-03T01:30:00+00:00",
+     "stop": "2027-01-03T01:40:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2027-01-03T01:40:00+00:00",
+     "stop": "2027-01-03T01:50:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2027-01-03T01:50:00+00:00",
+     "stop": "2027-01-03T02:10:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2027-01-03T02:10:00+00:00",
+     "stop": "2027-01-03T02:20:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2027-01-03T02:20:00+00:00",
+     "stop": "2027-01-03T02:40:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2027-01-03T02:40:00+00:00",
+     "stop": "2027-01-03T02:50:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6vYWCD0.png"
@@ -9154,6 +9429,51 @@
      "title": "Bluey",
      "start": "2027-01-03T16:30:00+00:00",
      "stop": "2027-01-03T16:40:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T16:45:00+00:00",
+     "stop": "2027-01-03T16:55:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T17:00:00+00:00",
+     "stop": "2027-01-03T17:10:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T17:15:00+00:00",
+     "stop": "2027-01-03T17:25:00+00:00"
+    },
+    {
+     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
+     "start": "2027-01-03T17:25:00+00:00",
+     "stop": "2027-01-03T17:50:00+00:00"
+    },
+    {
+     "title": "Prenses Sofia: Sihirli Arkadaşlar",
+     "start": "2027-01-03T17:50:00+00:00",
+     "stop": "2027-01-03T18:15:00+00:00"
+    },
+    {
+     "title": "Süper Kediler",
+     "start": "2027-01-03T18:15:00+00:00",
+     "stop": "2027-01-03T18:40:00+00:00"
+    },
+    {
+     "title": "Süper Kediler",
+     "start": "2027-01-03T18:40:00+00:00",
+     "stop": "2027-01-03T19:05:00+00:00"
+    },
+    {
+     "title": "Patinşaat",
+     "start": "2027-01-03T19:05:00+00:00",
+     "stop": "2027-01-03T19:30:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T19:30:00+00:00",
+     "stop": "2027-01-03T19:40:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/330px-2022_Disney_Channel_logo.svg.png"
@@ -20229,6 +20549,71 @@
      "title": "TAINA AND THE AMAZON'S GAURDIANS",
      "start": "2027-01-03T03:15:00+00:00",
      "stop": "2027-01-03T03:30:00+00:00"
+    },
+    {
+     "title": "Tuiga",
+     "start": "2027-01-03T03:30:00+00:00",
+     "stop": "2027-01-03T03:40:00+00:00"
+    },
+    {
+     "title": "Tuiga",
+     "start": "2027-01-03T03:40:00+00:00",
+     "stop": "2027-01-03T03:50:00+00:00"
+    },
+    {
+     "title": "Tuiga",
+     "start": "2027-01-03T03:50:00+00:00",
+     "stop": "2027-01-03T04:00:00+00:00"
+    },
+    {
+     "title": "The secrets of Honey Hills",
+     "start": "2027-01-03T04:00:00+00:00",
+     "stop": "2027-01-03T04:10:00+00:00"
+    },
+    {
+     "title": "The secrets of Honey Hills",
+     "start": "2027-01-03T04:10:00+00:00",
+     "stop": "2027-01-03T04:20:00+00:00"
+    },
+    {
+     "title": "The secrets of Honey Hills",
+     "start": "2027-01-03T04:20:00+00:00",
+     "stop": "2027-01-03T04:30:00+00:00"
+    },
+    {
+     "title": "FATEEN",
+     "start": "2027-01-03T04:45:00+00:00",
+     "stop": "2027-01-03T05:00:00+00:00"
+    },
+    {
+     "title": "Ella, Oscar & Hoo",
+     "start": "2027-01-03T05:00:00+00:00",
+     "stop": "2027-01-03T05:15:00+00:00"
+    },
+    {
+     "title": "Ella, Oscar & Hoo",
+     "start": "2027-01-03T05:15:00+00:00",
+     "stop": "2027-01-03T05:30:00+00:00"
+    },
+    {
+     "title": "AL SAYIDA MELAAKA",
+     "start": "2027-01-03T05:30:00+00:00",
+     "stop": "2027-01-03T05:45:00+00:00"
+    },
+    {
+     "title": "AL SAYIDA MELAAKA",
+     "start": "2027-01-03T05:45:00+00:00",
+     "stop": "2027-01-03T06:00:00+00:00"
+    },
+    {
+     "title": "SPACE CADET(Season 2)",
+     "start": "2027-01-03T06:00:00+00:00",
+     "stop": "2027-01-03T06:15:00+00:00"
+    },
+    {
+     "title": "SPACE CADET(Season 2)",
+     "start": "2027-01-03T06:15:00+00:00",
+     "stop": "2027-01-03T06:30:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/TzOKMMy.png"
@@ -23864,6 +24249,31 @@
      "title": "Barbapapa und Familie",
      "start": "2027-01-03T12:40:00+00:00",
      "stop": "2027-01-03T13:05:00+00:00"
+    },
+    {
+     "title": "Barbapapa und Familie",
+     "start": "2027-01-03T13:05:00+00:00",
+     "stop": "2027-01-03T13:25:00+00:00"
+    },
+    {
+     "title": "Santiago auf hoher See",
+     "start": "2027-01-03T13:25:00+00:00",
+     "stop": "2027-01-03T13:50:00+00:00"
+    },
+    {
+     "title": "Santiago auf hoher See",
+     "start": "2027-01-03T13:50:00+00:00",
+     "stop": "2027-01-03T14:15:00+00:00"
+    },
+    {
+     "title": "Blues Clues und Du",
+     "start": "2027-01-03T14:15:00+00:00",
+     "stop": "2027-01-03T14:35:00+00:00"
+    },
+    {
+     "title": "Mr. Crocodile",
+     "start": "2027-01-03T15:35:00+00:00",
+     "stop": "2027-01-03T15:55:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png"
@@ -24103,6 +24513,46 @@
      "title": "Gabby's Dollhouse",
      "start": "2027-01-03T16:00:00+00:00",
      "stop": "2027-01-03T16:30:00+00:00"
+    },
+    {
+     "title": "Gabby's Dollhouse",
+     "start": "2027-01-03T16:30:00+00:00",
+     "stop": "2027-01-03T17:00:00+00:00"
+    },
+    {
+     "title": "Gabby's Dollhouse",
+     "start": "2027-01-03T17:00:00+00:00",
+     "stop": "2027-01-03T17:30:00+00:00"
+    },
+    {
+     "title": "Gabby's Dollhouse",
+     "start": "2027-01-03T17:30:00+00:00",
+     "stop": "2027-01-03T18:00:00+00:00"
+    },
+    {
+     "title": "Gabby's Dollhouse",
+     "start": "2027-01-03T18:00:00+00:00",
+     "stop": "2027-01-03T18:30:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-03T18:35:00+00:00",
+     "stop": "2027-01-03T18:45:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-03T18:50:00+00:00",
+     "stop": "2027-01-03T19:00:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-03T19:05:00+00:00",
+     "stop": "2027-01-03T19:15:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-03T19:20:00+00:00",
+     "stop": "2027-01-03T19:30:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png"

@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-01T13:31:48.860186+00:00",
- "source_generated_at": "2027-01-01T13:31:30.345921+00:00",
+ "generated_at": "2027-01-01T16:32:21.249868+00:00",
+ "source_generated_at": "2027-01-01T16:31:54.693321+00:00",
  "timezone": "Africa/Algiers",
  "goal_days": 7,
  "available_days": 5,
@@ -8,17 +8,17 @@
   {
    "date": "2027-01-01",
    "file": "cinema-2027-01-01.json",
-   "channels": 439,
-   "first_start": "2027-01-01T10:32:00+00:00",
+   "channels": 442,
+   "first_start": "2027-01-01T13:32:00+00:00",
    "last_stop": "2027-01-02T02:30:00+00:00",
    "arabic_channels": 60,
    "categories": {
-    "movie": 367,
+    "movie": 370,
     "kids": 38,
     "series": 27,
     "anime": 7
    },
-   "programmes": 4359
+   "programmes": 3267
   },
   {
    "date": "2027-01-02",
@@ -33,7 +33,7 @@
     "series": 26,
     "anime": 6
    },
-   "programmes": 7600
+   "programmes": 7612
   },
   {
    "date": "2027-01-03",
@@ -48,7 +48,7 @@
     "series": 24,
     "anime": 6
    },
-   "programmes": 6752
+   "programmes": 6842
   },
   {
    "date": "2027-01-04",
@@ -63,7 +63,7 @@
     "series": 23,
     "anime": 6
    },
-   "programmes": 3430
+   "programmes": 3449
   },
   {
    "date": "2027-01-05",
@@ -82,15 +82,15 @@
   }
  ],
  "sections": {
-  "generated_at": "2027-01-01T13:34:42.650328+00:00",
+  "generated_at": "2027-01-01T16:34:07.077731+00:00",
   "counts": {
-   "all": 401,
-   "action": 160,
-   "comedy": 159,
-   "drama": 142,
+   "all": 390,
+   "action": 139,
+   "comedy": 149,
+   "drama": 139,
    "horror": 59,
-   "anime": 42
+   "anime": 44
   },
-  "tonight_count": 2363
+  "tonight_count": 2292
  }
 }
