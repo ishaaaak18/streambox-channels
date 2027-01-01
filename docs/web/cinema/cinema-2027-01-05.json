@@ -1,7 +1,7 @@
 {
  "date": "2027-01-05",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2027-01-01T16:31:54.693321+00:00",
+ "source_generated_at": "2027-01-01T19:31:20.105431+00:00",
  "channels": [
   {
    "sbx_id": "sbx_viahthd_v_film_hits",
@@ -162,6 +162,20 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/960px-HBO_Signature.svg.png"
   },
   {
+   "sbx_id": "sbx_canal_cinema",
+   "name": "Canal+ Cinéma",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Trouble Every Day",
+     "start": "2027-01-04T23:28:00+00:00",
+     "stop": "2027-01-05T01:06:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/fvPoNEa.jpeg"
+  },
+  {
    "sbx_id": "sbx_cbc_drama",
    "name": "CBC Drama",
    "arabic": true,
@@ -174,6 +188,20 @@
     }
    ],
    "logo": "https://i.imgur.com/I8YdakH.png"
+  },
+  {
+   "sbx_id": "sbx_disney_channel_2",
+   "name": "Disney Channel",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Der unglaubliche Dr. Pol",
+     "start": "2027-01-04T23:40:00+00:00",
+     "stop": "2027-01-05T00:35:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/330px-2022_Disney_Channel_logo.svg.png"
   },
   {
    "sbx_id": "sbx_dmc_drama_2",
@@ -792,6 +820,61 @@
     }
    ],
    "logo": "https://i.imgur.com/9JH6JSc.png"
+  },
+  {
+   "sbx_id": "sbx_sky_cinema_action_2",
+   "name": "Sky Cinema Action HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Ambush – Kein Entkommen!",
+     "start": "2027-01-04T23:00:00+00:00",
+     "stop": "2027-01-05T00:50:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sky_Cinema_Action_-_Logo_2021.svg/960px-Sky_Cinema_Action_-_Logo_2021.svg.png"
+  },
+  {
+   "sbx_id": "sbx_sky_cinema_family_2",
+   "name": "Sky Cinema Family HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Liebe braucht keine Ferien",
+     "start": "2027-01-04T23:30:00+00:00",
+     "stop": "2027-01-05T01:45:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Sky_Cinema_Family_-_Logo_2021.svg/960px-Sky_Cinema_Family_-_Logo_2021.svg.png"
+  },
+  {
+   "sbx_id": "sbx_sky_cinema_highlights",
+   "name": "Sky Cinema Highlights HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Verschwörung",
+     "start": "2027-01-04T23:30:00+00:00",
+     "stop": "2027-01-05T01:25:00+00:00"
+    }
+   ]
+  },
+  {
+   "sbx_id": "sbx_sky_cinema_premiere",
+   "name": "Sky Cinema Premiere HD",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Shadow Chase – Im Netz der Diebe",
+     "start": "2027-01-04T23:00:00+00:00",
+     "stop": "2027-01-05T01:20:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/Di39qLn.png"
   },
   {
    "sbx_id": "sbx_sky_movies_comedy",

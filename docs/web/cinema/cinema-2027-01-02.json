@@ -1,7 +1,7 @@
 {
  "date": "2027-01-02",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2027-01-01T16:31:54.693321+00:00",
+ "source_generated_at": "2027-01-01T19:31:20.105431+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -7366,6 +7366,36 @@
      "title": "Tom ve Jerry: Casusluk Görevi",
      "start": "2027-01-02T20:30:00+00:00",
      "stop": "2027-01-02T21:45:00+00:00"
+    },
+    {
+     "title": "Sürekli Dizi",
+     "start": "2027-01-02T21:45:00+00:00",
+     "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "Clarence",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T22:10:00+00:00"
+    },
+    {
+     "title": "Clarence",
+     "start": "2027-01-02T22:10:00+00:00",
+     "stop": "2027-01-02T22:25:00+00:00"
+    },
+    {
+     "title": "Clarence",
+     "start": "2027-01-02T22:25:00+00:00",
+     "stop": "2027-01-02T22:35:00+00:00"
+    },
+    {
+     "title": "Clarence",
+     "start": "2027-01-02T22:35:00+00:00",
+     "stop": "2027-01-02T22:50:00+00:00"
+    },
+    {
+     "title": "Uncle Grandpa",
+     "start": "2027-01-02T22:50:00+00:00",
+     "stop": "2027-01-02T23:00:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -11848,33 +11878,38 @@
      "stop": "2027-01-02T20:55:00+00:00"
     },
     {
-     "title": "Süper Kediler",
+     "title": "Bluey",
+     "start": "2027-01-02T21:00:00+00:00",
+     "stop": "2027-01-02T21:10:00+00:00"
+    },
+    {
+     "title": "Bluey",
      "start": "2027-01-02T21:15:00+00:00",
-     "stop": "2027-01-02T21:35:00+00:00"
+     "stop": "2027-01-02T21:25:00+00:00"
     },
     {
-     "title": "Süper Kediler",
-     "start": "2027-01-02T21:35:00+00:00",
-     "stop": "2027-01-02T21:55:00+00:00"
+     "title": "Mickey'nin Kulüp Evi+",
+     "start": "2027-01-02T21:25:00+00:00",
+     "stop": "2027-01-02T21:50:00+00:00"
     },
     {
-     "title": "Süper Kediler",
-     "start": "2027-01-02T21:55:00+00:00",
+     "title": "Mickey'nin Kulüp Evi+",
+     "start": "2027-01-02T21:50:00+00:00",
      "stop": "2027-01-02T22:15:00+00:00"
     },
     {
      "title": "Süper Kediler",
      "start": "2027-01-02T22:15:00+00:00",
-     "stop": "2027-01-02T22:30:00+00:00"
+     "stop": "2027-01-02T22:35:00+00:00"
     },
     {
-     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
-     "start": "2027-01-02T22:30:00+00:00",
-     "stop": "2027-01-02T22:50:00+00:00"
+     "title": "Süper Kediler",
+     "start": "2027-01-02T22:35:00+00:00",
+     "stop": "2027-01-02T22:55:00+00:00"
     },
     {
-     "title": "Marvel Spidey ve İnanılmaz Arkadaşları",
-     "start": "2027-01-02T22:50:00+00:00",
+     "title": "Süper Kediler",
+     "start": "2027-01-02T22:55:00+00:00",
      "stop": "2027-01-02T23:15:00+00:00"
     }
    ],
@@ -15475,6 +15510,105 @@
    "logo": "https://i.imgur.com/hDg35ne.png"
   },
   {
+   "sbx_id": "sbx_filmbox_arthouse_3",
+   "name": "Filmbox Arthouse",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Life With Father",
+     "start": "2027-01-01T23:45:00+00:00",
+     "stop": "2027-01-02T01:40:00+00:00"
+    },
+    {
+     "title": "La Via Degli Angeli<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-02T01:40:00+00:00",
+     "stop": "2027-01-02T03:40:00+00:00"
+    },
+    {
+     "title": "Omsch",
+     "start": "2027-01-02T03:40:00+00:00",
+     "stop": "2027-01-02T05:00:00+00:00"
+    },
+    {
+     "title": "The Fast and the Furious<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-02T05:00:00+00:00",
+     "stop": "2027-01-02T06:15:00+00:00"
+    },
+    {
+     "title": "Padre<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-02T06:15:00+00:00",
+     "stop": "2027-01-02T07:50:00+00:00"
+    },
+    {
+     "title": "Game Show Dynamos",
+     "start": "2027-01-02T07:50:00+00:00",
+     "stop": "2027-01-02T08:50:00+00:00"
+    },
+    {
+     "title": "The Overlanders<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-02T08:50:00+00:00",
+     "stop": "2027-01-02T10:20:00+00:00"
+    },
+    {
+     "title": "Les Perruches<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-02T10:20:00+00:00",
+     "stop": "2027-01-02T10:35:00+00:00"
+    },
+    {
+     "title": "Musashino Fujin<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-02T10:35:00+00:00",
+     "stop": "2027-01-02T12:00:00+00:00"
+    },
+    {
+     "title": "The Tune Of The Wind",
+     "start": "2027-01-02T12:00:00+00:00",
+     "stop": "2027-01-02T13:15:00+00:00"
+    },
+    {
+     "title": "Cyrano De Bergerac<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-02T13:15:00+00:00",
+     "stop": "2027-01-02T15:05:00+00:00"
+    },
+    {
+     "title": "John Wayne Gold Strike River<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-02T15:05:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
+    },
+    {
+     "title": "One Body Too Many<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-02T16:00:00+00:00",
+     "stop": "2027-01-02T17:15:00+00:00"
+    },
+    {
+     "title": "Outpost In Morocco<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-02T17:15:00+00:00",
+     "stop": "2027-01-02T18:45:00+00:00"
+    },
+    {
+     "title": "Bela Lugosi meets a Brooklyn gorilla",
+     "start": "2027-01-02T18:45:00+00:00",
+     "stop": "2027-01-02T20:00:00+00:00"
+    },
+    {
+     "title": "Kozje usi<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-02T20:00:00+00:00",
+     "stop": "2027-01-02T21:50:00+00:00"
+    },
+    {
+     "title": "Sherlock - Terror By Night<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-02T21:50:00+00:00",
+     "stop": "2027-01-02T22:50:00+00:00"
+    },
+    {
+     "title": "Speak Easily<span class=\"age-circle age-12 ms-2\" title=\"12 éven aluliak számára nem ajánlott\">12</span>",
+     "start": "2027-01-02T22:50:00+00:00",
+     "stop": "2027-01-03T00:10:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/hDg35ne.png"
+  },
+  {
    "sbx_id": "sbx_filmbox_arthouse_4",
    "name": "FilmBox Arthouse",
    "arabic": false,
@@ -16246,6 +16380,11 @@
      "title": "Öldür.com",
      "start": "2027-01-02T20:30:00+00:00",
      "stop": "2027-01-02T22:10:00+00:00"
+    },
+    {
+     "title": "Ten",
+     "start": "2027-01-02T22:10:00+00:00",
+     "stop": "2027-01-03T00:05:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/VyaslIY.png"
@@ -22592,6 +22731,11 @@
      "title": "Venom: Zehirli Öfke 2",
      "start": "2027-01-02T20:15:00+00:00",
      "stop": "2027-01-02T22:00:00+00:00"
+    },
+    {
+     "title": "Venom: Zehirli Öfke 2",
+     "start": "2027-01-02T22:00:00+00:00",
+     "stop": "2027-01-02T23:30:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/15ILp0P.png"
@@ -28226,6 +28370,66 @@
      "title": "Peppa Pig",
      "start": "2027-01-02T12:50:00+00:00",
      "stop": "2027-01-02T13:00:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-02T13:05:00+00:00",
+     "stop": "2027-01-02T13:15:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-02T13:20:00+00:00",
+     "stop": "2027-01-02T13:30:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-02T13:35:00+00:00",
+     "stop": "2027-01-02T13:45:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-02T13:50:00+00:00",
+     "stop": "2027-01-02T14:00:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-02T14:05:00+00:00",
+     "stop": "2027-01-02T14:15:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-02T14:20:00+00:00",
+     "stop": "2027-01-02T14:30:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-02T14:35:00+00:00",
+     "stop": "2027-01-02T14:45:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-02T14:50:00+00:00",
+     "stop": "2027-01-02T15:00:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-02T15:05:00+00:00",
+     "stop": "2027-01-02T15:15:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-02T15:20:00+00:00",
+     "stop": "2027-01-02T15:30:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-02T15:35:00+00:00",
+     "stop": "2027-01-02T15:45:00+00:00"
+    },
+    {
+     "title": "Peppa Pig",
+     "start": "2027-01-02T15:50:00+00:00",
+     "stop": "2027-01-02T16:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/Fa9Nqt9.png"
@@ -31180,22 +31384,22 @@
    "programmes": [
     {
      "title": "Maratonci trče počasni krug",
-     "start": "2027-01-01T23:30:00+00:00",
-     "stop": "2027-01-02T01:00:00+00:00"
+     "start": "2027-01-01T23:21:00+00:00",
+     "stop": "2027-01-02T01:02:00+00:00"
     },
     {
      "title": "Varljivo ljeto '68",
-     "start": "2027-01-02T01:00:00+00:00",
-     "stop": "2027-01-02T02:45:00+00:00"
+     "start": "2027-01-02T01:02:00+00:00",
+     "stop": "2027-01-02T02:29:00+00:00"
     },
     {
      "title": "Beogradski fantom",
-     "start": "2027-01-02T02:45:00+00:00",
-     "stop": "2027-01-02T05:00:00+00:00"
+     "start": "2027-01-02T02:29:00+00:00",
+     "stop": "2027-01-02T03:47:00+00:00"
     },
     {
-     "title": "Moj prvi put",
-     "start": "2027-01-02T05:00:00+00:00",
+     "title": "Ko to tamo peva",
+     "start": "2027-01-02T03:47:00+00:00",
      "stop": "2027-01-02T06:30:00+00:00"
     },
     {
@@ -31259,17 +31463,17 @@
    "programmes": [
     {
      "title": "Policajac s Beverly Hillsa",
-     "start": "2027-01-02T00:00:00+00:00",
+     "start": "2027-01-02T00:08:00+00:00",
      "stop": "2027-01-02T02:00:00+00:00"
     },
     {
-     "title": "Policajac s Beverly Hillsa 3",
+     "title": "Policajac s Beverly Hillsa 2",
      "start": "2027-01-02T02:00:00+00:00",
-     "stop": "2027-01-02T04:00:00+00:00"
+     "stop": "2027-01-02T04:01:00+00:00"
     },
     {
-     "title": "Policajac s Beverly Hillsa 2",
-     "start": "2027-01-02T04:00:00+00:00",
+     "title": "Policajac s Beverly Hillsa 3",
+     "start": "2027-01-02T04:01:00+00:00",
      "stop": "2027-01-02T06:00:00+00:00"
     },
     {
@@ -31339,11 +31543,6 @@
     {
      "title": "Područje Q",
      "start": "2027-01-02T04:00:00+00:00",
-     "stop": "2027-01-02T06:00:00+00:00"
-    },
-    {
-     "title": "Anons",
-     "start": "2027-01-02T06:00:00+00:00",
      "stop": "2027-01-02T08:00:00+00:00"
     },
     {
