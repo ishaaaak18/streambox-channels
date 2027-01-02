@@ -1,7 +1,7 @@
 {
  "date": "2027-01-05",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2027-01-02T01:31:19.180466+00:00",
+ "source_generated_at": "2027-01-02T04:31:13.362939+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -6651,6 +6651,45 @@
      "title": "Flame Of Recca",
      "start": "2027-01-04T23:30:00+00:00",
      "stop": "2027-01-05T00:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/N64TBqj.png"
+  },
+  {
+   "sbx_id": "sbx_en_spacetoon",
+   "name": "Spacetoon",
+   "arabic": true,
+   "category": "anime",
+   "programmes": [
+    {
+     "title": "Monte Cristo",
+     "start": "2027-01-04T23:00:00+00:00",
+     "stop": "2027-01-04T23:30:00+00:00"
+    },
+    {
+     "title": "Sho'lat Recca",
+     "start": "2027-01-04T23:30:00+00:00",
+     "stop": "2027-01-05T00:00:00+00:00"
+    },
+    {
+     "title": "Bunny Drop",
+     "start": "2027-01-05T00:00:00+00:00",
+     "stop": "2027-01-05T00:30:00+00:00"
+    },
+    {
+     "title": "Digimon Adventure:",
+     "start": "2027-01-05T00:30:00+00:00",
+     "stop": "2027-01-05T01:00:00+00:00"
+    },
+    {
+     "title": "Al Mohaqqeqq Conan",
+     "start": "2027-01-05T01:00:00+00:00",
+     "stop": "2027-01-05T01:30:00+00:00"
+    },
+    {
+     "title": "The Prince of Tennis",
+     "start": "2027-01-05T01:30:00+00:00",
+     "stop": "2027-01-05T02:00:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/N64TBqj.png"
