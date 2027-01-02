@@ -1,7 +1,7 @@
 {
  "date": "2027-01-03",
  "timezone": "Africa/Algiers",
- "source_generated_at": "2027-01-01T22:31:25.005131+00:00",
+ "source_generated_at": "2027-01-02T01:31:19.180466+00:00",
  "channels": [
   {
    "sbx_id": "sbx_88_films",
@@ -2894,32 +2894,32 @@
     {
      "title": "Gran Hotel",
      "start": "2027-01-03T11:01:00+00:00",
-     "stop": "2027-01-03T13:00:00+00:00"
+     "stop": "2027-01-03T12:17:00+00:00"
     },
     {
      "title": "El secreto de Puente Viejo",
-     "start": "2027-01-03T13:00:00+00:00",
-     "stop": "2027-01-03T14:30:00+00:00"
+     "start": "2027-01-03T12:17:00+00:00",
+     "stop": "2027-01-03T13:24:00+00:00"
     },
     {
      "title": "Pop up: aquí no hay quien viva",
-     "start": "2027-01-03T14:30:00+00:00",
-     "stop": "2027-01-03T17:00:00+00:00"
+     "start": "2027-01-03T13:24:00+00:00",
+     "stop": "2027-01-03T16:29:00+00:00"
     },
     {
-     "title": "A tortas con la vida",
-     "start": "2027-01-03T17:00:00+00:00",
-     "stop": "2027-01-03T18:45:00+00:00"
+     "title": "El síndrome de Ulises",
+     "start": "2027-01-03T16:29:00+00:00",
+     "stop": "2027-01-03T18:02:00+00:00"
     },
     {
-     "title": "Mujeres ambiciosas",
-     "start": "2027-01-03T18:45:00+00:00",
-     "stop": "2027-01-03T22:30:00+00:00"
+     "title": "Sol naciente",
+     "start": "2027-01-03T18:02:00+00:00",
+     "stop": "2027-01-03T22:16:00+00:00"
     },
     {
      "title": "El secreto de Puente Viejo",
-     "start": "2027-01-03T22:30:00+00:00",
-     "stop": "2027-01-03T23:45:00+00:00"
+     "start": "2027-01-03T22:16:00+00:00",
+     "stop": "2027-01-03T23:24:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Atreseries_2020_logo.svg/960px-Atreseries_2020_logo.svg.png"
@@ -2931,79 +2931,79 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "Speed: Máxima potencia",
-     "start": "2027-01-03T00:25:00+00:00",
-     "stop": "2027-01-03T02:13:00+00:00"
+     "title": "Hombres de negro III",
+     "start": "2027-01-03T00:48:00+00:00",
+     "stop": "2027-01-03T02:24:00+00:00"
     },
     {
      "title": "Close Up",
-     "start": "2027-01-03T02:13:00+00:00",
-     "stop": "2027-01-03T02:40:00+00:00"
+     "start": "2027-01-03T02:24:00+00:00",
+     "stop": "2027-01-03T02:50:00+00:00"
+    },
+    {
+     "title": "Men in Black: International",
+     "start": "2027-01-03T02:50:00+00:00",
+     "stop": "2027-01-03T04:32:00+00:00"
+    },
+    {
+     "title": "Close Up",
+     "start": "2027-01-03T04:32:00+00:00",
+     "stop": "2027-01-03T04:59:00+00:00"
+    },
+    {
+     "title": "2012",
+     "start": "2027-01-03T04:59:00+00:00",
+     "stop": "2027-01-03T07:23:00+00:00"
+    },
+    {
+     "title": "Close Up",
+     "start": "2027-01-03T07:23:00+00:00",
+     "stop": "2027-01-03T07:48:00+00:00"
+    },
+    {
+     "title": "Exposados",
+     "start": "2027-01-03T07:48:00+00:00",
+     "stop": "2027-01-03T09:37:00+00:00"
+    },
+    {
+     "title": "Speed: Máxima potencia",
+     "start": "2027-01-03T09:37:00+00:00",
+     "stop": "2027-01-03T11:30:00+00:00"
     },
     {
      "title": "Speed 2",
-     "start": "2027-01-03T02:40:00+00:00",
-     "stop": "2027-01-03T04:35:00+00:00"
-    },
-    {
-     "title": "Close Up",
-     "start": "2027-01-03T04:35:00+00:00",
-     "stop": "2027-01-03T05:02:00+00:00"
+     "start": "2027-01-03T11:30:00+00:00",
+     "stop": "2027-01-03T13:31:00+00:00"
     },
     {
      "title": "Notting Hill",
-     "start": "2027-01-03T05:02:00+00:00",
-     "stop": "2027-01-03T06:59:00+00:00"
+     "start": "2027-01-03T13:31:00+00:00",
+     "stop": "2027-01-03T15:32:00+00:00"
     },
     {
-     "title": "Close Up",
-     "start": "2027-01-03T06:59:00+00:00",
-     "stop": "2027-01-03T07:25:00+00:00"
+     "title": "Muere otra vez",
+     "start": "2027-01-03T15:32:00+00:00",
+     "stop": "2027-01-03T17:06:00+00:00"
     },
     {
-     "title": "Regreso al futuro",
-     "start": "2027-01-03T07:25:00+00:00",
-     "stop": "2027-01-03T09:20:00+00:00"
+     "title": "Payback",
+     "start": "2027-01-03T17:06:00+00:00",
+     "stop": "2027-01-03T18:52:00+00:00"
     },
     {
-     "title": "Regreso al futuro II",
-     "start": "2027-01-03T09:20:00+00:00",
-     "stop": "2027-01-03T11:06:00+00:00"
-    },
-    {
-     "title": "Regreso al futuro III",
-     "start": "2027-01-03T11:06:00+00:00",
-     "stop": "2027-01-03T13:00:00+00:00"
-    },
-    {
-     "title": "Van Helsing",
-     "start": "2027-01-03T13:00:00+00:00",
-     "stop": "2027-01-03T15:04:00+00:00"
-    },
-    {
-     "title": "Noche y día",
-     "start": "2027-01-03T15:04:00+00:00",
-     "stop": "2027-01-03T16:52:00+00:00"
-    },
-    {
-     "title": "El Informe Pelícano",
-     "start": "2027-01-03T16:52:00+00:00",
-     "stop": "2027-01-03T19:16:00+00:00"
-    },
-    {
-     "title": "Fargo",
-     "start": "2027-01-03T19:16:00+00:00",
+     "title": "Cuando el río crece",
+     "start": "2027-01-03T18:52:00+00:00",
      "stop": "2027-01-03T21:00:00+00:00"
     },
     {
-     "title": "El último mohicano",
+     "title": "La fuerza de la naturaleza",
      "start": "2027-01-03T21:00:00+00:00",
-     "stop": "2027-01-03T22:54:00+00:00"
+     "stop": "2027-01-03T22:44:00+00:00"
     },
     {
-     "title": "Frenético",
-     "start": "2027-01-03T22:54:00+00:00",
-     "stop": "2027-01-04T00:48:00+00:00"
+     "title": "Instinto Peligroso",
+     "start": "2027-01-03T22:44:00+00:00",
+     "stop": "2027-01-04T00:19:00+00:00"
     }
    ],
    "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d2/AXN_Movies_logo.svg/revision/latest/scale-to-width-down/512"
@@ -4155,6 +4155,110 @@
      "title": "Grizzy e i Lemming",
      "start": "2027-01-03T09:35:00+00:00",
      "stop": "2027-01-03T09:45:00+00:00"
+    },
+    {
+     "title": "Grizzy e i Lemming",
+     "start": "2027-01-03T10:10:00+00:00",
+     "stop": "2027-01-03T10:20:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2027-01-03T10:20:00+00:00",
+     "stop": "2027-01-03T10:30:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2027-01-03T10:30:00+00:00",
+     "stop": "2027-01-03T10:40:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2027-01-03T10:40:00+00:00",
+     "stop": "2027-01-03T10:50:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2027-01-03T10:50:00+00:00",
+     "stop": "2027-01-03T11:05:00+00:00"
+    },
+    {
+     "title": "La casa delle bambole di Gabby",
+     "start": "2027-01-03T11:05:00+00:00",
+     "stop": "2027-01-03T11:30:00+00:00"
+    },
+    {
+     "title": "La casa delle bambole di Gabby",
+     "start": "2027-01-03T11:30:00+00:00",
+     "stop": "2027-01-03T12:00:00+00:00"
+    },
+    {
+     "title": "La casa delle bambole di Gabby",
+     "start": "2027-01-03T12:00:00+00:00",
+     "stop": "2027-01-03T12:20:00+00:00"
+    },
+    {
+     "title": "Karters",
+     "start": "2027-01-03T12:20:00+00:00",
+     "stop": "2027-01-03T12:30:00+00:00"
+    },
+    {
+     "title": "Karters",
+     "start": "2027-01-03T12:30:00+00:00",
+     "stop": "2027-01-03T12:45:00+00:00"
+    },
+    {
+     "title": "Karters",
+     "start": "2027-01-03T12:45:00+00:00",
+     "stop": "2027-01-03T13:00:00+00:00"
+    },
+    {
+     "title": "Karters",
+     "start": "2027-01-03T13:05:00+00:00",
+     "stop": "2027-01-03T13:15:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2027-01-03T13:15:00+00:00",
+     "stop": "2027-01-03T13:25:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2027-01-03T13:25:00+00:00",
+     "stop": "2027-01-03T13:40:00+00:00"
+    },
+    {
+     "title": "Barbie e lo schiaccianoci",
+     "start": "2027-01-03T13:40:00+00:00",
+     "stop": "2027-01-03T14:20:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
+  },
+  {
+   "sbx_id": "sbx_boomerang_4",
+   "name": "Boomerang",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Tom et Jerry Show",
+     "start": "2027-01-02T23:05:00+00:00",
+     "stop": "2027-01-02T23:15:00+00:00"
+    },
+    {
+     "title": "Tom et Jerry Show",
+     "start": "2027-01-02T23:30:00+00:00",
+     "stop": "2027-01-02T23:40:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2027-01-02T23:45:00+00:00",
+     "stop": "2027-01-02T23:55:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2027-01-02T23:55:00+00:00",
+     "stop": "2027-01-03T00:05:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png"
@@ -5506,6 +5610,99 @@
    "logo": "https://i.imgur.com/fvPoNEa.jpeg"
   },
   {
+   "sbx_id": "sbx_canal_cinema_drom",
+   "name": "Canal+ Cinéma DROM",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Not Without Hope",
+     "start": "2027-01-03T00:00:00+00:00",
+     "stop": "2027-01-03T01:56:00+00:00"
+    },
+    {
+     "title": "La grazia",
+     "start": "2027-01-03T01:56:00+00:00",
+     "stop": "2027-01-03T04:05:00+00:00"
+    },
+    {
+     "title": "Pour l'éternité",
+     "start": "2027-01-03T04:05:00+00:00",
+     "stop": "2027-01-03T05:57:00+00:00"
+    },
+    {
+     "title": "Compostelle",
+     "start": "2027-01-03T05:57:00+00:00",
+     "stop": "2027-01-03T07:47:00+00:00"
+    },
+    {
+     "title": "Planètes",
+     "start": "2027-01-03T07:47:00+00:00",
+     "stop": "2027-01-03T09:01:00+00:00"
+    },
+    {
+     "title": "Animal Totem",
+     "start": "2027-01-03T09:01:00+00:00",
+     "stop": "2027-01-03T10:32:00+00:00"
+    },
+    {
+     "title": "+ de courts",
+     "start": "2027-01-03T10:32:00+00:00",
+     "stop": "2027-01-03T11:27:00+00:00"
+    },
+    {
+     "title": "Gérald le Conquérant",
+     "start": "2027-01-03T11:27:00+00:00",
+     "stop": "2027-01-03T12:48:00+00:00"
+    },
+    {
+     "title": "Qui brille au combat",
+     "start": "2027-01-03T12:48:00+00:00",
+     "stop": "2027-01-03T14:26:00+00:00"
+    },
+    {
+     "title": "Météors",
+     "start": "2027-01-03T14:26:00+00:00",
+     "stop": "2027-01-03T16:09:00+00:00"
+    },
+    {
+     "title": "Super plan",
+     "start": "2027-01-03T16:11:00+00:00",
+     "stop": "2027-01-03T16:29:00+00:00"
+    },
+    {
+     "title": "La Disparition de Josef Mengele",
+     "start": "2027-01-03T16:29:00+00:00",
+     "stop": "2027-01-03T18:43:00+00:00"
+    },
+    {
+     "title": "Fin des programmes",
+     "start": "2027-01-03T18:43:00+00:00",
+     "stop": "2027-01-03T19:59:00+00:00"
+    },
+    {
+     "title": "Dans les pas de l'incroyable femme des neiges",
+     "start": "2027-01-03T19:59:00+00:00",
+     "stop": "2027-01-03T20:53:00+00:00"
+    },
+    {
+     "title": "L'incroyable femme des neiges",
+     "start": "2027-01-03T20:53:00+00:00",
+     "stop": "2027-01-03T22:31:00+00:00"
+    },
+    {
+     "title": "The Amazing Adam !",
+     "start": "2027-01-03T22:31:00+00:00",
+     "stop": "2027-01-03T22:41:00+00:00"
+    },
+    {
+     "title": "Chroniques d'un indic",
+     "start": "2027-01-03T22:41:00+00:00",
+     "stop": "2027-01-04T00:18:00+00:00"
+    }
+   ]
+  },
+  {
    "sbx_id": "sbx_cartoon_network_2",
    "name": "Cartoon Network",
    "arabic": false,
@@ -5950,6 +6147,51 @@
      "title": "Regular Show: Le cassette perdute",
      "start": "2027-01-03T20:40:00+00:00",
      "stop": "2027-01-03T20:55:00+00:00"
+    },
+    {
+     "title": "Regular Show: Le cassette perdute",
+     "start": "2027-01-03T20:55:00+00:00",
+     "stop": "2027-01-03T21:10:00+00:00"
+    },
+    {
+     "title": "Lo speciale di Natale. 1a parte",
+     "start": "2027-01-03T21:10:00+00:00",
+     "stop": "2027-01-03T21:35:00+00:00"
+    },
+    {
+     "title": "Un Natale spaziale",
+     "start": "2027-01-03T21:35:00+00:00",
+     "stop": "2027-01-03T22:00:00+00:00"
+    },
+    {
+     "title": "Lana Barbalunga",
+     "start": "2027-01-03T22:00:00+00:00",
+     "stop": "2027-01-03T22:10:00+00:00"
+    },
+    {
+     "title": "Lana Barbalunga",
+     "start": "2027-01-03T22:10:00+00:00",
+     "stop": "2027-01-03T22:20:00+00:00"
+    },
+    {
+     "title": "Lana Barbalunga",
+     "start": "2027-01-03T22:20:00+00:00",
+     "stop": "2027-01-03T22:30:00+00:00"
+    },
+    {
+     "title": "Lana Barbalunga",
+     "start": "2027-01-03T22:30:00+00:00",
+     "stop": "2027-01-03T22:40:00+00:00"
+    },
+    {
+     "title": "Lana Barbalunga",
+     "start": "2027-01-03T22:40:00+00:00",
+     "stop": "2027-01-03T22:50:00+00:00"
+    },
+    {
+     "title": "Lana Barbalunga",
+     "start": "2027-01-03T22:50:00+00:00",
+     "stop": "2027-01-03T23:00:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -6254,6 +6496,460 @@
      "title": "Teen Titans Go!",
      "start": "2027-01-03T11:00:00+00:00",
      "stop": "2027-01-03T11:10:00+00:00"
+    },
+    {
+     "title": "Regular Show: Die verlorenen Videos",
+     "start": "2027-01-03T11:10:00+00:00",
+     "stop": "2027-01-03T11:25:00+00:00"
+    },
+    {
+     "title": "Regular Show: Die verlorenen Videos",
+     "start": "2027-01-03T11:25:00+00:00",
+     "stop": "2027-01-03T11:35:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-03T11:35:00+00:00",
+     "stop": "2027-01-03T11:45:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-03T11:45:00+00:00",
+     "stop": "2027-01-03T11:55:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-03T11:55:00+00:00",
+     "stop": "2027-01-03T12:05:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-03T12:05:00+00:00",
+     "stop": "2027-01-03T12:20:00+00:00"
+    },
+    {
+     "title": "Uncle Grandpa",
+     "start": "2027-01-03T12:20:00+00:00",
+     "stop": "2027-01-03T12:30:00+00:00"
+    },
+    {
+     "title": "Uncle Grandpa",
+     "start": "2027-01-03T12:30:00+00:00",
+     "stop": "2027-01-03T12:40:00+00:00"
+    },
+    {
+     "title": "Craig of the Creek – Im Wald der Abenteuer",
+     "start": "2027-01-03T12:40:00+00:00",
+     "stop": "2027-01-03T12:55:00+00:00"
+    },
+    {
+     "title": "Craig of the Creek – Im Wald der Abenteuer",
+     "start": "2027-01-03T12:55:00+00:00",
+     "stop": "2027-01-03T13:05:00+00:00"
+    },
+    {
+     "title": "Craig of the Creek – Im Wald der Abenteuer",
+     "start": "2027-01-03T13:05:00+00:00",
+     "stop": "2027-01-03T13:15:00+00:00"
+    },
+    {
+     "title": "Craig of the Creek – Im Wald der Abenteuer",
+     "start": "2027-01-03T13:15:00+00:00",
+     "stop": "2027-01-03T13:25:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-03T13:25:00+00:00",
+     "stop": "2027-01-03T13:35:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-03T13:35:00+00:00",
+     "stop": "2027-01-03T13:50:00+00:00"
+    },
+    {
+     "title": "Die fantastische Welt von Gumball",
+     "start": "2027-01-03T13:50:00+00:00",
+     "stop": "2027-01-03T14:00:00+00:00"
+    }
+   ],
+   "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
+  },
+  {
+   "sbx_id": "sbx_cartoon_network_4",
+   "name": "Cartoon Network",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Cléo et Chico",
+     "start": "2027-01-02T23:10:00+00:00",
+     "stop": "2027-01-02T23:30:00+00:00"
+    },
+    {
+     "title": "Le laboratoire de Dexter",
+     "start": "2027-01-02T23:30:00+00:00",
+     "stop": "2027-01-02T23:50:00+00:00"
+    },
+    {
+     "title": "Le monde merveilleusement bizarre de Gumball",
+     "start": "2027-01-02T23:50:00+00:00",
+     "stop": "2027-01-03T00:05:00+00:00"
+    },
+    {
+     "title": "Le Monde Merveilleusement Bizarre de Gumball",
+     "start": "2027-01-03T00:05:00+00:00",
+     "stop": "2027-01-03T00:15:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T00:15:00+00:00",
+     "stop": "2027-01-03T00:25:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T00:25:00+00:00",
+     "stop": "2027-01-03T00:35:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T00:35:00+00:00",
+     "stop": "2027-01-03T00:50:00+00:00"
+    },
+    {
+     "title": "Totally Spies!",
+     "start": "2027-01-03T00:50:00+00:00",
+     "stop": "2027-01-03T01:10:00+00:00"
+    },
+    {
+     "title": "La Quête héroïque du valeureux Prince Ivandoe",
+     "start": "2027-01-03T01:10:00+00:00",
+     "stop": "2027-01-03T01:25:00+00:00"
+    },
+    {
+     "title": "La Quête héroïque du valeureux Prince Ivandoe",
+     "start": "2027-01-03T01:25:00+00:00",
+     "stop": "2027-01-03T01:35:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T01:35:00+00:00",
+     "stop": "2027-01-03T01:45:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T01:45:00+00:00",
+     "stop": "2027-01-03T01:55:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T01:55:00+00:00",
+     "stop": "2027-01-03T02:10:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T02:10:00+00:00",
+     "stop": "2027-01-03T02:20:00+00:00"
+    },
+    {
+     "title": "Lana Longuebarbe",
+     "start": "2027-01-03T02:20:00+00:00",
+     "stop": "2027-01-03T02:30:00+00:00"
+    },
+    {
+     "title": "Lana Longuebarbe",
+     "start": "2027-01-03T02:30:00+00:00",
+     "stop": "2027-01-03T02:40:00+00:00"
+    },
+    {
+     "title": "La Quête héroïque du valeureux Prince Ivandoe",
+     "start": "2027-01-03T02:40:00+00:00",
+     "stop": "2027-01-03T02:55:00+00:00"
+    },
+    {
+     "title": "La Quête héroïque du valeureux Prince Ivandoe",
+     "start": "2027-01-03T02:55:00+00:00",
+     "stop": "2027-01-03T03:05:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T03:05:00+00:00",
+     "stop": "2027-01-03T03:15:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T03:15:00+00:00",
+     "stop": "2027-01-03T03:30:00+00:00"
+    },
+    {
+     "title": "Le Monde Merveilleusement Bizarre de Gumball",
+     "start": "2027-01-03T03:30:00+00:00",
+     "stop": "2027-01-03T03:40:00+00:00"
+    },
+    {
+     "title": "Le Monde Merveilleusement Bizarre de Gumball",
+     "start": "2027-01-03T03:40:00+00:00",
+     "stop": "2027-01-03T03:50:00+00:00"
+    },
+    {
+     "title": "Totally Spies!",
+     "start": "2027-01-03T03:50:00+00:00",
+     "stop": "2027-01-03T04:15:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T04:15:00+00:00",
+     "stop": "2027-01-03T04:25:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T04:25:00+00:00",
+     "stop": "2027-01-03T04:35:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T04:35:00+00:00",
+     "stop": "2027-01-03T04:45:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T04:45:00+00:00",
+     "stop": "2027-01-03T05:00:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T05:00:00+00:00",
+     "stop": "2027-01-03T05:10:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T05:10:00+00:00",
+     "stop": "2027-01-03T05:20:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T05:20:00+00:00",
+     "stop": "2027-01-03T05:35:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T05:35:00+00:00",
+     "stop": "2027-01-03T05:45:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T05:45:00+00:00",
+     "stop": "2027-01-03T05:55:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T05:55:00+00:00",
+     "stop": "2027-01-03T06:05:00+00:00"
+    },
+    {
+     "title": "Le Monde Merveilleusement Bizarre de Gumball",
+     "start": "2027-01-03T06:05:00+00:00",
+     "stop": "2027-01-03T06:15:00+00:00"
+    },
+    {
+     "title": "Le Monde Merveilleusement Bizarre de Gumball",
+     "start": "2027-01-03T06:15:00+00:00",
+     "stop": "2027-01-03T06:30:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T06:30:00+00:00",
+     "stop": "2027-01-03T06:40:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T06:40:00+00:00",
+     "stop": "2027-01-03T06:50:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T06:50:00+00:00",
+     "stop": "2027-01-03T07:05:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T07:05:00+00:00",
+     "stop": "2027-01-03T07:15:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T07:15:00+00:00",
+     "stop": "2027-01-03T07:30:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2027-01-03T07:30:00+00:00",
+     "stop": "2027-01-03T07:40:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2027-01-03T07:40:00+00:00",
+     "stop": "2027-01-03T07:55:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2027-01-03T07:55:00+00:00",
+     "stop": "2027-01-03T08:05:00+00:00"
+    },
+    {
+     "title": "Looney Tunes Cartoons",
+     "start": "2027-01-03T08:05:00+00:00",
+     "stop": "2027-01-03T08:15:00+00:00"
+    },
+    {
+     "title": "Bunnicula",
+     "start": "2027-01-03T08:15:00+00:00",
+     "stop": "2027-01-03T08:25:00+00:00"
+    },
+    {
+     "title": "Bunnicula",
+     "start": "2027-01-03T08:25:00+00:00",
+     "stop": "2027-01-03T08:35:00+00:00"
+    },
+    {
+     "title": "Bunnicula",
+     "start": "2027-01-03T08:35:00+00:00",
+     "stop": "2027-01-03T08:45:00+00:00"
+    },
+    {
+     "title": "Bunnicula",
+     "start": "2027-01-03T08:45:00+00:00",
+     "stop": "2027-01-03T08:55:00+00:00"
+    },
+    {
+     "title": "Le Monde Merveilleusement Bizarre de Gumball",
+     "start": "2027-01-03T08:55:00+00:00",
+     "stop": "2027-01-03T09:10:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T09:10:00+00:00",
+     "stop": "2027-01-03T09:20:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T09:20:00+00:00",
+     "stop": "2027-01-03T09:30:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T09:30:00+00:00",
+     "stop": "2027-01-03T09:45:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T09:45:00+00:00",
+     "stop": "2027-01-03T09:55:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T09:55:00+00:00",
+     "stop": "2027-01-03T10:05:00+00:00"
+    },
+    {
+     "title": "Adventure Time : Les Quêtes Bonus",
+     "start": "2027-01-03T10:05:00+00:00",
+     "stop": "2027-01-03T10:20:00+00:00"
+    },
+    {
+     "title": "Adventure Time : Les Quêtes Bonus",
+     "start": "2027-01-03T10:20:00+00:00",
+     "stop": "2027-01-03T10:30:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2027-01-03T10:30:00+00:00",
+     "stop": "2027-01-03T10:40:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2027-01-03T10:40:00+00:00",
+     "stop": "2027-01-03T10:50:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2027-01-03T10:50:00+00:00",
+     "stop": "2027-01-03T11:00:00+00:00"
+    },
+    {
+     "title": "Teen Titans Go!",
+     "start": "2027-01-03T11:00:00+00:00",
+     "stop": "2027-01-03T11:10:00+00:00"
+    },
+    {
+     "title": "Regular Show : Les cassettes oubliées",
+     "start": "2027-01-03T11:10:00+00:00",
+     "stop": "2027-01-03T11:25:00+00:00"
+    },
+    {
+     "title": "Regular Show : Les cassettes oubliées",
+     "start": "2027-01-03T11:25:00+00:00",
+     "stop": "2027-01-03T11:35:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T11:35:00+00:00",
+     "stop": "2027-01-03T11:45:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T11:45:00+00:00",
+     "stop": "2027-01-03T11:55:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T11:55:00+00:00",
+     "stop": "2027-01-03T12:10:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T12:10:00+00:00",
+     "stop": "2027-01-03T12:20:00+00:00"
+    },
+    {
+     "title": "Lana Longuebarbe",
+     "start": "2027-01-03T12:20:00+00:00",
+     "stop": "2027-01-03T12:30:00+00:00"
+    },
+    {
+     "title": "Lana Longuebarbe",
+     "start": "2027-01-03T12:30:00+00:00",
+     "stop": "2027-01-03T12:45:00+00:00"
+    },
+    {
+     "title": "Bunnicula",
+     "start": "2027-01-03T12:45:00+00:00",
+     "stop": "2027-01-03T12:55:00+00:00"
+    },
+    {
+     "title": "Bunnicula",
+     "start": "2027-01-03T12:55:00+00:00",
+     "stop": "2027-01-03T13:05:00+00:00"
+    },
+    {
+     "title": "Bunnicula",
+     "start": "2027-01-03T13:05:00+00:00",
+     "stop": "2027-01-03T13:15:00+00:00"
+    },
+    {
+     "title": "Bunnicula",
+     "start": "2027-01-03T13:15:00+00:00",
+     "stop": "2027-01-03T13:25:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T13:25:00+00:00",
+     "stop": "2027-01-03T13:35:00+00:00"
+    },
+    {
+     "title": "Le Monde incroyable de Gumball",
+     "start": "2027-01-03T13:35:00+00:00",
+     "stop": "2027-01-03T13:45:00+00:00"
     }
    ],
    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CARTOON_NETWORK_HDSYMPLUS/images/LOGO_HD/image.png"
@@ -7016,6 +7712,46 @@
      "title": "C'erano Una Volta...gli Oggetti",
      "start": "2027-01-03T04:50:00+00:00",
      "stop": "2027-01-03T05:00:00+00:00"
+    },
+    {
+     "title": "Hey Duggee",
+     "start": "2027-01-03T05:50:00+00:00",
+     "stop": "2027-01-03T06:10:00+00:00"
+    },
+    {
+     "title": "La Casa Delle Bambole Di Gabby",
+     "start": "2027-01-03T06:10:00+00:00",
+     "stop": "2027-01-03T06:35:00+00:00"
+    },
+    {
+     "title": "La Casa Delle Bambole Di Gabby",
+     "start": "2027-01-03T06:35:00+00:00",
+     "stop": "2027-01-03T06:55:00+00:00"
+    },
+    {
+     "title": "Hey Duggee Il Club Dei Lupetti",
+     "start": "2027-01-03T07:00:00+00:00",
+     "stop": "2027-01-03T07:15:00+00:00"
+    },
+    {
+     "title": "Hey Duggee",
+     "start": "2027-01-03T07:25:00+00:00",
+     "stop": "2027-01-03T07:40:00+00:00"
+    },
+    {
+     "title": "Tom And Jerry Il Film",
+     "start": "2027-01-03T07:55:00+00:00",
+     "stop": "2027-01-03T09:20:00+00:00"
+    },
+    {
+     "title": "Dino Ranch: L'isola Degli Esploratori",
+     "start": "2027-01-03T09:20:00+00:00",
+     "stop": "2027-01-03T09:30:00+00:00"
+    },
+    {
+     "title": "Dino Ranch: L'isola Degli Esploratori",
+     "start": "2027-01-03T09:30:00+00:00",
+     "stop": "2027-01-03T09:45:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6vYWCD0.png"
@@ -7250,6 +7986,86 @@
      "title": "Mr. Bean - Die Cartoon-Serie",
      "start": "2027-01-03T09:30:00+00:00",
      "stop": "2027-01-03T09:50:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2027-01-03T09:50:00+00:00",
+     "stop": "2027-01-03T10:00:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2027-01-03T10:00:00+00:00",
+     "stop": "2027-01-03T10:15:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2027-01-03T10:15:00+00:00",
+     "stop": "2027-01-03T10:25:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2027-01-03T10:25:00+00:00",
+     "stop": "2027-01-03T10:45:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2027-01-03T10:45:00+00:00",
+     "stop": "2027-01-03T10:55:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2027-01-03T10:55:00+00:00",
+     "stop": "2027-01-03T11:15:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2027-01-03T11:15:00+00:00",
+     "stop": "2027-01-03T11:25:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2027-01-03T11:25:00+00:00",
+     "stop": "2027-01-03T11:45:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2027-01-03T11:45:00+00:00",
+     "stop": "2027-01-03T11:55:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2027-01-03T11:55:00+00:00",
+     "stop": "2027-01-03T12:05:00+00:00"
+    },
+    {
+     "title": "Mr. Bean - Die Cartoon-Serie",
+     "start": "2027-01-03T12:05:00+00:00",
+     "stop": "2027-01-03T12:15:00+00:00"
+    },
+    {
+     "title": "Tom und Jerry",
+     "start": "2027-01-03T12:15:00+00:00",
+     "stop": "2027-01-03T12:30:00+00:00"
+    },
+    {
+     "title": "Karters - Helden auf vier Rädern",
+     "start": "2027-01-03T12:30:00+00:00",
+     "stop": "2027-01-03T12:40:00+00:00"
+    },
+    {
+     "title": "Karters - Helden auf vier Rädern",
+     "start": "2027-01-03T12:40:00+00:00",
+     "stop": "2027-01-03T13:00:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2027-01-03T13:00:00+00:00",
+     "stop": "2027-01-03T13:10:00+00:00"
+    },
+    {
+     "title": "Batwheels",
+     "start": "2027-01-03T13:10:00+00:00",
+     "stop": "2027-01-03T13:20:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6vYWCD0.png"
@@ -7409,6 +8225,45 @@
      "title": "Fireman Sam",
      "start": "2027-01-03T22:00:00+00:00",
      "stop": "2027-01-03T23:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/6vYWCD0.png"
+  },
+  {
+   "sbx_id": "sbx_cartoonito_4",
+   "name": "Cartoonito",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Batwheels",
+     "start": "2027-01-02T23:00:00+00:00",
+     "stop": "2027-01-02T23:10:00+00:00"
+    },
+    {
+     "title": "Bugs Bunny Constructeurs",
+     "start": "2027-01-02T23:10:00+00:00",
+     "stop": "2027-01-02T23:20:00+00:00"
+    },
+    {
+     "title": "Karters",
+     "start": "2027-01-02T23:20:00+00:00",
+     "stop": "2027-01-02T23:30:00+00:00"
+    },
+    {
+     "title": "Lou et sa petite troupe",
+     "start": "2027-01-02T23:30:00+00:00",
+     "stop": "2027-01-02T23:40:00+00:00"
+    },
+    {
+     "title": "Lou et sa petite troupe",
+     "start": "2027-01-02T23:45:00+00:00",
+     "stop": "2027-01-02T23:55:00+00:00"
+    },
+    {
+     "title": "Karters",
+     "start": "2027-01-02T23:55:00+00:00",
+     "stop": "2027-01-03T00:05:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/6vYWCD0.png"
@@ -8075,6 +8930,80 @@
    "logo": "https://i.imgur.com/brnGBxu.png"
   },
   {
+   "sbx_id": "sbx_cinemaraton",
+   "name": "Cinemaraton",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Maiorul și moartea",
+     "start": "2027-01-02T23:55:00+00:00",
+     "stop": "2027-01-03T01:29:59+00:00"
+    },
+    {
+     "title": "Nu filmăm să ne amuzăm",
+     "start": "2027-01-03T01:30:00+00:00",
+     "stop": "2027-01-03T02:59:59+00:00"
+    },
+    {
+     "title": "Să-ți vorbesc despre mine",
+     "start": "2027-01-03T03:00:00+00:00",
+     "stop": "2027-01-03T04:29:59+00:00"
+    },
+    {
+     "title": "Evadarea",
+     "start": "2027-01-03T04:30:00+00:00",
+     "stop": "2027-01-03T05:59:59+00:00"
+    },
+    {
+     "title": "Dacii",
+     "start": "2027-01-03T06:00:00+00:00",
+     "stop": "2027-01-03T08:04:59+00:00"
+    },
+    {
+     "title": "Osânda",
+     "start": "2027-01-03T08:05:00+00:00",
+     "stop": "2027-01-03T10:19:59+00:00"
+    },
+    {
+     "title": "Accident",
+     "start": "2027-01-03T10:20:00+00:00",
+     "stop": "2027-01-03T12:09:59+00:00"
+    },
+    {
+     "title": "Mihai Viteazul",
+     "start": "2027-01-03T12:10:00+00:00",
+     "stop": "2027-01-03T14:09:59+00:00"
+    },
+    {
+     "title": "Mihai Viteazul",
+     "start": "2027-01-03T14:10:00+00:00",
+     "stop": "2027-01-03T16:04:59+00:00"
+    },
+    {
+     "title": "Orient Express",
+     "start": "2027-01-03T16:05:00+00:00",
+     "stop": "2027-01-03T18:19:59+00:00"
+    },
+    {
+     "title": "Duelul",
+     "start": "2027-01-03T18:20:00+00:00",
+     "stop": "2027-01-03T20:19:59+00:00"
+    },
+    {
+     "title": "Ringul",
+     "start": "2027-01-03T20:20:00+00:00",
+     "stop": "2027-01-03T22:14:59+00:00"
+    },
+    {
+     "title": "Întâlnirea",
+     "start": "2027-01-03T22:15:00+00:00",
+     "stop": "2027-01-04T00:04:59+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/BY8UZa0.png"
+  },
+  {
    "sbx_id": "sbx_cinemax_4",
    "name": "Cinemax",
    "arabic": false,
@@ -8554,7 +9483,7 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png"
   },
   {
-   "sbx_id": "sbx_cinemax_2_7",
+   "sbx_id": "sbx_cinemax_2_6",
    "name": "Cinemax 2",
    "arabic": false,
    "category": "movie",
@@ -10045,6 +10974,335 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/330px-2022_Disney_Channel_logo.svg.png"
   },
   {
+   "sbx_id": "sbx_disney_channel_3",
+   "name": "Disney Channel",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Phinéas et Ferb",
+     "start": "2027-01-02T23:00:00+00:00",
+     "stop": "2027-01-02T23:20:00+00:00"
+    },
+    {
+     "title": "Phinéas et Ferb",
+     "start": "2027-01-02T23:20:00+00:00",
+     "stop": "2027-01-02T23:40:00+00:00"
+    },
+    {
+     "title": "Phinéas et Ferb",
+     "start": "2027-01-02T23:40:00+00:00",
+     "stop": "2027-01-03T00:05:00+00:00"
+    },
+    {
+     "title": "Les Green à Big City",
+     "start": "2027-01-03T00:05:00+00:00",
+     "stop": "2027-01-03T00:25:00+00:00"
+    },
+    {
+     "title": "Les Green à Big City",
+     "start": "2027-01-03T00:25:00+00:00",
+     "stop": "2027-01-03T00:50:00+00:00"
+    },
+    {
+     "title": "Les Green à Big City",
+     "start": "2027-01-03T00:50:00+00:00",
+     "stop": "2027-01-03T01:10:00+00:00"
+    },
+    {
+     "title": "Hamster & Gretel",
+     "start": "2027-01-03T01:10:00+00:00",
+     "stop": "2027-01-03T01:35:00+00:00"
+    },
+    {
+     "title": "Hamster & Gretel",
+     "start": "2027-01-03T01:35:00+00:00",
+     "stop": "2027-01-03T01:55:00+00:00"
+    },
+    {
+     "title": "Phinéas et Ferb",
+     "start": "2027-01-03T01:55:00+00:00",
+     "stop": "2027-01-03T02:20:00+00:00"
+    },
+    {
+     "title": "Phinéas et Ferb",
+     "start": "2027-01-03T02:20:00+00:00",
+     "stop": "2027-01-03T02:40:00+00:00"
+    },
+    {
+     "title": "Phinéas et Ferb",
+     "start": "2027-01-03T02:40:00+00:00",
+     "stop": "2027-01-03T03:05:00+00:00"
+    },
+    {
+     "title": "Hamster & Gretel",
+     "start": "2027-01-03T03:05:00+00:00",
+     "stop": "2027-01-03T03:25:00+00:00"
+    },
+    {
+     "title": "Hamster & Gretel",
+     "start": "2027-01-03T03:25:00+00:00",
+     "stop": "2027-01-03T03:50:00+00:00"
+    },
+    {
+     "title": "Hamster & Gretel",
+     "start": "2027-01-03T03:50:00+00:00",
+     "stop": "2027-01-03T04:10:00+00:00"
+    },
+    {
+     "title": "Les Green à Big City",
+     "start": "2027-01-03T04:10:00+00:00",
+     "stop": "2027-01-03T04:30:00+00:00"
+    },
+    {
+     "title": "Les Green à Big City",
+     "start": "2027-01-03T04:30:00+00:00",
+     "stop": "2027-01-03T04:50:00+00:00"
+    },
+    {
+     "title": "Les Green à Big City",
+     "start": "2027-01-03T04:50:00+00:00",
+     "stop": "2027-01-03T05:00:00+00:00"
+    },
+    {
+     "title": "SuperChatons",
+     "start": "2027-01-03T05:00:00+00:00",
+     "stop": "2027-01-03T05:25:00+00:00"
+    },
+    {
+     "title": "La Maison de Mickey+",
+     "start": "2027-01-03T05:25:00+00:00",
+     "stop": "2027-01-03T05:50:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T05:50:00+00:00",
+     "stop": "2027-01-03T06:00:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T06:00:00+00:00",
+     "stop": "2027-01-03T06:10:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T06:10:00+00:00",
+     "stop": "2027-01-03T06:20:00+00:00"
+    },
+    {
+     "title": "Iron Man et ses amis incroyables",
+     "start": "2027-01-03T06:25:00+00:00",
+     "stop": "2027-01-03T06:50:00+00:00"
+    },
+    {
+     "title": "Spidey et ses amis extraordinaires",
+     "start": "2027-01-03T06:50:00+00:00",
+     "stop": "2027-01-03T07:15:00+00:00"
+    },
+    {
+     "title": "Princesse Sofia : apprentie magicienne",
+     "start": "2027-01-03T07:15:00+00:00",
+     "stop": "2027-01-03T07:40:00+00:00"
+    },
+    {
+     "title": "La Maison de Mickey+",
+     "start": "2027-01-03T07:40:00+00:00",
+     "stop": "2027-01-03T08:05:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T08:05:00+00:00",
+     "stop": "2027-01-03T08:15:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T08:20:00+00:00",
+     "stop": "2027-01-03T08:30:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T08:35:00+00:00",
+     "stop": "2027-01-03T08:45:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T08:50:00+00:00",
+     "stop": "2027-01-03T09:00:00+00:00"
+    },
+    {
+     "title": "Phinéas et Ferb",
+     "start": "2027-01-03T09:05:00+00:00",
+     "stop": "2027-01-03T09:30:00+00:00"
+    },
+    {
+     "title": "Phinéas et Ferb",
+     "start": "2027-01-03T09:30:00+00:00",
+     "stop": "2027-01-03T09:55:00+00:00"
+    },
+    {
+     "title": "Miraculous, les aventures de Ladybug et Chat Noir",
+     "start": "2027-01-03T09:55:00+00:00",
+     "stop": "2027-01-03T10:20:00+00:00"
+    },
+    {
+     "title": "Miraculous, les aventures de Ladybug et Chat Noir",
+     "start": "2027-01-03T10:20:00+00:00",
+     "stop": "2027-01-03T10:45:00+00:00"
+    },
+    {
+     "title": "SuperChatons",
+     "start": "2027-01-03T10:45:00+00:00",
+     "stop": "2027-01-03T11:10:00+00:00"
+    },
+    {
+     "title": "SuperChatons",
+     "start": "2027-01-03T11:10:00+00:00",
+     "stop": "2027-01-03T11:35:00+00:00"
+    },
+    {
+     "title": "SuperChatons",
+     "start": "2027-01-03T11:35:00+00:00",
+     "stop": "2027-01-03T12:00:00+00:00"
+    },
+    {
+     "title": "SuperChatons",
+     "start": "2027-01-03T12:00:00+00:00",
+     "stop": "2027-01-03T12:25:00+00:00"
+    },
+    {
+     "title": "SuperChatons",
+     "start": "2027-01-03T12:25:00+00:00",
+     "stop": "2027-01-03T12:50:00+00:00"
+    },
+    {
+     "title": "SuperChatons",
+     "start": "2027-01-03T12:50:00+00:00",
+     "stop": "2027-01-03T13:15:00+00:00"
+    },
+    {
+     "title": "SuperChatons",
+     "start": "2027-01-03T13:15:00+00:00",
+     "stop": "2027-01-03T13:40:00+00:00"
+    },
+    {
+     "title": "Phinéas et Ferb",
+     "start": "2027-01-03T13:40:00+00:00",
+     "stop": "2027-01-03T14:05:00+00:00"
+    },
+    {
+     "title": "Phinéas et Ferb",
+     "start": "2027-01-03T14:05:00+00:00",
+     "stop": "2027-01-03T14:30:00+00:00"
+    },
+    {
+     "title": "Miraculous, les aventures de Ladybug et Chat Noir",
+     "start": "2027-01-03T14:30:00+00:00",
+     "stop": "2027-01-03T14:55:00+00:00"
+    },
+    {
+     "title": "Miraculous, les aventures de Ladybug et Chat Noir",
+     "start": "2027-01-03T14:55:00+00:00",
+     "stop": "2027-01-03T15:20:00+00:00"
+    },
+    {
+     "title": "Princesse Sofia : apprentie magicienne",
+     "start": "2027-01-03T15:20:00+00:00",
+     "stop": "2027-01-03T15:45:00+00:00"
+    },
+    {
+     "title": "La Maison de Mickey+",
+     "start": "2027-01-03T15:45:00+00:00",
+     "stop": "2027-01-03T16:10:00+00:00"
+    },
+    {
+     "title": "Spidey et ses amis extraordinaires",
+     "start": "2027-01-03T16:10:00+00:00",
+     "stop": "2027-01-03T16:35:00+00:00"
+    },
+    {
+     "title": "Iron Man et ses amis incroyables",
+     "start": "2027-01-03T16:35:00+00:00",
+     "stop": "2027-01-03T17:00:00+00:00"
+    },
+    {
+     "title": "Les Green à Big City",
+     "start": "2027-01-03T17:00:00+00:00",
+     "stop": "2027-01-03T17:25:00+00:00"
+    },
+    {
+     "title": "Les Doomies",
+     "start": "2027-01-03T17:25:00+00:00",
+     "stop": "2027-01-03T17:50:00+00:00"
+    },
+    {
+     "title": "Miraculous, les aventures de Ladybug et Chat Noir",
+     "start": "2027-01-03T17:50:00+00:00",
+     "stop": "2027-01-03T18:15:00+00:00"
+    },
+    {
+     "title": "Kiff",
+     "start": "2027-01-03T18:15:00+00:00",
+     "stop": "2027-01-03T18:40:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T18:40:00+00:00",
+     "stop": "2027-01-03T18:50:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T18:55:00+00:00",
+     "stop": "2027-01-03T19:05:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T19:10:00+00:00",
+     "stop": "2027-01-03T19:20:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T19:25:00+00:00",
+     "stop": "2027-01-03T19:35:00+00:00"
+    },
+    {
+     "title": "Princesse Sofia : apprentie magicienne",
+     "start": "2027-01-03T19:40:00+00:00",
+     "stop": "2027-01-03T20:05:00+00:00"
+    },
+    {
+     "title": "Spidey et ses amis extraordinaires",
+     "start": "2027-01-03T20:05:00+00:00",
+     "stop": "2027-01-03T20:30:00+00:00"
+    },
+    {
+     "title": "Miraculous, les aventures de Ladybug et Chat Noir",
+     "start": "2027-01-03T20:30:00+00:00",
+     "stop": "2027-01-03T20:55:00+00:00"
+    },
+    {
+     "title": "Miraculous, les aventures de Ladybug et Chat Noir",
+     "start": "2027-01-03T20:55:00+00:00",
+     "stop": "2027-01-03T21:20:00+00:00"
+    },
+    {
+     "title": "Les Doomies",
+     "start": "2027-01-03T21:20:00+00:00",
+     "stop": "2027-01-03T21:45:00+00:00"
+    },
+    {
+     "title": "Phinéas et Ferb",
+     "start": "2027-01-03T21:45:00+00:00",
+     "stop": "2027-01-03T22:10:00+00:00"
+    },
+    {
+     "title": "Les Green à Big City",
+     "start": "2027-01-03T22:10:00+00:00",
+     "stop": "2027-01-03T22:35:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/330px-2022_Disney_Channel_logo.svg.png"
+  },
+  {
    "sbx_id": "sbx_disney_channel_4",
    "name": "DISNEY CHANNEL",
    "arabic": false,
@@ -10593,6 +11851,355 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/2022_Disney_Channel_logo.svg/330px-2022_Disney_Channel_logo.svg.png"
   },
   {
+   "sbx_id": "sbx_disney_junior_2",
+   "name": "Disney Junior",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "SuperChatons",
+     "start": "2027-01-02T23:15:00+00:00",
+     "stop": "2027-01-02T23:35:00+00:00"
+    },
+    {
+     "title": "SuperChatons",
+     "start": "2027-01-02T23:35:00+00:00",
+     "stop": "2027-01-02T23:55:00+00:00"
+    },
+    {
+     "title": "SuperChatons",
+     "start": "2027-01-02T23:55:00+00:00",
+     "stop": "2027-01-03T00:15:00+00:00"
+    },
+    {
+     "title": "SuperChatons",
+     "start": "2027-01-03T00:15:00+00:00",
+     "stop": "2027-01-03T00:30:00+00:00"
+    },
+    {
+     "title": "Spidey et ses amis extraordinaires",
+     "start": "2027-01-03T00:30:00+00:00",
+     "stop": "2027-01-03T00:50:00+00:00"
+    },
+    {
+     "title": "Spidey et ses amis extraordinaires",
+     "start": "2027-01-03T00:50:00+00:00",
+     "stop": "2027-01-03T01:15:00+00:00"
+    },
+    {
+     "title": "Spidey et ses amis extraordinaires",
+     "start": "2027-01-03T01:15:00+00:00",
+     "stop": "2027-01-03T01:45:00+00:00"
+    },
+    {
+     "title": "Les RoboGobo",
+     "start": "2027-01-03T01:45:00+00:00",
+     "stop": "2027-01-03T02:05:00+00:00"
+    },
+    {
+     "title": "Les RoboGobo",
+     "start": "2027-01-03T02:05:00+00:00",
+     "stop": "2027-01-03T02:30:00+00:00"
+    },
+    {
+     "title": "Les RoboGobo",
+     "start": "2027-01-03T02:30:00+00:00",
+     "stop": "2027-01-03T02:55:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T03:10:00+00:00",
+     "stop": "2027-01-03T03:20:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T03:30:00+00:00",
+     "stop": "2027-01-03T03:40:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T03:45:00+00:00",
+     "stop": "2027-01-03T03:55:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T04:00:00+00:00",
+     "stop": "2027-01-03T04:10:00+00:00"
+    },
+    {
+     "title": "Spidey et ses amis extraordinaires",
+     "start": "2027-01-03T04:10:00+00:00",
+     "stop": "2027-01-03T04:35:00+00:00"
+    },
+    {
+     "title": "Spidey et ses amis extraordinaires",
+     "start": "2027-01-03T04:35:00+00:00",
+     "stop": "2027-01-03T05:00:00+00:00"
+    },
+    {
+     "title": "La Maison de Mickey+",
+     "start": "2027-01-03T05:00:00+00:00",
+     "stop": "2027-01-03T05:25:00+00:00"
+    },
+    {
+     "title": "Princesse Sofia : apprentie magicienne",
+     "start": "2027-01-03T05:25:00+00:00",
+     "stop": "2027-01-03T05:50:00+00:00"
+    },
+    {
+     "title": "SuperChatons",
+     "start": "2027-01-03T05:50:00+00:00",
+     "stop": "2027-01-03T06:15:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T06:15:00+00:00",
+     "stop": "2027-01-03T06:25:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T06:30:00+00:00",
+     "stop": "2027-01-03T06:40:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T06:45:00+00:00",
+     "stop": "2027-01-03T07:00:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T07:00:00+00:00",
+     "stop": "2027-01-03T07:10:00+00:00"
+    },
+    {
+     "title": "La Maison de Mickey+",
+     "start": "2027-01-03T07:10:00+00:00",
+     "stop": "2027-01-03T07:35:00+00:00"
+    },
+    {
+     "title": "Spidey et ses amis extraordinaires",
+     "start": "2027-01-03T07:35:00+00:00",
+     "stop": "2027-01-03T08:00:00+00:00"
+    },
+    {
+     "title": "Princesse Sofia : apprentie magicienne",
+     "start": "2027-01-03T08:00:00+00:00",
+     "stop": "2027-01-03T08:25:00+00:00"
+    },
+    {
+     "title": "La Maison de Mickey+",
+     "start": "2027-01-03T08:25:00+00:00",
+     "stop": "2027-01-03T08:50:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T08:50:00+00:00",
+     "stop": "2027-01-03T09:00:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T09:05:00+00:00",
+     "stop": "2027-01-03T09:20:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T09:20:00+00:00",
+     "stop": "2027-01-03T09:30:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T09:35:00+00:00",
+     "stop": "2027-01-03T09:45:00+00:00"
+    },
+    {
+     "title": "Princesse Sofia : apprentie magicienne",
+     "start": "2027-01-03T09:45:00+00:00",
+     "stop": "2027-01-03T10:10:00+00:00"
+    },
+    {
+     "title": "SuperChatons",
+     "start": "2027-01-03T10:10:00+00:00",
+     "stop": "2027-01-03T10:35:00+00:00"
+    },
+    {
+     "title": "Spidey et ses amis extraordinaires",
+     "start": "2027-01-03T10:35:00+00:00",
+     "stop": "2027-01-03T11:00:00+00:00"
+    },
+    {
+     "title": "Iron Man et ses amis incroyables",
+     "start": "2027-01-03T11:00:00+00:00",
+     "stop": "2027-01-03T11:25:00+00:00"
+    },
+    {
+     "title": "Les RoboGobo",
+     "start": "2027-01-03T11:25:00+00:00",
+     "stop": "2027-01-03T11:50:00+00:00"
+    },
+    {
+     "title": "Les RoboGobo",
+     "start": "2027-01-03T11:50:00+00:00",
+     "stop": "2027-01-03T12:15:00+00:00"
+    },
+    {
+     "title": "Les RoboGobo",
+     "start": "2027-01-03T12:15:00+00:00",
+     "stop": "2027-01-03T12:25:00+00:00"
+    },
+    {
+     "title": "La Maison de Mickey+",
+     "start": "2027-01-03T12:25:00+00:00",
+     "stop": "2027-01-03T12:50:00+00:00"
+    },
+    {
+     "title": "SuperChatons",
+     "start": "2027-01-03T12:50:00+00:00",
+     "stop": "2027-01-03T13:15:00+00:00"
+    },
+    {
+     "title": "Princesse Sofia : apprentie magicienne",
+     "start": "2027-01-03T13:15:00+00:00",
+     "stop": "2027-01-03T13:40:00+00:00"
+    },
+    {
+     "title": "Princesse Sofia : apprentie magicienne",
+     "start": "2027-01-03T13:40:00+00:00",
+     "stop": "2027-01-03T14:05:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T14:45:00+00:00",
+     "stop": "2027-01-03T14:55:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T15:00:00+00:00",
+     "stop": "2027-01-03T15:10:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T15:15:00+00:00",
+     "stop": "2027-01-03T15:25:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T15:30:00+00:00",
+     "stop": "2027-01-03T15:40:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T15:45:00+00:00",
+     "stop": "2027-01-03T15:55:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T16:00:00+00:00",
+     "stop": "2027-01-03T16:10:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T16:15:00+00:00",
+     "stop": "2027-01-03T16:25:00+00:00"
+    },
+    {
+     "title": "Princesse Sofia : apprentie magicienne",
+     "start": "2027-01-03T16:30:00+00:00",
+     "stop": "2027-01-03T16:55:00+00:00"
+    },
+    {
+     "title": "Princesse Sofia : apprentie magicienne",
+     "start": "2027-01-03T16:55:00+00:00",
+     "stop": "2027-01-03T17:20:00+00:00"
+    },
+    {
+     "title": "La Maison de Mickey+",
+     "start": "2027-01-03T17:20:00+00:00",
+     "stop": "2027-01-03T17:45:00+00:00"
+    },
+    {
+     "title": "La Maison de Mickey+",
+     "start": "2027-01-03T17:45:00+00:00",
+     "stop": "2027-01-03T18:10:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T18:10:00+00:00",
+     "stop": "2027-01-03T18:20:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T18:25:00+00:00",
+     "stop": "2027-01-03T18:35:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T18:40:00+00:00",
+     "stop": "2027-01-03T18:55:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T18:55:00+00:00",
+     "stop": "2027-01-03T19:05:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T19:10:00+00:00",
+     "stop": "2027-01-03T19:25:00+00:00"
+    },
+    {
+     "title": "Spidey et Iron Man : Avengers en équipe !",
+     "start": "2027-01-03T19:25:00+00:00",
+     "stop": "2027-01-03T19:50:00+00:00"
+    },
+    {
+     "title": "Princesse Sofia : apprentie magicienne",
+     "start": "2027-01-03T19:50:00+00:00",
+     "stop": "2027-01-03T20:15:00+00:00"
+    },
+    {
+     "title": "SuperChatons",
+     "start": "2027-01-03T20:15:00+00:00",
+     "stop": "2027-01-03T20:40:00+00:00"
+    },
+    {
+     "title": "SuperChatons",
+     "start": "2027-01-03T20:40:00+00:00",
+     "stop": "2027-01-03T21:05:00+00:00"
+    },
+    {
+     "title": "Pupstruction, les chiots en action",
+     "start": "2027-01-03T21:05:00+00:00",
+     "stop": "2027-01-03T21:30:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T21:30:00+00:00",
+     "stop": "2027-01-03T21:40:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T21:45:00+00:00",
+     "stop": "2027-01-03T21:55:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T22:00:00+00:00",
+     "stop": "2027-01-03T22:10:00+00:00"
+    },
+    {
+     "title": "Bluey",
+     "start": "2027-01-03T22:15:00+00:00",
+     "stop": "2027-01-03T22:25:00+00:00"
+    },
+    {
+     "title": "La Maison de Mickey+",
+     "start": "2027-01-03T22:25:00+00:00",
+     "stop": "2027-01-03T22:50:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/330px-2024_Disney_Jr._Logo.svg.png"
+  },
+  {
    "sbx_id": "sbx_disney_junior",
    "name": "Disney Junior HD",
    "arabic": false,
@@ -10990,6 +12597,11 @@
     {
      "title": "Bakugan",
      "start": "2027-01-03T11:00:00+00:00",
+     "stop": "2027-01-03T11:30:00+00:00"
+    },
+    {
+     "title": "Yu-Gi-Oh! GO RUSH!!",
+     "start": "2027-01-03T11:30:00+00:00",
      "stop": "2027-01-03T12:00:00+00:00"
     },
     {
@@ -11220,6 +12832,124 @@
    "logo": "https://i.imgur.com/OOXylJI.png"
   },
   {
+   "sbx_id": "sbx_drive_in_movie_channel",
+   "name": "Drive in movie channel",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "They Saved Hitler's Brain",
+     "start": "2027-01-02T23:55:20+00:00",
+     "stop": "2027-01-03T01:28:46+00:00"
+    },
+    {
+     "title": "Panther Girl of the Kongo",
+     "start": "2027-01-03T01:28:46+00:00",
+     "stop": "2027-01-03T01:43:03+00:00"
+    },
+    {
+     "title": "Panther Girl of the Kongo",
+     "start": "2027-01-03T01:43:03+00:00",
+     "stop": "2027-01-03T01:57:23+00:00"
+    },
+    {
+     "title": "Panther Girl of the Kongo",
+     "start": "2027-01-03T01:57:23+00:00",
+     "stop": "2027-01-03T02:14:52+00:00"
+    },
+    {
+     "title": "La féérie du jazz",
+     "start": "2027-01-03T02:14:52+00:00",
+     "stop": "2027-01-03T03:53:52+00:00"
+    },
+    {
+     "title": "La Chevauchée fantastique",
+     "start": "2027-01-03T03:53:52+00:00",
+     "stop": "2027-01-03T05:30:42+00:00"
+    },
+    {
+     "title": "Robin des Bois",
+     "start": "2027-01-03T05:30:42+00:00",
+     "stop": "2027-01-03T07:56:38+00:00"
+    },
+    {
+     "title": "Fétiche",
+     "start": "2027-01-03T07:56:38+00:00",
+     "stop": "2027-01-03T08:31:54+00:00"
+    },
+    {
+     "title": "Panther Girl of the Kongo",
+     "start": "2027-01-03T08:31:54+00:00",
+     "stop": "2027-01-03T08:46:13+00:00"
+    },
+    {
+     "title": "01-Popeye - Sinbad le marin",
+     "start": "2027-01-03T08:46:13+00:00",
+     "stop": "2027-01-03T09:03:38+00:00"
+    },
+    {
+     "title": "Panther Girl of the Kongo",
+     "start": "2027-01-03T09:03:38+00:00",
+     "stop": "2027-01-03T09:17:57+00:00"
+    },
+    {
+     "title": "Voyage sur la 7e planete",
+     "start": "2027-01-03T09:25:02+00:00",
+     "stop": "2027-01-03T10:42:40+00:00"
+    },
+    {
+     "title": "La Chevauchée fantastique",
+     "start": "2027-01-03T10:42:40+00:00",
+     "stop": "2027-01-03T12:22:40+00:00"
+    },
+    {
+     "title": "Zontar, la chose venue de Vénus",
+     "start": "2027-01-03T12:22:40+00:00",
+     "stop": "2027-01-03T13:43:54+00:00"
+    },
+    {
+     "title": "Esther et le roi",
+     "start": "2027-01-03T13:43:54+00:00",
+     "stop": "2027-01-03T15:36:54+00:00"
+    },
+    {
+     "title": "Tarzan l'intrépide",
+     "start": "2027-01-03T15:36:54+00:00",
+     "stop": "2027-01-03T17:03:55+00:00"
+    },
+    {
+     "title": "Monte-Carlo",
+     "start": "2027-01-03T17:03:55+00:00",
+     "stop": "2027-01-03T18:34:31+00:00"
+    },
+    {
+     "title": "Hantise",
+     "start": "2027-01-03T18:34:31+00:00",
+     "stop": "2027-01-03T20:02:42+00:00"
+    },
+    {
+     "title": "Not of This Earth",
+     "start": "2027-01-03T20:02:42+00:00",
+     "stop": "2027-01-03T21:13:04+00:00"
+    },
+    {
+     "title": "Carrousel boréal",
+     "start": "2027-01-03T21:13:04+00:00",
+     "stop": "2027-01-03T21:24:21+00:00"
+    },
+    {
+     "title": "Les serpents attaquent",
+     "start": "2027-01-03T21:24:21+00:00",
+     "stop": "2027-01-03T22:38:56+00:00"
+    },
+    {
+     "title": "Tarzan l'intrépide",
+     "start": "2027-01-03T22:38:56+00:00",
+     "stop": "2027-01-04T00:05:57+00:00"
+    }
+   ]
+  },
+  {
    "sbx_id": "sbx_el_fadjrdrama_dz",
    "name": "EL FadjrDrama DZ HD",
    "arabic": false,
@@ -11311,11 +13041,11 @@
     {
      "title": "One Hit From Home",
      "start": "2027-01-03T00:55:00+00:00",
-     "stop": "2027-01-03T02:35:00+00:00"
+     "stop": "2027-01-03T02:34:00+00:00"
     },
     {
      "title": "Making The Movies",
-     "start": "2027-01-03T02:35:00+00:00",
+     "start": "2027-01-03T02:34:00+00:00",
      "stop": "2027-01-03T03:00:00+00:00"
     },
     {
@@ -11331,11 +13061,11 @@
     {
      "title": "Celebrity Scoop",
      "start": "2027-01-03T06:15:00+00:00",
-     "stop": "2027-01-03T06:45:00+00:00"
+     "stop": "2027-01-03T06:44:00+00:00"
     },
     {
      "title": "From Italy With Amore",
-     "start": "2027-01-03T06:45:00+00:00",
+     "start": "2027-01-03T06:44:00+00:00",
      "stop": "2027-01-03T08:25:00+00:00"
     },
     {
@@ -11346,17 +13076,17 @@
     {
      "title": "Making The Movies",
      "start": "2027-01-03T10:00:00+00:00",
-     "stop": "2027-01-03T10:30:00+00:00"
+     "stop": "2027-01-03T10:29:00+00:00"
     },
     {
      "title": "Doctor Dolittle",
-     "start": "2027-01-03T10:30:00+00:00",
+     "start": "2027-01-03T10:29:00+00:00",
      "stop": "2027-01-03T12:00:00+00:00"
     },
     {
      "title": "Percy Jackson And The Olympians:...",
      "start": "2027-01-03T12:00:00+00:00",
-     "stop": "2027-01-03T14:15:00+00:00"
+     "stop": "2027-01-03T14:03:00+00:00"
     },
     {
      "title": "Mr Bones",
@@ -11376,7 +13106,12 @@
     {
      "title": "The Victor Davis Story",
      "start": "2027-01-03T20:25:00+00:00",
-     "stop": "2027-01-03T22:05:00+00:00"
+     "stop": "2027-01-03T21:58:00+00:00"
+    },
+    {
+     "title": "The Sheldon Kennedy Story",
+     "start": "2027-01-03T22:04:00+00:00",
+     "stop": "2027-01-03T23:45:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/D5pbVQz.png"
@@ -11395,41 +13130,31 @@
     {
      "title": "Planet Action",
      "start": "2027-01-03T02:20:00+00:00",
-     "stop": "2027-01-03T02:50:00+00:00"
-    },
-    {
-     "title": "Entertainment Set",
-     "start": "2027-01-03T02:50:00+00:00",
-     "stop": "2027-01-03T03:00:00+00:00"
+     "stop": "2027-01-03T02:53:00+00:00"
     },
     {
      "title": "McBride 4: The Doctor Is Out...",
      "start": "2027-01-03T03:00:00+00:00",
-     "stop": "2027-01-03T04:30:00+00:00"
+     "stop": "2027-01-03T04:29:00+00:00"
     },
     {
      "title": "Criminal",
-     "start": "2027-01-03T04:30:00+00:00",
-     "stop": "2027-01-03T06:30:00+00:00"
-    },
-    {
-     "title": "Entertainment Set",
-     "start": "2027-01-03T06:30:00+00:00",
-     "stop": "2027-01-03T06:40:00+00:00"
+     "start": "2027-01-03T04:29:00+00:00",
+     "stop": "2027-01-03T06:34:00+00:00"
     },
     {
      "title": "Wild Horses",
      "start": "2027-01-03T06:40:00+00:00",
-     "stop": "2027-01-03T08:30:00+00:00"
+     "stop": "2027-01-03T08:29:00+00:00"
     },
     {
      "title": "Maze Runner: The Scorch Trials",
-     "start": "2027-01-03T08:30:00+00:00",
-     "stop": "2027-01-03T10:45:00+00:00"
+     "start": "2027-01-03T08:29:00+00:00",
+     "stop": "2027-01-03T10:44:00+00:00"
     },
     {
      "title": "Jack Reacher",
-     "start": "2027-01-03T10:45:00+00:00",
+     "start": "2027-01-03T10:44:00+00:00",
      "stop": "2027-01-03T13:05:00+00:00"
     },
     {
@@ -11445,12 +13170,17 @@
     {
      "title": "Run All Night",
      "start": "2027-01-03T18:00:00+00:00",
-     "stop": "2027-01-03T20:10:00+00:00"
+     "stop": "2027-01-03T20:08:00+00:00"
     },
     {
      "title": "Contagion",
-     "start": "2027-01-03T20:10:00+00:00",
-     "stop": "2027-01-03T22:05:00+00:00"
+     "start": "2027-01-03T20:08:00+00:00",
+     "stop": "2027-01-03T22:04:00+00:00"
+    },
+    {
+     "title": "Edison",
+     "start": "2027-01-03T22:04:00+00:00",
+     "stop": "2027-01-03T23:45:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/gmfbahB.png"
@@ -11750,7 +13480,7 @@
    "logo": "https://i.imgur.com/ukdmEKD.png"
   },
   {
-   "sbx_id": "sbx_film_3",
+   "sbx_id": "sbx_film_5",
    "name": "Film +",
    "arabic": false,
    "category": "movie",
@@ -12134,7 +13864,7 @@
    "logo": "https://i.imgur.com/eZFdHbR.png"
   },
   {
-   "sbx_id": "sbx_film_cafe_2",
+   "sbx_id": "sbx_film_cafe_3",
    "name": "FILM CAFE",
    "arabic": false,
    "category": "movie",
@@ -12685,7 +14415,7 @@
    "logo": "https://i.imgur.com/crhsomk.png"
   },
   {
-   "sbx_id": "sbx_film_now_2",
+   "sbx_id": "sbx_film_now",
    "name": "Film Now",
    "arabic": false,
    "category": "movie",
@@ -13445,7 +15175,7 @@
     {
      "title": "Zathura: A Space Adventure",
      "start": "2027-01-03T16:45:00+00:00",
-     "stop": "2027-01-03T18:55:00+00:00"
+     "stop": "2027-01-03T18:50:00+00:00"
     },
     {
      "title": "Men in Black 3",
@@ -16234,9 +17964,9 @@
      "stop": "2027-01-03T04:16:00+00:00"
     },
     {
-     "title": "The Grey",
-     "start": "2027-01-03T04:16:00+00:00",
-     "stop": "2027-01-03T06:56:00+00:00"
+     "title": "The Infiltrator",
+     "start": "2027-01-03T06:56:00+00:00",
+     "stop": "2027-01-03T09:48:00+00:00"
     },
     {
      "title": "Before the Devil Knows You're Dead",
@@ -16597,7 +18327,7 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png"
   },
   {
-   "sbx_id": "sbx_hbo_8",
+   "sbx_id": "sbx_hbo_9",
    "name": "HBO",
    "arabic": false,
    "category": "movie",
@@ -16893,7 +18623,7 @@
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png"
   },
   {
-   "sbx_id": "sbx_hbo_2_3",
+   "sbx_id": "sbx_hbo_2_4",
    "name": "HBO 2",
    "arabic": false,
    "category": "movie",
@@ -17035,12 +18765,12 @@
     {
      "title": "Minions & Monstros",
      "start": "2027-01-03T21:17:00+00:00",
-     "stop": "2027-01-03T22:52:00+00:00"
+     "stop": "2027-01-03T22:50:00+00:00"
     },
     {
      "title": "Harry Potter e a Pedra Filosofal",
-     "start": "2027-01-03T22:52:00+00:00",
-     "stop": "2027-01-03T23:57:00+00:00"
+     "start": "2027-01-03T22:50:00+00:00",
+     "stop": "2027-01-03T23:55:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png"
@@ -17333,7 +19063,7 @@
    "logo": "https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202"
   },
   {
-   "sbx_id": "sbx_hbo_3_5",
+   "sbx_id": "sbx_hbo_3_4",
    "name": "HBO 3",
    "arabic": false,
    "category": "movie",
@@ -21042,6 +22772,11 @@
      "title": "American Made",
      "start": "2027-01-03T20:10:00+00:00",
      "stop": "2027-01-03T22:05:00+00:00"
+    },
+    {
+     "title": "The Tax Collector",
+     "start": "2027-01-03T22:05:00+00:00",
+     "stop": "2027-01-03T23:40:00+00:00"
     }
    ]
   },
@@ -21115,6 +22850,11 @@
      "title": "Fear The Night",
      "start": "2027-01-03T21:15:00+00:00",
      "stop": "2027-01-03T22:50:00+00:00"
+    },
+    {
+     "title": "It's Complicated",
+     "start": "2027-01-03T22:50:00+00:00",
+     "stop": "2027-01-04T00:50:00+00:00"
     }
    ]
   },
@@ -21918,6 +23658,66 @@
      "title": "Ella, Oscar & Hoo",
      "start": "2027-01-03T11:15:00+00:00",
      "stop": "2027-01-03T11:30:00+00:00"
+    },
+    {
+     "title": "TAINA AND THE AMAZON'S GAURDIANS",
+     "start": "2027-01-03T12:00:00+00:00",
+     "stop": "2027-01-03T12:15:00+00:00"
+    },
+    {
+     "title": "TAINA AND THE AMAZON'S GAURDIANS",
+     "start": "2027-01-03T12:15:00+00:00",
+     "stop": "2027-01-03T12:30:00+00:00"
+    },
+    {
+     "title": "Tuiga",
+     "start": "2027-01-03T12:30:00+00:00",
+     "stop": "2027-01-03T12:40:00+00:00"
+    },
+    {
+     "title": "Tuiga",
+     "start": "2027-01-03T12:40:00+00:00",
+     "stop": "2027-01-03T12:50:00+00:00"
+    },
+    {
+     "title": "Tuiga",
+     "start": "2027-01-03T12:50:00+00:00",
+     "stop": "2027-01-03T13:00:00+00:00"
+    },
+    {
+     "title": "Amouna Al Mazyouna",
+     "start": "2027-01-03T13:00:00+00:00",
+     "stop": "2027-01-03T13:15:00+00:00"
+    },
+    {
+     "title": "CAPTAIN PENGU SERIES",
+     "start": "2027-01-03T13:15:00+00:00",
+     "stop": "2027-01-03T13:30:00+00:00"
+    },
+    {
+     "title": "The secrets of Honey Hills",
+     "start": "2027-01-03T13:30:00+00:00",
+     "stop": "2027-01-03T13:40:00+00:00"
+    },
+    {
+     "title": "The secrets of Honey Hills",
+     "start": "2027-01-03T13:40:00+00:00",
+     "stop": "2027-01-03T13:50:00+00:00"
+    },
+    {
+     "title": "The secrets of Honey Hills",
+     "start": "2027-01-03T13:50:00+00:00",
+     "stop": "2027-01-03T14:00:00+00:00"
+    },
+    {
+     "title": "FATEEN",
+     "start": "2027-01-03T14:15:00+00:00",
+     "stop": "2027-01-03T14:30:00+00:00"
+    },
+    {
+     "title": "Shu Al Rai 2",
+     "start": "2027-01-03T14:30:00+00:00",
+     "stop": "2027-01-03T14:45:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/TzOKMMy.png"
@@ -24392,6 +26192,11 @@
      "title": "The Matrix Resurrections",
      "start": "2027-01-03T20:15:00+00:00",
      "stop": "2027-01-03T22:45:00+00:00"
+    },
+    {
+     "title": "Taken 3",
+     "start": "2027-01-03T22:45:00+00:00",
+     "stop": "2027-01-04T00:35:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/FKXtfXx.png"
@@ -24768,33 +26573,38 @@
    "category": "movie",
    "programmes": [
     {
+     "title": "Mechanic: Resurrection",
+     "start": "2027-01-02T23:16:00+00:00",
+     "stop": "2027-01-03T01:09:00+00:00"
+    },
+    {
      "title": "Operation Fortune: Ruse de guerre",
-     "start": "2027-01-03T00:16:00+00:00",
-     "stop": "2027-01-03T02:21:00+00:00"
+     "start": "2027-01-03T01:09:00+00:00",
+     "stop": "2027-01-03T03:30:00+00:00"
     },
     {
      "title": "The Bank Job",
-     "start": "2027-01-03T02:21:00+00:00",
-     "stop": "2027-01-03T04:09:00+00:00"
+     "start": "2027-01-03T03:30:00+00:00",
+     "stop": "2027-01-03T05:47:00+00:00"
     },
     {
      "title": "Safe",
-     "start": "2027-01-03T04:09:00+00:00",
-     "stop": "2027-01-03T05:37:00+00:00"
+     "start": "2027-01-03T05:47:00+00:00",
+     "stop": "2027-01-03T07:44:00+00:00"
     },
     {
      "title": "12 Rounds 3: Lockdown",
-     "start": "2027-01-03T05:37:00+00:00",
-     "stop": "2027-01-03T07:01:00+00:00"
+     "start": "2027-01-03T07:44:00+00:00",
+     "stop": "2027-01-03T09:28:00+00:00"
     },
     {
      "title": "Bonanza",
-     "start": "2027-01-03T07:01:00+00:00",
-     "stop": "2027-01-03T07:51:00+00:00"
+     "start": "2027-01-03T09:28:00+00:00",
+     "stop": "2027-01-03T10:29:00+00:00"
     },
     {
      "title": "The Beverly Hillbillies",
-     "start": "2027-01-03T07:51:00+00:00",
+     "start": "2027-01-03T10:29:00+00:00",
      "stop": "2027-01-03T11:00:00+00:00"
     },
     {
@@ -24847,6 +26657,11 @@
    "category": "kids",
    "programmes": [
     {
+     "title": "Mister Coccodrillo",
+     "start": "2027-01-02T23:00:00+00:00",
+     "stop": "2027-01-02T23:25:00+00:00"
+    },
+    {
      "title": "Il piccolo regno di Ben e Holly - Stag. 1 Ep. 50 - Il giorno delle ghiande",
      "start": "2027-01-02T23:25:00+00:00",
      "stop": "2027-01-02T23:35:00+00:00"
@@ -24864,21 +26679,21 @@
     {
      "title": "Il piccolo regno di Ben e Holly - Stag. 1 Ep. 1 - Il regale picnic delle fate",
      "start": "2027-01-03T00:00:00+00:00",
-     "stop": "2027-01-03T00:15:00+00:00"
+     "stop": "2027-01-03T00:10:00+00:00"
     },
     {
      "title": "Il piccolo regno di Ben e Holly",
-     "start": "2027-01-03T00:15:00+00:00",
+     "start": "2027-01-03T00:10:00+00:00",
      "stop": "2027-01-03T00:25:00+00:00"
     },
     {
      "title": "Barbapapa' - Una Grande Famiglia Felice!",
      "start": "2027-01-03T00:25:00+00:00",
-     "stop": "2027-01-03T00:50:00+00:00"
+     "stop": "2027-01-03T00:45:00+00:00"
     },
     {
      "title": "Barbapapa' - Una Grande Famiglia Felice!",
-     "start": "2027-01-03T00:50:00+00:00",
+     "start": "2027-01-03T00:45:00+00:00",
      "stop": "2027-01-03T01:10:00+00:00"
     },
     {
@@ -26040,21 +27855,21 @@
     {
      "title": "Monster Loving Maniacs",
      "start": "2027-01-02T23:15:00+00:00",
-     "stop": "2027-01-02T23:30:00+00:00"
+     "stop": "2027-01-02T23:25:00+00:00"
     },
     {
      "title": "Monster Loving Maniacs",
-     "start": "2027-01-02T23:30:00+00:00",
-     "stop": "2027-01-02T23:40:00+00:00"
+     "start": "2027-01-02T23:25:00+00:00",
+     "stop": "2027-01-02T23:35:00+00:00"
     },
     {
      "title": "Monster Loving Maniacs",
-     "start": "2027-01-02T23:40:00+00:00",
-     "stop": "2027-01-02T23:50:00+00:00"
+     "start": "2027-01-02T23:35:00+00:00",
+     "stop": "2027-01-02T23:45:00+00:00"
     },
     {
      "title": "Monster Loving Maniacs",
-     "start": "2027-01-02T23:50:00+00:00",
+     "start": "2027-01-02T23:45:00+00:00",
      "stop": "2027-01-03T00:00:00+00:00"
     },
     {
@@ -26070,21 +27885,21 @@
     {
      "title": "Monster Loving Maniacs",
      "start": "2027-01-03T00:20:00+00:00",
-     "stop": "2027-01-03T00:35:00+00:00"
+     "stop": "2027-01-03T00:30:00+00:00"
     },
     {
      "title": "Monster Loving Maniacs",
-     "start": "2027-01-03T00:35:00+00:00",
-     "stop": "2027-01-03T00:45:00+00:00"
+     "start": "2027-01-03T00:30:00+00:00",
+     "stop": "2027-01-03T00:40:00+00:00"
     },
     {
      "title": "Monster Loving Maniacs",
-     "start": "2027-01-03T00:45:00+00:00",
-     "stop": "2027-01-03T00:55:00+00:00"
+     "start": "2027-01-03T00:40:00+00:00",
+     "stop": "2027-01-03T00:50:00+00:00"
     },
     {
      "title": "Monster Loving Maniacs",
-     "start": "2027-01-03T00:55:00+00:00",
+     "start": "2027-01-03T00:50:00+00:00",
      "stop": "2027-01-03T01:05:00+00:00"
     },
     {
@@ -26100,26 +27915,21 @@
     {
      "title": "Monster Loving Maniacs",
      "start": "2027-01-03T01:25:00+00:00",
-     "stop": "2027-01-03T01:40:00+00:00"
+     "stop": "2027-01-03T01:35:00+00:00"
     },
     {
      "title": "Monster Loving Maniacs",
-     "start": "2027-01-03T01:40:00+00:00",
-     "stop": "2027-01-03T01:50:00+00:00"
+     "start": "2027-01-03T01:35:00+00:00",
+     "stop": "2027-01-03T01:45:00+00:00"
     },
     {
      "title": "Monster Loving Maniacs",
-     "start": "2027-01-03T01:50:00+00:00",
-     "stop": "2027-01-03T02:00:00+00:00"
+     "start": "2027-01-03T01:45:00+00:00",
+     "stop": "2027-01-03T01:55:00+00:00"
     },
     {
      "title": "Monster Loving Maniacs",
-     "start": "2027-01-03T02:00:00+00:00",
-     "stop": "2027-01-03T02:10:00+00:00"
-    },
-    {
-     "title": "Monster Loving Maniacs",
-     "start": "2027-01-03T02:10:00+00:00",
+     "start": "2027-01-03T01:55:00+00:00",
      "stop": "2027-01-03T02:20:00+00:00"
     },
     {
@@ -26421,6 +28231,30 @@
    "logo": "https://i.imgur.com/E84jnP8.png"
   },
   {
+   "sbx_id": "sbx_nickelodeon_4",
+   "name": "Nickelodeon",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-02T23:08:00+00:00",
+     "stop": "2027-01-02T23:31:00+00:00"
+    },
+    {
+     "title": "Les Marsupilamis",
+     "start": "2027-01-02T23:31:00+00:00",
+     "stop": "2027-01-02T23:54:00+00:00"
+    },
+    {
+     "title": "Les Marsupilamis",
+     "start": "2027-01-02T23:54:00+00:00",
+     "stop": "2027-01-03T00:17:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/E84jnP8.png"
+  },
+  {
    "sbx_id": "sbx_nickelodeon",
    "name": "Nickelodeon HD",
    "arabic": false,
@@ -26563,6 +28397,49 @@
     }
    ],
    "logo": "https://i.imgur.com/E84jnP8.png"
+  },
+  {
+   "sbx_id": "sbx_nickelodeon_junior",
+   "name": "Nickelodeon Junior",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Deer Squad : Les Super-cerfs",
+     "start": "2027-01-02T23:24:00+00:00",
+     "stop": "2027-01-02T23:49:00+00:00"
+    },
+    {
+     "title": "Bubulle Guppies",
+     "start": "2027-01-02T23:49:00+00:00",
+     "stop": "2027-01-03T00:12:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nickelodeon_Junior.png/960px-Nickelodeon_Junior.png"
+  },
+  {
+   "sbx_id": "sbx_nickelodeon_teen",
+   "name": "Nickelodeon Teen",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Légendes des Tortues Ninja",
+     "start": "2027-01-02T23:10:00+00:00",
+     "stop": "2027-01-02T23:33:00+00:00"
+    },
+    {
+     "title": "Les pingouins de Madagascar",
+     "start": "2027-01-02T23:33:00+00:00",
+     "stop": "2027-01-02T23:55:00+00:00"
+    },
+    {
+     "title": "Les pingouins de Madagascar",
+     "start": "2027-01-02T23:55:00+00:00",
+     "stop": "2027-01-03T00:16:00+00:00"
+    }
+   ],
+   "logo": "https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoPNG_1767888207915.png"
   },
   {
    "sbx_id": "sbx_nickelodeonhd",
@@ -27751,6 +29628,350 @@
    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png"
   },
   {
+   "sbx_id": "sbx_nicktoons_4",
+   "name": "NickToons",
+   "arabic": false,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Légendes des Tortues Ninja",
+     "start": "2027-01-02T23:10:00+00:00",
+     "stop": "2027-01-02T23:33:00+00:00"
+    },
+    {
+     "title": "Les Pingouins de Madagascar",
+     "start": "2027-01-02T23:33:00+00:00",
+     "stop": "2027-01-02T23:55:00+00:00"
+    },
+    {
+     "title": "Les Pingouins de Madagascar",
+     "start": "2027-01-02T23:55:00+00:00",
+     "stop": "2027-01-03T00:16:00+00:00"
+    },
+    {
+     "title": "ALVINNN!!! et les Chipmunks",
+     "start": "2027-01-03T00:16:00+00:00",
+     "stop": "2027-01-03T00:37:00+00:00"
+    },
+    {
+     "title": "ALVINNN!!! et les Chipmunks",
+     "start": "2027-01-03T00:37:00+00:00",
+     "stop": "2027-01-03T00:58:00+00:00"
+    },
+    {
+     "title": "ALVINNN!!! et les Chipmunks",
+     "start": "2027-01-03T00:58:00+00:00",
+     "stop": "2027-01-03T01:20:00+00:00"
+    },
+    {
+     "title": "ALVINNN!!! et les Chipmunks",
+     "start": "2027-01-03T01:20:00+00:00",
+     "stop": "2027-01-03T01:41:00+00:00"
+    },
+    {
+     "title": "Bubulle Guppies",
+     "start": "2027-01-03T01:41:00+00:00",
+     "stop": "2027-01-03T02:02:00+00:00"
+    },
+    {
+     "title": "Breadwinners",
+     "start": "2027-01-03T02:02:00+00:00",
+     "stop": "2027-01-03T02:24:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T02:24:00+00:00",
+     "stop": "2027-01-03T02:45:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T02:45:00+00:00",
+     "stop": "2027-01-03T03:07:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T03:07:00+00:00",
+     "stop": "2027-01-03T03:29:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T03:29:00+00:00",
+     "stop": "2027-01-03T03:51:00+00:00"
+    },
+    {
+     "title": "Légendes des Tortues Ninja",
+     "start": "2027-01-03T04:00:00+00:00",
+     "stop": "2027-01-03T04:20:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T04:20:00+00:00",
+     "stop": "2027-01-03T04:43:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T04:43:00+00:00",
+     "stop": "2027-01-03T05:07:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T05:07:00+00:00",
+     "stop": "2027-01-03T05:19:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T05:19:00+00:00",
+     "stop": "2027-01-03T05:32:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T05:32:00+00:00",
+     "stop": "2027-01-03T05:45:00+00:00"
+    },
+    {
+     "title": "Kamp Koral : Bob la petite éponge",
+     "start": "2027-01-03T05:45:00+00:00",
+     "stop": "2027-01-03T06:07:00+00:00"
+    },
+    {
+     "title": "Kamp Koral : Bob la petite éponge",
+     "start": "2027-01-03T06:07:00+00:00",
+     "stop": "2027-01-03T06:29:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2027-01-03T06:29:00+00:00",
+     "stop": "2027-01-03T06:51:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T06:51:00+00:00",
+     "stop": "2027-01-03T07:14:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2027-01-03T07:14:00+00:00",
+     "stop": "2027-01-03T07:25:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2027-01-03T07:25:00+00:00",
+     "stop": "2027-01-03T07:36:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2027-01-03T07:36:00+00:00",
+     "stop": "2027-01-03T07:48:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2027-01-03T07:48:00+00:00",
+     "stop": "2027-01-03T08:24:00+00:00"
+    },
+    {
+     "title": "Wylde Pak",
+     "start": "2027-01-03T08:24:00+00:00",
+     "stop": "2027-01-03T08:46:00+00:00"
+    },
+    {
+     "title": "Wylde Pak",
+     "start": "2027-01-03T08:46:00+00:00",
+     "stop": "2027-01-03T09:08:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T09:08:00+00:00",
+     "stop": "2027-01-03T09:20:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T09:20:00+00:00",
+     "stop": "2027-01-03T09:44:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T09:44:00+00:00",
+     "stop": "2027-01-03T10:06:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T10:06:00+00:00",
+     "stop": "2027-01-03T10:28:00+00:00"
+    },
+    {
+     "title": "Pinky Malinky",
+     "start": "2027-01-03T10:28:00+00:00",
+     "stop": "2027-01-03T10:51:00+00:00"
+    },
+    {
+     "title": "Pinky Malinky",
+     "start": "2027-01-03T10:51:00+00:00",
+     "stop": "2027-01-03T11:13:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2027-01-03T11:13:00+00:00",
+     "stop": "2027-01-03T11:35:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2027-01-03T11:35:00+00:00",
+     "stop": "2027-01-03T11:47:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2027-01-03T11:47:00+00:00",
+     "stop": "2027-01-03T12:09:00+00:00"
+    },
+    {
+     "title": "Les Pingouins de Madagascar",
+     "start": "2027-01-03T12:09:00+00:00",
+     "stop": "2027-01-03T12:32:00+00:00"
+    },
+    {
+     "title": "Les Pingouins de Madagascar",
+     "start": "2027-01-03T12:32:00+00:00",
+     "stop": "2027-01-03T12:55:00+00:00"
+    },
+    {
+     "title": "Les Pingouins de Madagascar",
+     "start": "2027-01-03T12:55:00+00:00",
+     "stop": "2027-01-03T13:18:00+00:00"
+    },
+    {
+     "title": "Sonic Prime",
+     "start": "2027-01-03T13:18:00+00:00",
+     "stop": "2027-01-03T13:40:00+00:00"
+    },
+    {
+     "title": "Sonic Prime",
+     "start": "2027-01-03T13:40:00+00:00",
+     "stop": "2027-01-03T14:01:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2027-01-03T14:01:00+00:00",
+     "stop": "2027-01-03T14:23:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2027-01-03T14:23:00+00:00",
+     "stop": "2027-01-03T14:46:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T14:46:00+00:00",
+     "stop": "2027-01-03T15:09:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T15:09:00+00:00",
+     "stop": "2027-01-03T15:21:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T15:21:00+00:00",
+     "stop": "2027-01-03T15:44:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T15:44:00+00:00",
+     "stop": "2027-01-03T16:18:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2027-01-03T16:18:00+00:00",
+     "stop": "2027-01-03T16:53:00+00:00"
+    },
+    {
+     "title": "Bienvenue chez les Loud",
+     "start": "2027-01-03T16:53:00+00:00",
+     "stop": "2027-01-03T17:16:00+00:00"
+    },
+    {
+     "title": "Wylde Pak",
+     "start": "2027-01-03T17:16:00+00:00",
+     "stop": "2027-01-03T17:38:00+00:00"
+    },
+    {
+     "title": "Wylde Pak",
+     "start": "2027-01-03T17:38:00+00:00",
+     "stop": "2027-01-03T17:51:00+00:00"
+    },
+    {
+     "title": "Wylde Pak",
+     "start": "2027-01-03T17:51:00+00:00",
+     "stop": "2027-01-03T18:13:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T18:13:00+00:00",
+     "stop": "2027-01-03T18:35:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T18:35:00+00:00",
+     "stop": "2027-01-03T18:47:00+00:00"
+    },
+    {
+     "title": "Bob l'éponge",
+     "start": "2027-01-03T18:47:00+00:00",
+     "stop": "2027-01-03T19:10:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2027-01-03T19:10:00+00:00",
+     "stop": "2027-01-03T19:32:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2027-01-03T19:32:00+00:00",
+     "stop": "2027-01-03T19:54:00+00:00"
+    },
+    {
+     "title": "Pinky Malinky",
+     "start": "2027-01-03T19:54:00+00:00",
+     "stop": "2027-01-03T20:17:00+00:00"
+    },
+    {
+     "title": "Pinky Malinky",
+     "start": "2027-01-03T20:17:00+00:00",
+     "stop": "2027-01-03T20:39:00+00:00"
+    },
+    {
+     "title": "Légendes des Tortues Ninja",
+     "start": "2027-01-03T20:39:00+00:00",
+     "stop": "2027-01-03T21:00:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2027-01-03T21:00:00+00:00",
+     "stop": "2027-01-03T21:22:00+00:00"
+    },
+    {
+     "title": "Patrick Super Star",
+     "start": "2027-01-03T21:22:00+00:00",
+     "stop": "2027-01-03T21:43:00+00:00"
+    },
+    {
+     "title": "ALVINNN!!! et les Chipmunks",
+     "start": "2027-01-03T21:43:00+00:00",
+     "stop": "2027-01-03T22:05:00+00:00"
+    },
+    {
+     "title": "ALVINNN!!! et les Chipmunks",
+     "start": "2027-01-03T22:05:00+00:00",
+     "stop": "2027-01-03T22:28:00+00:00"
+    },
+    {
+     "title": "Légendes des Tortues Ninja",
+     "start": "2027-01-03T22:28:00+00:00",
+     "stop": "2027-01-03T22:49:00+00:00"
+    }
+   ],
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png"
+  },
+  {
    "sbx_id": "sbx_nile_cinema",
    "name": "Nile Cinema",
    "arabic": false,
@@ -28097,6 +30318,31 @@
      "title": "Bookworm",
      "start": "2027-01-03T13:35:00+00:00",
      "stop": "2027-01-03T15:20:00+00:00"
+    },
+    {
+     "title": "Στα Παρασκήνια του Χόλιγουντ",
+     "start": "2027-01-03T15:20:00+00:00",
+     "stop": "2027-01-03T16:00:00+00:00"
+    },
+    {
+     "title": "Elvis Presley σε μια Μοναδική Συναυλία",
+     "start": "2027-01-03T16:00:00+00:00",
+     "stop": "2027-01-03T17:55:00+00:00"
+    },
+    {
+     "title": "Η Ζωή του Τσακ",
+     "start": "2027-01-03T17:55:00+00:00",
+     "stop": "2027-01-03T20:00:00+00:00"
+    },
+    {
+     "title": "The Super Mario Galaxy Movie",
+     "start": "2027-01-03T20:00:00+00:00",
+     "stop": "2027-01-03T21:40:00+00:00"
+    },
+    {
+     "title": "Η Μούσα του Μπονάρ",
+     "start": "2027-01-03T21:40:00+00:00",
+     "stop": "2027-01-03T23:45:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/50PdlvT.png"
@@ -28146,6 +30392,41 @@
      "title": "Για Όνομα του Θεού!",
      "start": "2027-01-03T12:20:00+00:00",
      "stop": "2027-01-03T14:00:00+00:00"
+    },
+    {
+     "title": "The Best Little Whorehouse in Texas",
+     "start": "2027-01-03T14:00:00+00:00",
+     "stop": "2027-01-03T16:00:00+00:00"
+    },
+    {
+     "title": "Αβάσταχτη Γοητεία",
+     "start": "2027-01-03T16:00:00+00:00",
+     "stop": "2027-01-03T17:40:00+00:00"
+    },
+    {
+     "title": "Κινηματογραφικά Νέα",
+     "start": "2027-01-03T17:40:00+00:00",
+     "stop": "2027-01-03T18:00:00+00:00"
+    },
+    {
+     "title": "Πάντινγκτον 2",
+     "start": "2027-01-03T18:00:00+00:00",
+     "stop": "2027-01-03T19:45:00+00:00"
+    },
+    {
+     "title": "Μουσείο Μπενάκη Παιχνιδιών",
+     "start": "2027-01-03T19:45:00+00:00",
+     "stop": "2027-01-03T20:00:00+00:00"
+    },
+    {
+     "title": "Σεφ",
+     "start": "2027-01-03T20:00:00+00:00",
+     "stop": "2027-01-03T22:00:00+00:00"
+    },
+    {
+     "title": "Ένα Καλοκαίρι",
+     "start": "2027-01-03T22:00:00+00:00",
+     "stop": "2027-01-04T00:10:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/18dGQcS.png"
@@ -28205,6 +30486,31 @@
      "title": "Fils De",
      "start": "2027-01-03T13:15:00+00:00",
      "stop": "2027-01-03T15:05:00+00:00"
+    },
+    {
+     "title": "Ελληνάρες Για Πάντα",
+     "start": "2027-01-03T15:05:00+00:00",
+     "stop": "2027-01-03T17:05:00+00:00"
+    },
+    {
+     "title": "Ένας Προδότης Ανάμεσά Μας",
+     "start": "2027-01-03T17:05:00+00:00",
+     "stop": "2027-01-03T19:00:00+00:00"
+    },
+    {
+     "title": "Thieves Highway",
+     "start": "2027-01-03T19:00:00+00:00",
+     "stop": "2027-01-03T20:35:00+00:00"
+    },
+    {
+     "title": "Γιατί Αυτόν;",
+     "start": "2027-01-03T20:35:00+00:00",
+     "stop": "2027-01-03T22:25:00+00:00"
+    },
+    {
+     "title": "Κινηματογραφικά Νέα",
+     "start": "2027-01-03T22:25:00+00:00",
+     "stop": "2027-01-03T23:30:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/CVsq95q.png"
@@ -28284,6 +30590,51 @@
      "title": "Hal & Harper",
      "start": "2027-01-03T13:35:00+00:00",
      "stop": "2027-01-03T14:10:00+00:00"
+    },
+    {
+     "title": "Hal & Harper",
+     "start": "2027-01-03T14:10:00+00:00",
+     "stop": "2027-01-03T14:45:00+00:00"
+    },
+    {
+     "title": "Hal & Harper",
+     "start": "2027-01-03T14:45:00+00:00",
+     "stop": "2027-01-03T15:25:00+00:00"
+    },
+    {
+     "title": "Hal & Harper",
+     "start": "2027-01-03T15:25:00+00:00",
+     "stop": "2027-01-03T15:55:00+00:00"
+    },
+    {
+     "title": "Hal & Harper",
+     "start": "2027-01-03T15:55:00+00:00",
+     "stop": "2027-01-03T16:45:00+00:00"
+    },
+    {
+     "title": "The Rainmaker",
+     "start": "2027-01-03T16:45:00+00:00",
+     "stop": "2027-01-03T17:50:00+00:00"
+    },
+    {
+     "title": "This City Is Ours",
+     "start": "2027-01-03T17:50:00+00:00",
+     "stop": "2027-01-03T19:00:00+00:00"
+    },
+    {
+     "title": "Wicked: Μέρος Δεύτερο",
+     "start": "2027-01-03T19:00:00+00:00",
+     "stop": "2027-01-03T21:30:00+00:00"
+    },
+    {
+     "title": "High Country",
+     "start": "2027-01-03T21:30:00+00:00",
+     "stop": "2027-01-03T22:25:00+00:00"
+    },
+    {
+     "title": "The Good Daughter",
+     "start": "2027-01-03T22:25:00+00:00",
+     "stop": "2027-01-03T23:25:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/so2KfBl.png"
@@ -29116,70 +31467,7 @@
    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/p_pktflm.png"
   },
   {
-   "sbx_id": "sbx_prime_movies",
-   "name": "Prime Movies",
-   "arabic": false,
-   "category": "movie",
-   "programmes": [
-    {
-     "title": "Lara Croft Tomb Raider: The Cradle of Life",
-     "start": "2027-01-03T00:37:00+00:00",
-     "stop": "2027-01-03T02:34:00+00:00"
-    },
-    {
-     "title": "Gladiator",
-     "start": "2027-01-03T02:34:00+00:00",
-     "stop": "2027-01-03T05:09:00+00:00"
-    },
-    {
-     "title": "Gladiator II",
-     "start": "2027-01-03T05:09:00+00:00",
-     "stop": "2027-01-03T07:37:00+00:00"
-    },
-    {
-     "title": "Braveheart",
-     "start": "2027-01-03T07:37:00+00:00",
-     "stop": "2027-01-03T08:00:00+00:00"
-    },
-    {
-     "title": "Braveheart",
-     "start": "2027-01-03T08:00:00+00:00",
-     "stop": "2027-01-03T10:34:00+00:00"
-    },
-    {
-     "title": "Terminator 2: Judgment Day",
-     "start": "2027-01-03T10:34:00+00:00",
-     "stop": "2027-01-03T12:51:00+00:00"
-    },
-    {
-     "title": "Terminator Genisys",
-     "start": "2027-01-03T12:51:00+00:00",
-     "stop": "2027-01-03T14:57:00+00:00"
-    },
-    {
-     "title": "Terminator: Dark Fate",
-     "start": "2027-01-03T14:57:00+00:00",
-     "stop": "2027-01-03T17:05:00+00:00"
-    },
-    {
-     "title": "Gemini Man",
-     "start": "2027-01-03T17:05:00+00:00",
-     "stop": "2027-01-03T19:02:00+00:00"
-    },
-    {
-     "title": "Total Recall",
-     "start": "2027-01-03T19:02:00+00:00",
-     "stop": "2027-01-03T20:56:00+00:00"
-    },
-    {
-     "title": "War of the Worlds",
-     "start": "2027-01-03T20:56:00+00:00",
-     "stop": "2027-01-03T22:53:00+00:00"
-    }
-   ]
-  },
-  {
-   "sbx_id": "sbx_pro_cinema",
+   "sbx_id": "sbx_pro_cinema_2",
    "name": "Pro Cinema",
    "arabic": false,
    "category": "movie",
@@ -29381,6 +31669,11 @@
      "title": "Fermata d'autobus",
      "start": "2027-01-03T20:10:00+00:00",
      "stop": "2027-01-03T21:45:00+00:00"
+    },
+    {
+     "title": "Maschi contro femmine",
+     "start": "2027-01-03T21:45:00+00:00",
+     "stop": "2027-01-04T02:40:00+00:00"
     }
    ],
    "logo": "https://i.imgur.com/0FjxXU9.png"
@@ -29448,6 +31741,19 @@
     }
    ],
    "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/rojamovies.png"
+  },
+  {
+   "sbx_id": "sbx_rotana_cinema_2",
+   "name": "Rotana Cinema",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "La chaîne du cinéma et du divertissement familial au Moyen-Orient",
+     "start": "2027-01-02T23:00:00+00:00",
+     "stop": "2027-01-03T05:00:00+00:00"
+    }
+   ]
   },
   {
    "sbx_id": "sbx_rotana_cinema_egypt",
@@ -29744,6 +32050,20 @@
     }
    ],
    "logo": "https://i.imgur.com/pGgp38I.png"
+  },
+  {
+   "sbx_id": "sbx_rotana_classic",
+   "name": "Rotana Classic",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Le plus grand label musical du Moyen-Orient",
+     "start": "2027-01-02T23:00:00+00:00",
+     "stop": "2027-01-03T05:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/pMMUvkt.png"
   },
   {
    "sbx_id": "sbx_rotana_classic_2",
@@ -30442,6 +32762,33 @@
     }
    ],
    "logo": "https://i.imgur.com/6HMluzv.png"
+  },
+  {
+   "sbx_id": "sbx_rotana_kids",
+   "name": "Rotana Kids",
+   "arabic": true,
+   "category": "kids",
+   "programmes": [
+    {
+     "title": "Vivez le meilleur de Rotana Kids",
+     "start": "2027-01-02T23:00:00+00:00",
+     "stop": "2027-01-03T05:00:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/YQKf0tq.png"
+  },
+  {
+   "sbx_id": "sbx_rotana_m",
+   "name": "Rotana M+",
+   "arabic": true,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "24h/24 des meilleurs hits musicaux locaux et internationaux",
+     "start": "2027-01-02T23:00:00+00:00",
+     "stop": "2027-01-03T02:00:00+00:00"
+    }
+   ]
   },
   {
    "sbx_id": "sbx_sada_el_balad",
@@ -34368,59 +36715,89 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "Pokajničko Putovanje",
-     "start": "2027-01-02T23:25:00+00:00",
-     "stop": "2027-01-03T01:05:00+00:00"
-    },
-    {
      "title": "Čudesni Spider Man 2",
-     "start": "2027-01-03T01:05:00+00:00",
-     "stop": "2027-01-03T03:10:00+00:00"
+     "start": "2027-01-03T00:20:00+00:00",
+     "stop": "2027-01-03T02:45:00+00:00"
     },
     {
      "title": "Putnici",
-     "start": "2027-01-03T03:10:00+00:00",
+     "start": "2027-01-03T02:45:00+00:00",
+     "stop": "2027-01-03T04:40:00+00:00"
+    },
+    {
+     "title": "Bijes Pod Kontrolom",
+     "start": "2027-01-03T04:40:00+00:00",
      "stop": "2027-01-03T05:00:00+00:00"
     },
     {
      "title": "Nevolje S Mr. Beanom",
      "start": "2027-01-03T05:00:00+00:00",
+     "stop": "2027-01-03T05:30:00+00:00"
+    },
+    {
+     "title": "Nevolje S Mr. Beanom",
+     "start": "2027-01-03T05:30:00+00:00",
+     "stop": "2027-01-03T05:55:00+00:00"
+    },
+    {
+     "title": "Nevolje S Mr. Beanom",
+     "start": "2027-01-03T05:55:00+00:00",
      "stop": "2027-01-03T06:20:00+00:00"
     },
     {
      "title": "Sretna Nova Godina",
      "start": "2027-01-03T06:20:00+00:00",
-     "stop": "2027-01-03T08:40:00+00:00"
+     "stop": "2027-01-03T08:25:00+00:00"
+    },
+    {
+     "title": "Bijes Pod Kontrolom",
+     "start": "2027-01-03T08:25:00+00:00",
+     "stop": "2027-01-03T08:45:00+00:00"
     },
     {
      "title": "Drugo Stanje Bridget Jones",
-     "start": "2027-01-03T08:40:00+00:00",
-     "stop": "2027-01-03T11:10:00+00:00"
+     "start": "2027-01-03T08:45:00+00:00",
+     "stop": "2027-01-03T10:50:00+00:00"
+    },
+    {
+     "title": "Bijes Pod Kontrolom",
+     "start": "2027-01-03T10:50:00+00:00",
+     "stop": "2027-01-03T11:15:00+00:00"
     },
     {
      "title": "Čudesni Spider Man 2",
-     "start": "2027-01-03T11:10:00+00:00",
+     "start": "2027-01-03T11:15:00+00:00",
+     "stop": "2027-01-03T13:40:00+00:00"
+    },
+    {
+     "title": "Bijes Pod Kontrolom",
+     "start": "2027-01-03T13:40:00+00:00",
      "stop": "2027-01-03T14:05:00+00:00"
     },
     {
      "title": "Sedam Duša",
      "start": "2027-01-03T14:05:00+00:00",
-     "stop": "2027-01-03T16:30:00+00:00"
+     "stop": "2027-01-03T16:15:00+00:00"
+    },
+    {
+     "title": "Bijes Pod Kontrolom",
+     "start": "2027-01-03T16:15:00+00:00",
+     "stop": "2027-01-03T16:35:00+00:00"
     },
     {
      "title": "Nebo Boje Vanilije",
-     "start": "2027-01-03T16:30:00+00:00",
+     "start": "2027-01-03T16:35:00+00:00",
      "stop": "2027-01-03T19:00:00+00:00"
     },
     {
      "title": "Spider Man: Put Bez Povratka",
      "start": "2027-01-03T19:00:00+00:00",
-     "stop": "2027-01-03T22:05:00+00:00"
+     "stop": "2027-01-03T21:40:00+00:00"
     },
     {
      "title": "Alfa",
-     "start": "2027-01-03T22:05:00+00:00",
-     "stop": "2027-01-04T00:05:00+00:00"
+     "start": "2027-01-03T21:40:00+00:00",
+     "stop": "2027-01-03T23:25:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/STAR_Movies_logo.svg/960px-STAR_Movies_logo.svg.png"
@@ -34527,78 +36904,78 @@
    "programmes": [
     {
      "title": "No Limite",
-     "start": "2027-01-03T00:32:00+00:00",
-     "stop": "2027-01-03T02:26:00+00:00"
+     "start": "2027-01-03T00:18:00+00:00",
+     "stop": "2027-01-03T02:06:00+00:00"
     },
     {
      "title": "A Vingança de Ninja",
-     "start": "2027-01-03T02:26:00+00:00",
-     "stop": "2027-01-03T03:50:00+00:00"
+     "start": "2027-01-03T02:06:00+00:00",
+     "stop": "2027-01-03T03:31:00+00:00"
     },
     {
      "title": "Diabo no Corpo",
-     "start": "2027-01-03T03:50:00+00:00",
-     "stop": "2027-01-03T04:49:00+00:00"
+     "start": "2027-01-03T03:31:00+00:00",
+     "stop": "2027-01-03T05:20:00+00:00"
+    },
+    {
+     "title": "Cocktail",
+     "start": "2027-01-03T05:20:00+00:00",
+     "stop": "2027-01-03T07:00:00+00:00"
     },
     {
      "title": "O Rochedo",
-     "start": "2027-01-03T04:49:00+00:00",
-     "stop": "2027-01-03T05:39:00+00:00"
-    },
-    {
-     "title": "Fecho de emissão",
-     "start": "2027-01-03T05:39:00+00:00",
-     "stop": "2027-01-03T06:55:00+00:00"
-    },
-    {
-     "title": "Robin Hood",
-     "start": "2027-01-03T06:55:00+00:00",
-     "stop": "2027-01-03T08:37:00+00:00"
+     "start": "2027-01-03T07:00:00+00:00",
+     "stop": "2027-01-03T09:06:00+00:00"
     },
     {
      "title": "Acção Dupla",
-     "start": "2027-01-03T08:37:00+00:00",
-     "stop": "2027-01-03T10:08:00+00:00"
+     "start": "2027-01-03T09:06:00+00:00",
+     "stop": "2027-01-03T10:30:00+00:00"
     },
     {
      "title": "Ases Pelos Ares",
-     "start": "2027-01-03T10:08:00+00:00",
-     "stop": "2027-01-03T11:31:00+00:00"
+     "start": "2027-01-03T10:30:00+00:00",
+     "stop": "2027-01-03T11:51:00+00:00"
     },
     {
      "title": "Ases Pelos Ares 2",
-     "start": "2027-01-03T11:31:00+00:00",
-     "stop": "2027-01-03T12:57:00+00:00"
+     "start": "2027-01-03T11:51:00+00:00",
+     "stop": "2027-01-03T13:16:00+00:00"
     },
     {
      "title": "O Lutador",
-     "start": "2027-01-03T12:57:00+00:00",
-     "stop": "2027-01-03T14:29:00+00:00"
+     "start": "2027-01-03T13:16:00+00:00",
+     "stop": "2027-01-03T14:46:00+00:00"
     },
     {
      "title": "A Fúria do Herói",
-     "start": "2027-01-03T14:29:00+00:00",
-     "stop": "2027-01-03T16:06:00+00:00"
+     "start": "2027-01-03T14:46:00+00:00",
+     "stop": "2027-01-03T16:20:00+00:00"
     },
     {
      "title": "Rambo II - A Vingança do Herói",
-     "start": "2027-01-03T16:06:00+00:00",
-     "stop": "2027-01-03T17:46:00+00:00"
+     "start": "2027-01-03T16:20:00+00:00",
+     "stop": "2027-01-03T17:57:00+00:00"
     },
     {
      "title": "Beirute, Zona de Alto Risco",
-     "start": "2027-01-03T17:46:00+00:00",
-     "stop": "2027-01-03T19:37:00+00:00"
+     "start": "2027-01-03T17:57:00+00:00",
+     "stop": "2027-01-03T19:42:00+00:00"
     },
     {
      "title": "Crocodilo Dundee",
-     "start": "2027-01-03T19:37:00+00:00",
+     "start": "2027-01-03T19:42:00+00:00",
      "stop": "2027-01-03T21:15:00+00:00"
     },
     {
      "title": "Crocodilo Dundee II",
      "start": "2027-01-03T21:15:00+00:00",
-     "stop": "2027-01-03T23:08:00+00:00"
+     "stop": "2027-01-03T22:59:00+00:00"
+    },
+    {
+     "title": "Rambo III",
+     "start": "2027-01-03T22:59:00+00:00",
+     "stop": "2027-01-04T00:37:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/STAR_Movies_logo.svg/960px-STAR_Movies_logo.svg.png"
@@ -36334,79 +38711,64 @@
    "category": "movie",
    "programmes": [
     {
-     "title": "Entre copas",
-     "start": "2027-01-03T00:09:00+00:00",
-     "stop": "2027-01-03T02:12:00+00:00"
+     "title": "Fuga de Alcatraz",
+     "start": "2027-01-03T01:44:00+00:00",
+     "stop": "2027-01-03T03:33:00+00:00"
     },
     {
-     "title": "Anatomía de una caída",
-     "start": "2027-01-03T02:12:00+00:00",
-     "stop": "2027-01-03T04:39:00+00:00"
-    },
-    {
-     "title": "Deseando amar",
-     "start": "2027-01-03T04:39:00+00:00",
-     "stop": "2027-01-03T06:14:00+00:00"
+     "title": "Goodbye Berlín",
+     "start": "2027-01-03T03:33:00+00:00",
+     "stop": "2027-01-03T05:02:00+00:00"
     },
     {
      "title": "Entrevistas TCM",
-     "start": "2027-01-03T06:14:00+00:00",
-     "stop": "2027-01-03T06:27:00+00:00"
+     "start": "2027-01-03T05:02:00+00:00",
+     "stop": "2027-01-03T05:14:00+00:00"
     },
     {
-     "title": "Sacristán, delantera de gallinero",
-     "start": "2027-01-03T06:27:00+00:00",
-     "stop": "2027-01-03T07:32:00+00:00"
+     "title": "The Square",
+     "start": "2027-01-03T05:14:00+00:00",
+     "stop": "2027-01-03T07:41:00+00:00"
     },
     {
-     "title": "Verano en Brooklyn",
-     "start": "2027-01-03T07:32:00+00:00",
-     "stop": "2027-01-03T08:56:00+00:00"
+     "title": "Las ocho montañas",
+     "start": "2027-01-03T07:41:00+00:00",
+     "stop": "2027-01-03T10:04:00+00:00"
     },
     {
-     "title": "Siempre Alice",
-     "start": "2027-01-03T08:56:00+00:00",
-     "stop": "2027-01-03T10:34:00+00:00"
+     "title": "El pasado",
+     "start": "2027-01-03T10:04:00+00:00",
+     "stop": "2027-01-03T12:12:00+00:00"
+    },
+    {
+     "title": "Armas de mujer",
+     "start": "2027-01-03T12:12:00+00:00",
+     "stop": "2027-01-03T14:03:00+00:00"
+    },
+    {
+     "title": "Entre copas",
+     "start": "2027-01-03T14:03:00+00:00",
+     "stop": "2027-01-03T16:07:00+00:00"
+    },
+    {
+     "title": "Mad Max. Salvajes de autopista",
+     "start": "2027-01-03T16:07:00+00:00",
+     "stop": "2027-01-03T17:38:00+00:00"
     },
     {
      "title": "Beasts of the Southern Wild",
-     "start": "2027-01-03T10:34:00+00:00",
-     "stop": "2027-01-03T12:06:00+00:00"
+     "start": "2027-01-03T17:38:00+00:00",
+     "stop": "2027-01-03T19:10:00+00:00"
     },
     {
-     "title": "El viajante",
-     "start": "2027-01-03T12:06:00+00:00",
-     "stop": "2027-01-03T14:12:00+00:00"
-    },
-    {
-     "title": "Atracción fatal",
-     "start": "2027-01-03T14:12:00+00:00",
-     "stop": "2027-01-03T16:09:00+00:00"
-    },
-    {
-     "title": "Secretos compartidos",
-     "start": "2027-01-03T16:09:00+00:00",
-     "stop": "2027-01-03T17:52:00+00:00"
-    },
-    {
-     "title": "Yo, Daniel Blake",
-     "start": "2027-01-03T17:52:00+00:00",
-     "stop": "2027-01-03T19:31:00+00:00"
-    },
-    {
-     "title": "Top Secret",
-     "start": "2027-01-03T19:31:00+00:00",
+     "title": "Fuga de Alcatraz",
+     "start": "2027-01-03T19:10:00+00:00",
      "stop": "2027-01-03T21:00:00+00:00"
     },
     {
-     "title": "Mamma Mia!",
+     "title": "El día más largo",
      "start": "2027-01-03T21:00:00+00:00",
-     "stop": "2027-01-03T22:46:00+00:00"
-    },
-    {
-     "title": "El cazador",
-     "start": "2027-01-03T22:46:00+00:00",
-     "stop": "2027-01-04T01:44:00+00:00"
+     "stop": "2027-01-03T23:54:00+00:00"
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png"
@@ -36563,6 +38925,113 @@
     }
    ],
    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png"
+  },
+  {
+   "sbx_id": "sbx_tcm_anglais",
+   "name": "TCM Anglais",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Let's movie",
+     "start": "2027-01-02T23:00:00+00:00",
+     "stop": "2027-01-03T02:00:00+00:00"
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png"
+  },
+  {
+   "sbx_id": "sbx_tf1_series_films_2",
+   "name": "TF1 Séries Films",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Programmes de la nuit",
+     "start": "2027-01-02T23:52:00+00:00",
+     "stop": "2027-01-03T05:05:00+00:00"
+    },
+    {
+     "title": "Nos chers voisins",
+     "start": "2027-01-03T05:05:00+00:00",
+     "stop": "2027-01-03T07:05:00+00:00"
+    },
+    {
+     "title": "Coup de foudre à Noël",
+     "start": "2027-01-03T07:05:00+00:00",
+     "stop": "2027-01-03T08:05:00+00:00"
+    },
+    {
+     "title": "Coup de foudre à Noël",
+     "start": "2027-01-03T08:05:00+00:00",
+     "stop": "2027-01-03T09:05:00+00:00"
+    },
+    {
+     "title": "Coup de foudre à Saint-Pétersbourg",
+     "start": "2027-01-03T09:05:00+00:00",
+     "stop": "2027-01-03T10:10:00+00:00"
+    },
+    {
+     "title": "Coup de foudre à Saint-Pétersbourg",
+     "start": "2027-01-03T10:10:00+00:00",
+     "stop": "2027-01-03T11:05:00+00:00"
+    },
+    {
+     "title": "Le Noël de Monsieur Hubert",
+     "start": "2027-01-03T11:05:00+00:00",
+     "stop": "2027-01-03T12:00:00+00:00"
+    },
+    {
+     "title": "Le Noël de Monsieur Hubert",
+     "start": "2027-01-03T12:00:00+00:00",
+     "stop": "2027-01-03T12:55:00+00:00"
+    },
+    {
+     "title": "Coup de foudre céleste pour Noël",
+     "start": "2027-01-03T13:00:00+00:00",
+     "stop": "2027-01-03T14:35:00+00:00"
+    },
+    {
+     "title": "Coup de foudre pour l'esprit de Noël",
+     "start": "2027-01-03T14:35:00+00:00",
+     "stop": "2027-01-03T16:15:00+00:00"
+    },
+    {
+     "title": "Nos chers voisins",
+     "start": "2027-01-03T16:15:00+00:00",
+     "stop": "2027-01-03T17:50:00+00:00"
+    },
+    {
+     "title": "Nos chers voisins",
+     "start": "2027-01-03T17:50:00+00:00",
+     "stop": "2027-01-03T19:35:00+00:00"
+    },
+    {
+     "title": "Tous en salles",
+     "start": "2027-01-03T19:35:00+00:00",
+     "stop": "2027-01-03T19:45:00+00:00"
+    },
+    {
+     "title": "La Mécanique de l'ombre",
+     "start": "2027-01-03T19:50:00+00:00",
+     "stop": "2027-01-03T21:25:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/4CJIDKQ.png"
+  },
+  {
+   "sbx_id": "sbx_tf1_series_films",
+   "name": "TF1 Séries-Films",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "Programmes de la nuit",
+     "start": "2027-01-02T23:52:00+00:00",
+     "stop": "2027-01-03T05:05:00+00:00"
+    }
+   ],
+   "logo": "https://i.imgur.com/4CJIDKQ.png"
   },
   {
    "sbx_id": "sbx_the_film_detective",
@@ -37146,6 +39615,74 @@
     }
    ],
    "logo": "https://i.imgur.com/cGBJx59.png"
+  },
+  {
+   "sbx_id": "sbx_universal_movies",
+   "name": "Universal Movies",
+   "arabic": false,
+   "category": "movie",
+   "programmes": [
+    {
+     "title": "The Fast and the Furious",
+     "start": "2027-01-03T00:45:00+00:00",
+     "stop": "2027-01-03T02:47:00+00:00"
+    },
+    {
+     "title": "2 Fast 2 Furious",
+     "start": "2027-01-03T02:47:00+00:00",
+     "stop": "2027-01-03T04:51:00+00:00"
+    },
+    {
+     "title": "Furious 7",
+     "start": "2027-01-03T04:51:00+00:00",
+     "stop": "2027-01-03T07:28:00+00:00"
+    },
+    {
+     "title": "Hard Target 2",
+     "start": "2027-01-03T07:28:00+00:00",
+     "stop": "2027-01-03T09:09:00+00:00"
+    },
+    {
+     "title": "Doomsday",
+     "start": "2027-01-03T09:09:00+00:00",
+     "stop": "2027-01-03T11:13:00+00:00"
+    },
+    {
+     "title": "Backdraft 2",
+     "start": "2027-01-03T11:13:00+00:00",
+     "stop": "2027-01-03T13:06:00+00:00"
+    },
+    {
+     "title": "Empire",
+     "start": "2027-01-03T13:06:00+00:00",
+     "stop": "2027-01-03T14:47:00+00:00"
+    },
+    {
+     "title": "Waist Deep",
+     "start": "2027-01-03T14:47:00+00:00",
+     "stop": "2027-01-03T16:35:00+00:00"
+    },
+    {
+     "title": "Welcome to Sudden Death",
+     "start": "2027-01-03T16:35:00+00:00",
+     "stop": "2027-01-03T18:01:00+00:00"
+    },
+    {
+     "title": "Assault on Precinct 13",
+     "start": "2027-01-03T18:01:00+00:00",
+     "stop": "2027-01-03T20:06:00+00:00"
+    },
+    {
+     "title": "Unleashed",
+     "start": "2027-01-03T20:06:00+00:00",
+     "stop": "2027-01-03T21:51:00+00:00"
+    },
+    {
+     "title": "Fighting",
+     "start": "2027-01-03T21:51:00+00:00",
+     "stop": "2027-01-03T23:51:00+00:00"
+    }
+   ]
   },
   {
    "sbx_id": "sbx_v_film_action",
