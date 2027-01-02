@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-02T04:30:02.185190+00:00",
+ "generated_at": "2027-01-02T07:30:09.825838+00:00",
  "total_channels": 4007,
- "total_programmes": 352435,
+ "total_programmes": 349892,
  "channels": {
   "ACE.TV.us2": {
    "name": "ACE TV",
@@ -18118,23 +18118,13 @@
    "category": "movies_se1",
    "source": ""
   },
+  "[VIAHTHD].V.Film.Hits.HD.se": {
+   "name": "[VIAHTHD] V Film Hits HD",
+   "category": "movies_se1",
+   "source": ""
+  },
   "[VIAFILHD].V.Film.Premiere.HD.se": {
    "name": "[VIAFILHD] V Film Premiere HD",
-   "category": "movies_se1",
-   "source": ""
-  },
-  "[ALJZ].Al.Jazeera.(Arabic).se": {
-   "name": "[ALJZ] Al Jazeera (Arabic)",
-   "category": "movies_se1",
-   "source": ""
-  },
-  "[VIAFAMI].V.Film.Family.se": {
-   "name": "[VIAFAMI] V Film Family",
-   "category": "movies_se1",
-   "source": ""
-  },
-  "[TV4FILM].TV4.Film.se": {
-   "name": "[TV4FILM] TV4 Film",
    "category": "movies_se1",
    "source": ""
   },
@@ -18143,8 +18133,18 @@
    "category": "movies_se1",
    "source": ""
   },
-  "[VIAHTHD].V.Film.Hits.HD.se": {
-   "name": "[VIAHTHD] V Film Hits HD",
+  "[TV4FILM].TV4.Film.se": {
+   "name": "[TV4FILM] TV4 Film",
+   "category": "movies_se1",
+   "source": ""
+  },
+  "[VIAFAMI].V.Film.Family.se": {
+   "name": "[VIAFAMI] V Film Family",
+   "category": "movies_se1",
+   "source": ""
+  },
+  "[ALJZ].Al.Jazeera.(Arabic).se": {
+   "name": "[ALJZ] Al Jazeera (Arabic)",
    "category": "movies_se1",
    "source": ""
   },
@@ -19938,8 +19938,8 @@
    "category": "movies_ph2",
    "source": ""
   },
-  "CINETREE.kr": {
-   "name": "CINETREE",
+  "OCN.Movies.kr": {
+   "name": "OCN Movies",
    "category": "movies_kr1",
    "source": ""
   },
@@ -19948,13 +19948,13 @@
    "category": "movies_kr1",
    "source": ""
   },
-  "OCN.Movies.kr": {
-   "name": "OCN Movies",
+  "CINEF.kr": {
+   "name": "CINEF",
    "category": "movies_kr1",
    "source": ""
   },
-  "CINEF.kr": {
-   "name": "CINEF",
+  "CINETREE.kr": {
+   "name": "CINETREE",
    "category": "movies_kr1",
    "source": ""
   },
@@ -20044,6 +20044,6 @@
   "sources_failed": [],
   "arab_region_channels": 1023,
   "arabic_named_channels": 115,
-  "arab_region_programmes": 98154
+  "arab_region_programmes": 98041
  }
 }
